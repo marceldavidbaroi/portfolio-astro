@@ -251,9 +251,42 @@ function formatExperience() {
   return lines.join('\n');
 }
 
+function loadCatalogCvRules() {
+  const catalogPath = path.join(CONTENT_DIR, 'catalog.json');
+  const rules = new Map();
+  if (!fs.existsSync(catalogPath)) return rules;
+
+  const catalog = readJson(catalogPath);
+  const workGrid = Array.isArray(catalog.workGrid) ? catalog.workGrid : [];
+  let seq = 0;
+
+  for (const top of workGrid) {
+    rules.set(top.slug, {
+      mode: top.cv?.mode ?? 'primary',
+      order: top.cv?.order ?? seq++,
+      parentSlug: null,
+    });
+    const groups = Array.isArray(top.children) ? top.children : [];
+    for (const grp of groups) {
+      const items = Array.isArray(grp.items) ? grp.items : [];
+      for (const item of items) {
+        if (item.inline) continue;
+        rules.set(item.slug, {
+          mode: item.cv?.mode ?? 'rollup',
+          order: item.cv?.order ?? seq++,
+          parentSlug: top.slug,
+        });
+      }
+    }
+  }
+  return rules;
+}
+
 function formatProjects() {
   const projectsDir = path.join(CONTENT_DIR, 'projects');
   if (!fs.existsSync(projectsDir)) return '';
+
+  const cvRules = loadCatalogCvRules();
 
   const dirs = fs
     .readdirSync(projectsDir, { withFileTypes: true })
@@ -261,14 +294,45 @@ function formatProjects() {
     .map((d) => ({
       slug: d.name,
       jsonPath: path.join(projectsDir, d.name, 'project.json'),
+      narrativePath: path.join(projectsDir, d.name, 'narrative.json'),
     }))
     .filter((p) => fs.existsSync(p.jsonPath));
 
-  const projects = dirs
-    .map((p) => ({ slug: p.slug, ...readJson(p.jsonPath) }))
-    .sort((a, b) => (a.order ?? 999) - (b.order ?? 999));
+  const rawProjects = dirs.map((p) => {
+    const base = readJson(p.jsonPath);
+    const narrative = fs.existsSync(p.narrativePath) ? readJson(p.narrativePath) : {};
+    const rule = cvRules.get(p.slug);
+    return {
+      slug: p.slug,
+      ...base,
+      ...narrative,
+      _cvMode: rule?.mode ?? 'primary',
+      _cvOrder: rule?.order ?? base.order ?? 999,
+      _parentSlug: rule?.parentSlug ?? null,
+    };
+  });
+
+  // Roll up myImpact from 'rollup' modules into their parent suite
+  const bySlug = new Map(rawProjects.map((p) => [p.slug, p]));
+  for (const p of rawProjects) {
+    if (p._cvMode === 'rollup' && p._parentSlug) {
+      const parent = bySlug.get(p._parentSlug);
+      if (parent && Array.isArray(p.myImpact) && p.myImpact.length) {
+        parent.myImpact = [...(parent.myImpact || []), ...p.myImpact];
+      }
+    }
+  }
+
+  const projects = rawProjects
+    .filter((p) => p._cvMode === 'primary' || p._cvMode === 'secondary')
+    .sort((a, b) => a._cvOrder - b._cvOrder);
 
   const lines = [sectionHeader(`PROJECTS & CASE STUDIES (${projects.length} TOTAL)`)];
+  if (projects.length === 0) {
+    lines.push('No projects published yet.');
+    lines.push('');
+    return lines.join('\n');
+  }
 
   for (const p of projects) {
     const headerParts = [

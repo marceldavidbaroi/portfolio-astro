@@ -2,7 +2,8 @@ import { z } from 'astro/zod';
 
 /**
  * Reusable Zod sub-schemas for project case studies.
- * Shared by `content.config.ts` (frontmatter) and `getProject.ts` (JSON sidecar files).
+ * Shared by `content.config.ts` (project.json), `getProject.ts` (sidecar files),
+ * and `catalog.ts` (`src/content/catalog.json`).
  */
 
 export const canvasNoteSchema = z.object({
@@ -28,9 +29,181 @@ export const vpcCanvasSchema = z.object({
 
 export type VpcCanvasData = z.infer<typeof vpcCanvasSchema>;
 
+export const problemEvidenceSchema = z.enum(['interviews', 'observed', 'internal-use', 'assumption']);
+
+export const problemSchema = z.object({
+	statement: z.string(),
+	evidence: problemEvidenceSchema.optional(),
+	whoHurts: z.array(z.string()).default([]),
+});
+
+export const proofLevelSchema = z.enum(['measured', 'estimated', 'designed', 'qualitative']);
+
+export const measureSchema = z.object({
+	metric: z.string(),
+	from: z.string(),
+	to: z.string(),
+	proof: proofLevelSchema,
+});
+
+export const benefitMatrixItemSchema = z.object({
+	persona: z.string(),
+	pain: z.string(),
+	before: z.string().optional(),
+	after: z.string(),
+	measure: measureSchema.optional(),
+	attribution: z.enum(['personal', 'team', 'product']),
+	feature: z.array(z.string()).optional(),
+});
+
+export const improvementItemSchema = z.object({
+	area: z.string(),
+	before: z.string(),
+	after: z.string(),
+	how: z.string(),
+	measure: measureSchema.optional(),
+	userBenefit: z.string().optional(),
+	attribution: z.enum(['personal', 'team']),
+	ref: z.string().optional(),
+});
+
+export const keyDecisionSchema = z.object({
+	challenge: z.string(),
+	decision: z.string(),
+	outcome: z.string().optional(),
+});
+
 /**
- * Appendix body blocks (`body.json`). Inline text fields may contain light
- * markdown (**bold**, `code`, *italic*, [links](url)); see `renderInline.ts`.
+ * Sidecar `narrative.json` schema (Hiring Managers + Product Reviewers).
+ */
+export const narrativeSchema = z.object({
+	problem: problemSchema.optional(),
+	benefitMatrix: z.array(benefitMatrixItemSchema).optional(),
+	improvements: z.array(improvementItemSchema).optional(),
+	keyDecisions: z.array(keyDecisionSchema).default([]),
+	securityReliability: z.array(z.string()).default([]),
+	futureRoadmap: z.array(z.string()).default([]),
+});
+
+export type NarrativeData = z.infer<typeof narrativeSchema>;
+
+/**
+ * Module-level `domainContext` inside `project.json`.
+ */
+export const domainContextSchema = z.object({
+	kernels: z.array(z.string()).default([]),
+	scopes: z.array(z.string()).default([]),
+	dataDomains: z.array(z.string()).default([]),
+	invariants: z.array(z.string()).default([]),
+});
+
+export type DomainContext = z.infer<typeof domainContextSchema>;
+
+const kebabId = z
+	.string()
+	.regex(/^[a-z0-9]+(?:-[a-z0-9]+)*$/, 'IDs in architecture.json must be lowercase kebab-case.');
+
+/**
+ * Sidecar `architecture.json` schema (Systems Engineers).
+ */
+export const architectureSchema = z.object({
+	thesis: z.string().optional(),
+	productHeadline: z.string().optional(),
+	productBullets: z.array(z.string()).default([]),
+	architectureSummary: z.string().optional(),
+	kernels: z
+		.array(
+			z.object({
+				id: kebabId,
+				name: z.string(),
+				owns: z.string(),
+				invariant: z.string().optional(),
+			})
+		)
+		.default([]),
+	scopes: z
+		.array(
+			z.object({
+				id: kebabId.optional(),
+				scope: z.string(),
+				who: z.string(),
+				does: z.string(),
+			})
+		)
+		.default([]),
+	dataDomains: z.array(z.string()).default([]),
+	diagrams: z
+		.array(
+			z.object({
+				id: z.string(),
+				label: z.string(),
+				mermaid: z.string(),
+			})
+		)
+		.default([]),
+	stackRationale: z
+		.array(
+			z.object({
+				tech: z.string(),
+				reason: z.string(),
+			})
+		)
+		.default([]),
+	invariants: z.array(z.string()).default([]),
+});
+
+export type ArchitectureData = z.infer<typeof architectureSchema>;
+
+/**
+ * Central topology & ordering registry (`src/content/catalog.json`).
+ */
+export const cvRuleSchema = z.object({
+	mode: z.enum(['primary', 'secondary', 'rollup', 'exclude']).default('primary'),
+	order: z.number().optional(),
+});
+
+export const catalogInlineItemSchema = z.object({
+	inline: z.literal(true),
+	id: z.string(),
+	title: z.string(),
+	summary: z.string(),
+	kernels: z.array(z.string()).default([]),
+	scopes: z.array(z.string()).default([]),
+});
+
+export const catalogModuleRefSchema = z.object({
+	inline: z.literal(false).optional(),
+	slug: z.string(),
+	showInWorkGrid: z.boolean().default(true),
+	cv: cvRuleSchema.optional(),
+});
+
+export const catalogChildItemSchema = z.union([catalogInlineItemSchema, catalogModuleRefSchema]);
+
+export const catalogChildGroupSchema = z.object({
+	group: z.string(),
+	items: z.array(catalogChildItemSchema).default([]),
+});
+
+export const catalogWorkItemSchema = z.object({
+	slug: z.string(),
+	featured: z.boolean().default(false),
+	showInWorkGrid: z.boolean().default(true),
+	cv: cvRuleSchema.optional(),
+	children: z.array(catalogChildGroupSchema).default([]),
+});
+
+export const catalogSchema = z.object({
+	workGrid: z.array(catalogWorkItemSchema).default([]),
+});
+
+export type CatalogData = z.infer<typeof catalogSchema>;
+export type CatalogWorkItem = z.infer<typeof catalogWorkItemSchema>;
+export type CatalogChildGroup = z.infer<typeof catalogChildGroupSchema>;
+export type CatalogChildItem = z.infer<typeof catalogChildItemSchema>;
+
+/**
+ * Appendix body blocks (`body.json` legacy fallback).
  */
 export type ListItem = { text: string; children?: ListItem[]; childrenLoose?: boolean };
 

@@ -1,8 +1,8 @@
 import { site } from '../data/site';
 
-export const FOCUS_IDS = ['01-tradeflowbd', '02-service-desk'] as const;
+export const FOCUS_IDS = ['tradeflowbd', 'servicedesk-widget', '01-tradeflowbd', '02-service-desk'] as const;
 
-export type WorkCategory = 'all' | 'enterprise-saas' | 'fintech' | 'mobile-iot' | 'devtools-arch';
+export type WorkCategory = 'all' | 'modules' | 'enterprise-saas' | 'fintech' | 'mobile-iot' | 'devtools-arch';
 
 export function shots(images?: string[]) {
 	return (images || []).filter((img) => img && !img.includes('thumb-') && !img.includes('dummy')).slice(0, 3);
@@ -26,42 +26,46 @@ export function isRealUrl(url?: string) {
 
 export function getProjectCategory(p: {
 	id: string;
+	catalogMeta?: { nodeKind: 'suite' | 'module' | 'standalone' };
 	data: { chip?: string; title?: string; platformType?: string };
 }): WorkCategory[] {
 	const cats: WorkCategory[] = ['all'];
 	const chip = (p.data.chip || '').toLowerCase();
 	const title = (p.data.title || '').toLowerCase();
-	const id = p.id || '';
+	const id = (p.id || '').toLowerCase();
 	const pType = p.data.platformType;
+
+	if (p.catalogMeta?.nodeKind === 'module') {
+		cats.push('modules');
+	}
 
 	if (
 		chip.includes('saas') ||
 		chip.includes('erp') ||
 		chip.includes('retail') ||
 		chip.includes('support') ||
-		['01', '02', '09', '10'].includes(id) ||
-		id.startsWith('01-') ||
-		id.startsWith('02-') ||
-		id.startsWith('09-') ||
-		id.startsWith('10-')
+		chip.includes('suite') ||
+		id.includes('tradeflow') ||
+		id.includes('service-desk') ||
+		id.includes('supercards')
 	) {
 		cats.push('enterprise-saas');
 	}
 
 	if (
 		chip.includes('fintech') ||
+		chip.includes('finance') ||
 		title.includes('accounting') ||
 		title.includes('finance') ||
 		title.includes('loan') ||
-		id.startsWith('04-') ||
-		id.startsWith('07-') ||
-		id.startsWith('10-') ||
-		id.startsWith('14-')
+		id.includes('money') ||
+		id.includes('mindvault') ||
+		id.includes('pennyperfect')
 	) {
 		cats.push('fintech');
 	}
 
-	if (pType === 'mobile' || chip.includes('mobile') || chip.includes('iot') || id.startsWith('03-') || id.startsWith('14-')) {
+	if (pType === 'mobile' || chip.includes('mobile') || chip.includes('iot') || id.includes('thrift')) {
 		cats.push('mobile-iot');
 	}
 
@@ -70,13 +74,8 @@ export function getProjectCategory(p: {
 		chip.includes('doc engine') ||
 		chip.includes('packaging') ||
 		chip.includes('learning') ||
-		chip.includes('ui &') ||
-		id.startsWith('05-') ||
-		id.startsWith('06-') ||
-		id.startsWith('08-') ||
-		id.startsWith('11-') ||
-		id.startsWith('12-') ||
-		id.startsWith('13-')
+		chip.includes('tool') ||
+		chip.includes('ui')
 	) {
 		cats.push('devtools-arch');
 	}
@@ -102,7 +101,7 @@ export function stackNames(
 		...(techStack.mobile_hardware || []),
 		...(techStack.backend || []),
 		...(techStack.database || []),
-		...(techStack.devops || [])
+		...(techStack.devops || []),
 	]);
 	return Array.from(set);
 }

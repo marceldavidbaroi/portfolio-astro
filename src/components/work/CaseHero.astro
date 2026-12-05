@@ -32,6 +32,9 @@ interface Props {
 	isPhone?: boolean;
 	outcomeLine?: string;
 	contributionLabel?: string;
+	nodeKind?: 'suite' | 'module' | 'standalone';
+	parentTitle?: string;
+	moduleCount?: number;
 }
 
 const {
@@ -55,6 +58,9 @@ const {
 	isPhone = false,
 	outcomeLine,
 	contributionLabel,
+	nodeKind = 'standalone',
+	parentTitle,
+	moduleCount = 0,
 } = Astro.props;
 
 const visibleStack = stack.slice(0, 5);
@@ -64,6 +70,14 @@ const stackOverflow = stack.length - visibleStack.length;
 <div class="case-hero-band">
 <header class="case-header w-full max-w-full">
 	<div class="kicker-row font-mono">
+		{nodeKind === 'suite' && (
+			<span class="badge badge-chip">
+				Suite · {moduleCount} {moduleCount === 1 ? 'Module' : 'Modules'}
+			</span>
+		)}
+		{nodeKind === 'module' && parentTitle && (
+			<span class="badge badge-chip">Module · {parentTitle}</span>
+		)}
 		{chip && <span class="badge badge-chip">{chip}</span>}
 		{status && <span class="badge badge-status">{status}</span>}
 		<span class="badge badge-class">{classLabel}</span>

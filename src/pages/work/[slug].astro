@@ -15,6 +15,7 @@ import CaseAdjacentNav from '../../components/work/CaseAdjacentNav.astro';
 import CaseImageLightbox from '../../components/ui/CaseImageLightbox.astro';
 import { getAllProjects } from '../../lib/getProject';
 import { blocksToText } from '../../lib/blocksToText';
+import { renderMarkdown } from '../../lib/renderMarkdown';
 import { deriveMyImpact, resolveProductForDetail, toCaseStudyView } from '../../lib/projectView';
 import { ipLabel, isRealUrl } from '../../lib/work';
 import '../../styles/case.css';
@@ -40,7 +41,8 @@ export async function getStaticPaths() {
 const { project, prevProject, nextProject } = Astro.props;
 const { data } = project;
 
-const rawBody = blocksToText(project.blocks);
+const rawBody = project.markdownBody ?? blocksToText(project.blocks);
+const renderedMarkdownHtml = project.markdownBody ? renderMarkdown(project.markdownBody) : undefined;
 const contribution = data.contribution;
 const product = data.product;
 const caseStory = data.caseStory;
@@ -96,7 +98,7 @@ const stackRows = [
 	{ label: 'DevOps & Infra', items: data.techStack?.devops }
 ].filter((row) => row.items && row.items.length > 0);
 
-const hasMarkdownBody = project.blocks.some((b) => b.type !== 'comment');
+const hasMarkdownBody = Boolean(project.markdownBody) || project.blocks.some((b) => b.type !== 'comment');
 
 const caseView = toCaseStudyView(project, {
 	imageCount: allProjectImages.length,
@@ -116,7 +118,12 @@ const productForChapter = resolveProductForDetail(data);
 <BaseLayout title={`${data.title} | Case Study`} description={data.description} isWide alignStart>
 	<div class="case-shell">
 		<article class="case">
-			<CaseBreadcrumb title={data.title} readingTimeText={readingTimeText} />
+			<CaseBreadcrumb
+				title={data.title}
+				readingTimeText={readingTimeText}
+				parentSlug={project.parentProject?.slug}
+				parentTitle={project.parentProject?.title}
+			/>
 
 			<CaseStudyLayout chapters={caseView.chapters}>
 				<section id="case-top" class="case-chapter case-chapter--hero">
@@ -141,6 +148,9 @@ const productForChapter = resolveProductForDetail(data);
 						isPhone={isPhone}
 						outcomeLine={outcomeLine}
 						contributionLabel={contribution.label?.trim()}
+						nodeKind={project.catalogMeta.nodeKind}
+						parentTitle={project.parentProject?.title}
+						moduleCount={project.catalogMeta.moduleCount}
 					/>
 				</section>
 
@@ -157,6 +167,9 @@ const productForChapter = resolveProductForDetail(data);
 						problem={data.problem}
 						benefitMatrix={data.benefitMatrix}
 						projectId={data.id || project.id}
+						architecture={project.architecture}
+						moduleGroups={project.moduleGroups}
+						domainContext={data.domainContext}
 					/>
 				)}
 
@@ -189,7 +202,11 @@ const productForChapter = resolveProductForDetail(data);
 				{caseView.hasAppendixChapter && (
 					<CaseDeepDive defaultExpanded={false}>
 						<CaseMarkdown>
-							<CaseBodyBlocks blocks={project.blocks} />
+							{renderedMarkdownHtml ? (
+								<Fragment set:html={renderedMarkdownHtml} />
+							) : (
+								<CaseBodyBlocks blocks={project.blocks} />
+							)}
 						</CaseMarkdown>
 					</CaseDeepDive>
 				)}

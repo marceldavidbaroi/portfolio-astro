@@ -1,6 +1,13 @@
 import { defineCollection, z } from 'astro:content';
 import { file, glob } from 'astro/loaders';
-import { vpcCanvasSchema } from './lib/projectSchema';
+import {
+	benefitMatrixItemSchema,
+	domainContextSchema,
+	improvementItemSchema,
+	keyDecisionSchema,
+	problemSchema,
+	vpcCanvasSchema,
+} from './lib/projectSchema';
 
 /**
  * ----------------------------------------------------------------------
@@ -55,44 +62,6 @@ const contributionSchema = z
 		headline: '',
 		scope: [],
 	});
-
-const problemEvidenceSchema = z.enum(['interviews', 'observed', 'internal-use', 'assumption']);
-
-const problemSchema = z.object({
-	statement: z.string(),
-	evidence: problemEvidenceSchema.optional(),
-	whoHurts: z.array(z.string()).default([]),
-});
-
-const proofLevelSchema = z.enum(['measured', 'estimated', 'designed', 'qualitative']);
-
-const measureSchema = z.object({
-	metric: z.string(),
-	from: z.string(),
-	to: z.string(),
-	proof: proofLevelSchema,
-});
-
-const benefitMatrixItemSchema = z.object({
-	persona: z.string(),
-	pain: z.string(),
-	before: z.string().optional(),
-	after: z.string(),
-	measure: measureSchema.optional(),
-	attribution: z.enum(['personal', 'team', 'product']),
-	feature: z.array(z.string()).optional(),
-});
-
-const improvementItemSchema = z.object({
-	area: z.string(),
-	before: z.string(),
-	after: z.string(),
-	how: z.string(),
-	measure: measureSchema.optional(),
-	userBenefit: z.string().optional(),
-	attribution: z.enum(['personal', 'team']),
-	ref: z.string().optional(),
-});
 
 const impactMetricSchema = z.object({
 	label: z.string(),
@@ -230,17 +199,12 @@ const projects = defineCollection({
 				)
 			})
 			.optional(),
-		keyDecisions: z
-			.array(
-				z.object({
-					challenge: z.string(),
-					decision: z.string(),
-					outcome: z.string().optional()
-				})
-			)
-			.default([]),
+		keyDecisions: z.array(keyDecisionSchema).default([]),
 		securityReliability: z.array(z.string()).default([]),
 		futureRoadmap: z.array(z.string()).default([]),
+
+		/** Module domain context (kernels, scopes, dataDomains, invariants). */
+		domainContext: domainContextSchema.optional(),
 
 		/** Recruiter-first story spine (VPC → product → platforms → modules → stack why). */
 		caseStory: z
@@ -293,35 +257,8 @@ const projects = defineCollection({
 		// User Benefit Matrix (replaces product.valueProposition.items)
 		benefitMatrix: z.array(benefitMatrixItemSchema).optional(),
 
-		// Improvements (required when mode != owner OR startedFrom == existing)
+		// Improvements (optional on project.json when provided via narrative.json)
 		improvements: z.array(improvementItemSchema).optional(),
-	}).superRefine((data, ctx) => {
-		const mode = data.contribution?.mode;
-		const startedFrom = data.contribution?.startedFrom;
-
-		// Validation rule applies to files using the new ownership schema:
-		// (i.e. When startedFrom is specified, or when mode is explicitly one of the new modes: 'co-owner', 'contributor', 'maintainer')
-		const isNewSchema = Boolean(
-			startedFrom !== undefined ||
-			mode === 'co-owner' ||
-			mode === 'contributor' ||
-			mode === 'maintainer'
-		);
-
-		if (isNewSchema) {
-			const isNotOwner = mode !== 'owner';
-			const isExisting = startedFrom === 'existing';
-			if (isNotOwner || isExisting) {
-				const hasImprovements = (data.improvements?.length ?? 0) >= 1;
-				if (!hasImprovements) {
-					ctx.addIssue({
-						code: z.ZodIssueCode.custom,
-						message: `Project "${data.title}" (id: ${data.id}): improvements array must have at least 1 item when mode != 'owner' (current: '${mode}') or startedFrom == 'existing' (current: '${startedFrom}').`,
-						path: ['improvements']
-					});
-				}
-			}
-		}
 	})
 });
 

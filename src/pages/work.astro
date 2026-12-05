@@ -17,6 +17,7 @@ const workCount = projects.length;
 
 const counts = {
 	all: workCount,
+	modules: projects.filter((p) => p.categories.includes('modules')).length,
 	'enterprise-saas': projects.filter((p) => p.categories.includes('enterprise-saas')).length,
 	fintech: projects.filter((p) => p.categories.includes('fintech')).length,
 	'mobile-iot': projects.filter((p) => p.categories.includes('mobile-iot')).length,
@@ -25,6 +26,7 @@ const counts = {
 
 const tabs = [
 	{ id: 'all', label: 'All', count: counts.all },
+	{ id: 'modules', label: 'Modules', count: counts.modules },
 	{ id: 'enterprise-saas', label: 'Enterprise', count: counts['enterprise-saas'] },
 	{ id: 'fintech', label: 'FinTech', count: counts.fintech },
 	{ id: 'mobile-iot', label: 'Mobile', count: counts['mobile-iot'] },

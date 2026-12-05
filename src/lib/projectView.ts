@@ -1,6 +1,8 @@
 import { getProjectCategory, shots, stackNames } from './work';
 import type { BenefitMatrixItem, ImpactMetric, ImprovementItem, ProductContext } from '../types/project';
 import type { CollectionEntry } from 'astro:content';
+import type { Project } from './getProject';
+import type { ResolvedChildGroup } from './catalog';
 
 type ProjectData = CollectionEntry<'projects'>['data'];
 
@@ -22,6 +24,12 @@ export type ProjectListItem = {
 	contributionBadge: string;
 	listMetric: ImpactMetric | null;
 	listMetrics: ImpactMetric[];
+	nodeKind: 'suite' | 'module' | 'standalone';
+	parentSlug?: string;
+	parentTitle?: string;
+	moduleCount: number;
+	moduleGroups: ResolvedChildGroup[];
+	showInWorkGrid: boolean;
 };
 
 export function deriveMyImpact(data: ProjectData): ImpactMetric[] {
@@ -150,13 +158,21 @@ export function toCaseStudyView(
 		Boolean(contribution?.team?.trim()) ||
 		Boolean(contribution?.headline?.trim());
 
+	const proj = entry as Partial<Project>;
+	const hasModules = (proj.moduleGroups?.length ?? 0) > 0;
+	const hasArchitecture = Boolean(proj.architecture);
+	const hasDomainContext = Boolean(data.domainContext);
+
 	const hasProductChapter =
 		Boolean(product?.summary?.trim()) ||
 		Boolean(product?.problem?.trim()) ||
 		Boolean(product?.tagline?.trim()) ||
 		(product?.valueProposition?.items?.length ?? 0) > 0 ||
 		showVpc ||
-		showCaseStory;
+		showCaseStory ||
+		hasModules ||
+		hasArchitecture ||
+		hasDomainContext;
 
 	const myImpact = deriveMyImpact(data);
 	const hasProofChapter = myImpact.length > 0 || opts.imageCount > 0;
@@ -196,9 +212,10 @@ export function resolveProductForDetail(data: ProjectData): ProductContext {
 	return data.product;
 }
 
-export function toProjectListItem(entry: CollectionEntry<'projects'>): ProjectListItem {
+export function toProjectListItem(entry: Project | CollectionEntry<'projects'>): ProjectListItem {
 	const { data } = entry;
-	const categories = getProjectCategory(entry);
+	const proj = entry as Partial<Project>;
+	const categories = getProjectCategory(proj as Project);
 	const allStack = stackNames(data.techStack, data.stack);
 	const myImpact = deriveMyImpact(data);
 
@@ -220,5 +237,11 @@ export function toProjectListItem(entry: CollectionEntry<'projects'>): ProjectLi
 		contributionBadge: (data.contribution?.label ?? '').trim(),
 		listMetric: pickListMetric(myImpact),
 		listMetrics: pickListMetrics(myImpact, 3),
+		nodeKind: proj.catalogMeta?.nodeKind ?? 'standalone',
+		parentSlug: proj.parentProject?.slug,
+		parentTitle: proj.parentProject?.title,
+		moduleCount: proj.catalogMeta?.moduleCount ?? 0,
+		moduleGroups: proj.moduleGroups ?? [],
+		showInWorkGrid: proj.catalogMeta?.showInWorkGrid ?? true,
 	};
 }

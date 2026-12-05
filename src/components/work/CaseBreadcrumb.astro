@@ -2,13 +2,21 @@
 interface Props {
 	title: string;
 	readingTimeText: string;
+	parentSlug?: string;
+	parentTitle?: string;
 }
 
-const { title, readingTimeText } = Astro.props;
+const { title, readingTimeText, parentSlug, parentTitle } = Astro.props;
 ---
 
 <div class="crumb font-mono">
 	<a href="/work">Work</a>
+	{parentSlug && parentTitle && (
+		<>
+			<span aria-hidden="true"> / </span>
+			<a href={`/work/${parentSlug}`}>{parentTitle}</a>
+		</>
+	)}
 	<span aria-hidden="true"> / </span>
 	<span>{title}</span>
 	<span class="crumb-time">{readingTimeText}</span>
