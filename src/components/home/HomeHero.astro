@@ -359,53 +359,24 @@ import { site } from "../../data/site";
 	.hero-orb {
 		position: absolute;
 		border-radius: 999px;
-		filter: blur(100px);
 		opacity: 0.4;
-		will-change: transform;
-		transition: background-color 0.55s ease;
+		transition: background 0.55s ease;
 	}
 
 	.hero-orb-1 {
-		width: clamp(240px, 38vw, 520px);
-		height: clamp(240px, 38vw, 520px);
-		top: -12%;
-		left: 12%;
-		background: var(--hero-orb-1, #bcc7d4);
-		animation: heroOrbDriftA 18s ease-in-out infinite alternate;
+		width: clamp(360px, 52vw, 720px);
+		height: clamp(360px, 52vw, 720px);
+		top: -18%;
+		left: 8%;
+		background: radial-gradient(circle, var(--hero-orb-1, #bcc7d4) 0%, transparent 70%);
 	}
 
 	.hero-orb-2 {
-		width: clamp(260px, 40vw, 560px);
-		height: clamp(260px, 40vw, 560px);
-		bottom: -10%;
-		right: 10%;
-		background: var(--hero-orb-2, #cfd6cc);
-		animation: heroOrbDriftB 22s ease-in-out infinite alternate;
-	}
-
-	@keyframes heroOrbDriftA {
-		0% {
-			transform: translate3d(0, 0, 0) scale(1);
-		}
-		100% {
-			transform: translate3d(4%, 6%, 0) scale(1.08);
-		}
-	}
-
-	@keyframes heroOrbDriftB {
-		0% {
-			transform: translate3d(0, 0, 0) scale(1);
-		}
-		100% {
-			transform: translate3d(-5%, -5%, 0) scale(1.06);
-		}
-	}
-
-	@media (prefers-reduced-motion: reduce) {
-		.hero-orb-1,
-		.hero-orb-2 {
-			animation: none;
-		}
+		width: clamp(380px, 54vw, 760px);
+		height: clamp(380px, 54vw, 760px);
+		bottom: -16%;
+		right: 6%;
+		background: radial-gradient(circle, var(--hero-orb-2, #cfd6cc) 0%, transparent 70%);
 	}
 
 	:global([data-theme="dark"]) .hero-orb {

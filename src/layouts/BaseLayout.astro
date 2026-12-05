@@ -286,7 +286,13 @@ const personJsonLd = {
 		<CommandMenu />
 
 		<script>
+			let headerAbortController: AbortController | null = null;
+
 			function initHeader() {
+				headerAbortController?.abort();
+				headerAbortController = new AbortController();
+				const { signal } = headerAbortController;
+
 				const moreBtn = document.getElementById('header-more-btn');
 				const headerDropdown = document.getElementById('header-more-dropdown');
 				const floatingContainer = document.getElementById('floating-menu-container');
@@ -294,8 +300,6 @@ const personJsonLd = {
 				const floatingDropdown = document.getElementById('floating-dropdown');
 
 				if (!moreBtn || !headerDropdown) return;
-				if (moreBtn.dataset.bound) return;
-				moreBtn.dataset.bound = 'true';
 
 				let ticking = false;
 
@@ -346,7 +350,7 @@ const personJsonLd = {
 					} else {
 						openHeaderMenu();
 					}
-				});
+				}, { signal });
 
 				floatingBtn?.addEventListener('click', (e) => {
 					e.preventDefault();
@@ -356,7 +360,7 @@ const personJsonLd = {
 					} else {
 						openFloatingMenu();
 					}
-				});
+				}, { signal });
 
 				document.addEventListener('click', (e) => {
 					const target = e.target as HTMLElement | null;
@@ -366,7 +370,7 @@ const personJsonLd = {
 					if (isFloatingMenuOpen() && target && !floatingDropdown?.contains(target) && !floatingBtn?.contains(target)) {
 						closeFloatingMenu();
 					}
-				});
+				}, { signal });
 
 				document.addEventListener('keydown', (e) => {
 					if (e.key === 'Escape') {
@@ -379,7 +383,7 @@ const personJsonLd = {
 							floatingBtn?.focus();
 						}
 					}
-				});
+				}, { signal });
 
 				const syncScroll = () => {
 					const isScrolled = window.scrollY > 60;
@@ -395,7 +399,7 @@ const personJsonLd = {
 					});
 				};
 
-				window.addEventListener('scroll', onScroll, { passive: true });
+				window.addEventListener('scroll', onScroll, { passive: true, signal });
 				syncScroll();
 
 				document.addEventListener('command-menu:change', ((e: CustomEvent<{ open: boolean }>) => {
@@ -403,10 +407,9 @@ const personJsonLd = {
 						closeHeaderMenu();
 						closeFloatingMenu();
 					}
-				}) as EventListener);
+				}) as EventListener, { signal });
 			}
 
-			initHeader();
 			document.addEventListener('astro:page-load', initHeader);
 		</script>
 	</body>
