@@ -220,9 +220,30 @@ Explain what worked well, what trade-offs were made, and what you would architec
 
 ---
 
+## 3.5. ELI5 & Plain-Language Clarity Rules
+
+Every project case study must be **easy to understand for any reader**—whether they are a non-technical founder, a recruiter, or a senior engineer. Follow the **ELI5 (Explain Like I'm 5)** principle:
+
+1. **Plain English first, technical details second:** Start every summary, problem statement, and section with *what it does for a real person* in everyday words before naming frameworks, patterns, or database mechanics.
+2. **Translate jargon on first use:** Never drop an acronym or systems term (`RLS`, `ATP`, `RPC`, `multi-tenant`, `ACID`) without a quick plain-English explanation right next to it.
+   - *Bad:* "Enforced multi-tenant RLS isolation via security-definer RPCs."
+   - *Good (ELI5):* "Locked every company's data to its own ID at the database level (`RLS`) so one company can never see another's records."
+3. **Break up stacked noun phrases:** Replace dense engineering phrases with simple, active sentences (12–20 words, one idea per bullet).
+   - *Bad:* "Parent-pooled virtual stock allocation engine."
+   - *Good (ELI5):* "A single shared stock count so sister shops can sell from one warehouse without selling the same item twice."
+4. **Match depth to where the reader is:**
+   - **Summary, Problem & Benefit Matrix (`description`, `problem`, `benefitMatrix`):** 100% jargon-free plain English. Anyone should understand the value in 10 seconds.
+   - **Decisions & Scope (`keyDecisions`, `scope`):** Simple explanation of what went wrong, what you changed, and the measurable result.
+   - **Deep-Dive (`body.md`):** Open each section with a 1-sentence ELI5 takeaway ("What this part does in plain words") before showing schemas, code, or RPC names.
+
+---
+
 ## 4. Writing Quality Checklist for Projects
 
-- [ ] **No Fluff / Buzzwords:** Avoid "passionate developer", "hard worker", "built modern app". Use concrete engineering verbs: *Architected, Engineered, Implemented, Decomposed, Apportioned, Profiled, Migrated*.
+- [ ] **ELI5 First:** Can a non-technical reader understand what this project does and why it matters in 10 seconds?
+- [ ] **Jargon Translated:** Every acronym or technical term (`RLS`, `ATP`, `RPC`, etc.) is explained in plain words on first use.
+- [ ] **Short, Clear Sentences:** Avoid stacked buzzwords and dense noun phrases; keep one clear idea per bullet.
+- [ ] **No Fluff / Buzzwords:** Avoid "passionate developer", "hard worker", "built modern app". Use concrete verbs: *Built, Fixed, Split, Connected, Sped up, Architected*.
 - [ ] **Hard Numbers Everywhere:** Every case study must include numbers (e.g. `980+ migrations`, `470+ Vue components`, `100% RLS`, `<150ms latency`).
-- [ ] **STAR / XYZ Format:** Ensure the executive overview strictly follows Google's XYZ formula.
+- [ ] **STAR / XYZ Format:** Ensure the executive overview strictly follows Google's XYZ formula in plain, readable language.
 - [ ] **No Broken Links:** If a project repository is private or under NDA, omit the link or mark it clearly as proprietary commercial IP rather than pointing to a dead/dummy URL.
