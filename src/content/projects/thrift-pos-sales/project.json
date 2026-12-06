@@ -1,7 +1,7 @@
 {
   "id": "thrift-pos-sales",
   "title": "POS & Sales",
-  "lastUpdated": "2026-12-06",
+  "lastUpdated": "2026-12-07",
   "subtitle": "Barcode-scan POS checkout, courier COD risk screening, invoice lifecycle tracking, and post-pay returns.",
   "description": "Powers in-store POS and online courier COD sales for unique thrift garments. Features atomic barcode-scan invoice creation, unsaved online draft recovery, phone-based customer delivery risk checks, dual payment/delivery status tracking, customer profile auto-upserts, and post-pay returns.",
   "chip": "Thrift Vertical",

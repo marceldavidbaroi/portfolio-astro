@@ -1,8 +1,8 @@
 {
   "id": "portfolio-astro",
   "title": "Portfolio Astro",
-  "subtitle": "Editorial stationery portfolio and multi-perspective case-study engine with hierarchical project topology and automated CV sync.",
-  "description": "Architected a static editorial portfolio and hierarchical case-study platform delivering 64+ project pages and 4 audience-tailored homepage modes with minimal client JavaScript, using Astro 7, Zod-validated content collections, and automated CV-export pipelines.",
+  "subtitle": "Multi-perspective personal portfolio and structured case-study platform built with static Astro and build-time schema validation.",
+  "description": "Designed and built a fast static portfolio serving four distinct audience modes (Developer, Educator, Researcher, Stories) and 64+ project case studies from one codebase, using Astro 7, Zod content validation, and automated master-CV export scripts.",
   "chip": "Web Architecture & UI",
   "order": 2,
   "featured": false,
@@ -19,47 +19,47 @@
     "myShare": "lead",
     "teamSize": 1,
     "label": "Sole Author & Architect",
-    "headline": "Designed and built the entire portfolio platform from scratch—spanning the editorial stationery design system, 4-mode homepage, Zod-validated project hierarchy, and automated master CV generator.",
+    "headline": "Designed and built the entire site from scratch—from the design tokens and four-mode homepage to the case-study engine and automated CV export.",
     "scope": [
-      "Editorial stationery design system with Light/Dark themes and four audience-specific homepage perspective modes",
-      "Schema-validated project topology supporting standalone apps as well as multi-tier suite, module, and submodule trees",
-      "Interactive command palette, client-side view transitions, and progressive Mermaid architecture diagram rendering",
-      "Automated build-time scripts for master CV text generation and media orientation/aspect-ratio syncing"
+      "Warm paper-and-ink design system with Light/Dark themes and four URL-synced homepage modes",
+      "Unified case-study layout supporting both standalone apps and multi-tier module trees",
+      "Keyboard-first command palette, work category filters, and lazy-loaded Mermaid diagrams",
+      "Automated build scripts to export the plain-text master CV and sync image aspect ratios"
     ]
   },
   "myImpact": [
     {
-      "label": "Platform Scale",
+      "label": "Site Footprint",
       "value": "20 Routes · 68 Components",
-      "detail": "Static multi-page site covering work case studies, career timeline, academic transcripts, ML thesis benchmarks, galleries, and civic archive.",
+      "detail": "Covers work case studies, career timeline, academic transcripts, ML thesis benchmarks, photo galleries, and civic archive.",
       "attribution": "personal"
     },
     {
-      "label": "Audience Adaptation",
-      "value": "4 Shareable Perspective Modes",
-      "detail": "URL-synced Developer, Educator, Researcher, and Stories modes adapt hero copy, backdrop tokens, color washes, and page sections.",
+      "label": "Audience Framing",
+      "value": "4 Shareable Modes",
+      "detail": "URL query modes (?mode=developer, educator, researcher, stories) tailor the hero, palette wash, and visible sections on load.",
       "attribution": "personal"
     },
     {
-      "label": "Structured Content",
-      "value": "7 Typed Content Collections",
-      "detail": "Build-time Zod schemas validate every project, narrative, architecture spec, value canvas, and catalog link before deployment.",
+      "label": "Content Integrity",
+      "value": "7 Typed Collections",
+      "detail": "Build-time Zod schemas catch missing fields, broken catalog links, or invalid dates before deployment.",
       "attribution": "personal"
     },
     {
-      "label": "Single Source of Truth",
-      "value": "Automated Master CV Export",
-      "detail": "One command compiles all career, project, education, and research records into an AI-ready plain-text master CV.",
+      "label": "CV Parity",
+      "value": "1-Command Export",
+      "detail": "Compiles all verified projects, roles, degrees, and research entries into a plain-text master CV automatically.",
       "attribution": "personal"
     }
   ],
   "product": {
-    "summary": "A fast, editorial-grade personal portfolio built to let engineering recruiters, academic reviewers, and collaborators triage deep technical work in seconds—combining a calm stationery aesthetic, a 4-mode homepage switcher, and a structured case-study engine that scales from standalone apps to 60+ module ERP hierarchies.",
-    "tagline": "Editorial stationery clarity meets schema-driven engineering case studies.",
-    "problem": "Standard developer portfolios force every visitor—engineering leads, academic researchers, and teaching teams—into one generic layout and let resume text drift out of sync with live project case studies.",
+    "summary": "A fast, calm personal portfolio built to present software engineering, STEM teaching, ML research, and creative work without mixing them into one cluttered homepage.",
+    "tagline": "Four tailored perspectives and structured case studies compiled to static HTML.",
+    "problem": "Most personal portfolios either force every visitor—engineering hiring managers, academic reviewers, and teaching leads—into a single generic pitch, or let the downloadable resume drift out of sync with live project pages.",
     "valueProposition": {
-      "targetCustomer": "Engineering recruiters, hiring managers, and technical reviewers",
-      "showCanvas": true,
+      "targetCustomer": "Engineering recruiters, academic reviewers, and collaborators",
+      "showCanvas": false,
       "items": []
     }
   },
@@ -75,8 +75,8 @@
     "frontend": [
       "Astro 7.2",
       "TypeScript 6",
-      "Scoped CSS & Design Tokens",
-      "Astro ClientRouter",
+      "CSS Custom Properties (Light/Dark & Mode Washes)",
+      "View Transitions",
       "Mermaid (Lazy Client Rendering)"
     ],
     "mobile_hardware": [],
@@ -86,7 +86,7 @@
     ],
     "database": [
       "7 Typed Content Collections (JSON & Markdown)",
-      "Central Catalog Topology Registry"
+      "Central Project Catalog Registry"
     ],
     "devops": [
       "Cloudflare Pages",

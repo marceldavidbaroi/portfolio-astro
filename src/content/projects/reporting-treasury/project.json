@@ -1,7 +1,7 @@
 {
   "id": "reporting-treasury",
   "title": "Reports & Treasury",
-  "lastUpdated": "2026-12-06",
+  "lastUpdated": "2026-12-07",
   "subtitle": "Reconciles shipment profitability, sales invoices, customer dues, and cash-in across the entire company.",
   "description": "Provides executive and finance reporting desks covering shipment-level revenue and profit, the issued invoice book, customer dues and payment history, actual cash-in by method, and monthly owner snapshots.",
   "chip": "Money & Treasury",

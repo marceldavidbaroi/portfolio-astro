@@ -1,7 +1,7 @@
 {
   "id": "proxy-purchase",
   "title": "Proxy Purchase",
-  "lastUpdated": "2026-12-06",
+  "lastUpdated": "2026-12-07",
   "subtitle": "Runs UK-to-Bangladesh concierge buying end to end—from external client and supplier portals to parcel receiving, cargo flights, bundle packing, and multi-currency profit-share billing.",
   "description": "Connects external buying clients, UK purchasing suppliers, and freight carriers into one audited workflow. Enforces quantity conservation across split purchase batches, UK parcel verification, BD bundle packing, and multi-currency Store AP, Cargo AP, and BDT Customer AR settlement.",
   "chip": "TradeFlow BD · Module",

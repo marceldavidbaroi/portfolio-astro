@@ -1,7 +1,7 @@
 {
   "id": "catalog-scrapers-uploaders",
   "title": "Catalog Scrapers & Uploaders",
-  "lastUpdated": "2026-12-06",
+  "lastUpdated": "2026-12-07",
   "subtitle": "Automates UK supplier catalog ingestion across header-verified spreadsheet uploaders, web scrapers, and shop-level freshness tracking.",
   "description": "Coordinates four supplier-ingestion tools—update-only stock sync, full Excel catalog upsert with embedded image extraction, case-to-unit stock conversion, and per-vendor freshness tracking—so UK supplier GBP pricing, pack sizes, and availability stay current without corrupting master SKUs.",
   "chip": "TradeFlow BD · Module",

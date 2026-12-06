@@ -1,7 +1,7 @@
 {
   "id": "thrift",
   "title": "Thrift",
-  "lastUpdated": "2026-12-06",
+  "lastUpdated": "2026-12-07",
   "subtitle": "End-to-end one-off garment vertical combining web ERP costing, POS, and reporting with a Capacitor Android warehouse floor app.",
   "description": "Powers second-hand and one-off garment operations across two synchronized clients sharing one Supabase backend—covering inbound shipment landed costing, box/shelf intake, sequential barcode pools, Android ML Kit floor scanning and shelf audits, barcode POS with COD risk checks, couriers, ledger, and profit reports.",
   "chip": "TradeFlow BD · Module",

@@ -1,7 +1,7 @@
 {
   "id": "customers",
   "title": "Customers",
-  "lastUpdated": "2026-12-06",
+  "lastUpdated": "2026-12-07",
   "subtitle": "Manages B2B customer groups, storefront member logins, financial billing profiles, and customer cashbook wallets.",
   "description": "Unifies wholesale buyer identity, multi-user storefront access, and accounts-receivable tracking under customer group profiles. Links each buyer organization to its own storefront member roster, cashbook wallet, open invoices, and cash locations while keeping group definitions governed at the parent-tenant level.",
   "chip": "People",

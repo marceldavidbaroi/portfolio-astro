@@ -1,7 +1,7 @@
 {
   "id": "elf-uploader",
   "title": "ELF Uploader",
-  "lastUpdated": "2026-12-06",
+  "lastUpdated": "2026-12-07",
   "subtitle": "Validates UK supplier stock spreadsheets and runs update-only price, availability, and pack-size syncs without altering core catalog identities.",
   "description": "Lets operations staff drop a UK supplier stock spreadsheet, verify required column headers before execution, and sync GBP prices, stock availability, and minimum order quantities into the UK catalog. Uses update-only matching by normalized barcode or prefix-stripped model code so core product records stay intact and missing items are automatically marked unavailable.",
   "chip": "Catalog Scrapers & Uploaders",

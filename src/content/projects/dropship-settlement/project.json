@@ -1,7 +1,7 @@
 {
   "id": "dropship-settlement",
   "title": "Dropship & Settlement",
-  "lastUpdated": "2026-12-06",
+  "lastUpdated": "2026-12-07",
   "subtitle": "Coordinates dropshipper ordering, supplier fulfillment, end-customer COD delivery, and courier remittance settlement without mixing COD face into B2B sales.",
   "description": "Connects four distinct parties—dropshipper, supplier, end customer, and courier—across one fulfillment and settlement pipeline. Enforces recipient phone verification before stock picking, separates the dropshipper's wholesale bill from the end customer's COD face, and routes net courier remittances into B2B bill settlement and dropshipper profit payouts.",
   "chip": "Shop & Order",

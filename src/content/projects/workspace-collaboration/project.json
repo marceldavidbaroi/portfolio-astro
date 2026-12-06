@@ -1,7 +1,7 @@
 {
   "id": "workspace-collaboration",
   "title": "Workspace & Collaboration",
-  "lastUpdated": "2026-12-06",
+  "lastUpdated": "2026-12-07",
   "subtitle": "Governs scoped authentication, Today's Plan operational dashboards, hub navigation, real-time notifications, record comments, and in-app operating manuals.",
   "description": "Unifies five login surfaces, permission-gated navigation, daily shift-board dashboards, real-time notifications, cross-record comments, and an embedded operating manual across every TradeFlow BD workspace.",
   "chip": "TradeFlow BD · Module",

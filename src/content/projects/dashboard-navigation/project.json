@@ -1,7 +1,7 @@
 {
   "id": "dashboard-navigation",
   "title": "Dashboard & Navigation",
-  "lastUpdated": "2026-12-06",
+  "lastUpdated": "2026-12-07",
   "subtitle": "Powers the Today's Plan shift board, role-specific home dashboards, and permission-filtered hub navigation across platform, app, and shop scopes.",
   "description": "Delivers prioritized daily work queues and parent/child operational runways on the staff home screen alongside a weighted, grant-filtered hub navigation system that enforces tenant hierarchy and module activation rules.",
   "chip": "Workspace & Collaboration",

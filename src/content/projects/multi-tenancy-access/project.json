@@ -1,7 +1,7 @@
 {
   "id": "multi-tenancy-access",
   "title": "Multi-Tenancy & Access",
-  "lastUpdated": "2026-12-06",
+  "lastUpdated": "2026-12-07",
   "subtitle": "Isolates company workspaces, controls which features each business sees, and governs staff, buyer, and investor permissions across one shared platform.",
   "description": "Powers workspace isolation, feature gating, role-based access control, and shared reference catalogs across parent holding companies, sister desks, B2B buyers, and investors on one database.",
   "chip": "TradeFlow BD · Module",

@@ -1,7 +1,7 @@
 {
   "id": "koba-catalog-sync",
   "title": "Koba Catalog & Scraper Sync",
-  "lastUpdated": "2026-12-06",
+  "lastUpdated": "2026-12-07",
   "subtitle": "Automated K-Beauty supplier catalog ingestion, brand and category normalization, and dual-scope product browsing.",
   "description": "Synchronizes K-Beauty retail and wholesale supplier catalogs into tenant-scoped catalog tables with automated brand/category extraction, batch upserts, refresh logging, and paginated product browsing.",
   "chip": "K-Beauty (Koba)",

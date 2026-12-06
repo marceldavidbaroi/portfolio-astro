@@ -1,7 +1,7 @@
 {
   "id": "thrift-reports-settings",
   "title": "Thrift Reports & Settings",
-  "lastUpdated": "2026-12-06",
+  "lastUpdated": "2026-12-07",
   "subtitle": "Question-driven earnings, COD receivable, and per-shipment P&L reports paired with thrift costing and return defaults.",
   "description": "Provides thrift-specific financial visibility and configuration outside the wholesale P&L kernel. Includes a question-driven reports hub (period earnings, open COD receivables, and per-shipment profitability), a live shop-glance strip, tenant-level registration/return defaults, per-unit hand-tag and sticker cost settings, and reference currencies.",
   "chip": "Thrift Vertical",

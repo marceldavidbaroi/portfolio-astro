@@ -1,7 +1,7 @@
 {
   "id": "thrift-shipments",
   "title": "Thrift Shipments & Costing",
-  "lastUpdated": "2026-12-06",
+  "lastUpdated": "2026-12-07",
   "subtitle": "Weight-apportioned landed unit costing, multi-currency conversion, and retail ceiling pricing for inbound thrift shipments.",
   "description": "Manages inbound thrift shipments independently from wholesale procurement, converting origin and cargo costs into local cost currency, apportioning freight by garment weight and operations by unit count, and computing retail prices rounded to psychological 50/90 endings.",
   "chip": "Thrift Vertical",

@@ -1,7 +1,7 @@
 {
   "id": "shop-order",
   "title": "Shop & Order",
-  "lastUpdated": "2026-12-06",
+  "lastUpdated": "2026-12-07",
   "subtitle": "Unifies B2B wholesale billing, four-party dropship fulfillment, a shared master SKU catalog, and pre-order costing across staff desks and customer storefronts.",
   "description": "Runs the commercial order and catalog engine across TradeFlow BD—connecting a parent-scoped master SKU catalog, SKU-linked and URL-sourced pre-order costing, negotiable and fixed-price wholesale storefronts, take/condition B2B billing with FIFO stock deduction, and four-party dropship COD remittance.",
   "chip": "TradeFlow BD · Module",

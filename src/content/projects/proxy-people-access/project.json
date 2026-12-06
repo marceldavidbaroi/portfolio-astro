@@ -1,7 +1,7 @@
 {
   "id": "proxy-people-access",
   "title": "Proxy Profiles & Portal Access",
-  "lastUpdated": "2026-12-06",
+  "lastUpdated": "2026-12-07",
   "subtitle": "Manages proxy-purchase customer, supplier, and cargo profiles alongside email-based external portal access.",
   "description": "Separates external proxy-purchase counterparties into Customer, Supplier, and Cargo groups with distinct billing, margin, and login rules. Issues scoped portal access to invited customer and supplier members while keeping cargo partners as bills-only freight parties without portal logins.",
   "chip": "Proxy Purchase",

@@ -1,7 +1,7 @@
 {
   "id": "curia-couriers",
   "title": "Curia / Couriers",
-  "lastUpdated": "2026-12-06",
+  "lastUpdated": "2026-12-07",
   "subtitle": "Manages last-mile courier partners, their operating cashbook accounts, COD remittance balances, and cash locations.",
   "description": "Tracks last-mile courier partners (Curia) as financial counterparties inside the People hub. Surfaces each courier's net cashbook balance, open settlement activity, deposit/withdrawal actions, and cash locations so COD remittances and courier fee deductions reconcile cleanly.",
   "chip": "People",

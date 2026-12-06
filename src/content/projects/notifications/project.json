@@ -1,7 +1,7 @@
 {
   "id": "notifications",
   "title": "Notifications",
-  "lastUpdated": "2026-12-06",
+  "lastUpdated": "2026-12-07",
   "subtitle": "Delivers tenant-scoped in-app inbox alerts, real-time unread badges, tenant-prefixed deep links, and per-user browser push preferences across app and shop scopes.",
   "description": "Provides a feature-gated notification pipeline with an 8-item header bell preview, paginated inbox, debounced real-time and focus-stale refreshes, atomic mark-read RPCs, and Firebase web push opt-in preferences.",
   "chip": "Workspace & Collaboration",

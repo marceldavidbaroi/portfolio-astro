@@ -1,7 +1,7 @@
 {
   "id": "inbound-shipments",
   "title": "Inbound Shipments",
-  "lastUpdated": "2026-12-06",
+  "lastUpdated": "2026-12-07",
   "subtitle": "Manages import shipments from vendor order manifest and transit tracking to warehouse receiving, outcome splits, and vendor returns.",
   "description": "Runs the full inbound procurement lifecycle from ordered manifests and multi-stage transit tracking to warehouse put-away. Enforces exact quantity reconciliation on arrival by splitting ordered lines into sellable stock, damaged goods, missing units, or vendor discounts before posting lots into warehouse bins.",
   "chip": "Procurement & Stock",

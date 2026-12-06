@@ -1,7 +1,7 @@
 {
   "id": "landed-cost-fx",
   "title": "Landed Cost & FX",
-  "lastUpdated": "2026-12-06",
+  "lastUpdated": "2026-12-07",
   "subtitle": "Derives weighted foreign exchange rates from settled payables and stamps true BDT unit costs across six cost buckets.",
   "description": "Calculates defensible BDT unit costs on every imported SKU by pooling capitalizable costs across material, freight, customs, handling, finance, and other buckets. Derives weighted FX rates directly from settled accounts-payable payments, locks cost inputs on issue, and restamps warehouse lots whenever payments or credit notes settle.",
   "chip": "Procurement & Stock",

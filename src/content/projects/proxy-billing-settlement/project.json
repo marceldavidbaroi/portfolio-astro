@@ -1,7 +1,7 @@
 {
   "id": "proxy-billing-settlement",
   "title": "Proxy Billing & Profit-Share",
-  "lastUpdated": "2026-12-06",
+  "lastUpdated": "2026-12-07",
   "subtitle": "Reconciles multi-currency Store AP, Cargo AP, customer AR invoices in BDT with profit-rate markup, and profit-share reporting.",
   "description": "Closes the financial loop across Proxy Purchase on the shared money kernel. Tracks Store AP bills and store extras in origin currency, Cargo AP bills per flight, BDT customer AR and cargo bills with profit-rate markup and remainder tracking, AR credit notes, and stale-aware billing/profit snapshots.",
   "chip": "Proxy Purchase",

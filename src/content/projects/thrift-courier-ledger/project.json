@@ -1,7 +1,7 @@
 {
   "id": "thrift-courier-ledger",
   "title": "Courier & Ledger",
-  "lastUpdated": "2026-12-06",
+  "lastUpdated": "2026-12-07",
   "subtitle": "System and tenant-custom courier providers for online COD orders alongside a read-only thrift accounting ledger.",
   "description": "Manages thrift-specific courier providers (read-only system defaults plus custom tenant couriers) for online COD fulfillment, paired with a read-only, date- and type-filterable thrift financial ledger isolated from the wholesale cashbook.",
   "chip": "Thrift Vertical",

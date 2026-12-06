@@ -1,7 +1,7 @@
 {
   "id": "tenant",
   "title": "Tenants",
-  "lastUpdated": "2026-12-06",
+  "lastUpdated": "2026-12-07",
   "subtitle": "Gives every company its own isolated workspace, custom web address, and feature switches on one shared platform.",
   "description": "Manages company workspaces across the platform—including parent holding companies and their sister businesses. Each company gets its own isolated inventory and accounting, its own storefront web link or custom domain, and controls to turn on only the features it uses.",
   "chip": "Multi-Tenancy & Access",

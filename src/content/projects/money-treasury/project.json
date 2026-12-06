@@ -1,7 +1,7 @@
 {
   "id": "money-treasury",
   "title": "Money & Treasury",
-  "lastUpdated": "2026-12-06",
+  "lastUpdated": "2026-12-07",
   "subtitle": "Separates obligation paper from real-money cashbooks and reconciles sales, dues, and shipment profit across every business unit.",
   "description": "Unifies accounts receivable, accounts payable, multi-currency cashbooks, and financial reporting on one auditable money spine—connecting issued bills, cash settlements, and treasury visibility without mixing uncollected invoices into cash on hand.",
   "chip": "TradeFlow BD · Module",

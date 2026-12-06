@@ -1,7 +1,7 @@
 {
   "id": "feature-catalog",
   "title": "Feature Catalog",
-  "lastUpdated": "2026-12-06",
+  "lastUpdated": "2026-12-07",
   "subtitle": "Defines the master list of modules and sub-features available across the platform.",
   "description": "Manages the central directory of features—such as Thrift, Wholesale, or Procurement—and the smaller tools nested inside each one. Platform admins can add custom modules or turn features on and off, while built-in core features stay protected from accidental deletion.",
   "chip": "Multi-Tenancy & Access",

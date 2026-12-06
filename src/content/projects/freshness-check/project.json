@@ -1,7 +1,7 @@
 {
   "id": "freshness-check",
   "title": "Freshness Check",
-  "lastUpdated": "2026-12-06",
+  "lastUpdated": "2026-12-07",
   "subtitle": "Tracks every supplier spreadsheet upload and web scrape in an append-only refresh log and surfaces per-vendor currency directly on admin shop cards.",
   "description": "Gives operations teams instant visibility into how current each supplier catalog is before orders are taken. Records every spreadsheet upload and web scrape with its filename or source, updated product count, and run duration, then resolves the latest refresh date per vendor onto the storefront management screen.",
   "chip": "Catalog Scrapers & Uploaders",

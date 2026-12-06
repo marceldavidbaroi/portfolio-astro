@@ -1,7 +1,7 @@
 {
   "id": "proxy-order-placement",
   "title": "Cart Prep & Supplier Placement",
-  "lastUpdated": "2026-12-06",
+  "lastUpdated": "2026-12-07",
   "subtitle": "Routes submitted customer product links through cart preparation, supplier assignment, and split-batch order placement.",
   "description": "Coordinates internal operators and external UK suppliers from request intake through checkout. Supports Excel line import, cart-ready staging, same-store bulk order placement, split purchase batches with quantity conservation, and per-batch tracking numbers.",
   "chip": "Proxy Purchase",

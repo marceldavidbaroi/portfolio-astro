@@ -1,7 +1,7 @@
 {
   "id": "cargo-companies",
   "title": "Cargo Companies",
-  "lastUpdated": "2026-12-06",
+  "lastUpdated": "2026-12-07",
   "subtitle": "Manages international freight and cargo partners, freight accounts payable, and landed-cost payment settlements.",
   "description": "Tracks freight forwarders and cargo companies as accounts-payable counterparties inside the People hub. Connects each cargo partner to its freight bills and multi-currency AP payouts from the company's cashbook so landed-cost freight charges reconcile cleanly without creating cargo wallets.",
   "chip": "People",

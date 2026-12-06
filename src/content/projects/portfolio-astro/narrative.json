@@ -1,81 +1,37 @@
 {
   "problem": {
-    "statement": "Most developer portfolios suffer from two flaws: they present a single generic pitch regardless of whether the visitor is an engineering recruiter, an academic lab, or a teaching coordinator, and their resume/CV documents quickly drift out of sync with the actual projects on the site.",
+    "statement": "One static homepage cannot speak clearly to an engineering hiring manager, a graduate research lab, and a STEM teaching coordinator at the same time—and maintaining separate resume text alongside web pages inevitably causes dates, counts, and descriptions to drift.",
     "evidence": "internal-use",
     "whoHurts": [
-      "Engineering hiring managers trying to verify ownership, scale, and trade-offs in under 30 seconds",
-      "Academic and research reviewers looking for thesis benchmarks and GPA transcripts without wading through product marketing",
-      "The portfolio author maintaining consistent project metrics across web pages and plain-text CV exports"
+      "Engineering leads trying to verify ownership and technical trade-offs in under 30 seconds",
+      "Academic and teaching reviewers looking for thesis benchmarks or mentoring history without sifting through product marketing",
+      "The author keeping web case studies, image metadata, and plain-text CV records aligned"
     ]
   },
-  "benefitMatrix": [
-    {
-      "persona": "Engineering Recruiter / Hiring Manager",
-      "pain": "Unclear personal ownership and buried impact metrics in long project writeups",
-      "before": "Generic project cards with vague descriptions and no distinction between solo builds and team contributions.",
-      "after": "Every case study leads with role, ownership badge, Google XYZ summary, personal vs. product KPI pills, and structured decision trade-offs.",
-      "measure": {
-        "metric": "Recruiter triage clarity",
-        "from": "Unstructured prose cards",
-        "to": "Standardized XYZ + ownership schema",
-        "proof": "designed"
-      },
-      "attribution": "personal",
-      "feature": ["Case Study Engine", "Work Filters"]
-    },
-    {
-      "persona": "Multi-Disciplinary Reviewer",
-      "pain": "One homepage pitch mixes software engineering, STEM teaching, and ML research together",
-      "before": "Visitors had to hunt through navigation menus to find academic thesis benchmarks or tutoring outcomes.",
-      "after": "A 4-tab homepage switcher (Developer, Educator, Researcher, Stories & Gallery) tailors the hero, color palette, and sections via shareable URL query modes.",
-      "measure": {
-        "metric": "Audience-tailored entry",
-        "from": "Single static landing view",
-        "to": "4 URL-synced perspective modes",
-        "proof": "designed"
-      },
-      "attribution": "personal",
-      "feature": ["Homepage Mode Switcher", "Editorial Design System"]
-    },
-    {
-      "persona": "Portfolio Maintainer",
-      "pain": "Master CV text and media metadata falling behind whenever a new project or role is added",
-      "before": "Manual copy-pasting between website pages and plain-text resume context files.",
-      "after": "Automated export and media-sync scripts compile all typed content collections into the master CV and validate image dimensions before build.",
-      "measure": {
-        "metric": "CV-to-site parity",
-        "from": "Manual duplicate edits",
-        "to": "1-command automated sync",
-        "proof": "measured"
-      },
-      "attribution": "personal",
-      "feature": ["Master CV Exporter", "Media Sync Pipeline"]
-    }
-  ],
   "keyDecisions": [
     {
-      "challenge": "Delivering rich interactive features (4 perspective modes, command palette, work filters, and Mermaid diagrams) without shipping a heavy SPA framework bundle.",
-      "decision": "Built on static Astro 7 with scoped CSS custom properties and lightweight progressive-enhancement scripts, lazy-loading Mermaid only on pages with diagrams.",
-      "outcome": "Fast static HTML delivery on Cloudflare Pages with smooth theme/mode transitions and zero frontend framework runtime overhead."
+      "challenge": "Supporting four interactive homepage modes, a command palette, work filters, and Mermaid diagrams without shipping a heavy single-page app framework.",
+      "decision": "Built on static Astro 7 with scoped CSS custom properties and small progressive-enhancement scripts, lazy-loading Mermaid only on pages that actually contain diagrams.",
+      "outcome": "Fast static HTML delivery on Cloudflare Pages with smooth theme and mode transitions and minimal client JavaScript."
     },
     {
-      "challenge": "Supporting both standalone apps (like Portfolio Astro) and deep multi-tier ERP hierarchies (like TradeFlow BD's 11 modules and nested submodules) in one consistent UI.",
-      "decision": "Separated project topology into a central catalog registry and split case-study data into typed sidecars (metadata, narrative, architecture, value canvas, and markdown body) validated by Zod at build time.",
-      "outcome": "Broken links, missing required fields, or invalid ownership rules fail loudly during build rather than shipping broken pages."
+      "challenge": "Presenting both standalone apps and deep multi-tier ERP hierarchies (such as TradeFlow BD's 11 modules and nested submodules) in one consistent UI without forcing small builds into enterprise boilerplate.",
+      "decision": "Separated project hierarchy into a central catalog file and made sidecar files modular—so standalone builds use only metadata, lean decisions, and markdown prose, while multi-module suites opt into architecture and value-canvas layers.",
+      "outcome": "Every project shares the same fast-triage header and navigation while only rendering the chapters that fit its real complexity."
     },
     {
-      "challenge": "Preventing portfolio case studies and the downloadable master CV text from diverging over time.",
-      "decision": "Created a build-time Node export script that reads the exact same content collections and catalog hierarchy to generate the master CV text file.",
-      "outcome": "Every update to a project, role, degree, or research paper propagates automatically to the master CV context."
+      "challenge": "Keeping the downloadable plain-text master CV and image aspect ratios synchronized with ongoing project edits.",
+      "decision": "Wrote build-time Node and Python scripts that compile the master CV directly from the content collections and update image dimensions before build.",
+      "outcome": "Adding or updating a project, role, or degree updates both the live website and the master CV output from a single source of truth."
     }
   ],
   "securityReliability": [
-    "Strict Zod schema validation across all 7 content collections and sidecar files catches malformed entries and broken catalog references at build time.",
-    "Static site generation (SSG) eliminates server-side runtime attack surface and database exposure.",
-    "External URL validation strips placeholder or localhost links from rendered project cards automatically."
+    "Build-time Zod schemas validate all 7 content collections and catalog references so broken links or missing required fields fail the build immediately.",
+    "Pure static site generation (SSG) eliminates server runtime state and database attack surface.",
+    "Link sanitization automatically hides placeholder or local development URLs from rendered project cards."
   ],
   "futureRoadmap": [
-    "Add automated visual regression checks across Light/Dark themes and all four homepage perspective modes.",
-    "Expand interactive case-study screenshot galleries and benchmark charts as new standalone projects are published."
+    "Add automated visual checks across Light/Dark themes and all four homepage perspective modes.",
+    "Expand case-study screenshot galleries as new standalone projects are published."
   ]
 }

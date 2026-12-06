@@ -10,7 +10,8 @@ Do **not** give every folder the full 5-file treatment. Match depth to the node'
 
 | Tier | Examples | Required / Allowed Files | What Belongs Here (and What to Omit) |
 | :--- | :--- | :--- | :--- |
-| **Suite** (Flagship) | `tradeflowbd`, standalone apps | `project.json`, `narrative.json`, `architecture.json`, `vpc.json`, `body.md` | **Executive summary & architecture map.** Platform thesis, shared kernels, login scopes, top-level impact, and links to modules. Do **not** dump submodule internals here. |
+| **Suite** (Multi-Module Platform) | `tradeflowbd` | `project.json`, `narrative.json`, `architecture.json`, `vpc.json`, `body.md` | **Executive summary & architecture map.** Platform thesis, shared kernels, login scopes, top-level impact, and links to modules. Do **not** dump submodule internals here. |
+| **Standalone App / Tool** | `portfolio-astro`, single-surface apps | `project.json`, lean `narrative.json`, `body.md` | **Product & engineering craft story.** Clear goal, 2–3 concrete `myImpact` facts, 2–3 real trade-offs in `narrative.json`, and a plain-English walkthrough + 1 Mermaid diagram in `body.md`. **Omit `architecture.json` and `vpc.json`** unless the app genuinely has multi-kernel/multi-persona domain complexity. |
 | **Module (with submodules)** | `multi-tenancy-access`, `money-treasury`, `procurement-stock`, `proxy-purchase` | `project.json`, lean `narrative.json`, optional `body.md` *(flowchart only)* | **Short domain overview + end-to-end flowchart.** 1–2 sentence summary, `domainContext`, domain `problem`, 2–3 cross-submodule `keyDecisions`, and **1 Mermaid flowchart** showing how its submodules hand off to each other. **Omit `benefitMatrix`, `vpc.json`, and `architecture.json`**—the Submodules grid already links to child details. |
 | **Module (no submodules)** | Standalone modules | `project.json`, `narrative.json`, optional `body.md` | **Full domain spec + end-to-end flowchart.** Since there are no child pages, include `problem`, `benefitMatrix`, `keyDecisions`, `securityReliability`, and **1 Mermaid flowchart** in `body.md`. **Omit `vpc.json` and `architecture.json`.** |
 | **Submodule** (Leaf) | `tenant`, `bills-pays`, `tags` | `project.json`, optional short `body.md` *(or `inline: true` in `catalog.json`)* | **Focused 1-page spec.** Concise 1–2 sentence summary, `domainContext`, 2–4 scope bullets, and brief technical/RPC/math notes in `body.md` only if notable. Add **1 focused Mermaid diagram** (state, decision, or sequence) in `body.md` **only when there is non-trivial workflow, branching, or money/quantity logic**; skip diagrams on simple CRUD or directory submodules. **Omit `narrative.json`, `architecture.json`, and `vpc.json`.** |
@@ -22,6 +23,26 @@ Do **not** give every folder the full 5-file treatment. Match depth to the node'
 - Never repeat parent-suite impact metrics or platform-wide architecture in a module or submodule.
 - Never mention internal source file names, stores, composables, or code symbols (`.vue`, `.ts`, `useXStore`, `MODULE_REGISTRY`, etc.) in a module or submodule showcase—describe the user workflow, capability, and business rules instead.
 - **Flowcharts (`body.md`):** Author module and submodule flowcharts as ` ```mermaid ` blocks in `body.md` (rendered expanded by default with translucent card-styled nodes and no outer `DIAGRAM` box). Avoid `subgraph` frames (they clip headers and add visual clutter), and use 2-line labels (`["<b>Title</b><br/>Short subtitle"]`) so nodes read like clean cards.
+
+---
+
+## 0.5. Narrative Discovery First (Before Writing Any Project)
+
+**Always determine the project's narrative style and flow *before* writing or scaffolding files.** Use the shared schema (`project.json`, `narrative.json`, `architecture.json`, `vpc.json`, `body.md`) as a modular toolkit—never force every project into the same files or voice.
+
+1. **Choose or define the narrative first:**
+   - **1. System & Business Architecture Narrative** *(Multi-module suites & enterprise platforms, e.g., `tradeflowbd`, `thrift`)*
+     - **Focus:** Domain complexity, business rules, data isolation, shared kernels, and multi-module coordination.
+     - **Files:** Full set (`project.json`, `narrative.json`, `architecture.json`, `vpc.json`, `body.md`).
+     - **Flow:** Business problem & personas → Value Proposition Canvas → Shared kernels, login scopes & module map → Deep-dive on data/money invariants.
+   - **2. Product & Engineering Craft Narrative** *(Standalone apps, tools & personal builds, e.g., `portfolio-astro`)*
+     - **Focus:** Why it was built, UX/design choices, 2–3 real engineering trade-offs, and practical build/performance wins.
+     - **Files:** Lean set (`project.json`, lean `narrative.json`, `body.md`) — **omit `architecture.json` and `vpc.json`** so small or personal builds aren't padded with artificial "kernels" or B2B SaaS canvases.
+     - **Flow:** Clear goal & scope → Real technical trade-offs (without repeating `project.json`) → Plain-English walkthrough + 1 clean flow diagram in `body.md`.
+   - **3. Custom Narrative** *(When neither of the two fits—e.g., ML/research benchmark, hardware/IoT, or open-source library)*
+     - Define the story arc first (e.g., *Hypothesis → Experiment & Dataset → Benchmark Results → Takeaways*), then select only the sidecar files that genuinely serve that story.
+
+2. **Never duplicate the same points across multiple JSON files:** If `project.json` already states the scope and impact, do not restate the exact same bullets in `narrative.json`, `architecture.json`, and `vpc.json`. Every file added must earn its place with distinct information.
 
 ---
 

@@ -1,7 +1,7 @@
 {
   "id": "product-based-costing",
   "title": "Product-Based Costing (PBC)",
-  "lastUpdated": "2026-12-06",
+  "lastUpdated": "2026-12-07",
   "subtitle": "Quotes and costs pre-order catalog SKUs before inventory arrives, handing confirmed demand to procurement and tracking shortfalls in a backlog.",
   "description": "Builds pre-order costing files linked directly to master catalog SKUs with multi-currency FX rates, package-weight cargo math, and configurable offer formulas. Locks confirmed demand onto the procurement desk without creating sellable warehouse stock until inbound shipments arrive, and captures unfulfilled shortfalls into a reusable backlog.",
   "chip": "Shop & Order",

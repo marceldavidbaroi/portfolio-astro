@@ -1,7 +1,7 @@
 {
   "id": "thrift-intake",
   "title": "Intake, Boxes & Shelves",
-  "lastUpdated": "2026-12-06",
+  "lastUpdated": "2026-12-07",
   "subtitle": "Shipment-linked intake boxes, physical shelf locations, and hybrid global/tenant garment taxonomy.",
   "description": "Structures inbound thrift intake before garment tagging by linking physical boxes with expected and received weights to shipments, organizing storage shelves by shelf code, and providing a read-only global catalog of garment categories and dress types alongside tenant-customizable entries.",
   "chip": "Thrift Vertical",

@@ -1,7 +1,7 @@
 {
   "id": "koba-retail-cart-orders",
   "title": "Koba Retail Cart & Orders",
-  "lastUpdated": "2026-12-06",
+  "lastUpdated": "2026-12-07",
   "subtitle": "Dual-scope K-Beauty cart, custom-price commission checkout, atomic order placement, and fulfillment quantity tracking.",
   "description": "Manages tenant- and customer-group-scoped K-Beauty carts, computes delivery, COD, packing, and profit-split charges at checkout, places orders atomically via PostgreSQL RPC, and tracks line-level confirmed and delivered quantities.",
   "chip": "K-Beauty (Koba)",

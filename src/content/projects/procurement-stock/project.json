@@ -1,7 +1,7 @@
 {
   "id": "procurement-stock",
   "title": "Procurement & Stock",
-  "lastUpdated": "2026-12-06",
+  "lastUpdated": "2026-12-07",
   "subtitle": "Connects inbound import shipments, payment-derived landed costing, and a single parent-owned warehouse stock pool across every sales channel.",
   "description": "Runs the end-to-end supply chain from supplier manifests and arrival outcome splits to six-bucket landed cost stamping and Available-to-Promise (ATP) warehouse inventory—preventing overselling and keeping BDT unit costs accurate as payables settle.",
   "chip": "TradeFlow BD · Module",
