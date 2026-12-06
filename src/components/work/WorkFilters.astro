@@ -79,35 +79,50 @@ const { tabs, stackLinks, workCount } = Astro.props;
 	const empty = document.getElementById('work-empty');
 	const tabs = document.querySelectorAll<HTMLButtonElement>('.tab');
 	const stackBtns = document.querySelectorAll<HTMLButtonElement>('[data-tech-query]');
-	const items = document.querySelectorAll<HTMLAnchorElement>('.catalog-item');
+	const items = document.querySelectorAll<HTMLElement>('.catalog-item');
 	const focusList = document.getElementById('focus-list');
-	const focusSection = document.querySelector<HTMLElement>('.focus-section');
 	const total = items.length;
 
 	let category = 'all';
 	let query = '';
 
+	function matchesSelf(el: HTMLElement, q: string) {
+		const cats = (el.dataset.categories || '').split(' ');
+		const hay = (el.dataset.searchContent || '').toLowerCase();
+		const matchCat = category === 'all' || cats.includes(category);
+		const matchQ = !q || hay.includes(q);
+		return matchCat && matchQ;
+	}
+
 	function apply() {
 		const q = query.trim().toLowerCase();
+		const filtered = category !== 'all' || q.length > 0;
+		const selfMap = new Map<HTMLElement, boolean>();
 		let visible = 0;
+
 		items.forEach((el) => {
-			const cats = (el.dataset.categories || '').split(' ');
-			const hay = (el.dataset.searchContent || '').toLowerCase();
-			const matchCat = category === 'all' || cats.includes(category);
-			const matchQ = !q || hay.includes(q);
-			const show = matchCat && matchQ;
-			el.hidden = !show;
-			if (show) visible++;
+			const hit = matchesSelf(el, q);
+			selfMap.set(el, hit);
+			if (hit) visible++;
 		});
 
-		const filtered = category !== 'all' || q.length > 0;
+		items.forEach((el) => {
+			const selfHit = selfMap.get(el) ?? false;
+			const descendants = el.querySelectorAll<HTMLElement>('.catalog-item');
+			const childHit = Array.from(descendants).some((child) => selfMap.get(child));
+			const show = selfHit || childHit;
+			el.hidden = !show;
+
+			if (filtered && childHit) {
+				const details = el.querySelector<HTMLDetailsElement>(':scope > details.tree-branch');
+				if (details) details.open = true;
+			}
+		});
+
 		if (status) status.hidden = !filtered;
 		if (resultsCount) resultsCount.textContent = `Showing ${visible} of ${total}`;
 		if (empty) empty.hidden = visible !== 0;
-
-		const focusItems = focusList?.querySelectorAll<HTMLAnchorElement>('.catalog-item') ?? [];
-		const anyFocusVisible = Array.from(focusItems).some((el) => !el.hidden);
-		if (focusSection) focusSection.hidden = focusItems.length > 0 && !anyFocusVisible;
+		if (focusList) focusList.hidden = total > 0 && visible === 0;
 
 		stackBtns.forEach((btn) => {
 			btn.classList.toggle('is-on', Boolean(btn.dataset.techQuery) && q === (btn.dataset.techQuery || ''));

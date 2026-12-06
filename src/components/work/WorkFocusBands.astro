@@ -1,121 +1,185 @@
 ---
-import ShotFan from './ShotFan.astro';
-
 import type { ProjectListItem } from '../../lib/projectView';
 
 interface Props {
 	projects: ProjectListItem[];
 }
 
+interface ProjectTreeNode {
+	project: ProjectListItem;
+	children: ProjectTreeNode[];
+}
+
 const { projects } = Astro.props;
+
+const nodeBySlug = new Map<string, ProjectTreeNode>();
+for (const project of projects) {
+	nodeBySlug.set(project.slug, { project, children: [] });
+}
+
+const rootNodes: ProjectTreeNode[] = [];
+for (const project of projects) {
+	const node = nodeBySlug.get(project.slug)!;
+	if (project.parentSlug && nodeBySlug.has(project.parentSlug)) {
+		nodeBySlug.get(project.parentSlug)!.children.push(node);
+	} else {
+		rootNodes.push(node);
+	}
+}
 ---
 
-<section class="focus-section" aria-label="Featured case studies">
+<section class="focus-section" aria-label="Project hierarchy">
+	{projects.length > 0 && (
+		<div class="tree-toolbar font-mono">
+			<span class="tree-toolbar-meta">
+				{rootNodes.length} {rootNodes.length === 1 ? 'root project' : 'root projects'} · {projects.length} total nodes
+			</span>
+			<div class="tree-toolbar-actions">
+				<button type="button" class="tree-action-btn font-mono" id="tree-expand-all">Expand all</button>
+				<button type="button" class="tree-action-btn font-mono" id="tree-collapse-all">Collapse all</button>
+			</div>
+		</div>
+	)}
+
 	<div class="focus-list" id="focus-list">
 		{projects.length === 0 && (
 			<p class="empty-work font-mono">No projects published yet. Add a project folder under <code>src/content/projects/</code> and register it in <code>src/content/catalog.json</code>.</p>
 		)}
-		{projects.map((project) => (
-			<div
-				class="feature-band-wrap catalog-item"
-				data-categories={project.categories.join(' ')}
-				data-search-content={project.searchString}
-			>
-				<a class="feature-band" href={`/work/${project.slug}`}>
-					<div class="feature-copy">
-						<div class="feature-kicker-row">
-							{project.nodeKind === 'suite' && (
-								<span class="badge-kind badge-kind--suite font-mono">
-									Suite · {project.moduleCount} {project.moduleCount === 1 ? 'Module' : 'Modules'}
-								</span>
-							)}
-							{project.nodeKind === 'module' && project.parentTitle && (
-								<span class="badge-kind badge-kind--module font-mono">
-									Module · {project.parentTitle}
-								</span>
-							)}
-							{project.nodeKind === 'submodule' && project.parentTitle && (
-								<span class="badge-kind badge-kind--module font-mono">
-									Submodule · {project.parentTitle}
-								</span>
-							)}
-							{project.chip && <p class="label font-mono card-chip">{project.chip}</p>}
-							{project.contributionBadge && (
-								<span class="contribution-badge font-mono">{project.contributionBadge}</span>
-							)}
-							{project.status && (
-								<span class="badge-status font-mono">{project.status}</span>
-							)}
-						</div>
-						<h2 class="feature-title font-sans">{project.title}</h2>
-						{project.timeline && (
-							<p class="feature-meta font-mono">
-								{project.timeline}
-							</p>
-						)}
-						{project.listMetrics.length > 0 && (
-							<ul class="metric-row font-mono feature-metrics">
-								{project.listMetrics.map((m) => (
-									<li>
-										<b>{m.value}</b>
-										<span>{m.label}</span>
-									</li>
-								))}
-							</ul>
-						)}
-						<p class="feature-desc">{project.description}</p>
-						{(project.stack || []).length > 0 && (
-							<div class="feature-stack font-mono">
-								{project.stack!.map((tech) => (
-									<span class="stack-badge">{tech}</span>
-								))}
-							</div>
-						)}
-						<span class="inline-cta font-mono">Read case study →</span>
-					</div>
-					<ShotFan images={project.thumbs} phone={project.platformType === 'mobile'} size="feature" />
-				</a>
+		{rootNodes.map((rootNode) => {
+			const project = rootNode.project;
+			const modules = rootNode.children;
+			const submoduleTotal = modules.reduce((sum, m) => sum + m.children.length, 0);
 
-				{project.moduleGroups.length > 0 && (
-					<details class="suite-modules-drawer">
-						<summary class="suite-modules-toggle font-mono">
-							<span>Expand {project.moduleCount} {project.moduleCount === 1 ? 'module' : 'modules'} in this suite</span>
-							<span class="drawer-chevron" aria-hidden="true">▾</span>
-						</summary>
-						<div class="suite-modules-body">
-							{project.moduleGroups.map((grp) => (
-								<div class="suite-module-group">
-									<h3 class="suite-module-group-title font-mono">{grp.group}</h3>
-									<div class="suite-module-grid">
-										{grp.items.map((item) =>
-											item.inline ? (
-												<div class="suite-module-chip is-inline">
-													<div class="suite-module-head">
-														<strong class="suite-module-name">{item.title}</strong>
-													</div>
-													{item.summary && <p class="suite-module-summary">{item.summary}</p>}
-												</div>
-											) : (
-												<a class="suite-module-chip is-link" href={`/work/${item.slug}`}>
-													<div class="suite-module-head">
-														<strong class="suite-module-name">{item.title}</strong>
-														<span class="suite-module-arrow font-mono" aria-hidden="true">→</span>
-													</div>
-													{(item.subtitle || item.description) && (
-														<p class="suite-module-summary">{item.subtitle || item.description}</p>
-													)}
-												</a>
-											)
-										)}
-									</div>
+			return (
+				<div
+					class="feature-band-wrap tree-node tree-node--root catalog-item"
+					data-categories={project.categories.join(' ')}
+					data-search-content={project.searchString}
+				>
+					<a class="feature-band" href={`/work/${project.slug}`}>
+						<div class="feature-copy">
+							<div class="feature-kicker-row">
+								<span class:list={['badge-kind', 'font-mono', modules.length > 0 ? 'badge-kind--suite' : 'badge-kind--module']}>
+									{modules.length > 0
+										? `Root · ${modules.length} ${modules.length === 1 ? 'Module' : 'Modules'}${submoduleTotal > 0 ? ` · ${submoduleTotal} Submodules` : ''}`
+										: 'Root · Standalone'}
+								</span>
+								{project.chip && <span class="label font-mono card-chip">{project.chip}</span>}
+								{project.timeline && <span class="feature-meta font-mono">{project.timeline}</span>}
+								{project.status && <span class="badge-status font-mono">{project.status}</span>}
+							</div>
+							<div class="feature-title-row">
+								<h2 class="feature-title font-sans">{project.title}</h2>
+								<span class="inline-cta font-mono" aria-hidden="true">→</span>
+							</div>
+							{project.description && <p class="feature-desc">{project.description}</p>}
+							{(project.stack || []).length > 0 && (
+								<div class="feature-stack font-mono">
+									{project.stack!.slice(0, 4).map((tech) => (
+										<span class="stack-badge">{tech}</span>
+									))}
 								</div>
-							))}
+							)}
 						</div>
-					</details>
-				)}
-			</div>
-		))}
+					</a>
+
+					{modules.length > 0 && (
+						<details class="tree-branch tree-branch--root" open>
+							<summary class="tree-branch-toggle font-mono">
+								<span class="drawer-chevron" aria-hidden="true">▾</span>
+								<span>{modules.length} {modules.length === 1 ? 'Module' : 'Modules'}</span>
+							</summary>
+
+							<ul class="tree-list tree-list--modules">
+								{modules.map((modNode) => {
+									const mod = modNode.project;
+									const submodules = modNode.children;
+									const modSummary = mod.subtitle || mod.description;
+
+									return (
+										<li
+											class="tree-node tree-node--module catalog-item"
+											data-categories={mod.categories.join(' ')}
+											data-search-content={mod.searchString}
+										>
+											{submodules.length > 0 ? (
+												<details class="tree-branch tree-branch--module">
+													<summary class="tree-item tree-item--module">
+														<div class="tree-item-kicker font-mono">
+															<span class="drawer-chevron" aria-hidden="true">▾</span>
+															<span>Module · {submodules.length} {submodules.length === 1 ? 'submodule' : 'submodules'}</span>
+														</div>
+														<div class="tree-item-head">
+															<a
+																class="tree-item-title font-sans"
+																href={`/work/${mod.slug}`}
+																onclick="event.stopPropagation()"
+															>
+																{mod.title}
+															</a>
+															<a
+																class="tree-item-cta font-mono"
+																href={`/work/${mod.slug}`}
+																aria-label={`Open ${mod.title}`}
+																onclick="event.stopPropagation()"
+															>
+																→
+															</a>
+														</div>
+														{modSummary && <p class="tree-item-desc">{modSummary}</p>}
+													</summary>
+
+													<ul class="tree-list tree-list--submodules">
+														{submodules.map((subNode) => {
+															const sub = subNode.project;
+															const subSummary = sub.subtitle || sub.description;
+															return (
+																<li
+																	class="tree-node tree-node--submodule catalog-item"
+																	data-categories={sub.categories.join(' ')}
+																	data-search-content={sub.searchString}
+																>
+																	<a class="tree-item tree-item--submodule" href={`/work/${sub.slug}`}>
+																		<div class="tree-item-kicker font-mono">
+																			<span>Submodule</span>
+																		</div>
+																		<div class="tree-item-head">
+																			<span class="tree-item-title font-sans">{sub.title}</span>
+																			<span class="tree-item-cta font-mono" aria-hidden="true">→</span>
+																		</div>
+																		{subSummary && <p class="tree-item-desc">{subSummary}</p>}
+																	</a>
+																</li>
+															);
+														})}
+													</ul>
+												</details>
+											) : (
+												<a class="tree-item tree-item--module tree-item--leaf" href={`/work/${mod.slug}`}>
+													<div class="tree-item-kicker font-mono">
+														<span>Module</span>
+													</div>
+													<div class="tree-item-head">
+														<span class="tree-item-title font-sans">{mod.title}</span>
+														<span class="tree-item-cta font-mono" aria-hidden="true">→</span>
+													</div>
+													{modSummary && <p class="tree-item-desc">{modSummary}</p>}
+												</a>
+											)}
+										</li>
+									);
+								})}
+							</ul>
+						</details>
+					)}
+				</div>
+			);
+		})}
 	</div>
+
+	<p class="empty-work font-mono" id="work-empty" hidden>
+		No matching case studies. <button type="button" class="stack-link" id="empty-clear">Clear filters</button>
+	</p>
 </section>
 
 <script>
@@ -157,9 +221,31 @@ const { projects } = Astro.props;
 		});
 	}
 
+	function setupTreeControls() {
+		const expandBtn = document.getElementById('tree-expand-all');
+		const collapseBtn = document.getElementById('tree-collapse-all');
+		const branches = () => document.querySelectorAll<HTMLDetailsElement>('#focus-list details.tree-branch');
+
+		expandBtn?.addEventListener('click', () => {
+			branches().forEach((d) => {
+				d.open = true;
+			});
+		});
+
+		collapseBtn?.addEventListener('click', () => {
+			branches().forEach((d) => {
+				d.open = false;
+			});
+		});
+	}
+
 	// Run on initial load and view transitions
 	setupScrollReveal();
-	document.addEventListener('astro:page-load', setupScrollReveal);
+	setupTreeControls();
+	document.addEventListener('astro:page-load', () => {
+		setupScrollReveal();
+		setupTreeControls();
+	});
 	document.addEventListener('work:filter-applied', setupScrollReveal);
 </script>
 
@@ -172,10 +258,61 @@ const { projects } = Astro.props;
 		font-size: 0.9rem;
 	}
 
+	.empty-work[hidden],
+	.tree-node[hidden] {
+		display: none !important;
+	}
+
+	.stack-link {
+		background: none;
+		border: 0;
+		padding: 0;
+		color: var(--accent);
+		font: inherit;
+		cursor: pointer;
+		text-decoration: underline;
+	}
+
+	.tree-toolbar {
+		display: flex;
+		align-items: center;
+		justify-content: space-between;
+		gap: 0.75rem;
+		flex-wrap: wrap;
+		padding: 0.5rem 0 0.85rem;
+		font-size: 0.76rem;
+		color: var(--text-muted, var(--ink-muted));
+	}
+
+	.tree-toolbar-actions {
+		display: flex;
+		align-items: center;
+		gap: 0.4rem;
+	}
+
+	.tree-action-btn {
+		background: transparent;
+		border: 1px solid var(--card-border);
+		border-radius: var(--radius-sm);
+		padding: 0.28rem 0.65rem;
+		font-size: 0.72rem;
+		color: var(--ink-muted);
+		cursor: pointer;
+		transition:
+			color var(--dur-fast, 150ms) ease,
+			border-color var(--dur-fast, 150ms) ease;
+	}
+
+	.tree-action-btn:hover {
+		color: var(--accent);
+		border-color: var(--card-border-hover, var(--accent));
+	}
+
 	.feature-band-wrap {
 		display: flex;
 		flex-direction: column;
-		gap: 0.5rem;
+		gap: 0.6rem;
+		padding-bottom: 1.5rem;
 	}
 
 	.badge-kind {
@@ -198,116 +335,168 @@ const { projects } = Astro.props;
 		color: var(--ink);
 	}
 
-	.suite-modules-drawer {
-		border: 1px solid var(--card-border);
-		border-radius: var(--radius-md);
-		background: var(--card-bg);
-		padding: 0.6rem 1rem;
+	/* ── Collapsible Editorial Tree View ── */
+	.tree-branch--root {
+		background: transparent;
+		padding: 0.15rem 0 0.5rem;
 	}
 
-	.suite-modules-toggle {
+	.tree-branch-toggle {
 		cursor: pointer;
-		display: flex;
+		display: inline-flex;
 		align-items: center;
-		justify-content: space-between;
-		font-size: 0.8rem;
-		color: var(--ink-muted);
-		list-style: none;
-	}
-
-	.suite-modules-toggle::-webkit-details-marker {
-		display: none;
-	}
-
-	.suite-modules-drawer[open] .drawer-chevron {
-		transform: rotate(180deg);
-	}
-
-	.suite-modules-body {
-		margin-top: 0.85rem;
-		display: flex;
-		flex-direction: column;
-		gap: 1rem;
-	}
-
-	.suite-module-group-title {
-		font-size: 0.72rem;
-		text-transform: uppercase;
+		gap: 0.45rem;
+		font-size: 0.74rem;
 		letter-spacing: 0.06em;
-		color: var(--ink-muted);
-		margin: 0 0 0.45rem;
-	}
-
-	.suite-module-grid {
-		display: grid;
-		grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
-		gap: 0.75rem;
-	}
-
-	.suite-module-chip {
-		display: flex;
-		flex-direction: column;
-		justify-content: flex-start;
-		gap: 0.35rem;
-		padding: 0.85rem 1rem;
-		border: 1px solid var(--card-border);
-		border-radius: var(--radius-md);
-		text-decoration: none;
-		color: inherit;
-		background: color-mix(in srgb, var(--card-bg-elevated, #ffffff) 52%, transparent);
-		transition:
-			background-color var(--dur-fast, 150ms) ease,
-			border-color var(--dur-fast, 150ms) ease,
-			transform var(--dur-fast, 150ms) ease;
-	}
-
-	.suite-module-chip.is-link:hover {
-		background: color-mix(in srgb, var(--card-bg-elevated, #ffffff) 74%, transparent);
-		border-color: var(--card-border-hover, var(--accent));
-		transform: translateY(-1px);
-	}
-
-	.suite-module-head {
-		display: flex;
-		align-items: baseline;
-		justify-content: space-between;
-		gap: 0.5rem;
-	}
-
-	.suite-module-name {
-		font-weight: 600;
-		font-size: 0.92rem;
-		line-height: 1.3;
+		text-transform: uppercase;
+		color: var(--text-muted, var(--ink-muted));
+		list-style: none;
+		user-select: none;
+		padding: 0.25rem 0;
 		transition: color var(--dur-fast, 150ms) ease;
 	}
 
-	.suite-module-arrow {
-		flex-shrink: 0;
-		font-size: 0.9rem;
-		line-height: 1;
-		color: var(--ink-muted);
-		transition: color var(--dur-fast, 150ms) ease, transform var(--dur-fast, 150ms) ease;
-	}
-
-	.suite-module-chip.is-link:hover .suite-module-name,
-	.suite-module-chip.is-link:hover .suite-module-arrow {
+	.tree-branch-toggle:hover {
 		color: var(--accent);
 	}
 
-	.suite-module-chip.is-link:hover .suite-module-arrow {
-		transform: translateX(2px);
+	.tree-branch-toggle::-webkit-details-marker,
+	.tree-item--module::-webkit-details-marker {
+		display: none;
 	}
 
-	.suite-module-summary {
-		margin: 0;
-		font-size: 0.8rem;
+	.drawer-chevron {
+		display: inline-block;
+		font-size: 0.72rem;
+		color: var(--ink-muted);
+		transform: rotate(-90deg);
+		transition: transform var(--dur-fast, 150ms) ease;
+	}
+
+	.tree-branch[open] > summary .drawer-chevron {
+		transform: rotate(0deg);
+	}
+
+	.tree-list {
+		list-style: none;
+		margin: 0.5rem 0 0 0.25rem;
+		padding: 0 0 0 1.25rem;
+		border-left: 1px solid var(--card-border);
+		display: flex;
+		flex-direction: column;
+		gap: 0.65rem;
+	}
+
+	.tree-list--submodules {
+		margin: 0.5rem 0 0 0.25rem;
+		padding-left: 1.25rem;
+		gap: 0.45rem;
+	}
+
+	.tree-branch--module {
+		display: flex;
+		flex-direction: column;
+	}
+
+	/* Unified stacked editorial item for Module & Submodule */
+	.tree-item {
+		display: flex;
+		flex-direction: column;
+		gap: 0.2rem;
+		padding: 0.3rem 0.45rem;
+		border-radius: var(--radius-sm);
+		background: transparent;
+		text-decoration: none;
+		color: inherit;
+		list-style: none;
+		transition: background-color var(--dur-fast, 150ms) ease;
+	}
+
+	.tree-item--module {
+		cursor: pointer;
+	}
+
+	.tree-item--submodule {
+		padding: 0.22rem 0.45rem;
+	}
+
+	.tree-item:hover {
+		background: color-mix(in srgb, var(--ink-muted) 4%, transparent);
+	}
+
+	.tree-item-kicker {
+		display: inline-flex;
+		align-items: center;
+		gap: 0.4rem;
+		font-size: 0.68rem;
+		letter-spacing: 0.08em;
+		text-transform: uppercase;
 		color: var(--text-muted, var(--ink-muted));
-		opacity: 0.82;
-		line-height: 1.45;
+	}
+
+	.tree-item-head {
+		display: inline-flex;
+		align-items: baseline;
+		gap: 0.5rem;
+	}
+
+	.tree-item-title {
+		font-weight: 700;
+		font-size: 1.06rem;
+		letter-spacing: -0.015em;
+		line-height: 1.3;
+		color: var(--ink);
+		text-decoration: none;
+		transition: color var(--dur-fast, 150ms) ease;
+	}
+
+	.tree-item--submodule .tree-item-title {
+		font-weight: 600;
+		font-size: 0.95rem;
+	}
+
+	.tree-item-title:hover,
+	.tree-item--leaf:hover .tree-item-title,
+	.tree-item--submodule:hover .tree-item-title {
+		color: var(--accent);
+	}
+
+	.tree-item-desc {
+		margin: 0;
+		font-size: 0.87rem;
+		line-height: 1.5;
+		color: var(--text-muted, var(--ink-muted));
+		max-width: 68ch;
 		display: -webkit-box;
 		-webkit-line-clamp: 2;
 		-webkit-box-orient: vertical;
 		overflow: hidden;
+	}
+
+	.tree-item--submodule .tree-item-desc {
+		font-size: 0.82rem;
+		-webkit-line-clamp: 2;
+	}
+
+	.tree-item-cta {
+		flex-shrink: 0;
+		font-size: 0.85rem;
+		color: var(--ink-muted);
+		text-decoration: none;
+		transition: color var(--dur-fast, 150ms) ease, transform var(--dur-fast, 150ms) ease;
+	}
+
+	.tree-item:hover .tree-item-cta,
+	.tree-item-cta:hover {
+		color: var(--accent);
+		transform: translateX(3px);
+	}
+
+	@media (max-width: 720px) {
+		.tree-list,
+		.tree-list--submodules {
+			padding-left: 0.85rem;
+		}
 	}
 	.focus-section {
 		padding: 0.5rem 0 1.5rem;
@@ -326,21 +515,24 @@ const { projects } = Astro.props;
 
 	.feature-band {
 		position: relative;
-		display: grid;
-		grid-template-columns: minmax(0, 1.25fr) minmax(320px, 1fr);
-		gap: 2.5rem 3.5rem;
-		align-items: center;
+		display: block;
 		text-decoration: none;
 		color: inherit;
-		padding: 2.75rem 0;
+		padding: 1.35rem 0 0.9rem;
 		border-top: 1px solid var(--card-border);
 		opacity: 0;
-		transform: translateY(24px);
+		transform: translateY(14px);
 		transition:
-			opacity 0.65s var(--ease-out),
-			transform 0.65s var(--ease-out),
+			opacity 0.5s var(--ease-out),
+			transform 0.5s var(--ease-out),
 			border-color var(--dur-fast) ease;
 		will-change: opacity, transform;
+	}
+
+	.feature-title-row {
+		display: inline-flex;
+		align-items: baseline;
+		gap: 0.55rem;
 	}
 
 	.feature-band.is-revealed {
@@ -426,20 +618,20 @@ const { projects } = Astro.props;
 
 	.feature-title {
 		margin: 0;
-		font-size: clamp(1.4rem, 2.5vw, 1.85rem);
+		font-size: clamp(1.25rem, 1.8vw, 1.45rem);
 		font-weight: 700;
-		letter-spacing: -0.03em;
-		line-height: 1.22;
+		letter-spacing: -0.025em;
+		line-height: 1.25;
 		color: var(--text-main);
 		transition: color var(--dur-fast) ease;
 	}
 
 	.feature-desc {
 		margin: 0;
-		font-size: 0.98rem;
-		line-height: 1.6;
+		font-size: 0.92rem;
+		line-height: 1.55;
 		color: var(--text-muted);
-		max-width: 44rem;
+		max-width: 68ch;
 		text-wrap: pretty;
 	}
 
