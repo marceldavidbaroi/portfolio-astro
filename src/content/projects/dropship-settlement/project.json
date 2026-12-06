@@ -1,5 +1,37 @@
 {
   "id": "dropship-settlement",
   "title": "Dropship & Settlement",
-  "description": ""
+  "subtitle": "Coordinates dropshipper ordering, supplier fulfillment, end-customer COD delivery, and courier remittance settlement without mixing COD face into B2B sales.",
+  "description": "Connects four distinct parties—dropshipper, supplier, end customer, and courier—across one fulfillment and settlement pipeline. Enforces recipient phone verification before stock picking, separates the dropshipper's wholesale bill from the end customer's COD face, and routes net courier remittances into B2B bill settlement and dropshipper profit payouts.",
+  "chip": "Shop & Order",
+  "order": 13,
+  "featured": false,
+  "platformType": "desktop",
+  "ownership": "owned",
+  "domainContext": {
+    "kernels": ["money", "warehouse", "access", "landed-cost"],
+    "scopes": ["app", "shop"],
+    "dataDomains": ["shop_orders", "shop_order_item_stock_picks", "bills", "pays"],
+    "invariants": [
+      "The supplier's B2B sale is the dropshipper's wholesale invoice—never the end customer's COD face amount, and the end customer is never an accounts-receivable party.",
+      "Orders cannot advance from confirmed to warehouse picking until supplier staff record end-customer phone verification, and any resell discount request requires staff approval first.",
+      "After courier delivery, net bank remittance settles the courier balance and the dropshipper's B2B bill, while the remaining profit (for example, 2,200 COD minus 80 courier fee minus 1,500 wholesale bill = 620) lands in the dropshipper's cashbook rather than creating a second invoice."
+    ]
+  },
+  "product": {
+    "summary": "Dropship & Settlement runs the end-to-end reseller fulfillment cycle across storefront checkout, warehouse picking, courier dispatch, and cash remittance. Each of the four parties—dropshipper, supplier, end customer, and courier—has a clear boundary so COD cash, wholesale invoices, courier fees, and reseller profits stay reconciled.",
+    "tagline": "Four-party dropship fulfillment and COD remittance with clean B2B vs. reseller profit books."
+  },
+  "stack": [
+    "Vue 3.5",
+    "Quasar 2",
+    "TypeScript",
+    "Pinia",
+    "TanStack Query",
+    "Supabase",
+    "PostgreSQL"
+  ],
+  "links": {},
+  "images": [],
+  "visualAssets": {}
 }

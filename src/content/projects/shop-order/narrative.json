@@ -1,1 +1,29 @@
-{}
+{
+  "problem": {
+    "statement": "Wholesale and import businesses often juggle separate spreadsheets for product catalogs, pre-order FX quotes, B2B credit or consignment bills, and reseller COD deliveries—causing duplicate SKUs, unverified dropship dispatches, and mixed-up B2B revenue versus courier cash.",
+    "evidence": "internal-use",
+    "whoHurts": [
+      "Wholesale sales and counter billing staff",
+      "Sourcing and pre-order account leads",
+      "Dropship fulfillment and verification operators",
+      "B2B buyers and dropship resellers on storefronts"
+    ]
+  },
+  "keyDecisions": [
+    {
+      "challenge": "Sharing one product catalog across wholesale, dropship, and pre-order channels without duplicating SKUs or leaking live warehouse quantities.",
+      "decision": "Scoped master SKUs, barcodes, taxonomies, weights, and currency-paired reference prices to the parent company, while keeping warehouse stock pools, storefront visibility hides, and order-specific pricing separate.",
+      "outcome": "Every sales channel and costing sheet references one canonical product definition without SKU drift or ambiguous multi-currency prices."
+    },
+    {
+      "challenge": "Supporting both pre-order quoting and in-hand wholesale billing without letting unarrived quotes pollute sellable inventory or recognized sales.",
+      "decision": "Kept SKU-linked and URL-sourced pre-order costing on separate demand pipelines until shipments arrive, and split in-hand billing into take (recognized on issue with FIFO lot deduction) versus condition (consignment until collected).",
+      "outcome": "Teams quote custom imports, export customer offer sheets, and issue wholesale or multi-bill catalog invoices from one commercial desk without distorting stock or revenue."
+    },
+    {
+      "challenge": "Preventing fake-order returns and accounting mix-ups in four-party dropship fulfillment (dropshipper, supplier, end customer, courier).",
+      "decision": "Required recipient phone verification and optional resell-discount approval before warehouse picking, and separated the dropshipper's wholesale invoice from the end customer's COD face and net courier remittance.",
+      "outcome": "Unverified orders never leave the shelf, courier remittances settle B2B bills cleanly, and remaining reseller profit lands directly in the dropshipper's cashbook."
+    }
+  ]
+}

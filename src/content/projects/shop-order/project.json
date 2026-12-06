@@ -1,5 +1,49 @@
 {
   "id": "shop-order",
   "title": "Shop & Order",
-  "description": ""
+  "subtitle": "Unifies B2B wholesale billing, four-party dropship fulfillment, a shared master SKU catalog, and pre-order costing across staff desks and customer storefronts.",
+  "description": "Runs the commercial order and catalog engine across TradeFlow BD—connecting a parent-scoped master SKU catalog, SKU-linked and URL-sourced pre-order costing, negotiable and fixed-price wholesale storefronts, take/condition B2B billing with FIFO stock deduction, and four-party dropship COD remittance.",
+  "chip": "TradeFlow BD · Module",
+  "order": 4,
+  "featured": false,
+  "platformType": "desktop",
+  "ownership": "owned",
+  "domainContext": {
+    "kernels": ["money", "warehouse", "access", "landed-cost"],
+    "scopes": ["app", "shop"],
+    "dataDomains": [
+      "shops",
+      "shop_orders",
+      "shop_order_item_stock_picks",
+      "bills",
+      "bill_lines",
+      "products",
+      "product_brands",
+      "product_categories",
+      "product_based_costing_files",
+      "costing_files"
+    ],
+    "invariants": [
+      "Master products, brands, and categories live at the parent company level with explicit currency-paired reference prices, never mixing catalog definitions with live warehouse quantities.",
+      "Pre-order costing (SKU-linked PBC and URL-sourced costing files) locks confirmed customer demand for procurement without creating sellable warehouse stock until inbound shipments arrive.",
+      "Wholesale take and walk-in bills deduct parent warehouse lots in first-in, first-out (FIFO) order upon issue, while condition bills keep unpaid consignment stock separate from recognized sales.",
+      "Dropship fulfillment separates the supplier's B2B wholesale invoice from the end customer's cash-on-delivery (COD) face amount, routing net courier remittances into B2B bill settlement and dropshipper cashbook profit."
+    ]
+  },
+  "product": {
+    "summary": "Powers the full commercial selling and quoting lifecycle inside TradeFlow BD—from maintaining a shared master SKU catalog and quoting pre-order imports to running B2B wholesale storefronts, counter billing, and four-party dropship fulfillment.",
+    "tagline": "From master catalog and pre-order quotes to wholesale billing and dropship COD settlement."
+  },
+  "stack": [
+    "Vue 3.5",
+    "Quasar 2",
+    "TypeScript",
+    "Pinia",
+    "TanStack Query",
+    "Supabase",
+    "PostgreSQL"
+  ],
+  "links": {},
+  "images": [],
+  "visualAssets": {}
 }

@@ -1,5 +1,38 @@
 {
   "id": "wholesale",
   "title": "Wholesale",
-  "description": ""
+  "subtitle": "Composes and issues B2B and walk-in wholesale bills from parent warehouse stock with take, condition, and FIFO fulfillment.",
+  "description": "Powers in-hand B2B trade and counter sales on top of the shared warehouse and money engines. Supports take (credit), condition (consignment), and walk-in billing, converts storefront catalog orders into issued bills with FIFO lot deduction, and keeps unpaid condition stock separate from recognized sales.",
+  "chip": "Shop & Order",
+  "order": 12,
+  "featured": false,
+  "platformType": "desktop",
+  "ownership": "owned",
+  "domainContext": {
+    "kernels": ["money", "warehouse", "access"],
+    "scopes": ["app", "shop"],
+    "dataDomains": ["bills", "bill_lines", "warehouse_lots", "shop_orders"],
+    "invariants": [
+      "Negotiable wholesale shops run a five-step quote loop (submitted → first offer → countered → final offer → confirmed) and lock each order's negotiable flag at creation, whereas non-negotiable wholesale shops skip counter-offers and route buyers directly to confirmation or fixed-price wholesale billing.",
+      "Take bills count as sales upon issue, while condition bills move goods out without counting unpaid balances as firm sales until collected; walk-in sales always use take.",
+      "Issuing a wholesale bill with stock lines atomically deducts parent warehouse lots in FIFO order and freezes the bill's line items and sequential invoice number.",
+      "Customer overpayments on wholesale collections credit the customer's cashbook balance instead of generating duplicate invoices, and post-issue corrections use credit/debit notes or audited returns."
+    ]
+  },
+  "product": {
+    "summary": "Wholesale is the main B2B and counter sales desk for goods already in the warehouse. Staff pick a customer, choose take, condition, or walk-in terms, add warehouse stock or service lines (or pull items from a catalog order), issue the paper with automatic FIFO stock deduction, and collect payments through the shared finance desk.",
+    "tagline": "In-hand B2B and walk-in billing with take/condition rules and FIFO warehouse deduction."
+  },
+  "stack": [
+    "Vue 3.5",
+    "Quasar 2",
+    "TypeScript",
+    "Pinia",
+    "TanStack Query",
+    "Supabase",
+    "PostgreSQL"
+  ],
+  "links": {},
+  "images": [],
+  "visualAssets": {}
 }

@@ -1,5 +1,37 @@
 {
   "id": "product-catalog",
   "title": "Product Catalog",
-  "description": ""
+  "subtitle": "Maintains a parent-scoped master SKU, brand, and category catalog shared across wholesale, procurement, and storefront channels.",
+  "description": "Centralizes master product records, barcodes, brand and category taxonomies, package weights, and currency-paired reference pricing at the parent company level. Supports cursor-paginated catalog search, bulk CSV/Excel sheet imports, and shared visibility across child brands and sales desks without duplicating SKUs or mixing catalog metadata with live warehouse stock.",
+  "chip": "Shop & Order",
+  "order": 14,
+  "featured": false,
+  "platformType": "desktop",
+  "ownership": "owned",
+  "domainContext": {
+    "kernels": ["access", "warehouse"],
+    "scopes": ["app", "shop"],
+    "dataDomains": ["products", "product_brands", "product_categories"],
+    "invariants": [
+      "Master products are scoped to the parent books tenant so parent staff, child brands, and sales desks share one canonical SKU and barcode catalog without duplicate entries.",
+      "Master catalog records store product identity, taxonomy, weights, and reference pricing—never warehouse stock quantities or shop-specific selling prices.",
+      "List prices and reference costs require an explicit currency pairing at the database level so multi-currency supplier sheets never store ambiguous amounts."
+    ]
+  },
+  "product": {
+    "summary": "Product Catalog is the central SKU registry where catalog admins and procurement teams maintain product titles, barcodes, vendor codes, brands, categories, and shipping weights. Staff can search thousands of items, import supplier spreadsheets in bulk, and keep a single clean product definition feeding wholesale, dropship, and storefront listings.",
+    "tagline": "One parent-scoped master SKU and taxonomy catalog shared across every sales channel."
+  },
+  "stack": [
+    "Vue 3.5",
+    "Quasar 2",
+    "TypeScript",
+    "Pinia",
+    "TanStack Query",
+    "Supabase",
+    "PostgreSQL"
+  ],
+  "links": {},
+  "images": [],
+  "visualAssets": {}
 }

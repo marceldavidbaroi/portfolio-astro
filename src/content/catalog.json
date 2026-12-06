@@ -105,6 +105,10 @@
                       "showInWorkGrid": false
                     },
                     {
+                      "slug": "product-based-costing",
+                      "showInWorkGrid": false
+                    },
+                    {
                       "slug": "preorder-costing",
                       "showInWorkGrid": false
                     }

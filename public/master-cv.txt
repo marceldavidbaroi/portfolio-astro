@@ -138,7 +138,7 @@ Between 2020 and early 2025 (Q1), provided dedicated academic tutoring and STEM 
 ----------------------------------------------------------------------------
 
 ============================================================================
-PROJECTS & CASE STUDIES (33 TOTAL)
+PROJECTS & CASE STUDIES (34 TOTAL)
 ============================================================================
 
 [01] TradeFlow BD
@@ -222,6 +222,41 @@ Tech Stack: Vue 3.5, Quasar 2, TypeScript, Pinia, Supabase, PostgreSQL
 
 ----------------------------------------------------------------------------
 
+[wholesale] Wholesale · Shop & Order
+Subtitle: Composes and issues B2B and walk-in wholesale bills from parent warehouse stock with take, condition, and FIFO fulfillment.
+Overview: Powers in-hand B2B trade and counter sales on top of the shared warehouse and money engines. Supports take (credit), condition (consignment), and walk-in billing, converts storefront catalog orders into issued bills with FIFO lot deduction, and keeps unpaid condition stock separate from recognized sales.
+Tech Stack: Vue 3.5, Quasar 2, TypeScript, Pinia, TanStack Query, Supabase, PostgreSQL
+
+----------------------------------------------------------------------------
+
+[dropship-settlement] Dropship & Settlement · Shop & Order
+Subtitle: Coordinates dropshipper ordering, supplier fulfillment, end-customer COD delivery, and courier remittance settlement without mixing COD face into B2B sales.
+Overview: Connects four distinct parties—dropshipper, supplier, end customer, and courier—across one fulfillment and settlement pipeline. Enforces recipient phone verification before stock picking, separates the dropshipper's wholesale bill from the end customer's COD face, and routes net courier remittances into B2B bill settlement and dropshipper profit payouts.
+Tech Stack: Vue 3.5, Quasar 2, TypeScript, Pinia, TanStack Query, Supabase, PostgreSQL
+
+----------------------------------------------------------------------------
+
+[product-catalog] Product Catalog · Shop & Order
+Subtitle: Maintains a parent-scoped master SKU, brand, and category catalog shared across wholesale, procurement, and storefront channels.
+Overview: Centralizes master product records, barcodes, brand and category taxonomies, package weights, and currency-paired reference pricing at the parent company level. Supports cursor-paginated catalog search, bulk CSV/Excel sheet imports, and shared visibility across child brands and sales desks without duplicating SKUs or mixing catalog metadata with live warehouse stock.
+Tech Stack: Vue 3.5, Quasar 2, TypeScript, Pinia, TanStack Query, Supabase, PostgreSQL
+
+----------------------------------------------------------------------------
+
+[product-based-costing] Product-Based Costing (PBC) · Shop & Order
+Subtitle: Quotes and costs pre-order catalog SKUs before inventory arrives, handing confirmed demand to procurement and tracking shortfalls in a backlog.
+Overview: Builds pre-order costing files linked directly to master catalog SKUs with multi-currency FX rates, package-weight cargo math, and configurable offer formulas. Locks confirmed demand onto the procurement desk without creating sellable warehouse stock until inbound shipments arrive, and captures unfulfilled shortfalls into a reusable backlog.
+Tech Stack: Vue 3.5, Quasar 2, TypeScript, Pinia, TanStack Query, Supabase, PostgreSQL
+
+----------------------------------------------------------------------------
+
+[preorder-costing] Pre-Order Costing File · Shop & Order
+Subtitle: Prepares URL-sourced pre-order costing sheets across Admin, Staff, Viewer, and Customer roles with tiered cargo rates and customer-facing offer views.
+Overview: Manages standalone pre-order costing files for custom or website-sourced items outside the master SKU catalog. Supports 1kg/2kg tiered cargo rates, FX conversion, admin and customer profit margins, per-file viewer access grants, and dedicated storefront offer previews for customers.
+Tech Stack: Vue 3.5, Quasar 2, TypeScript, Pinia, TanStack Query, Supabase, PostgreSQL
+
+----------------------------------------------------------------------------
+
 [auth-scopes] Auth & Scopes
 
 ----------------------------------------------------------------------------
@@ -235,10 +270,6 @@ Tech Stack: Vue 3.5, Quasar 2, TypeScript, Pinia, Supabase, PostgreSQL
 ----------------------------------------------------------------------------
 
 [docs-operating-manual] Docs & Operating Manual
-
-----------------------------------------------------------------------------
-
-[dropship-settlement] Dropship & Settlement
 
 ----------------------------------------------------------------------------
 
@@ -270,14 +301,6 @@ Tech Stack: Vue 3.5, Quasar 2, TypeScript, Pinia, Supabase, PostgreSQL
 
 ----------------------------------------------------------------------------
 
-[preorder-costing] Pre-Order & Costing (PBC)
-
-----------------------------------------------------------------------------
-
-[product-catalog] Product Catalog
-
-----------------------------------------------------------------------------
-
 [tasks-comments] Tasks & Comments
 
 ----------------------------------------------------------------------------
@@ -295,10 +318,6 @@ Tech Stack: Vue 3.5, Quasar 2, TypeScript, Pinia, Supabase, PostgreSQL
 ----------------------------------------------------------------------------
 
 [vendors] Vendors
-
-----------------------------------------------------------------------------
-
-[wholesale] Wholesale
 
 ----------------------------------------------------------------------------
 

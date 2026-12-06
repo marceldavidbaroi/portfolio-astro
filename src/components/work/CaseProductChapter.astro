@@ -272,79 +272,31 @@ const show = hasProductCopy || hasVpcBlock || hasStoryBlocks || hasKernels || ha
 							{!(nodeKind === 'module' && grp.group.toLowerCase() === 'submodules') && (
 								<h4 class="suite-group-heading font-mono">{grp.group}</h4>
 							)}
-							{nodeKind === 'module' ? (
-								<ul class="submodule-list">
-									{grp.items.map((item) => {
-										const shortDesc = item.inline
-											? item.summary
-											: item.subtitle || item.description;
-										return (
-											<li class="submodule-list__item">
-												{item.inline ? (
-													<div class="submodule-list__card">
-														<strong class="submodule-list__title">{item.title}</strong>
+							<ul class="submodule-list">
+								{grp.items.map((item) => {
+									const shortDesc = item.inline
+										? item.summary
+										: item.subtitle || item.description;
+									return (
+										<li class="submodule-list__item">
+											{item.inline ? (
+												<div class="submodule-list__card">
+													<strong class="submodule-list__title">{item.title}</strong>
+													{shortDesc && <p class="submodule-list__desc">{shortDesc}</p>}
+												</div>
+											) : (
+												<a class="submodule-list__card is-link" href={`/work/${item.slug}`}>
+													<strong class="submodule-list__title">{item.title}</strong>
+													<div class="submodule-list__desc-row">
 														{shortDesc && <p class="submodule-list__desc">{shortDesc}</p>}
+														<span class="submodule-list__arrow font-mono" aria-hidden="true">→</span>
 													</div>
-												) : (
-													<a class="submodule-list__card is-link" href={`/work/${item.slug}`}>
-														<strong class="submodule-list__title">{item.title}</strong>
-														<div class="submodule-list__desc-row">
-															{shortDesc && <p class="submodule-list__desc">{shortDesc}</p>}
-															<span class="submodule-list__arrow font-mono" aria-hidden="true">→</span>
-														</div>
-													</a>
-												)}
-											</li>
-										);
-									})}
-								</ul>
-							) : (
-								<div class="suite-cards-grid">
-									{grp.items.map((item) =>
-										item.inline ? (
-											<div class="suite-info-card is-inline">
-												<div class="suite-info-head">
-													<strong>{item.title}</strong>
-												</div>
-												<p class="suite-info-desc">{item.summary}</p>
-												{(item.kernels.length > 0 || item.scopes.length > 0) && (
-													<div class="suite-info-tags font-mono">
-														{item.scopes.map((s) => (
-															<span class="suite-tag">scope:{s}</span>
-														))}
-														{item.kernels.map((k) => (
-															<span class="suite-tag">kernel:{k}</span>
-														))}
-													</div>
-												)}
-											</div>
-										) : (
-											<a class="suite-info-card is-link" href={`/work/${item.slug}`}>
-												<div class="suite-info-head">
-													<strong>{item.title}</strong>
-													<span class="font-mono suite-arrow">→</span>
-												</div>
-												<p class="suite-info-desc">{item.description || item.subtitle}</p>
-												{(item.kernels.length > 0 || item.scopes.length > 0 || (item.submoduleCount ?? 0) > 0) && (
-													<div class="suite-info-tags font-mono">
-														{(item.submoduleCount ?? 0) > 0 && (
-															<span class="suite-tag">
-																{item.submoduleCount} {item.submoduleCount === 1 ? 'submodule' : 'submodules'}
-															</span>
-														)}
-														{item.scopes.map((s) => (
-															<span class="suite-tag">scope:{s}</span>
-														))}
-														{item.kernels.map((k) => (
-															<span class="suite-tag">kernel:{k}</span>
-														))}
-													</div>
-												)}
-											</a>
-										)
-									)}
-								</div>
-							)}
+												</a>
+											)}
+										</li>
+									);
+								})}
+							</ul>
 						</div>
 					))}
 				</div>
