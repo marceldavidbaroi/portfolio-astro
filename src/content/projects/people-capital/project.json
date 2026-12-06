@@ -44,5 +44,51 @@
   ],
   "links": {},
   "images": [],
-  "visualAssets": {}
+  "visualAssets": {},
+  "flow": {
+    "title": "Party Routing & Operating Accounts",
+    "lanes": [
+      {
+        "label": "1 · Party Types",
+        "nodes": [
+          { "id": "tenant-members", "title": "Tenant Members", "detail": "Internal staff & RBAC roles", "href": "/work/tenant-members" },
+          { "id": "customers", "title": "Customers", "detail": "B2B wholesale & shop buyers", "href": "/work/customers" },
+          { "id": "couriers", "title": "Curia / Couriers", "detail": "Last-mile COD carriers", "href": "/work/curia-couriers" },
+          { "id": "investors", "title": "Investor Partners", "detail": "Shipment capital backers", "href": "/work/investor-capital-portal" },
+          { "id": "vendors-cargo", "title": "Vendors & Cargo", "detail": "Suppliers & freight partners", "href": "/work/vendors" },
+          { "id": "end-customers", "title": "End Customers", "detail": "Retail & dropship recipients", "href": "/work/end-customers" }
+        ]
+      },
+      {
+        "label": "2 · Account Spine",
+        "nodes": [
+          { "id": "rbac", "title": "Membership & RBAC", "detail": "Workspace login & module grants" },
+          { "id": "cashbook", "title": "Money Profile + Cashbook", "detail": "Auto-provisioned operating wallet" },
+          { "id": "bills-only", "title": "Bills-Only Money Profile", "detail": "AP / freight bills; no wallet" },
+          { "id": "delivery-only", "title": "Delivery-Only Profile", "detail": "Phone & address; no AR or cashbook" }
+        ]
+      },
+      {
+        "label": "3 · Connected Surfaces",
+        "nodes": [
+          { "id": "app", "title": "App Workspace", "detail": "Staff operations & ledger" },
+          { "id": "portals", "title": "Shop, COD & Investor Portals", "detail": "Scoped balances & profit share" },
+          { "id": "ap-bills", "title": "Inbound AP & Freight Bills", "detail": "Paid from company cashbook" },
+          { "id": "labels", "title": "Parcel Labels", "detail": "Courier dispatch details" }
+        ]
+      }
+    ],
+    "edges": [
+      { "from": "tenant-members", "to": "rbac" },
+      { "from": "rbac", "to": "app" },
+      { "from": "customers", "to": "cashbook" },
+      { "from": "couriers", "to": "cashbook" },
+      { "from": "investors", "to": "cashbook" },
+      { "from": "cashbook", "to": "portals" },
+      { "from": "vendors-cargo", "to": "bills-only" },
+      { "from": "bills-only", "to": "ap-bills" },
+      { "from": "end-customers", "to": "delivery-only" },
+      { "from": "delivery-only", "to": "labels" }
+    ]
+  }
 }

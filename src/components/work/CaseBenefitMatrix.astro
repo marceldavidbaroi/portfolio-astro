@@ -89,17 +89,18 @@ function getProofBadgeClass(proof?: ProofLevel) {
 	}
 
 	.benefit-row {
-		background: var(--card-bg-elevated);
+		background: color-mix(in srgb, var(--card-bg-elevated, #ffffff) 52%, transparent);
 		border: 1px solid var(--card-border);
 		border-radius: var(--radius-md);
 		padding: 1.15rem 1.25rem;
 		display: flex;
 		flex-direction: column;
 		gap: 0.9rem;
-		transition: border-color var(--dur-fast) ease;
+		transition: background-color var(--dur-fast) ease, border-color var(--dur-fast) ease;
 	}
 
 	.benefit-row:hover {
+		background: color-mix(in srgb, var(--card-bg-elevated, #ffffff) 68%, transparent);
 		border-color: var(--card-border-hover);
 	}
 

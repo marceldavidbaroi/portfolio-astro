@@ -3,6 +3,7 @@ import { file, glob } from 'astro/loaders';
 import {
 	benefitMatrixItemSchema,
 	domainContextSchema,
+	flowSchema,
 	improvementItemSchema,
 	keyDecisionSchema,
 	problemSchema,
@@ -206,6 +207,9 @@ const projects = defineCollection({
 
 		/** Module domain context (kernels, scopes, dataDomains, invariants). */
 		domainContext: domainContextSchema.optional(),
+
+		/** Native card-based workflow / architecture flow (modules & submodules). */
+		flow: flowSchema.optional(),
 
 		/** Recruiter-first story spine (VPC → product → platforms → modules → stack why). */
 		caseStory: z

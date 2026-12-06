@@ -1,0 +1,405 @@
+---
+import type { FlowData } from '../../lib/projectSchema';
+
+interface Props {
+	flow: FlowData;
+}
+
+const { flow } = Astro.props;
+const isSingleLane = flow.lanes.length === 1;
+const hasEdges = Boolean(flow.edges && flow.edges.length > 0);
+const heading = flow.title?.trim() || 'Flow';
+const markerId = `flow-arrow-${Math.random().toString(36).slice(2, 8)}`;
+---
+
+<section class="case-flow" aria-label={heading}>
+	<h3 id="context-flow" class="case-chapter__sub">{heading}</h3>
+
+	{isSingleLane ? (
+		<div class="case-flow__steps" role="list">
+			{flow.lanes[0].nodes.map((node, idx) => (
+				<>
+					{idx > 0 && (
+						<div class="case-flow__step-arrow" aria-hidden="true">
+							<svg viewBox="0 0 28 14" width="28" height="14">
+								<circle cx="2.5" cy="7" r="2" fill="currentColor" opacity="0.65" />
+								<line x1="4" y1="7" x2="22" y2="7" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" />
+								<path d="M 19 3 L 25.5 7 L 19 11 z" fill="currentColor" />
+							</svg>
+						</div>
+					)}
+					<div class="case-flow__step-wrap" role="listitem">
+						{node.href ? (
+							<a class="case-flow__card is-link" href={node.href} data-flow-node={node.id}>
+								<div class="case-flow__title-row">
+									<strong class="case-flow__title">{node.title}</strong>
+									<span class="case-flow__link-icon font-mono" aria-hidden="true">↗</span>
+								</div>
+								{node.detail && <p class="case-flow__detail">{node.detail}</p>}
+							</a>
+						) : (
+							<div class="case-flow__card" data-flow-node={node.id}>
+								<strong class="case-flow__title">{node.title}</strong>
+								{node.detail && <p class="case-flow__detail">{node.detail}</p>}
+							</div>
+						)}
+					</div>
+				</>
+			))}
+		</div>
+	) : (
+		<div
+			class="case-flow__lanes"
+			data-flow-graph={hasEdges ? JSON.stringify(flow.edges) : undefined}
+			data-marker-id={markerId}
+		>
+			{hasEdges && (
+				<svg class="case-flow__svg" aria-hidden="true">
+					<defs>
+						<marker
+							id={markerId}
+							viewBox="0 0 10 10"
+							refX="8.5"
+							refY="5"
+							markerWidth="7.5"
+							markerHeight="7.5"
+							orient="auto"
+						>
+							<path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="currentColor" />
+						</marker>
+					</defs>
+					<g class="case-flow__edge-group" />
+				</svg>
+			)}
+
+			{flow.lanes.map((lane) => (
+				<div class="case-flow__lane">
+					<div class="case-flow__lane-label font-mono">{lane.label}</div>
+					<ul class="case-flow__nodes">
+						{lane.nodes.map((node) => (
+							<li class="case-flow__node-item">
+								{node.href ? (
+									<a class="case-flow__card is-link" href={node.href} data-flow-node={node.id}>
+										<div class="case-flow__title-row">
+											<strong class="case-flow__title">{node.title}</strong>
+											<span class="case-flow__link-icon font-mono" aria-hidden="true">↗</span>
+										</div>
+										{node.detail && <p class="case-flow__detail">{node.detail}</p>}
+									</a>
+								) : (
+									<div class="case-flow__card" data-flow-node={node.id}>
+										<strong class="case-flow__title">{node.title}</strong>
+										{node.detail && <p class="case-flow__detail">{node.detail}</p>}
+									</div>
+								)}
+							</li>
+						))}
+					</ul>
+				</div>
+			))}
+		</div>
+	)}
+</section>
+
+<script>
+	interface FlowEdgeSpec {
+		from: string;
+		to: string;
+		label?: string;
+	}
+
+	function roundedOrthogonalPath(
+		x1: number,
+		y1: number,
+		x2: number,
+		y2: number,
+		vertical: boolean
+	): string {
+		const dy = y2 - y1;
+		const dx = x2 - x1;
+
+		if (!vertical) {
+			if (Math.abs(dy) < 2) {
+				return `M ${x1} ${y1} L ${x2} ${y2}`;
+			}
+			const midX = x1 + dx * 0.5;
+			const r = Math.min(10, Math.abs(dy) / 2, Math.abs(dx) / 4);
+			const sy = dy > 0 ? 1 : -1;
+			return [
+				`M ${x1} ${y1}`,
+				`L ${midX - r} ${y1}`,
+				`Q ${midX} ${y1} ${midX} ${y1 + sy * r}`,
+				`L ${midX} ${y2 - sy * r}`,
+				`Q ${midX} ${y2} ${midX + r} ${y2}`,
+				`L ${x2} ${y2}`,
+			].join(' ');
+		}
+
+		if (Math.abs(dx) < 2) {
+			return `M ${x1} ${y1} L ${x2} ${y2}`;
+		}
+		const midY = y1 + dy * 0.5;
+		const r = Math.min(10, Math.abs(dx) / 2, Math.abs(dy) / 4);
+		const sx = dx > 0 ? 1 : -1;
+		return [
+			`M ${x1} ${y1}`,
+			`L ${x1} ${midY - r}`,
+			`Q ${x1} ${midY} ${x1 + sx * r} ${midY}`,
+			`L ${x2 - sx * r} ${midY}`,
+			`Q ${x2} ${midY} ${x2} ${midY + r}`,
+			`L ${x2} ${y2}`,
+		].join(' ');
+	}
+
+	function drawFlowGraph(container: HTMLElement) {
+		const raw = container.dataset.flowGraph;
+		const markerId = container.dataset.markerId;
+		const svg = container.querySelector<SVGSVGElement>('.case-flow__svg');
+		const group = svg?.querySelector<SVGGElement>('.case-flow__edge-group');
+		if (!raw || !markerId || !svg || !group) return;
+
+		let edges: FlowEdgeSpec[] = [];
+		try {
+			edges = JSON.parse(raw);
+		} catch {
+			return;
+		}
+
+		const cRect = container.getBoundingClientRect();
+		if (cRect.width === 0 || cRect.height === 0) return;
+
+		svg.setAttribute('viewBox', `0 0 ${cRect.width} ${cRect.height}`);
+		svg.setAttribute('width', `${cRect.width}`);
+		svg.setAttribute('height', `${cRect.height}`);
+
+		const isStacked = window.matchMedia('(max-width: 820px)').matches;
+		const ns = 'http://www.w3.org/2000/svg';
+		group.replaceChildren();
+
+		for (const edge of edges) {
+			const fromEl = container.querySelector<HTMLElement>(`[data-flow-node="${CSS.escape(edge.from)}"]`);
+			const toEl = container.querySelector<HTMLElement>(`[data-flow-node="${CSS.escape(edge.to)}"]`);
+			if (!fromEl || !toEl) continue;
+
+			const fRect = fromEl.getBoundingClientRect();
+			const tRect = toEl.getBoundingClientRect();
+
+			const x1 = isStacked
+				? fRect.left + fRect.width / 2 - cRect.left
+				: fRect.right - cRect.left + 1;
+			const y1 = isStacked
+				? fRect.bottom - cRect.top + 1
+				: fRect.top + fRect.height / 2 - cRect.top;
+			const x2 = isStacked
+				? tRect.left + tRect.width / 2 - cRect.left
+				: tRect.left - cRect.left - 3;
+			const y2 = isStacked
+				? tRect.top - cRect.top - 3
+				: tRect.top + tRect.height / 2 - cRect.top;
+
+			const dot = document.createElementNS(ns, 'circle');
+			dot.setAttribute('cx', `${x1}`);
+			dot.setAttribute('cy', `${y1}`);
+			dot.setAttribute('r', '2.75');
+			dot.setAttribute('fill', 'currentColor');
+			dot.setAttribute('opacity', '0.75');
+			group.appendChild(dot);
+
+			const path = document.createElementNS(ns, 'path');
+			path.setAttribute('d', roundedOrthogonalPath(x1, y1, x2, y2, isStacked));
+			path.setAttribute('fill', 'none');
+			path.setAttribute('stroke', 'currentColor');
+			path.setAttribute('stroke-width', '1.85');
+			path.setAttribute('stroke-linecap', 'round');
+			path.setAttribute('stroke-linejoin', 'round');
+			path.setAttribute('marker-end', `url(#${markerId})`);
+			group.appendChild(path);
+		}
+	}
+
+	function initAllFlowGraphs() {
+		const containers = document.querySelectorAll<HTMLElement>('.case-flow__lanes[data-flow-graph]');
+		containers.forEach((container) => {
+			drawFlowGraph(container);
+			if (container.dataset.flowObserved !== 'true') {
+				container.dataset.flowObserved = 'true';
+				const ro = new ResizeObserver(() => drawFlowGraph(container));
+				ro.observe(container);
+			}
+		});
+	}
+
+	initAllFlowGraphs();
+	document.addEventListener('astro:page-load', initAllFlowGraphs);
+	window.addEventListener('resize', initAllFlowGraphs);
+</script>
+
+<style>
+	.case-flow {
+		margin: 0;
+	}
+
+	/* Single-lane sequential steps */
+	.case-flow__steps {
+		display: flex;
+		flex-wrap: wrap;
+		align-items: center;
+		gap: 0.45rem;
+	}
+
+	.case-flow__step-wrap {
+		flex: 1 1 10.5rem;
+		min-width: 0;
+		display: flex;
+	}
+
+	.case-flow__step-arrow {
+		display: inline-flex;
+		align-items: center;
+		justify-content: center;
+		color: color-mix(in srgb, var(--accent) 82%, var(--text-main));
+		flex-shrink: 0;
+	}
+
+	/* Multi-lane flowchart with orthogonal SVG edge overlay */
+	.case-flow__lanes {
+		position: relative;
+		display: grid;
+		grid-template-columns: repeat(auto-fit, minmax(0, 1fr));
+		column-gap: 3.5rem;
+		row-gap: 1.5rem;
+		align-items: stretch;
+	}
+
+	.case-flow__svg {
+		position: absolute;
+		inset: 0;
+		width: 100%;
+		height: 100%;
+		pointer-events: none;
+		z-index: 2;
+		color: color-mix(in srgb, var(--accent) 78%, var(--text-main));
+		overflow: visible;
+	}
+
+	.case-flow__lane {
+		position: relative;
+		z-index: 1;
+		min-width: 0;
+		display: flex;
+		flex-direction: column;
+		gap: 0.55rem;
+	}
+
+	.case-flow__lane-label {
+		font-size: 0.7rem;
+		font-weight: 600;
+		letter-spacing: 0.06em;
+		text-transform: uppercase;
+		color: var(--text-muted);
+		padding-left: 0.1rem;
+	}
+
+	.case-flow__nodes {
+		list-style: none;
+		margin: 0;
+		padding: 0;
+		flex: 1 1 auto;
+		display: flex;
+		flex-direction: column;
+		justify-content: space-around;
+		gap: 0.65rem;
+	}
+
+	.case-flow__node-item {
+		margin: 0;
+	}
+
+	/* Compact frosted light-glass flowchart nodes */
+	.case-flow__card {
+		width: 100%;
+		display: flex;
+		flex-direction: column;
+		justify-content: center;
+		gap: 0.15rem;
+		min-height: 2.85rem;
+		padding: 0.65rem 0.9rem;
+		border: 1px solid var(--card-border);
+		border-radius: var(--radius-md);
+		background: color-mix(in srgb, var(--card-bg-elevated, #ffffff) 52%, transparent);
+		color: inherit;
+		text-decoration: none;
+		transition:
+			background-color var(--dur-fast, 150ms) ease,
+			border-color var(--dur-fast, 150ms) ease,
+			transform var(--dur-fast, 150ms) ease;
+	}
+
+	.case-flow__card.is-link:hover {
+		background: color-mix(in srgb, var(--card-bg-elevated, #ffffff) 74%, transparent);
+		border-color: var(--card-border-hover, var(--accent));
+		transform: translateY(-1px);
+	}
+
+	.case-flow__title-row {
+		display: flex;
+		align-items: center;
+		justify-content: space-between;
+		gap: 0.45rem;
+	}
+
+	.case-flow__title {
+		font-size: 0.84rem;
+		font-weight: 600;
+		line-height: 1.25;
+		color: var(--text-primary);
+	}
+
+	.case-flow__link-icon {
+		font-size: 0.74rem;
+		color: var(--text-muted);
+		opacity: 0.75;
+		flex-shrink: 0;
+		transition: color var(--dur-fast, 150ms) ease, transform var(--dur-fast, 150ms) ease;
+	}
+
+	.case-flow__card.is-link:hover .case-flow__title,
+	.case-flow__card.is-link:hover .case-flow__link-icon {
+		color: var(--accent);
+		opacity: 1;
+	}
+
+	.case-flow__card.is-link:hover .case-flow__link-icon {
+		transform: translate(1px, -1px);
+	}
+
+	.case-flow__detail {
+		margin: 0;
+		font-size: 0.76rem;
+		line-height: 1.35;
+		color: var(--text-secondary);
+	}
+
+	@media (max-width: 820px) {
+		.case-flow__lanes {
+			grid-template-columns: 1fr;
+			gap: 2rem;
+		}
+	}
+
+	@media (max-width: 600px) {
+		.case-flow__steps {
+			flex-direction: column;
+		}
+
+		.case-flow__step-wrap {
+			flex: 1 1 auto;
+			width: 100%;
+		}
+
+		.case-flow__step-arrow {
+			transform: rotate(90deg);
+			padding: 0.2rem 0;
+		}
+	}
+</style>

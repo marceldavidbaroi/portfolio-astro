@@ -340,8 +340,14 @@
 .case-decision-list details {
 	border: 1px solid var(--card-border);
 	border-radius: var(--radius-md);
-	background: var(--card-bg-elevated);
+	background: color-mix(in srgb, var(--card-bg-elevated, #ffffff) 52%, transparent);
 	padding: 0;
+	transition: background-color var(--dur-fast, 150ms) ease, border-color var(--dur-fast, 150ms) ease;
+}
+
+.case-decision-list details:hover {
+	background: color-mix(in srgb, var(--card-bg-elevated, #ffffff) 68%, transparent);
+	border-color: var(--card-border-hover, var(--accent));
 }
 
 .case-decision-list summary {

@@ -261,3 +261,35 @@ export const bodyBlockSchema = z.discriminatedUnion('type', [
 export const bodySchema = z.object({ blocks: z.array(bodyBlockSchema).default([]) });
 
 export type BodyBlock = z.infer<typeof bodyBlockSchema>;
+
+/**
+ * Native HTML/CSS flow diagram for modules and non-trivial submodules.
+ */
+export const flowNodeSchema = z.object({
+	id: z.string().optional(),
+	title: z.string(),
+	detail: z.string().optional(),
+	href: z.string().optional(),
+});
+
+export const flowLaneSchema = z.object({
+	label: z.string(),
+	nodes: z.array(flowNodeSchema).min(1),
+});
+
+export const flowEdgeSchema = z.object({
+	from: z.string(),
+	to: z.string(),
+	label: z.string().optional(),
+});
+
+export const flowSchema = z.object({
+	title: z.string().optional(),
+	lanes: z.array(flowLaneSchema).min(1),
+	edges: z.array(flowEdgeSchema).default([]),
+});
+
+export type FlowNode = z.infer<typeof flowNodeSchema>;
+export type FlowLane = z.infer<typeof flowLaneSchema>;
+export type FlowEdge = z.infer<typeof flowEdgeSchema>;
+export type FlowData = z.infer<typeof flowSchema>;

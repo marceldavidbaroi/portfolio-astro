@@ -33,5 +33,19 @@
   ],
   "links": {},
   "images": [],
-  "visualAssets": {}
+  "visualAssets": {},
+  "flow": {
+    "title": "COD Remittance Flow",
+    "lanes": [
+      {
+        "label": "COD Remittance",
+        "nodes": [
+          { "title": "1. Parcel Handover", "detail": "Dropship & retail dispatch" },
+          { "title": "2. Held COD Balance", "detail": "Collected cash on courier books" },
+          { "title": "3. Net Bank Remittance", "detail": "COD collected minus courier fees" },
+          { "title": "4. Cashbook Settlement", "detail": "Reconciles B2B & operating accounts" }
+        ]
+      }
+    ]
+  }
 }

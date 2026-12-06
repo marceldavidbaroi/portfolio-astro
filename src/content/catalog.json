@@ -162,7 +162,37 @@
             {
               "slug": "proxy-purchase",
               "showInWorkGrid": false,
-              "children": []
+              "children": [
+                {
+                  "group": "Submodules",
+                  "items": [
+                    {
+                      "slug": "proxy-people-access",
+                      "showInWorkGrid": false
+                    },
+                    {
+                      "slug": "proxy-customer-portal",
+                      "showInWorkGrid": false
+                    },
+                    {
+                      "slug": "proxy-order-placement",
+                      "showInWorkGrid": false
+                    },
+                    {
+                      "slug": "proxy-uk-parcels-complaints",
+                      "showInWorkGrid": false
+                    },
+                    {
+                      "slug": "proxy-cargo-fulfillment",
+                      "showInWorkGrid": false
+                    },
+                    {
+                      "slug": "proxy-billing-settlement",
+                      "showInWorkGrid": false
+                    }
+                  ]
+                }
+              ]
             },
             {
               "slug": "kbeauty-koba",
