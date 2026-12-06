@@ -1,0 +1,98 @@
+{
+  "problem": {
+    "statement": "Wholesale and retail businesses operating on a shared SaaS platform need strict data isolation, custom storefront domains, configurable currency/module defaults, and safe environment resets without separate deployments or manual database intervention.",
+    "evidence": "internal-use",
+    "whoHurts": [
+      "platform-superadmin",
+      "company-admin",
+      "tenant-staff",
+      "shop-buyer"
+    ]
+  },
+  "benefitMatrix": [
+    {
+      "persona": "Platform Superadmin",
+      "pain": "Onboarding a new company with different vertical needs risks exposing unused modules or manual SQL setup.",
+      "before": "Provisioning required manual DB seeding and all tenants shared identical navigation.",
+      "after": "Dedicated /platform/tenants desk provisions companies, maps public domains, and toggles module packs via RPCs.",
+      "measure": {
+        "metric": "Tenant onboarding & pack gating",
+        "from": "Manual SQL setup",
+        "to": "Self-contained platform provisioning desk",
+        "proof": "designed"
+      },
+      "attribution": "personal",
+      "feature": ["Platform Provisioning", "Module & Submodule Toggles"]
+    },
+    {
+      "persona": "Company Admin",
+      "pain": "Clearing test or sandbox operational data without breaking tenant configuration or memberships is error-prone.",
+      "before": "Manual table truncation risked orphaned foreign keys or wiping tenant setup.",
+      "after": "Danger Zone previews affected row counts (shipments, stocks, invoices, orders, ledgers) and requires slug confirmation.",
+      "measure": {
+        "metric": "Operational reset safety",
+        "from": "Ad-hoc manual SQL cleanup",
+        "to": "Previewed, slug-confirmed atomic purge RPC",
+        "proof": "designed"
+      },
+      "attribution": "personal",
+      "feature": ["Tenant Danger Zone", "Operational Purge"]
+    },
+    {
+      "persona": "Tenant Staff & Buyers",
+      "pain": "Users visiting custom domains or scoped URLs can land in the wrong workspace or stale tenant state.",
+      "before": "Client-side slug parsing alone could mismatch custom hostnames or inactive companies.",
+      "after": "resolve_tenant_for_entry resolves both slug and hostname server-side before initializing the app or shop shell.",
+      "measure": {
+        "metric": "Entry context accuracy",
+        "from": "Fragile client-only slug assumptions",
+        "to": "Server-verified slug + hostname resolution",
+        "proof": "designed"
+      },
+      "attribution": "personal",
+      "feature": ["Entry Context Resolver", "Workspace Switcher"]
+    }
+  ],
+  "improvements": [
+    {
+      "area": "Workspace Selection Persistence",
+      "before": "Selected tenant state relied on localStorage alone, risking drift across sessions and devices.",
+      "after": "Synced admin workspace selection with membership-backed DB preferences while keeping a versioned localStorage cache for fast shell boot.",
+      "how": "Combined list_my_admin_tenants RPC with readAdminWorkspaceTenant / writeStorage schema versioning in tenantStore.",
+      "measure": {
+        "metric": "Workspace state consistency",
+        "from": "Local-only browser state",
+        "to": "Membership-validated DB + cached workspace state",
+        "proof": "designed"
+      },
+      "userBenefit": "Staff with multi-company memberships land in their active workspace reliably across browsers.",
+      "attribution": "personal"
+    }
+  ],
+  "keyDecisions": [
+    {
+      "challenge": "Supporting both path-based tenant routing (/:slug/shop/*) and custom white-label domains (public_domain) without duplicating route trees.",
+      "decision": "Built a unified entry resolver (resolve_tenant_for_entry RPC + tenantRouteContext.ts) that extracts either route slug or window hostname and returns a canonical TenantEntry.",
+      "outcome": "Shop and portal routes work identically on shared platform URLs and custom tenant domains."
+    },
+    {
+      "challenge": "Preventing unused vertical workflows (e.g., Thrift or Koba) from cluttering or leaking into standard wholesale tenants.",
+      "decision": "Implemented two-tier feature gating (tenant_modules and tenant_module_submodules) checked at both UI navigation and server RPC layers.",
+      "outcome": "Each tenant only loads and executes the exact business packs provisioned for its company."
+    },
+    {
+      "challenge": "Allowing operators to wipe transactional/test data safely without deleting the tenant, users, or configuration.",
+      "decision": "Created a two-step Danger Zone workflow: previewPurgeData returns exact entity counts, and purgeOperationalData requires matching the tenant slug.",
+      "outcome": "Zero accidental data wipes while enabling fast reset of sandboxed or pre-launch tenants."
+    }
+  ],
+  "securityReliability": [
+    "Superadmin provisioning RPCs (list_tenants_for_superadmin) are strictly separated from company ERP operations.",
+    "Active-status gating ensures deactivated tenants fail entry resolution before loading application data.",
+    "Destructive operational purges require explicit confirmationSlug verification inside the database RPC."
+  ],
+  "futureRoadmap": [
+    "Automated DNS TXT verification workflow for self-serve custom public_domain onboarding.",
+    "Tenant-level audit log viewer for module flag changes and preference updates."
+  ]
+}

@@ -16,7 +16,7 @@
                   "group": "Submodules",
                   "items": [
                     {
-                      "slug": "tenants-child-brands",
+                      "slug": "tenant",
                       "showInWorkGrid": false
                     },
                     {

@@ -1,0 +1,78 @@
+{
+  "thesis": "Every company in TradeFlow BD is anchored to a single tenant record that owns its books, stock, custom domain, module entitlements, and preferences—resolved at entry and enforced at the PostgreSQL RLS layer.",
+  "productHeadline": "Root organization anchor: entry resolution, module gating, preferences, and safe lifecycle resets.",
+  "productBullets": [
+    "Unified entry resolution maps either /:slug/<scope>/* paths or custom public_domain hostnames to an active TenantEntry.",
+    "Two-tier module gating (tenant_modules + tenant_module_submodules) isolates vertical packs like BW core, Pre-order, Koba, and Thrift.",
+    "Typed JSONB tenant preferences (base_currency_code, thrift defaults) rendered dynamically via TENANT_PREFERENCE_FIELDS.",
+    "Previewed, slug-confirmed operational data purge resets transactional tables without losing tenant identity or memberships."
+  ],
+  "architectureSummary": "The tenant module follows TradeFlow BD's Page -> Store -> Service -> Repository layering. Entry composables (useTenantEntryContext, tenantRouteContext) resolve the active tenant before shell initialization; Pinia stores (tenantStore, tenantModuleStore, tenantPreferenceStore) manage workspace state and preferences; and TanStack Vue Query + Supabase RPCs handle provisioning, module toggling, and operational purges.",
+  "kernels": [
+    {
+      "id": "access",
+      "name": "Access & Multi-Tenancy Kernel",
+      "owns": "Tenant records (slug, public_domain, is_active, base_currency_code), tenant_modules entitlement flags, and scoped entry resolution.",
+      "invariant": "All operational data and RBAC memberships are scoped to an active tenant_id; platform superadmins provision tenants without operating company books."
+    }
+  ],
+  "scopes": [
+    {
+      "id": "platform",
+      "scope": "platform (/platform/tenants)",
+      "who": "Platform Superadmin",
+      "does": "Creates and edits tenants, assigns public_domain, and toggles tenant_modules and submodules."
+    },
+    {
+      "id": "app",
+      "scope": "app (/:slug/app/tenant)",
+      "who": "Company Admin & Staff",
+      "does": "Switches between authorized company workspaces, configures tenant preferences, and manages tenant lifecycle resets."
+    },
+    {
+      "id": "shop",
+      "scope": "shop (/:slug/shop/* or custom domain)",
+      "who": "B2B Buyer / Reseller",
+      "does": "Resolves the storefront's tenant automatically via URL slug or custom public_domain."
+    },
+    {
+      "id": "investor",
+      "scope": "investor (/:slug/investor/*)",
+      "who": "Capital Partner",
+      "does": "Accesses read-only capital statements scoped to the resolved tenant."
+    },
+    {
+      "id": "proxy",
+      "scope": "proxy (/:slug/proxy/*)",
+      "who": "Proxy Customer / Supplier",
+      "does": "Operates proxy purchase queues isolated to the resolved tenant."
+    }
+  ],
+  "dataDomains": ["tenants"],
+  "diagrams": [
+    {
+      "id": "tenant-entry-and-gating",
+      "label": "Tenant Provisioning, Entry Resolution & Module Gating",
+      "mermaid": "flowchart TB\n  PLAT[\"Platform Superadmin (/platform/tenants)\"] -->|\"Create tenant + toggle tenant_modules\"| DB[(\"PostgreSQL: tenants & tenant_modules\")]\n  REQ[\"Incoming Request (/:slug/scope or custom hostname)\"] --> RESOLVE[\"useTenantEntryContext + resolve_tenant_for_entry RPC\"]\n  RESOLVE -->|\"Verify is_active & match slug/domain\"| DB\n  DB -->|\"TenantEntry + enabled packs\"| SHELL[\"Scoped Shell (app / shop / investor / proxy)\"]\n  SHELL -->|\"Admin Danger Zone\"| PURGE[\"previewPurgeData -> purgeOperationalData (slug guard)\"]"
+    }
+  ],
+  "stackRationale": [
+    {
+      "tech": "Supabase PostgreSQL RPCs + RLS",
+      "reason": "Keeps tenant entry resolution, superadmin provisioning, and destructive purge validation inside atomic database functions."
+    },
+    {
+      "tech": "Pinia + TanStack Vue Query",
+      "reason": "Separates active workspace session state (tenantStore) from cached server queries and mutations (useTenantPurge, module toggles)."
+    },
+    {
+      "tech": "JSONB Preferences + Declarative Field Schema",
+      "reason": "Allows new tenant-level defaults (such as default purchase/cost currencies) to be added via TENANT_PREFERENCE_FIELDS without schema migrations."
+    }
+  ],
+  "invariants": [
+    "Each tenant owns its own books, inventory, and preferences; inactive tenants are rejected at entry resolution.",
+    "Platform superadmin provisioning never grants direct operational posting into a tenant's cashbook or stock.",
+    "Operational data purges require both a pre-flight preview query and an exact confirmationSlug match."
+  ]
+}
