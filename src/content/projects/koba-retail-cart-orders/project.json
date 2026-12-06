@@ -1,0 +1,36 @@
+{
+  "id": "koba-retail-cart-orders",
+  "title": "Koba Retail Cart & Orders",
+  "subtitle": "Dual-scope K-Beauty cart, custom-price commission checkout, atomic order placement, and fulfillment quantity tracking.",
+  "description": "Manages tenant- and customer-group-scoped K-Beauty carts, computes delivery, COD, packing, and profit-split charges at checkout, places orders atomically via PostgreSQL RPC, and tracks line-level confirmed and delivered quantities.",
+  "chip": "K-Beauty (Koba)",
+  "order": 2,
+  "featured": false,
+  "platformType": "desktop",
+  "ownership": "owned",
+  "domainContext": {
+    "kernels": ["koba-vertical"],
+    "scopes": ["app", "shop"],
+    "dataDomains": ["koba_carts", "koba_cart_items", "koba_orders", "koba_order_items"],
+    "invariants": [
+      "Carts and orders are isolated per tenant and customer group, and never touch wholesale global stock lots or the main Bills & Pays ledger.",
+      "Order placement runs atomically via a database RPC that snapshots GBP subtotals, custom prices, commission splits, and operational charges onto the order.",
+      "Line items track ordered, confirmed, and delivered quantities independently across the six-stage order lifecycle."
+    ]
+  },
+  "product": {
+    "summary": "Koba Retail Cart & Orders handles the full K-Beauty ordering lifecycle across both the internal staff desk and customer-facing shop portal. Buyers and staff build carts with optional custom resale prices, apply district-based delivery rates and operational fees from retail settings, submit orders atomically, and manage partial confirmations and deliveries through to completion.",
+    "tagline": "Custom-price commission checkout, atomic order placement, and line-level fulfillment tracking."
+  },
+  "stack": [
+    "Vue 3.5",
+    "Quasar 2",
+    "TypeScript",
+    "Pinia",
+    "Supabase",
+    "PostgreSQL"
+  ],
+  "links": {},
+  "images": [],
+  "visualAssets": {}
+}

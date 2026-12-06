@@ -1,0 +1,37 @@
+{
+  "id": "koba-catalog-sync",
+  "title": "Koba Catalog & Scraper Sync",
+  "subtitle": "Automated K-Beauty supplier catalog ingestion, brand and category normalization, and dual-scope product browsing.",
+  "description": "Synchronizes K-Beauty retail and wholesale supplier catalogs into tenant-scoped catalog tables with automated brand/category extraction, batch upserts, refresh logging, and paginated product browsing.",
+  "chip": "K-Beauty (Koba)",
+  "order": 1,
+  "featured": false,
+  "platformType": "desktop",
+  "ownership": "owned",
+  "domainContext": {
+    "kernels": ["koba-vertical"],
+    "scopes": ["app", "shop"],
+    "dataDomains": ["koba_products", "koba_brands", "koba_categories", "catalog_refresh_log"],
+    "invariants": [
+      "K-Beauty products are stored in dedicated Koba catalog tables and never mixed with wholesale parent warehouse lots or thrift inventory.",
+      "Retail and wholesale supplier feeds are partitioned by tenant context and source key so pricing, currency, and commission fields stay isolated.",
+      "Catalog refreshes upsert brands and categories before batch-upserting products and record run counts and duration in the catalog refresh log."
+    ]
+  },
+  "product": {
+    "summary": "Koba Catalog & Scraper Sync keeps the K-Beauty storefront and internal ordering desk aligned with upstream UK supplier catalogs. Automated ingestion jobs pull authenticated retail portal pages and wholesale storefront feeds, normalize brands and skincare categories, and expose fast RPC-backed search and filtering across both staff and customer-facing shop scopes.",
+    "tagline": "Automated K-Beauty supplier ingestion, brand/category normalization, and paginated catalog browsing."
+  },
+  "stack": [
+    "Vue 3.5",
+    "Quasar 2",
+    "TypeScript",
+    "Pinia",
+    "Python",
+    "Supabase",
+    "PostgreSQL"
+  ],
+  "links": {},
+  "images": [],
+  "visualAssets": {}
+}

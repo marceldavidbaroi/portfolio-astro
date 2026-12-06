@@ -202,11 +202,19 @@
                   "group": "Submodules",
                   "items": [
                     {
-                      "slug": "koba-retail",
+                      "slug": "koba-catalog-sync",
                       "showInWorkGrid": false
                     },
                     {
-                      "slug": "koba-wholesale",
+                      "slug": "koba-retail-cart-orders",
+                      "showInWorkGrid": false
+                    },
+                    {
+                      "slug": "koba-retail-customers",
+                      "showInWorkGrid": false
+                    },
+                    {
+                      "slug": "koba-commission-settings",
                       "showInWorkGrid": false
                     }
                   ]

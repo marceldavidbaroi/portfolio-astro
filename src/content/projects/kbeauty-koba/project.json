@@ -1,5 +1,47 @@
 {
   "id": "kbeauty-koba",
   "title": "K-Beauty (Koba)",
-  "description": ""
+  "subtitle": "Isolated K-Beauty commission-commerce vertical uniting supplier catalog sync, dual-scope retail ordering, charge settings, and customer demand analytics.",
+  "description": "Runs K-Beauty retail and reseller operations in an isolated vertical outside wholesale warehouse lots—combining automated supplier catalog scraping, custom-price commission checkout, configurable operational fee and district delivery rules, and phone-keyed customer analytics.",
+  "chip": "TradeFlow BD · Module",
+  "order": 7,
+  "featured": false,
+  "platformType": "desktop",
+  "ownership": "owned",
+  "domainContext": {
+    "kernels": ["koba-vertical", "access"],
+    "scopes": ["app", "shop"],
+    "dataDomains": [
+      "koba_products",
+      "koba_brands",
+      "koba_categories",
+      "koba_carts",
+      "koba_cart_items",
+      "koba_orders",
+      "koba_order_items",
+      "koba_retail_settings",
+      "catalog_refresh_log"
+    ],
+    "invariants": [
+      "K-Beauty runs on dedicated koba_* tables and RPCs, completely isolated from wholesale global_stocks, FIFO compose, and the main Bills & Pays ledger.",
+      "Retail ordering spans both internal staff (/app) and customer-facing shop (/shop) scopes with tenant and customer-group isolation.",
+      "Order placement snapshots GBP subtotals, custom-price profit splits, COD/gateway/packing/invoice charges, and district delivery rates atomically at checkout."
+    ]
+  },
+  "product": {
+    "summary": "K-Beauty (Koba) is a self-contained commerce vertical inside TradeFlow BD tailored for UK-sourced Korean skincare retail and reseller workflows. It ingests upstream supplier catalogs, lets admins tune COD, gateway, packing, and profit-split rules, powers dual-scope cart and order fulfillment, and derives repeat-buyer and brand demand analytics directly from order history.",
+    "tagline": "Supplier catalog sync, commission-split checkout, and buyer analytics for K-Beauty retail."
+  },
+  "stack": [
+    "Vue 3.5",
+    "Quasar 2",
+    "TypeScript",
+    "Pinia",
+    "Python",
+    "Supabase",
+    "PostgreSQL"
+  ],
+  "links": {},
+  "images": [],
+  "visualAssets": {}
 }

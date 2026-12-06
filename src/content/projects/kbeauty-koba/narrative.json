@@ -1,1 +1,29 @@
-{}
+{
+  "problem": {
+    "statement": "K-Beauty retail and reseller desks source products from external UK supplier portals on a commission and custom-markup model rather than holding parent warehouse lots—making standard wholesale FIFO billing, batch stock allocation, and flat invoice ledgers a poor fit.",
+    "evidence": "internal-use",
+    "whoHurts": [
+      "K-Beauty retail operators and resellers",
+      "Shop portal buyers placing custom-priced orders",
+      "Tenant admins managing COD, gateway, and district delivery fees",
+      "Merchandising leads tracking repeat buyers and brand demand"
+    ]
+  },
+  "keyDecisions": [
+    {
+      "challenge": "Supporting commission-based UK K-Beauty retail without polluting TradeFlow BD's parent-pooled wholesale stock and FIFO billing kernels.",
+      "decision": "Built K-Beauty as an isolated vertical with dedicated catalog, cart, order, and settings tables and PostgreSQL RPCs scoped per tenant and customer group.",
+      "outcome": "Koba products, GBP pricing, custom markups, and commission splits operate cleanly alongside wholesale and thrift models without cross-model stock or ledger leakage."
+    },
+    {
+      "challenge": "Keeping thousands of upstream K-Beauty SKUs, brands, and skincare categories current without manual spreadsheet imports.",
+      "decision": "Automated Python ingestion jobs to pull authenticated retail portal pages and wholesale Store API feeds, normalize brands and categories, batch-upsert products, and record refresh telemetry.",
+      "outcome": "Staff and shop buyers browse up-to-date K-Beauty catalogs with brand/category filters and live commission visibility."
+    },
+    {
+      "challenge": "Calculating net order commission, operational deductions, and buyer retention metrics without building a separate accounting or CRM subsystem.",
+      "decision": "Stored per-tenant fee and district delivery rules in a dedicated settings table applied atomically during order placement, and derived phone-keyed customer profiles and brand demand directly from order history via RPCs.",
+      "outcome": "Every order snapshots exact charges and profit splits at checkout, while staff get instant repeat-buyer cadence and brand affinity insights."
+    }
+  ]
+}

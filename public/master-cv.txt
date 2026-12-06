@@ -138,7 +138,7 @@ Between 2020 and early 2025 (Q1), provided dedicated academic tutoring and STEM 
 ----------------------------------------------------------------------------
 
 ============================================================================
-PROJECTS & CASE STUDIES (45 TOTAL)
+PROJECTS & CASE STUDIES (51 TOTAL)
 ============================================================================
 
 [01] TradeFlow BD
@@ -149,6 +149,13 @@ PROJECTS & CASE STUDIES (45 TOTAL)
 Subtitle: Validates UK supplier stock spreadsheets and runs update-only price, availability, and pack-size syncs without altering core catalog identities.
 Overview: Lets operations staff drop a UK supplier stock spreadsheet, verify required column headers before execution, and sync GBP prices, stock availability, and minimum order quantities into the UK catalog. Uses update-only matching by normalized barcode or prefix-stripped model code so core product records stay intact and missing items are automatically marked unavailable.
 Tech Stack: Python, Streamlit, OpenPyXL, Supabase, PostgreSQL
+
+----------------------------------------------------------------------------
+
+[koba-catalog-sync] Koba Catalog & Scraper Sync · K-Beauty (Koba)
+Subtitle: Automated K-Beauty supplier catalog ingestion, brand and category normalization, and dual-scope product browsing.
+Overview: Synchronizes K-Beauty retail and wholesale supplier catalogs into tenant-scoped catalog tables with automated brand/category extraction, batch upserts, refresh logging, and paginated product browsing.
+Tech Stack: Vue 3.5, Quasar 2, TypeScript, Pinia, Python, Supabase, PostgreSQL
 
 ----------------------------------------------------------------------------
 
@@ -166,10 +173,24 @@ Tech Stack: Vue 3.5, Quasar 2, TypeScript, Pinia, TanStack Query, Supabase, Post
 
 ----------------------------------------------------------------------------
 
+[thrift-shipments] Thrift Shipments & Costing · Thrift Vertical
+Subtitle: Weight-apportioned landed unit costing, multi-currency conversion, and retail ceiling pricing for inbound thrift shipments.
+Overview: Manages inbound thrift shipments independently from wholesale procurement, converting origin and cargo costs into local cost currency, apportioning freight by garment weight and operations by unit count, and computing retail prices rounded to psychological 50/90 endings.
+Tech Stack: Vue 3.5, Quasar 2, TypeScript, TanStack Query, Supabase, PostgreSQL
+
+----------------------------------------------------------------------------
+
 [customers] Customers · People
 Subtitle: Manages B2B customer groups, storefront member logins, financial billing profiles, and customer cashbook wallets.
 Overview: Unifies wholesale buyer identity, multi-user storefront access, and accounts-receivable tracking under customer group profiles. Links each buyer organization to its own storefront member roster, cashbook wallet, open invoices, and cash locations while keeping group definitions governed at the parent-tenant level.
 Tech Stack: Vue 3.5, Quasar 2, TypeScript, Pinia, TanStack Query, Supabase, PostgreSQL
+
+----------------------------------------------------------------------------
+
+[koba-retail-cart-orders] Koba Retail Cart & Orders · K-Beauty (Koba)
+Subtitle: Dual-scope K-Beauty cart, custom-price commission checkout, atomic order placement, and fulfillment quantity tracking.
+Overview: Manages tenant- and customer-group-scoped K-Beauty carts, computes delivery, COD, packing, and profit-split charges at checkout, places orders atomically via PostgreSQL RPC, and tracks line-level confirmed and delivered quantities.
+Tech Stack: Vue 3.5, Quasar 2, TypeScript, Pinia, Supabase, PostgreSQL
 
 ----------------------------------------------------------------------------
 
@@ -194,6 +215,13 @@ Tech Stack: Vue 3.5, Quasar 2, TypeScript, Pinia, TanStack Query, Supabase, Post
 
 ----------------------------------------------------------------------------
 
+[thrift-intake] Intake, Boxes & Shelves · Thrift Vertical
+Subtitle: Shipment-linked intake boxes, physical shelf locations, and hybrid global/tenant garment taxonomy.
+Overview: Structures inbound thrift intake before garment tagging by linking physical boxes with expected and received weights to shipments, organizing storage shelves by shelf code, and providing a read-only global catalog of garment categories and dress types alongside tenant-customizable entries.
+Tech Stack: Vue 3.5, Quasar 2, TypeScript, TanStack Query, Supabase, PostgreSQL
+
+----------------------------------------------------------------------------
+
 [curia-couriers] Curia / Couriers · People
 Subtitle: Manages last-mile courier partners, their operating cashbook accounts, COD remittance balances, and cash locations.
 Overview: Tracks last-mile courier partners (Curia) as financial counterparties inside the People hub. Surfaces each courier's net cashbook balance, open settlement activity, deposit/withdrawal actions, and cash locations so COD remittances and courier fee deductions reconcile cleanly.
@@ -208,10 +236,24 @@ Tech Stack: Vue 3.5, Quasar 2, TypeScript, Pinia, Supabase, PostgreSQL
 
 ----------------------------------------------------------------------------
 
+[koba-retail-customers] Koba Customer Analytics · K-Beauty (Koba)
+Subtitle: Phone-keyed customer directory, repeat-order frequency classification, and brand/product demand analytics.
+Overview: Aggregates K-Beauty retail order history by customer phone number via PostgreSQL RPCs to surface total spend, repeat-purchase cadence, brand affinity, and top-purchased SKUs for internal staff.
+Tech Stack: Vue 3.5, Quasar 2, TypeScript, Supabase, PostgreSQL
+
+----------------------------------------------------------------------------
+
 [proxy-order-placement] Cart Prep & Supplier Placement · Proxy Purchase
 Subtitle: Routes submitted customer product links through cart preparation, supplier assignment, and split-batch order placement.
 Overview: Coordinates internal operators and external UK suppliers from request intake through checkout. Supports Excel line import, cart-ready staging, same-store bulk order placement, split purchase batches with quantity conservation, and per-batch tracking numbers.
 Tech Stack: Vue 3.5, Quasar 2, TypeScript, Pinia, TanStack Query, Supabase, PostgreSQL
+
+----------------------------------------------------------------------------
+
+[thrift-stock-barcodes] Thrift Stock, Barcodes & Hang-Tags · Thrift Vertical
+Subtitle: Sequential barcode pool generation, one-off garment catalog with measurements and holds, and configurable hang-tag printing.
+Overview: Manages the full lifecycle of individual thrift garments from sequential bulk barcode generation and garment registration with inch measurements and fabric stretch, through inline pricing, hold/release reservations, CSV export, and per-shipment marketing hang-tag printing.
+Tech Stack: Vue 3.5, Quasar 2, TypeScript, TanStack Query, JsBarcode, Supabase, PostgreSQL
 
 ----------------------------------------------------------------------------
 
@@ -236,6 +278,13 @@ Tech Stack: Vue 3.5, Quasar 2, TypeScript, TanStack Query, Python, Supabase, Pos
 
 ----------------------------------------------------------------------------
 
+[koba-commission-settings] Koba Commission & Charge Settings · K-Beauty (Koba)
+Subtitle: Per-tenant commission rules, operational fee deductions, extra-profit split ratios, and district delivery rate tables.
+Overview: Configures per-tenant K-Beauty retail economics—COD percentage, flat gateway, packing, and invoice deductions, user/company extra-profit split percentages, and district-mapped delivery charges—used at checkout.
+Tech Stack: Vue 3.5, Quasar 2, TypeScript, Pinia, Supabase, PostgreSQL
+
+----------------------------------------------------------------------------
+
 [membership-rbac] Membership & Access Control (RBAC) · Multi-Tenancy & Access
 Subtitle: Controls who can sign into each company workspace, what role they hold, and which exact actions they can perform.
 Overview: Manages staff memberships, custom role templates, and per-user permission overrides across both internal operations and B2B customer portals. Company admins can allow a sales clerk to create orders while hiding landed costs or blocking payment voids—without creating separate accounts.
@@ -257,6 +306,13 @@ Tech Stack: Vue 3.5, Quasar 2, TypeScript, Pinia, TanStack Query, Supabase, Post
 
 ----------------------------------------------------------------------------
 
+[thrift-mobile-warehouse] Mobile Warehouse & Audit App · Thrift Vertical
+Subtitle: Capacitor 8 Android warehouse app for ML Kit barcode scanning, camera garment intake, and shelf/box physical stock audits.
+Overview: Extends the Thrift vertical to warehouse floor operators via a Quasar + Capacitor 8 Android app sharing the live Supabase backend. Supports continuous shipment-and-box garment registration with ML Kit barcode scanning and Cloudinary camera uploads, single/continuous barcode lookup, shelf-level physical stock auditing, native Google Sign-In, and English/Bengali localization.
+Tech Stack: Vue 3.5, Quasar 2, Capacitor 8, TypeScript, Pinia, TanStack Query, ML Kit, Cloudinary, Supabase
+
+----------------------------------------------------------------------------
+
 [bills-pays] Bills & Pays · Money & Treasury
 Subtitle: Unifies accounts receivable, accounts payable, and multi-bill cash settlements on one auditable money-bill bridge.
 Overview: Manages the full obligation-to-settlement lifecycle across customer invoices, vendor bills, and multi-bill payments. Links every cash receipt or payout to exact bill allocations with frozen issued line items, same-currency payment enforcement, and atomic payment reversals.
@@ -275,6 +331,13 @@ Tech Stack: Vue 3.5, Quasar 2, TypeScript, Pinia, TanStack Query, Supabase, Post
 Subtitle: Groups UK-received items into air-cargo shipments, reconciles BD warehouse arrival, and packs weighed customer delivery bundles.
 Overview: Manages the international freight and Bangladesh warehouse leg of Proxy Purchase. Allocates verified UK units onto cargo flights, records BD arrival and transit losses, and packs arrived stock into weighed customer bundles with strict quantity-conservation and AR-billing guards.
 Tech Stack: Vue 3.5, Quasar 2, TypeScript, Pinia, TanStack Query, Supabase, PostgreSQL
+
+----------------------------------------------------------------------------
+
+[thrift-pos-sales] POS & Sales · Thrift Vertical
+Subtitle: Barcode-scan POS checkout, courier COD risk screening, invoice lifecycle tracking, and post-pay returns.
+Overview: Powers in-store POS and online courier COD sales for unique thrift garments. Features atomic barcode-scan invoice creation, unsaved online draft recovery, phone-based customer delivery risk checks, dual payment/delivery status tracking, customer profile auto-upserts, and post-pay returns.
+Tech Stack: Vue 3.5, Quasar 2, TypeScript, TanStack Query, Supabase, PostgreSQL
 
 ----------------------------------------------------------------------------
 
@@ -306,6 +369,13 @@ Tech Stack: Vue 3.5, Quasar 2, TypeScript, Pinia, TanStack Query, Supabase, Post
 
 ----------------------------------------------------------------------------
 
+[thrift-courier-ledger] Courier & Ledger · Thrift Vertical
+Subtitle: System and tenant-custom courier providers for online COD orders alongside a read-only thrift accounting ledger.
+Overview: Manages thrift-specific courier providers (read-only system defaults plus custom tenant couriers) for online COD fulfillment, paired with a read-only, date- and type-filterable thrift financial ledger isolated from the wholesale cashbook.
+Tech Stack: Vue 3.5, Quasar 2, TypeScript, TanStack Query, Supabase, PostgreSQL
+
+----------------------------------------------------------------------------
+
 [end-customers] End Customers · People
 Subtitle: Manages saved delivery recipient profiles—names, primary and secondary phones, districts, and street addresses—for retail and dropship orders.
 Overview: Maintains reusable end-customer delivery profiles separate from B2B accounts-receivable customer groups. Supports fast search by name, phone, district, or address, parent-tenant filtering across child brands, and one-click phone copy in a read-only detail drawer.
@@ -317,6 +387,13 @@ Tech Stack: Vue 3.5, Quasar 2, TypeScript, Pinia, TanStack Query, Supabase, Post
 Subtitle: Reconciles shipment profitability, sales invoices, customer dues, and cash-in across the entire company.
 Overview: Provides executive and finance reporting desks covering shipment-level revenue and profit, the issued invoice book, customer dues and payment history, actual cash-in by method, and monthly owner snapshots.
 Tech Stack: Vue 3.5, Quasar 2, TypeScript, Pinia, TanStack Query, Supabase, PostgreSQL
+
+----------------------------------------------------------------------------
+
+[thrift-reports-settings] Thrift Reports & Settings · Thrift Vertical
+Subtitle: Question-driven earnings, COD receivable, and per-shipment P&L reports paired with thrift costing and return defaults.
+Overview: Provides thrift-specific financial visibility and configuration outside the wholesale P&L kernel. Includes a question-driven reports hub (period earnings, open COD receivables, and per-shipment profitability), a live shop-glance strip, tenant-level registration/return defaults, per-unit hand-tag and sticker cost settings, and reference currencies.
+Tech Stack: Vue 3.5, Quasar 2, TypeScript, TanStack Query, Supabase, PostgreSQL
 
 ----------------------------------------------------------------------------
 
@@ -395,31 +472,11 @@ Tech Stack: Vue 3.5, Quasar 2, TypeScript, Pinia, TanStack Query, Supabase, Post
 
 ----------------------------------------------------------------------------
 
-[koba-retail] Koba Retail
-
-----------------------------------------------------------------------------
-
-[koba-wholesale] Koba Wholesale
-
-----------------------------------------------------------------------------
-
 [notifications] Notifications
 
 ----------------------------------------------------------------------------
 
 [tasks-comments] Tasks & Comments
-
-----------------------------------------------------------------------------
-
-[thrift-courier-ledger] Courier & Ledger
-
-----------------------------------------------------------------------------
-
-[thrift-intake] Intake (Boxes, Shelves, Barcodes)
-
-----------------------------------------------------------------------------
-
-[thrift-pos-sales] POS & Sales
 
 ----------------------------------------------------------------------------
 

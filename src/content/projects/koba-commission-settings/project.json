@@ -1,0 +1,36 @@
+{
+  "id": "koba-commission-settings",
+  "title": "Koba Commission & Charge Settings",
+  "subtitle": "Per-tenant commission rules, operational fee deductions, extra-profit split ratios, and district delivery rate tables.",
+  "description": "Configures per-tenant K-Beauty retail economics—COD percentage, flat gateway, packing, and invoice deductions, user/company extra-profit split percentages, and district-mapped delivery charges—used at checkout.",
+  "chip": "K-Beauty (Koba)",
+  "order": 4,
+  "featured": false,
+  "platformType": "desktop",
+  "ownership": "owned",
+  "domainContext": {
+    "kernels": ["koba-vertical"],
+    "scopes": ["app"],
+    "dataDomains": ["koba_retail_settings"],
+    "invariants": [
+      "Each tenant maintains a single settings record enforced by a unique tenant constraint and RLS policies, with safe in-memory defaults when unconfigured.",
+      "The gateway flat charge acts as an implicit deduction from gross commission, while COD percentage, packing, and invoice fees are itemized on placed orders.",
+      "The 'default' delivery rate key is protected against deletion or renaming so checkout always has a fallback rate for unmapped districts."
+    ]
+  },
+  "product": {
+    "summary": "Koba Commission & Charge Settings centralizes the unit economics for K-Beauty retail orders without coupling to the main wholesale Bills & Pays desk. Admins configure percentage COD fees, flat gateway, packing, and invoice deductions, user-versus-company profit splits on custom resale pricing, and district-specific delivery rates.",
+    "tagline": "Per-tenant K-Beauty operational fees, profit-split percentages, and district delivery rates."
+  },
+  "stack": [
+    "Vue 3.5",
+    "Quasar 2",
+    "TypeScript",
+    "Pinia",
+    "Supabase",
+    "PostgreSQL"
+  ],
+  "links": {},
+  "images": [],
+  "visualAssets": {}
+}

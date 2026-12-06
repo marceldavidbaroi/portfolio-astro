@@ -1,0 +1,35 @@
+{
+  "id": "koba-retail-customers",
+  "title": "Koba Customer Analytics",
+  "subtitle": "Phone-keyed customer directory, repeat-order frequency classification, and brand/product demand analytics.",
+  "description": "Aggregates K-Beauty retail order history by customer phone number via PostgreSQL RPCs to surface total spend, repeat-purchase cadence, brand affinity, and top-purchased SKUs for internal staff.",
+  "chip": "K-Beauty (Koba)",
+  "order": 3,
+  "featured": false,
+  "platformType": "desktop",
+  "ownership": "owned",
+  "domainContext": {
+    "kernels": ["koba-vertical"],
+    "scopes": ["app"],
+    "dataDomains": ["koba_orders", "koba_order_items"],
+    "invariants": [
+      "Customer records are derived from tenant-scoped Koba retail orders keyed by shipping phone number, requiring no separate CRM table.",
+      "Repeat-purchase cadence classifies customers as Frequent Buyers when average days between orders is under 15 days, and Casual Buyers otherwise.",
+      "Analytics views are restricted to internal app staff and admins, never exposed on the customer-facing shop portal."
+    ]
+  },
+  "product": {
+    "summary": "Koba Customer Analytics gives K-Beauty operators visibility into buyer retention and skincare brand affinity without maintaining a separate CRM. Staff search customers by name or phone number, inspect delivery locations and lifetime spend, and drill into individual profiles showing order cadence, top brands, and most-purchased products.",
+    "tagline": "Phone-keyed buyer profiles, repeat-order cadence, and K-Beauty brand demand analytics."
+  },
+  "stack": [
+    "Vue 3.5",
+    "Quasar 2",
+    "TypeScript",
+    "Supabase",
+    "PostgreSQL"
+  ],
+  "links": {},
+  "images": [],
+  "visualAssets": {}
+}
