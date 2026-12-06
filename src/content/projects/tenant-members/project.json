@@ -1,0 +1,37 @@
+{
+  "id": "tenant-members",
+  "title": "Tenant Members",
+  "subtitle": "Manages each company's internal team roster, role assignments, investor-profile links, and active workspace access.",
+  "description": "Governs company-level user memberships and role-tier guardrails across internal operators and linked capital partners. Maps every member to a base membership tier or custom workspace role, links investor accounts to capital profiles, and protects owner and manager memberships from unauthorized removal.",
+  "chip": "People",
+  "order": 1,
+  "featured": false,
+  "platformType": "desktop",
+  "ownership": "owned",
+  "domainContext": {
+    "kernels": ["access"],
+    "scopes": ["app", "investor"],
+    "dataDomains": ["memberships", "roles", "investors"],
+    "invariants": [
+      "Every tenant member holds a base membership tier (Owner, Manager, Staff, Viewer, or Investor) and can be mapped to a custom workspace role template.",
+      "Owner memberships cannot be deactivated, reassigned to another role, or deleted, and only superadmins can remove Owner or Manager accounts.",
+      "Members with an Investor role can be linked directly to an Investor Profile so their login resolves to their capital ledger and portfolio."
+    ]
+  },
+  "product": {
+    "summary": "Tenant Members sits inside the People hub alongside the company's operating account, giving admins a single roster for everyone who operates or views that company workspace. Admins can invite members, assign base or custom roles, link investor accounts to capital profiles, and toggle active status with strict hierarchy protection.",
+    "tagline": "Company team roster, role tiers, investor links, and hierarchy-protected membership lifecycle."
+  },
+  "stack": [
+    "Vue 3.5",
+    "Quasar 2",
+    "TypeScript",
+    "Pinia",
+    "TanStack Query",
+    "Supabase",
+    "PostgreSQL"
+  ],
+  "links": {},
+  "images": [],
+  "visualAssets": {}
+}

@@ -1,5 +1,48 @@
 {
   "id": "people-capital",
-  "title": "People & Capital",
-  "description": ""
+  "title": "People",
+  "subtitle": "Unifies every internal and external party—tenant staff, B2B customers, couriers, cargo partners, suppliers, investors, and end customers—with one money-profile spine.",
+  "description": "Centralizes party identity, role-based workspace access, and financial operating accounts across seven party types. Connects operational records (storefront buyers, inbound suppliers, freight cargo, last-mile couriers, capital partners, and delivery recipients) to their respective ledgers without mixing accounts-receivable parties with cash-on-delivery recipients.",
+  "chip": "TradeFlow BD · Module",
+  "order": 4,
+  "featured": false,
+  "platformType": "desktop",
+  "ownership": "owned",
+  "domainContext": {
+    "kernels": ["access", "money"],
+    "scopes": ["app", "shop", "investor"],
+    "dataDomains": [
+      "memberships",
+      "profiles",
+      "customer_groups",
+      "vendors",
+      "cargo_companies",
+      "couriers",
+      "investors",
+      "recipient_profiles",
+      "cashbooks"
+    ],
+    "invariants": [
+      "Every financial party (tenant, customer, vendor, cargo company, courier, and investor) resolves to a money profile for bills and payments, while only cashbook-enabled roles (tenant, customer, courier, investor) receive an auto-provisioned cashbook.",
+      "Vendors and cargo partners operate on bills-only money profiles—payouts debit the company's cashbook without creating unbacked supplier or freight wallets.",
+      "End customers (recipient profiles) hold delivery contact and address details for retail and dropship parcels—never money profiles, accounts-receivable bills, or cashbook balances.",
+      "Investor capital partners can be linked directly to a tenant membership login so their portal view reflects their exact capital ledger and shipment profit allocations."
+    ]
+  },
+  "product": {
+    "summary": "Serves as the party directory and capital hub for TradeFlow BD—bringing together internal team members, B2B buyer groups, last-mile couriers, freight cargo partners, upstream suppliers, capital investors, and end-customer delivery recipients under one consistent drawer and cashbook experience.",
+    "tagline": "Seven party types, unified operating accounts, and clean boundaries between AR parties and parcel recipients."
+  },
+  "stack": [
+    "Vue 3.5",
+    "Quasar 2",
+    "TypeScript",
+    "Pinia",
+    "TanStack Query",
+    "Supabase",
+    "PostgreSQL"
+  ],
+  "links": {},
+  "images": [],
+  "visualAssets": {}
 }

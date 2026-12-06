@@ -138,10 +138,24 @@ Between 2020 and early 2025 (Q1), provided dedicated academic tutoring and STEM 
 ----------------------------------------------------------------------------
 
 ============================================================================
-PROJECTS & CASE STUDIES (34 TOTAL)
+PROJECTS & CASE STUDIES (38 TOTAL)
 ============================================================================
 
 [01] TradeFlow BD
+
+----------------------------------------------------------------------------
+
+[tenant-members] Tenant Members · People
+Subtitle: Manages each company's internal team roster, role assignments, investor-profile links, and active workspace access.
+Overview: Governs company-level user memberships and role-tier guardrails across internal operators and linked capital partners. Maps every member to a base membership tier or custom workspace role, links investor accounts to capital profiles, and protects owner and manager memberships from unauthorized removal.
+Tech Stack: Vue 3.5, Quasar 2, TypeScript, Pinia, TanStack Query, Supabase, PostgreSQL
+
+----------------------------------------------------------------------------
+
+[customers] Customers · People
+Subtitle: Manages B2B customer groups, storefront member logins, financial billing profiles, and customer cashbook wallets.
+Overview: Unifies wholesale buyer identity, multi-user storefront access, and accounts-receivable tracking under customer group profiles. Links each buyer organization to its own storefront member roster, cashbook wallet, open invoices, and cash locations while keeping group definitions governed at the parent-tenant level.
+Tech Stack: Vue 3.5, Quasar 2, TypeScript, Pinia, TanStack Query, Supabase, PostgreSQL
 
 ----------------------------------------------------------------------------
 
@@ -152,10 +166,24 @@ Tech Stack: Vue 3.5, Quasar 2, TypeScript, Pinia, TanStack Query, Supabase, Post
 
 ----------------------------------------------------------------------------
 
+[curia-couriers] Curia / Couriers · People
+Subtitle: Manages last-mile courier partners, their operating cashbook accounts, COD remittance balances, and cash locations.
+Overview: Tracks last-mile courier partners (Curia) as financial counterparties inside the People hub. Surfaces each courier's net cashbook balance, open settlement activity, deposit/withdrawal actions, and cash locations so COD remittances and courier fee deductions reconcile cleanly.
+Tech Stack: Vue 3.5, Quasar 2, TypeScript, Pinia, TanStack Query, Supabase, PostgreSQL
+
+----------------------------------------------------------------------------
+
 [feature-catalog] Feature Catalog · Multi-Tenancy & Access
 Subtitle: Defines the master list of modules and sub-features available across the platform.
 Overview: Manages the central directory of features—such as Thrift, Wholesale, or Procurement—and the smaller tools nested inside each one. Platform admins can add custom modules or turn features on and off, while built-in core features stay protected from accidental deletion.
 Tech Stack: Vue 3.5, Quasar 2, TypeScript, Pinia, Supabase, PostgreSQL
+
+----------------------------------------------------------------------------
+
+[cargo-companies] Cargo Companies · People
+Subtitle: Manages international freight and cargo partners, freight accounts payable, and payment-rate cashbook accounts.
+Overview: Tracks freight forwarders and cargo companies as accounts-payable counterparties inside the People hub. Connects each cargo partner to its freight bills, multi-currency payment history, and cash locations so landed-cost freight charges reconcile against actual payouts.
+Tech Stack: Vue 3.5, Quasar 2, TypeScript, Pinia, TanStack Query, Supabase, PostgreSQL
 
 ----------------------------------------------------------------------------
 
@@ -180,9 +208,30 @@ Tech Stack: Vue 3.5, Quasar 2, TypeScript, Pinia, TanStack Query, Supabase, Post
 
 ----------------------------------------------------------------------------
 
+[vendors] Vendors · People
+Subtitle: Manages upstream suppliers, sourcing contacts, accounts-payable balances, and multi-currency supplier settlements.
+Overview: Centralizes supplier profiles, sourcing details, and accounts-payable cashbook accounts for procurement operations. Connects vendor records to inbound shipment purchase bills, payment exchange-rate locking, and supplier cash locations so material payables reconcile cleanly from purchase to payout.
+Tech Stack: Vue 3.5, Quasar 2, TypeScript, Pinia, TanStack Query, Supabase, PostgreSQL
+
+----------------------------------------------------------------------------
+
 [cashbook] Cashbook · Money & Treasury
 Subtitle: Tracks real-money balances across company tills, bank locations, and party accounts with multi-currency FX lots.
 Overview: Manages cashbooks, physical or logical cash locations, and currency bundles for the company, customers, couriers, suppliers, and investors. Records deposits, withdrawals, and point-to-point or cross-currency transfers with server-resolved books exchange rates and an immutable movement ledger.
+Tech Stack: Vue 3.5, Quasar 2, TypeScript, Pinia, TanStack Query, Supabase, PostgreSQL
+
+----------------------------------------------------------------------------
+
+[investor-capital-portal] Investor Capital & Portal · People
+Subtitle: Tracks capital partners, deposits and withdrawals, shipment cost-share allocations, and a scoped external investor portal.
+Overview: Pairs internal capital-partner administration with a read-only external Investor Portal. Records investor capital ledger transactions, assigns per-shipment cost-share percentages, calculates realized shipment profit shares, and lets linked investor logins view their portfolio, allocations, and activity without accessing internal operations.
+Tech Stack: Vue 3.5, Quasar 2, TypeScript, Pinia, TanStack Query, Supabase, PostgreSQL
+
+----------------------------------------------------------------------------
+
+[end-customers] End Customers · People
+Subtitle: Manages saved delivery recipient profiles—names, primary and secondary phones, districts, and street addresses—for retail and dropship orders.
+Overview: Maintains reusable end-customer delivery profiles separate from B2B accounts-receivable customer groups. Supports fast search by name, phone, district, or address, parent-tenant filtering across child brands, and one-click phone copy in a read-only detail drawer.
 Tech Stack: Vue 3.5, Quasar 2, TypeScript, Pinia, TanStack Query, Supabase, PostgreSQL
 
 ----------------------------------------------------------------------------
@@ -261,10 +310,6 @@ Tech Stack: Vue 3.5, Quasar 2, TypeScript, Pinia, TanStack Query, Supabase, Post
 
 ----------------------------------------------------------------------------
 
-[customers] Customers
-
-----------------------------------------------------------------------------
-
 [dashboard-navigation] Dashboard & Navigation
 
 ----------------------------------------------------------------------------
@@ -278,10 +323,6 @@ Tech Stack: Vue 3.5, Quasar 2, TypeScript, Pinia, TanStack Query, Supabase, Post
 ----------------------------------------------------------------------------
 
 [freshness-check] Freshness Check
-
-----------------------------------------------------------------------------
-
-[investor-capital-portal] Investor Capital & Portal
 
 ----------------------------------------------------------------------------
 
@@ -314,10 +355,6 @@ Tech Stack: Vue 3.5, Quasar 2, TypeScript, Pinia, TanStack Query, Supabase, Post
 ----------------------------------------------------------------------------
 
 [thrift-pos-sales] POS & Sales
-
-----------------------------------------------------------------------------
-
-[vendors] Vendors
 
 ----------------------------------------------------------------------------
 

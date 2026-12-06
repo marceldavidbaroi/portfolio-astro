@@ -1,0 +1,37 @@
+{
+  "id": "curia-couriers",
+  "title": "Curia / Couriers",
+  "subtitle": "Manages last-mile courier partners, their operating cashbook accounts, COD remittance balances, and cash locations.",
+  "description": "Tracks last-mile courier partners (Curia) as financial counterparties inside the People hub. Surfaces each courier's net cashbook balance, open settlement activity, deposit/withdrawal actions, and cash locations so COD remittances and courier fee deductions reconcile cleanly.",
+  "chip": "People",
+  "order": 3,
+  "featured": false,
+  "platformType": "desktop",
+  "ownership": "owned",
+  "domainContext": {
+    "kernels": ["money"],
+    "scopes": ["app"],
+    "dataDomains": ["couriers", "cashbooks", "cash_locations", "bills", "pays"],
+    "invariants": [
+      "Each courier partner holds its own operating account and cashbook balance in the company's books, separate from the dropshipper or retail customer.",
+      "COD bank remittances settle the courier's held COD balance and deduct delivery/COD charges before crediting net proceeds.",
+      "Courier cash locations and deposit/withdrawal movements are audited through the shared cashbook spine."
+    ]
+  },
+  "product": {
+    "summary": "Curia / Couriers gives finance and fulfillment teams a single directory of last-mile courier partners inside the People hub. Selecting any courier opens its operating account drawer with current balance, settlement history, cash locations, and direct deposit or withdrawal actions.",
+    "tagline": "Last-mile courier counterparty directory, COD balance visibility, and cashbook settlements."
+  },
+  "stack": [
+    "Vue 3.5",
+    "Quasar 2",
+    "TypeScript",
+    "Pinia",
+    "TanStack Query",
+    "Supabase",
+    "PostgreSQL"
+  ],
+  "links": {},
+  "images": [],
+  "visualAssets": {}
+}

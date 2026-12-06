@@ -1,1 +1,29 @@
-{}
+{
+  "problem": {
+    "statement": "Multi-tenant wholesale and import operations deal with seven distinct kinds of people and organizations—internal staff, B2B buyers, suppliers, freight cargo companies, last-mile couriers, capital investors, and end-customer parcel recipients—which teams normally scatter across separate contact lists, chat threads, and spreadsheets.",
+    "evidence": "internal-use",
+    "whoHurts": [
+      "Operations and finance managers",
+      "Procurement and inbound logistics staff",
+      "Dropship and wholesale desk operators",
+      "External capital partners"
+    ]
+  },
+  "keyDecisions": [
+    {
+      "challenge": "Tracking balances and settlements consistently across customers, vendors, cargo, couriers, and investors without building separate ledger UIs or unbacked wallets for bills-only parties.",
+      "decision": "Backed every financial party type with one shared money-profile spine and operating-account drawer, auto-provisioning cashbooks only for cashbook-enabled roles (company, customers, couriers, investors) while keeping vendors and cargo companies bills-only.",
+      "outcome": "Staff inspect open bills and payment history through one consistent drawer across all parties, while cashbooks exist only where real funds or held balances live."
+    },
+    {
+      "challenge": "Preventing dropship and retail parcel recipients from polluting B2B accounts-receivable ledgers.",
+      "decision": "Modeled End Customers as delivery-only recipient profiles separate from B2B Customer Groups and their billing profiles.",
+      "outcome": "Couriers and invoices get accurate phone, district, and street addresses while B2B receivables stay strictly on the merchant customer group."
+    },
+    {
+      "challenge": "Giving external investors live visibility into funded shipments without exposing internal company operations.",
+      "decision": "Linked Investor Profiles to dedicated Investor-role memberships and a scoped Investor Portal showing only their capital ledger, shipment share allocations, and realized profit.",
+      "outcome": "Capital partners self-serve their portfolio and payout history while internal wholesale and procurement operations remain isolated."
+    }
+  ]
+}

@@ -12,6 +12,7 @@
     "kernels": ["money"],
     "scopes": ["app", "shop"],
     "dataDomains": [
+      "profiles",
       "bills",
       "bill_lines",
       "bill_settlements",
@@ -22,6 +23,7 @@
       "shipments"
     ],
     "invariants": [
+      "Every financial party resolves through a shared money profile that determines whether it receives an auto-provisioned cashbook (company, customer, courier, investor, proxy-purchase) or operates on bills and payments only (vendor, cargo).",
       "Obligations (bills) and real cash (cashbook bundles) are tracked separately and joined only through explicit settlements and posted pay lines.",
       "Every payment matches the currency of the bills it settles, and voiding a payment atomically reverses both cashbook movements and open bill dues.",
       "Reporting separates booked sales from collected cash-in so uncollected invoices are never counted as cash in the till."

@@ -1,5 +1,43 @@
 {
   "id": "investor-capital-portal",
   "title": "Investor Capital & Portal",
-  "description": ""
+  "subtitle": "Tracks capital partners, deposits and withdrawals, shipment cost-share allocations, and a scoped external investor portal.",
+  "description": "Pairs internal capital-partner administration with a read-only external Investor Portal. Records investor capital ledger transactions, assigns per-shipment cost-share percentages, calculates realized shipment profit shares, and lets linked investor logins view their portfolio, allocations, and activity without accessing internal operations.",
+  "chip": "People",
+  "order": 6,
+  "featured": false,
+  "platformType": "desktop",
+  "ownership": "owned",
+  "domainContext": {
+    "kernels": ["money", "access"],
+    "scopes": ["app", "investor"],
+    "dataDomains": [
+      "investors",
+      "investor_capital_ledger",
+      "investor_shipment_shares",
+      "shipments",
+      "cashbooks"
+    ],
+    "invariants": [
+      "Every capital deposit, adjustment, and withdrawal is recorded on an auditable capital ledger tied to the investor profile.",
+      "Shipment cost-share percentages are explicitly allocated per inbound shipment so realized shipment profit distributes proportionally.",
+      "External investor logins enter a dedicated Investor Portal scope restricted to their linked Investor Profile's portfolio, allocations, profit reports, and activity."
+    ]
+  },
+  "product": {
+    "summary": "Investor Capital & Portal covers both sides of capital-partner operations: internal admins manage investor profiles, capital ledger entries, and per-shipment funding shares, while external investors sign into their own scoped portal to review portfolio balances, shipment allocations, profit reports, and transaction activity.",
+    "tagline": "Capital ledger, shipment profit-share allocations, and a scoped external investor portal."
+  },
+  "stack": [
+    "Vue 3.5",
+    "Quasar 2",
+    "TypeScript",
+    "Pinia",
+    "TanStack Query",
+    "Supabase",
+    "PostgreSQL"
+  ],
+  "links": {},
+  "images": [],
+  "visualAssets": {}
 }

@@ -1,0 +1,37 @@
+{
+  "id": "end-customers",
+  "title": "End Customers",
+  "subtitle": "Manages saved delivery recipient profiles—names, primary and secondary phones, districts, and street addresses—for retail and dropship orders.",
+  "description": "Maintains reusable end-customer delivery profiles separate from B2B accounts-receivable customer groups. Supports fast search by name, phone, district, or address, parent-tenant filtering across child brands, and one-click phone copy in a read-only detail drawer.",
+  "chip": "People",
+  "order": 7,
+  "featured": false,
+  "platformType": "desktop",
+  "ownership": "owned",
+  "domainContext": {
+    "kernels": ["access"],
+    "scopes": ["app", "shop"],
+    "dataDomains": ["recipient_profiles", "shop_orders"],
+    "invariants": [
+      "End customers are delivery-only recipient profiles—never accounts-receivable parties or cashbook ledger accounts.",
+      "Parent-tenant operators can filter end-customer recipient profiles across child brands while preserving which issuing brand/tenant owns each record.",
+      "Each recipient profile captures primary phone, optional secondary phone, district, and full street address for courier dispatch."
+    ]
+  },
+  "product": {
+    "summary": "End Customers stores parcel recipient profiles used on retail and dropship orders without cluttering B2B customer ledgers. Staff can search recipients by name, phone, district, or address, filter by child brand on parent tenants, create new recipient profiles, and inspect full delivery contact details in a side drawer.",
+    "tagline": "Saved delivery recipient profiles for retail and dropship parcels—cleanly separated from B2B AR."
+  },
+  "stack": [
+    "Vue 3.5",
+    "Quasar 2",
+    "TypeScript",
+    "Pinia",
+    "TanStack Query",
+    "Supabase",
+    "PostgreSQL"
+  ],
+  "links": {},
+  "images": [],
+  "visualAssets": {}
+}

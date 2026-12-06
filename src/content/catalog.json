@@ -43,6 +43,10 @@
                   "group": "Submodules",
                   "items": [
                     {
+                      "slug": "money-profiles",
+                      "showInWorkGrid": false
+                    },
+                    {
                       "slug": "bills-pays",
                       "showInWorkGrid": false
                     },
@@ -124,7 +128,19 @@
                   "group": "Submodules",
                   "items": [
                     {
+                      "slug": "tenant-members",
+                      "showInWorkGrid": false
+                    },
+                    {
                       "slug": "customers",
+                      "showInWorkGrid": false
+                    },
+                    {
+                      "slug": "curia-couriers",
+                      "showInWorkGrid": false
+                    },
+                    {
+                      "slug": "cargo-companies",
                       "showInWorkGrid": false
                     },
                     {
@@ -133,6 +149,10 @@
                     },
                     {
                       "slug": "investor-capital-portal",
+                      "showInWorkGrid": false
+                    },
+                    {
+                      "slug": "end-customers",
                       "showInWorkGrid": false
                     }
                   ]

@@ -1,5 +1,37 @@
 {
   "id": "vendors",
   "title": "Vendors",
-  "description": ""
+  "subtitle": "Manages upstream suppliers, sourcing contacts, accounts-payable bills, and multi-currency supplier settlements.",
+  "description": "Centralizes supplier profiles, sourcing details, and accounts-payable money profiles for procurement operations. Connects vendor records to inbound shipment purchase bills, settlement exchange-rate locking, and company-funded AP payouts without creating unbacked vendor cashbooks.",
+  "chip": "People",
+  "order": 5,
+  "featured": false,
+  "platformType": "desktop",
+  "ownership": "owned",
+  "domainContext": {
+    "kernels": ["money", "landed-cost"],
+    "scopes": ["app"],
+    "dataDomains": ["vendors", "profiles", "bills", "pays"],
+    "invariants": [
+      "Material purchase bills issued on inbound shipments record the vendor as the accounts-payable payee.",
+      "Paying a vendor AP bill freezes the settlement exchange rate used to compute landed unit costs on received stock lots.",
+      "Vendors operate on bills-only money profiles without cashbooks—payouts debit the company's cashbook while keeping open payables and payment history in one operating-account drawer."
+    ]
+  },
+  "product": {
+    "summary": "Vendors gives procurement and finance teams a searchable directory of upstream suppliers along with dedicated detail views and operating-account drawers. Staff can create and edit vendor profiles, inspect open supplier payables, and review AP payment history settled from the company's cashbook.",
+    "tagline": "Upstream supplier directory, material AP tracking, and bills-only settlements."
+  },
+  "stack": [
+    "Vue 3.5",
+    "Quasar 2",
+    "TypeScript",
+    "Pinia",
+    "TanStack Query",
+    "Supabase",
+    "PostgreSQL"
+  ],
+  "links": {},
+  "images": [],
+  "visualAssets": {}
 }

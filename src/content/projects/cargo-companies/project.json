@@ -1,0 +1,37 @@
+{
+  "id": "cargo-companies",
+  "title": "Cargo Companies",
+  "subtitle": "Manages international freight and cargo partners, freight accounts payable, and landed-cost payment settlements.",
+  "description": "Tracks freight forwarders and cargo companies as accounts-payable counterparties inside the People hub. Connects each cargo partner to its freight bills and multi-currency AP payouts from the company's cashbook so landed-cost freight charges reconcile cleanly without creating cargo wallets.",
+  "chip": "People",
+  "order": 4,
+  "featured": false,
+  "platformType": "desktop",
+  "ownership": "owned",
+  "domainContext": {
+    "kernels": ["money", "landed-cost"],
+    "scopes": ["app"],
+    "dataDomains": ["cargo_companies", "profiles", "bills", "pays"],
+    "invariants": [
+      "Freight and duty bills owed to cargo companies are tracked as accounts-payable obligations with the cargo company as the payee.",
+      "Paying a cargo AP bill freezes the payment exchange rate used by the landed-cost engine to stamp open shipment inventory lots.",
+      "Cargo companies operate on bills-only money profiles without cashbooks—freight payouts debit the company's own cashbook."
+    ]
+  },
+  "product": {
+    "summary": "Cargo Companies provides a dedicated directory for international freight and customs partners inside the People hub. Teams can search cargo providers, inspect outstanding freight payables, and open their operating account drawer to review AP settlements paid from the company cashbook.",
+    "tagline": "Freight partner directory, AP settlement tracking, and landed-cost payout reconciliation."
+  },
+  "stack": [
+    "Vue 3.5",
+    "Quasar 2",
+    "TypeScript",
+    "Pinia",
+    "TanStack Query",
+    "Supabase",
+    "PostgreSQL"
+  ],
+  "links": {},
+  "images": [],
+  "visualAssets": {}
+}

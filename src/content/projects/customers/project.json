@@ -1,5 +1,37 @@
 {
   "id": "customers",
   "title": "Customers",
-  "description": ""
+  "subtitle": "Manages B2B customer groups, storefront member logins, financial billing profiles, and customer cashbook wallets.",
+  "description": "Unifies wholesale buyer identity, multi-user storefront access, and accounts-receivable tracking under customer group profiles. Links each buyer organization to its own storefront member roster, cashbook wallet, open invoices, and cash locations while keeping group definitions governed at the parent-tenant level.",
+  "chip": "People",
+  "order": 2,
+  "featured": false,
+  "platformType": "desktop",
+  "ownership": "owned",
+  "domainContext": {
+    "kernels": ["access", "money"],
+    "scopes": ["app", "shop"],
+    "dataDomains": ["customer_groups", "customer_memberships", "billing_profiles", "cashbook"],
+    "invariants": [
+      "Customer groups are owned at the parent-tenant level; child or sister tenants view them read-only so buyer identities and wallets stay unified across desks.",
+      "Each customer group can hold multiple storefront member logins with shop-scoped roles (Admin, Manager, Staff) and independent active toggles.",
+      "Every customer group maps to a financial billing profile for open invoices, payment history, cashbook deposits/withdrawals, and saved cash locations."
+    ]
+  },
+  "product": {
+    "summary": "Customers organizes B2B wholesale buyers as customer groups rather than isolated single-user accounts. From one drawer, staff can manage company contact details with duplicate name/phone checks, invite storefront members with role-based access, and inspect the buyer's operating account, wallet balance, and cash locations.",
+    "tagline": "B2B customer groups, storefront member access, billing profiles, and cashbook wallets."
+  },
+  "stack": [
+    "Vue 3.5",
+    "Quasar 2",
+    "TypeScript",
+    "Pinia",
+    "TanStack Query",
+    "Supabase",
+    "PostgreSQL"
+  ],
+  "links": {},
+  "images": [],
+  "visualAssets": {}
 }
