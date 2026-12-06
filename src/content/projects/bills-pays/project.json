@@ -1,5 +1,37 @@
 {
   "id": "bills-pays",
   "title": "Bills & Pays",
-  "description": ""
+  "subtitle": "Unifies accounts receivable, accounts payable, and multi-bill cash settlements on one auditable money-bill bridge.",
+  "description": "Manages the full obligation-to-settlement lifecycle across customer invoices, vendor bills, and multi-bill payments. Links every cash receipt or payout to exact bill allocations with frozen issued line items, same-currency payment enforcement, and atomic payment reversals.",
+  "chip": "Money & Treasury",
+  "order": 5,
+  "featured": false,
+  "platformType": "desktop",
+  "ownership": "owned",
+  "domainContext": {
+    "kernels": ["money"],
+    "scopes": ["app"],
+    "dataDomains": ["bills", "bill_lines", "bill_settlements", "pays"],
+    "invariants": [
+      "Draft bills can be edited freely, but once issued their line items freeze and invoice numbers are allocated sequentially per company.",
+      "Every payment must share the same currency as the bills it settles, and total allocations can never exceed the payment amount or any bill's remaining due.",
+      "Voiding a payment atomically reverses its cashbook movements and restores the open due balance on every linked bill."
+    ]
+  },
+  "product": {
+    "summary": "Bills & Pays is the operational desk where finance and operations teams track who owes whom and settle open balances. Staff can filter bills by party type, record single or multi-bill payments across split cash locations, handle courier COD remittances and vendor refunds, or void and write off balances with a complete audit trail.",
+    "tagline": "From draft obligations to multi-bill cash settlements with atomic reversals."
+  },
+  "stack": [
+    "Vue 3.5",
+    "Quasar 2",
+    "TypeScript",
+    "Pinia",
+    "TanStack Query",
+    "Supabase",
+    "PostgreSQL"
+  ],
+  "links": {},
+  "images": [],
+  "visualAssets": {}
 }

@@ -11,7 +11,8 @@ Do **not** give every folder the full 5-file treatment. Match depth to the node'
 | Tier | Examples | Required / Allowed Files | What Belongs Here (and What to Omit) |
 | :--- | :--- | :--- | :--- |
 | **Suite** (Flagship) | `tradeflowbd`, standalone apps | `project.json`, `narrative.json`, `architecture.json`, `vpc.json`, `body.md` | **Executive summary & architecture map.** Platform thesis, shared kernels, login scopes, top-level impact, and links to modules. Do **not** dump submodule internals here. |
-| **Module** (Domain) | `multi-tenancy-access`, `money-treasury`, `procurement-stock` | `project.json`, `narrative.json`, optional short `body.md` | **Domain chapter.** Domain problem, 2–3 key architectural decisions/invariants, and how its submodules fit together. **Omit `vpc.json` and `architecture.json`.** |
+| **Module (with submodules)** | `multi-tenancy-access`, `money-treasury`, `procurement-stock` | `project.json`, lean `narrative.json` | **Short domain overview.** 1–2 sentence summary, `domainContext`, domain `problem`, and 2–3 cross-submodule `keyDecisions`. **Omit `body.md`, `benefitMatrix`, `vpc.json`, and `architecture.json`**—the Submodules grid already links to child details. |
+| **Module (no submodules)** | `proxy-purchase` | `project.json`, `narrative.json`, optional `body.md` | **Full domain spec.** Since there are no child pages, include `problem`, `benefitMatrix`, `keyDecisions`, `securityReliability`, and optional `body.md`. **Omit `vpc.json` and `architecture.json`.** |
 | **Submodule** (Leaf) | `tenant`, `bills-pays`, `tags` | `project.json`, optional short `body.md` *(or `inline: true` in `catalog.json`)* | **Focused 1-page spec.** Concise 1–2 sentence summary, `domainContext`, 2–4 scope bullets, and brief technical/RPC/math notes in `body.md` only if notable. **Omit `narrative.json`, `architecture.json`, and `vpc.json`.** |
 
 **Rule of thumb for AI authors:**

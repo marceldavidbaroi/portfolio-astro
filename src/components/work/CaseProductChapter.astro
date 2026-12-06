@@ -269,7 +269,9 @@ const show = hasProductCopy || hasVpcBlock || hasStoryBlocks || hasKernels || ha
 				<div class="suite-groups-stack">
 					{moduleGroups.map((grp) => (
 						<div class="suite-group-block">
-							<h4 class="suite-group-heading font-mono">{grp.group}</h4>
+							{!(nodeKind === 'module' && grp.group.toLowerCase() === 'submodules') && (
+								<h4 class="suite-group-heading font-mono">{grp.group}</h4>
+							)}
 							{nodeKind === 'module' ? (
 								<ul class="submodule-list">
 									{grp.items.map((item) => {
@@ -279,17 +281,17 @@ const show = hasProductCopy || hasVpcBlock || hasStoryBlocks || hasKernels || ha
 										return (
 											<li class="submodule-list__item">
 												{item.inline ? (
-													<div class="submodule-list__row">
+													<div class="submodule-list__card">
 														<strong class="submodule-list__title">{item.title}</strong>
 														{shortDesc && <p class="submodule-list__desc">{shortDesc}</p>}
 													</div>
 												) : (
-													<a class="submodule-list__row is-link" href={`/work/${item.slug}`}>
-														<div class="submodule-list__head">
-															<strong class="submodule-list__title">{item.title}</strong>
-															<span class="font-mono suite-arrow">→</span>
+													<a class="submodule-list__card is-link" href={`/work/${item.slug}`}>
+														<strong class="submodule-list__title">{item.title}</strong>
+														<div class="submodule-list__desc-row">
+															{shortDesc && <p class="submodule-list__desc">{shortDesc}</p>}
+															<span class="submodule-list__arrow font-mono" aria-hidden="true">→</span>
 														</div>
-														{shortDesc && <p class="submodule-list__desc">{shortDesc}</p>}
 													</a>
 												)}
 											</li>
@@ -404,51 +406,82 @@ const show = hasProductCopy || hasVpcBlock || hasStoryBlocks || hasKernels || ha
 
 	.submodule-list {
 		list-style: none;
-		margin: 0 0 1rem;
+		display: flex;
+		flex-direction: column;
+		gap: 0.75rem;
+		margin: 0 0 1.25rem;
 		padding: 0;
-		border-top: 1px solid var(--card-border);
 	}
 
 	.submodule-list__item {
-		border-bottom: 1px solid var(--card-border);
+		margin: 0;
 	}
 
-	.submodule-list__row {
+	.submodule-list__card {
 		display: flex;
 		flex-direction: column;
 		gap: 0.25rem;
-		padding: 0.75rem 0.25rem;
+		padding: 0.9rem 1.15rem;
+		border: 1px solid var(--card-border);
+		border-radius: var(--radius-md);
+		background: color-mix(in srgb, var(--card-bg-elevated, #ffffff) 52%, transparent);
 		color: inherit;
 		text-decoration: none;
-		transition: color var(--dur-fast, 150ms) ease;
+		transition:
+			background-color var(--dur-fast, 150ms) ease,
+			border-color var(--dur-fast, 150ms) ease,
+			transform var(--dur-fast, 150ms) ease;
 	}
 
-	.submodule-list__head {
+	.submodule-list__card.is-link:hover {
+		background: color-mix(in srgb, var(--card-bg-elevated, #ffffff) 74%, transparent);
+		border-color: var(--card-border-hover, var(--accent));
+		transform: translateY(-1px);
+	}
+
+	.submodule-list__desc-row {
 		display: flex;
 		align-items: center;
-		justify-content: space-between;
+		justify-content: flex-start;
 		gap: 0.5rem;
+		min-width: 0;
 	}
 
 	.submodule-list__title {
-		font-size: 0.95rem;
+		font-size: 0.96rem;
 		font-weight: 600;
+		line-height: 1.3;
+		transition: color var(--dur-fast, 150ms) ease;
 	}
 
-	.submodule-list__row.is-link:hover .submodule-list__title,
-	.submodule-list__row.is-link:hover .suite-arrow {
+	.submodule-list__arrow {
+		flex-shrink: 0;
+		font-size: 0.95rem;
+		line-height: 1;
+		color: var(--ink-muted);
+		transition: color var(--dur-fast, 150ms) ease, transform var(--dur-fast, 150ms) ease;
+	}
+
+	.submodule-list__card.is-link:hover .submodule-list__title,
+	.submodule-list__card.is-link:hover .submodule-list__arrow {
 		color: var(--accent);
+	}
+
+	.submodule-list__card.is-link:hover .submodule-list__arrow {
+		transform: translateX(2px);
 	}
 
 	.submodule-list__desc {
 		margin: 0;
-		font-size: 0.86rem;
-		color: var(--ink-muted);
+		min-width: 0;
+		flex: 0 1 auto;
+		font-size: 0.84rem;
+		color: var(--text-muted, var(--ink-muted));
+		opacity: 0.78;
 		line-height: 1.45;
-		display: -webkit-box;
-		-webkit-line-clamp: 2;
-		-webkit-box-orient: vertical;
+		white-space: nowrap;
 		overflow: hidden;
+		text-overflow: ellipsis;
 	}
 
 	.suite-info-card {

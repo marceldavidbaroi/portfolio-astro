@@ -1,1 +1,29 @@
-{}
+{
+  "problem": {
+    "statement": "Wholesale and import groups run parent holdings, sister desks, B2B buyer portals, and investor views that need strict data separation, different enabled features per company, and action-level permissions without separate deployments.",
+    "evidence": "internal-use",
+    "whoHurts": [
+      "Platform administrators",
+      "Company owners and operations managers",
+      "Sales and warehouse staff",
+      "B2B shop buyers and capital investors"
+    ]
+  },
+  "keyDecisions": [
+    {
+      "challenge": "Running parent holding companies and sister companies on one database without cross-company data leaks.",
+      "decision": "Enforced database-level company isolation combined with pre-load domain and slug checks across shared platform links and custom storefronts.",
+      "outcome": "Inactive companies are blocked before any screen loads, and each company's stock, orders, and books stay separated."
+    },
+    {
+      "challenge": "Letting companies toggle features on or off without breaking navigation or leaving orphaned permissions.",
+      "decision": "Backed company feature switches with a locked master Feature Catalog and scoped RBAC permission matrices to each company's enabled modules.",
+      "outcome": "Admins only configure permissions for features their company actually uses, and core navigation never breaks."
+    },
+    {
+      "challenge": "Keeping currencies, country markets, payment rails, and units consistent across all companies.",
+      "decision": "Centralized reference catalogs under platform-admin control and exposed read-only views to every company workspace.",
+      "outcome": "Multi-currency costing, purchase orders, and payment ledgers reference the same standardized codes across every tenant."
+    }
+  ]
+}

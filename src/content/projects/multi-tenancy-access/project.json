@@ -1,5 +1,47 @@
 {
   "id": "multi-tenancy-access",
   "title": "Multi-Tenancy & Access",
-  "description": ""
+  "subtitle": "Isolates company workspaces, controls which features each business sees, and governs staff, buyer, and investor permissions across one shared platform.",
+  "description": "Powers workspace isolation, feature gating, role-based access control, and shared reference catalogs across parent holding companies, sister desks, B2B buyers, and investors on one database.",
+  "chip": "TradeFlow BD · Module",
+  "order": 1,
+  "featured": false,
+  "platformType": "desktop",
+  "ownership": "owned",
+  "domainContext": {
+    "kernels": ["access"],
+    "scopes": ["platform", "app", "shop", "investor", "proxy"],
+    "dataDomains": [
+      "tenants",
+      "modules",
+      "memberships",
+      "roles",
+      "permissions",
+      "currencies",
+      "markets",
+      "payment_methods",
+      "units_of_measure"
+    ],
+    "invariants": [
+      "Every company's stock, orders, and accounting records are isolated at the database level so parent and sister companies never leak data across workspaces.",
+      "Permissions are evaluated against both the active company's enabled features and the user's role plus explicit Allow or Deny overrides.",
+      "Built-in core features and system-seeded reference codes (currencies, markets, payment rails, units) cannot be deleted, and inactive companies are blocked before any screen loads."
+    ]
+  },
+  "product": {
+    "summary": "Isolates company workspaces—including parent holdings and sister businesses—on one shared TradeFlow BD platform, and controls which features and actions each team member, buyer, or investor can access.",
+    "tagline": "One shared platform, isolated company workspaces, and action-level access control."
+  },
+  "stack": [
+    "Vue 3.5",
+    "Quasar 2",
+    "TypeScript",
+    "Pinia",
+    "TanStack Query",
+    "Supabase",
+    "PostgreSQL"
+  ],
+  "links": {},
+  "images": [],
+  "visualAssets": {}
 }
