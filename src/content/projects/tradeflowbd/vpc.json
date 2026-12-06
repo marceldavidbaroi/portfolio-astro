@@ -1,1 +1,91 @@
-{}
+{
+  "labels": {
+    "title": "TradeFlow BD — Platform Value Proposition Canvas",
+    "valueProposition": "Four Shared Kernels + Toggleable Domain Modules",
+    "customerSegment": "Wholesale & Multi-Channel Import Operator"
+  },
+  "customerJobs": [
+    {
+      "title": "Sell across multiple channels under one books",
+      "note": "Run walk-in wholesale, reseller dropship, and pre-orders without maintaining separate accounting ledgers."
+    },
+    {
+      "title": "Manage parent holdings and sister brands",
+      "note": "Operate child brands and specialized verticals (like K-beauty or Thrift) from one platform with controlled access."
+    },
+    {
+      "title": "Turn inbound containers into accurate unit costs",
+      "note": "Land multi-currency shipments into warehouse lots and settle vendor, cargo, and courier payables."
+    }
+  ],
+  "pains": [
+    {
+      "title": "Courier COD misbooked as company revenue",
+      "note": "Dropship packing slips and gross COD cash get counted as sales instead of merchant totals plus reseller leftover."
+    },
+    {
+      "title": "Channels overselling the same warehouse",
+      "note": "Wholesale desks, online shops, and child brands sell from copied spreadsheets instead of one live stock pool."
+    },
+    {
+      "title": "Landed costs drifting after settlement",
+      "note": "FX rates and container fees get edited after goods are already costed and sold, breaking margin reports."
+    }
+  ],
+  "gains": [
+    {
+      "title": "Single source of truth for cash and stock",
+      "note": "Every sales channel and payment desk reconciles to one bills, payments, and cashbook ledger."
+    },
+    {
+      "title": "Clear separation of B2B due vs. reseller profit",
+      "note": "Operators and resellers see exact merchant totals, courier fees, net bank deposits, and withdrawable leftovers."
+    },
+    {
+      "title": "Turn-key vertical expansion",
+      "note": "Enable pre-order costing, proxy buying, K-beauty, or Thrift on demand without deploying a separate app."
+    }
+  ],
+  "productsAndServices": [
+    {
+      "title": "Four Shared Core Kernels",
+      "note": "Access (tenants & 5 login scopes), Warehouse (lots & ATP), Landed Cost (buckets & lock), and Money (bills, pays, cashbook)."
+    },
+    {
+      "title": "Toggleable Business Modules",
+      "note": "Wholesale, Dropship, Pre-Order Costing (PBC), Inbound Shipments, People & Capital, Proxy Purchase, K-beauty, and Thrift."
+    },
+    {
+      "title": "Dedicated Portal & Mobile Surfaces",
+      "note": "Scoped web portals for superadmins, staff, buyers, investors, and proxy clients, plus an Android scanner app for Thrift."
+    }
+  ],
+  "painRelievers": [
+    {
+      "title": "Merchant bill at ship + cashbook leftover",
+      "note": "Locks dropship revenue to the merchant total at dispatch and routes net courier remittance minus fee to the cashbook."
+    },
+    {
+      "title": "Parent-pooled ATP enforced by database RPCs",
+      "note": "Every pick, issue, and checkout locks and decrements one shared warehouse lot atomically."
+    },
+    {
+      "title": "Locked cost buckets & post-issue notes",
+      "note": "Shipment unit costs lock from actual payments; post-issue adjustments use credit/debit notes rather than silent edits."
+    }
+  ],
+  "gainCreators": [
+    {
+      "title": "Five scoped doors, one backend",
+      "note": "Staff, buyers, capital partners, proxy clients, and superadmins each see only their own surface and data."
+    },
+    {
+      "title": "Pre-order demand feeds future shipments",
+      "note": "Confirmed product-based costing quotes become structured procurement demand without polluting on-hand stock."
+    },
+    {
+      "title": "Isolated vertical tables where models differ",
+      "note": "One-off Thrift garments and K-beauty retail keep dedicated tables so batch wholesale lots stay clean."
+    }
+  ]
+}

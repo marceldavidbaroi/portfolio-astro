@@ -1,6 +1,108 @@
 {
   "id": "01",
   "title": "TradeFlow BD",
-  "description": "",
-  "ownership": "owned"
+  "subtitle": "Multi-tenant wholesale, import, and multi-channel commerce ERP built on four shared kernels and scoped login surfaces.",
+  "description": "Architected a multi-tenant enterprise ERP enabling wholesale, dropship, pre-order, and specialized retail verticals to share one set of books and zero-oversell inventory across 11 domain modules and 5 scoped login surfaces, backed by 527 SQL migrations and database-enforced tenant isolation.",
+  "chip": "Enterprise ERP & SaaS",
+  "order": 1,
+  "featured": true,
+  "role": "Product Owner & Lead Architect",
+  "timeline": "2025 — Present",
+  "status": "Active Production",
+  "classification": "🔒 Proprietary Enterprise IP",
+  "platformType": "desktop",
+  "ownership": "owned",
+  "contribution": {
+    "mode": "owner",
+    "startedFrom": "scratch",
+    "myShare": "lead",
+    "label": "Product Owner & Lead Architect",
+    "headline": "Designed and built the multi-tenant platform end-to-end—from PostgreSQL row-level security and shared money/warehouse kernels to five scoped web portals and an Android warehouse companion.",
+    "scope": [
+      "Multi-tenant access kernel with parent/child brand hierarchy, effective permission grants, and five scoped login surfaces",
+      "Unified money kernel (profiles, bills, payments, leftover cashbook) shared across wholesale, dropship, pre-order, and inbound AP",
+      "Warehouse and landed-cost kernels with parent-pooled available-to-promise (ATP) stock, container cost locking, and payment-derived FX",
+      "Isolated vertical modules for K-beauty retail, one-off Thrift garments (with Capacitor Android scanner), and proxy purchasing"
+    ]
+  },
+  "myImpact": [
+    {
+      "label": "Platform Scale",
+      "value": "748+ Vue Components · 527 SQL Migrations",
+      "detail": "Full-stack ERP spanning 11 domain modules, 5 web login scopes, and a synchronized Android warehouse app.",
+      "attribution": "personal"
+    },
+    {
+      "label": "Zero Cross-Tenant Leaks",
+      "value": "100% Database RLS Isolation",
+      "detail": "Tenant boundaries and parent/child brand rules enforced at the PostgreSQL engine layer, never trusted to UI checks alone.",
+      "attribution": "personal"
+    },
+    {
+      "label": "Zero Channel Overselling",
+      "value": "Single Parent ATP Pool",
+      "detail": "Wholesale desks, stock-backed shops, and dropship resellers draw from one locked warehouse quantity via atomic server transactions.",
+      "attribution": "personal"
+    },
+    {
+      "label": "Accurate Channel Books",
+      "value": "COD ≠ Sales Revenue",
+      "detail": "Dropship merchant bills are issued at shipment while net courier bank remittances and reseller leftovers settle automatically into the cashbook.",
+      "attribution": "personal"
+    }
+  ],
+  "product": {
+    "summary": "TradeFlow BD is one company system with several ways to sell and one set of books. A parent trading company turns on only the modules each brand or desk needs—such as wholesale, dropship, pre-order costing, inbound container shipments, K-beauty, Thrift, or proxy purchasing—while core money, warehouse stock, landed cost, and access rules stay aligned underneath.",
+    "tagline": "One company, several ways to sell, one set of books.",
+    "problem": "Import and wholesale groups often run wholesale desks, dropship resellers, pre-orders, and sister brands on disconnected tools—causing courier cash-on-delivery (COD) to be misbooked as sales, shared stock to oversell across channels, and landed container costs to drift after settlement.",
+    "valueProposition": {
+      "targetCustomer": "Multi-channel wholesale & import operators",
+      "showCanvas": true,
+      "items": []
+    }
+  },
+  "stack": [
+    "Vue 3.5",
+    "Quasar 2",
+    "TypeScript",
+    "Pinia",
+    "TanStack Query",
+    "Supabase",
+    "PostgreSQL",
+    "Row-Level Security",
+    "Capacitor 8",
+    "Cloudflare Pages"
+  ],
+  "techStack": {
+    "frontend": [
+      "Vue 3.5",
+      "Quasar 2",
+      "TypeScript",
+      "Pinia",
+      "TanStack Query",
+      "Mermaid"
+    ],
+    "mobile_hardware": [
+      "Capacitor 8 (Android Thrift Warehouse App)",
+      "ML Kit Barcode Scanning"
+    ],
+    "backend": [
+      "Supabase Auth & Google OAuth",
+      "PostgreSQL Row-Level Security (RLS)",
+      "Atomic Security-Definer RPCs"
+    ],
+    "database": [
+      "PostgreSQL 15+",
+      "527 Versioned SQL Migrations",
+      "Declarative Public & Domain Schemas"
+    ],
+    "devops": [
+      "Cloudflare Pages",
+      "Docker Local Supabase",
+      "pnpm Monorepo Scripts"
+    ]
+  },
+  "links": {},
+  "images": [],
+  "visualAssets": {}
 }

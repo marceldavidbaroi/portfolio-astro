@@ -1,1 +1,103 @@
-{}
+{
+  "problem": {
+    "statement": "Multi-channel wholesale and import businesses struggle when wholesale desks, dropship resellers, pre-orders, and sister brands run on disconnected spreadsheets or separate tools—causing courier COD cash to be misbooked as company revenue, shared warehouse stock to oversell, and container landed costs to drift after settlement.",
+    "evidence": "internal-use",
+    "whoHurts": [
+      "Import & wholesale operators managing multiple sales channels",
+      "Dropship resellers tracking merchant payables vs. courier COD leftovers",
+      "Finance & treasury teams reconciling multi-currency AP, bills, and bank deposits",
+      "Sister brands, proxy buyers, and capital partners needing scoped visibility"
+    ]
+  },
+  "benefitMatrix": [
+    {
+      "persona": "Wholesale & Import Operator",
+      "pain": "Overselling shared stock across walk-in, wholesale, and online shop desks",
+      "before": "Each channel tracked separate stock counts on spreadsheets, causing duplicate sales and manual reconciliation.",
+      "after": "One parent warehouse stock pool enforced by server-side pick and issue transactions across all active channels.",
+      "measure": {
+        "metric": "Channel ATP consistency",
+        "from": "Desynced per-channel copies",
+        "to": "Single parent ATP pool",
+        "proof": "designed"
+      },
+      "attribution": "personal",
+      "feature": ["Wholesale", "Stock-Backed Shop", "Dropship"]
+    },
+    {
+      "persona": "Dropship Reseller & Desk",
+      "pain": "Courier COD face value confused with merchant sales and reseller profit",
+      "before": "Packing slips and gross COD collections were booked as revenue, obscuring what the reseller owed vs. earned.",
+      "after": "Merchant bill is issued at shipment (e.g., 1,500), courier remits net bank cash (2,120 after 80 fee on 2,200 COD), and the 620 leftover settles to the cashbook.",
+      "measure": {
+        "metric": "Dropship settlement accuracy",
+        "from": "COD face booked as sales",
+        "to": "Merchant bill + cashbook leftover",
+        "proof": "designed"
+      },
+      "attribution": "personal",
+      "feature": ["Dropship Settlement", "Money Kernel"]
+    },
+    {
+      "persona": "Procurement & Finance Lead",
+      "pain": "Container unit costs and FX rates shifting after goods are already sold",
+      "before": "Mixed-currency bills and late cargo expenses were edited directly on past shipments, breaking gross profit tracking.",
+      "after": "Shipment cost buckets lock from actual settled payments, and post-issue adjustments flow through formal credit/debit notes.",
+      "measure": {
+        "metric": "Landed cost auditability",
+        "from": "Silent post-sale edits",
+        "to": "Locked buckets + adjustment notes",
+        "proof": "designed"
+      },
+      "attribution": "personal",
+      "feature": ["Inbound Shipments", "Landed Cost & FX", "Bills & Pays"]
+    },
+    {
+      "persona": "Parent Company & Sister Brands",
+      "pain": "Giving child brands or external partners access without exposing core books",
+      "before": "Operators either shared full admin logins or spun up separate disconnected apps for each brand or partner.",
+      "after": "Five scoped login doors (platform, app, shop, investor, proxy) backed by database row-level security isolate every tenant and partner.",
+      "measure": {
+        "metric": "Cross-tenant isolation",
+        "from": "Shared admin logins / silos",
+        "to": "100% database RLS isolation",
+        "proof": "designed"
+      },
+      "attribution": "personal",
+      "feature": ["Multi-Tenancy & Access", "Investor Portal", "Proxy Purchase"]
+    }
+  ],
+  "keyDecisions": [
+    {
+      "challenge": "Supporting 11+ business modules without creating duplicate accounting ledgers or drifting stock counts.",
+      "decision": "Built four shared core kernels (Access, Warehouse, Landed Cost, Money) that every wholesale, dropship, pre-order, and inbound module plugs into instead of owning private cash or stock tables.",
+      "outcome": "Every sale, shipment, and remittance reconciles to one bills, payments, and cashbook ledger with zero channel overselling."
+    },
+    {
+      "challenge": "Supporting specialized verticals—one-off Thrift garments and K-beauty retail—whose unit economics differ fundamentally from batch wholesale.",
+      "decision": "Isolated Thrift and K-beauty into dedicated vertical data domains while keeping them on the same tenant, access, and authentication platform.",
+      "outcome": "Thrift one-off barcodes and K-beauty commission rules operate cleanly without polluting wholesale parent lots or FIFO billing."
+    },
+    {
+      "challenge": "Enforcing strict data boundaries across parent companies, child brands, external buyers, proxy clients, and read-only investors.",
+      "decision": "Implemented five dedicated login scopes backed by PostgreSQL Row-Level Security (RLS) policies and security-definer RPCs for all financial and stock mutations.",
+      "outcome": "Zero cross-tenant data leakage; buyers, investors, and proxy users never see warehouse bins, landed-cost locks, or platform provisioning."
+    },
+    {
+      "challenge": "Managing rapid schema evolution across 11 modules without breaking production or mixing test data.",
+      "decision": "Maintained 527 versioned SQL migrations with a local Docker Supabase replay loop and declarative schema diffs before promoting to production.",
+      "outcome": "Full database rebuilds and schema changes stay reproducible and safe across local and production environments."
+    }
+  ],
+  "securityReliability": [
+    "PostgreSQL Row-Level Security (RLS) enforced at the database engine layer across all tenant, brand, and portal scopes.",
+    "Atomic security-definer RPC transactions for stock picks, invoice issuance, payment settlements, and landed-cost locks.",
+    "Five isolated login surfaces (platform, app, shop, investor, proxy) with effective grant resolution and read-only investor guardrails.",
+    "Immutable post-issue accounting discipline: issued bills and locked shipments adjust via formal notes rather than silent row overwrites."
+  ],
+  "futureRoadmap": [
+    "Expand dedicated post-issue credit-note and payment-reversal desks across all money adapters.",
+    "Complete full SQL schema and portal rollout for the Investor Capital ledger and Proxy Purchase fulfillment queues.",
+    "Automated end-to-end replay verification suite covering multi-currency shipment lock and dropship remittance edge cases."
+  ]
+}

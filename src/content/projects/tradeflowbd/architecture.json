@@ -1,1 +1,134 @@
-{}
+{
+  "thesis": "TradeFlow BD is one multi-tenant platform with several ways to sell and one set of books: toggleable domain modules plug into four shared core kernels—Access, Warehouse, Landed Cost, and Money—while specialized verticals like Thrift and K-beauty stay isolated on their own stock tables.",
+  "productHeadline": "Four shared kernels, five scoped login doors, and 11 toggleable domain modules.",
+  "productBullets": [
+    "Parent companies toggle modules per tenant without deploying separate apps or duplicating ledgers.",
+    "Wholesale, stock-backed shops, and dropship resellers draw from one parent available-to-promise (ATP) warehouse pool.",
+    "Pre-order costing turns confirmed quotes into structured procurement demand before goods land.",
+    "Isolated verticals (Thrift with an Android ML Kit scanner app, K-beauty retail, and Proxy Purchase) share tenant auth without mixing stock models."
+  ],
+  "architectureSummary": "A single-backend multi-tenant architecture built on Vue 3.5 / Quasar 2 and Supabase (PostgreSQL + RLS + atomic RPCs). Five web login scopes and a Capacitor 8 Android warehouse app route users to only the workflows their role and tenant grants allow, while all financial and stock mutations execute atomically in PostgreSQL.",
+  "kernels": [
+    {
+      "id": "access",
+      "name": "Access Kernel",
+      "owns": "Parent/child tenant hierarchy, module activation, effective permission grants, and scoped login routing.",
+      "invariant": "Child brands cannot invent independent warehouses or ledgers; every session is bounded by database RLS and effective grants."
+    },
+    {
+      "id": "warehouse",
+      "name": "Warehouse Kernel",
+      "owns": "Parent stock lots, bin/shelf movements, and available-to-promise (ATP) stock reservation and dispatch.",
+      "invariant": "Wholesale, shop, and dropship channels share one parent ATP pool enforced by atomic server-side pick and issue RPCs."
+    },
+    {
+      "id": "landed-cost",
+      "name": "Landed Cost Kernel",
+      "owns": "Inbound container shipment buckets, multi-currency expense allocation, FX rate derivation from payments, and cost locking.",
+      "invariant": "Unit landed costs derive from settled payments and lock once finalized; post-lock adjustments require formal notes."
+    },
+    {
+      "id": "money",
+      "name": "Money Kernel",
+      "owns": "Money profiles, issued bills, incoming/outgoing payments, courier COD remittances, and the reseller leftover cashbook.",
+      "invariant": "Modules do not own private cash; dropship sales equal the merchant bill at ship, never the gross COD face value."
+    },
+    {
+      "id": "collaboration",
+      "name": "Workspace & Collaboration",
+      "owns": "Cross-module notifications, contextual comments, task queues, and embedded operating documentation.",
+      "invariant": "Operational threads and alerts attach directly to business records without leaking across tenant boundaries."
+    },
+    {
+      "id": "koba-vertical",
+      "name": "K-beauty (Koba) Vertical",
+      "owns": "Isolated K-beauty wholesale/retail catalog, staff and customer carts, orders, and commission split settings.",
+      "invariant": "Operates on dedicated K-beauty tables and commission rules without mixing into wholesale parent stock lots."
+    },
+    {
+      "id": "thrift-vertical",
+      "name": "Thrift Vertical",
+      "owns": "One-off garment bale costing, box/shelf intake, sequential barcode pools, Android floor scanning, POS, and COD risk screening.",
+      "invariant": "Unique single-unit garments stay strictly isolated from batch wholesale stock while syncing live between web ERP and Android."
+    }
+  ],
+  "scopes": [
+    {
+      "id": "platform",
+      "scope": "Platform",
+      "who": "Superadmin",
+      "does": "Provisions tenants, toggles module catalogs, and maintains global reference settings."
+    },
+    {
+      "id": "app",
+      "scope": "App",
+      "who": "Tenant Staff & Operators",
+      "does": "Runs daily ERP operations across procurement, wholesale, dropship, pre-order, money desks, and vertical admin."
+    },
+    {
+      "id": "shop",
+      "scope": "Shop",
+      "who": "Wholesale Buyers, Resellers & Retail Customers",
+      "does": "Browses tenant-scoped catalogs, places wholesale/dropship/K-beauty orders, and tracks statements."
+    },
+    {
+      "id": "investor",
+      "scope": "Investor",
+      "who": "Capital Partners",
+      "does": "Views read-only capital statements and return summaries without operational or withdrawal controls."
+    },
+    {
+      "id": "proxy",
+      "scope": "Proxy",
+      "who": "Proxy Customers & Overseas Suppliers",
+      "does": "Submits purchase requests, tracks UK/international parcels and complaints, and manages supplier placement queues."
+    },
+    {
+      "id": "mobile-app",
+      "scope": "Android Warehouse App",
+      "who": "Thrift Floor Clerks",
+      "does": "Scans garment barcodes via ML Kit, captures Cloudinary intake photos, and runs live shelf/box audits."
+    }
+  ],
+  "dataDomains": [
+    "tenants & effective_grants",
+    "global_stocks & shipments",
+    "bills, pays & cashbook",
+    "shop_orders & dropship_settlements",
+    "product_based_costing & demand",
+    "proxy_purchase",
+    "koba_products & koba_orders",
+    "thrift_stocks, thrift_boxes & thrift_pos"
+  ],
+  "diagrams": [
+    {
+      "id": "platform-kernel-map",
+      "label": "Scoped Surfaces → Domain Modules → Four Shared Kernels",
+      "mermaid": "flowchart TD\n  S[\"<b>5 Scoped Web Doors + Android App</b><br/>Platform · App · Shop · Investor · Proxy · Thrift Mobile\"] --> M[\"<b>Toggleable Business Modules</b><br/>Wholesale · Dropship · Pre-Order · Inbound · Proxy · Koba · Thrift\"]\n  M --> A[\"<b>Access Kernel</b><br/>Parent/child tenants & RLS grants\"]\n  M --> W[\"<b>Warehouse Kernel</b><br/>Parent lots & single ATP pool\"]\n  M --> L[\"<b>Landed Cost Kernel</b><br/>Shipment buckets, FX & cost lock\"]\n  M --> K[\"<b>Money Kernel</b><br/>Bills, payments & leftover cashbook\"]"
+    }
+  ],
+  "stackRationale": [
+    {
+      "tech": "PostgreSQL + Supabase RLS & Atomic RPCs",
+      "reason": "Enforces multi-tenant isolation and atomic stock/financial invariants at the database engine level rather than trusting client code."
+    },
+    {
+      "tech": "Vue 3.5 + Quasar 2 + TypeScript",
+      "reason": "Delivers dense, keyboard-friendly ERP tables and dialogs across five scoped web portals from a single typed codebase."
+    },
+    {
+      "tech": "TanStack Query + Pinia",
+      "reason": "Separates live server-state caching and invalidation from local UI session and cart state."
+    },
+    {
+      "tech": "Capacitor 8 + ML Kit",
+      "reason": "Reuses the web stack for a native Android warehouse floor app with fast hardware barcode scanning against the live database."
+    }
+  ],
+  "invariants": [
+    "Four core kernels (Access, Warehouse, Landed Cost, Money) act as the single source of truth; business modules plug into them rather than duplicating ledgers.",
+    "Dropship revenue equals the merchant bill at shipment—never the gross courier COD face value.",
+    "K-beauty and Thrift keep dedicated stock and order tables so specialized retail never mixes with batch wholesale lots.",
+    "All tenant, brand, and portal boundaries are enforced by PostgreSQL Row-Level Security."
+  ]
+}
