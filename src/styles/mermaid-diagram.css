@@ -5,26 +5,26 @@
 	width: 100%;
 	max-width: 100%;
 	box-sizing: border-box;
-	border: 1px solid var(--card-border);
-	border-radius: var(--radius-md);
-	background: var(--card-bg);
-	overflow: hidden;
+	border: none;
+	border-radius: 0;
+	background: transparent;
+	overflow: visible;
 }
 
 .mermaid-diagram__caption {
-	margin: 0;
-	padding: 0.45rem 0.85rem;
+	margin: 0 0 0.5rem;
+	padding: 0;
 	font-size: 0.72rem;
 	font-weight: 600;
-	letter-spacing: 0.04em;
+	letter-spacing: 0.06em;
 	text-transform: uppercase;
 	color: var(--text-muted);
-	border-bottom: 1px solid var(--card-border);
-	background: var(--card-bg-elevated);
+	border: none;
+	background: transparent;
 }
 
 .mermaid-diagram__viewport {
-	padding: 1rem 0.85rem;
+	padding: 0.35rem 0;
 	overflow-x: auto;
 	-webkit-overflow-scrolling: touch;
 	overscroll-behavior-x: contain;
@@ -43,6 +43,37 @@
 	height: auto;
 }
 
+/* Style Mermaid SVG nodes to match .submodule-list__card (translucent white, rounded, no blur) */
+.mermaid-diagram__canvas .node rect,
+.mermaid-diagram__canvas .node polygon,
+.mermaid-diagram__canvas .node circle,
+.mermaid-diagram__canvas .node ellipse {
+	fill: color-mix(in srgb, var(--card-bg-elevated, #ffffff) 58%, transparent) !important;
+	stroke: var(--card-border) !important;
+	stroke-width: 1px !important;
+	rx: 10px;
+	ry: 10px;
+}
+
+.mermaid-diagram__canvas .node .nodeLabel,
+.mermaid-diagram__canvas .node foreignObject div {
+	font-family: var(--font-sans, Inter, system-ui, sans-serif) !important;
+	font-size: 13px !important;
+	line-height: 1.35 !important;
+	color: var(--text-primary) !important;
+	text-align: center;
+}
+
+.mermaid-diagram__canvas .edgePath .path {
+	stroke: color-mix(in srgb, var(--accent) 70%, var(--text-muted)) !important;
+	stroke-width: 1.65px !important;
+}
+
+.mermaid-diagram__canvas marker path {
+	fill: color-mix(in srgb, var(--accent) 70%, var(--text-muted)) !important;
+	stroke: none !important;
+}
+
 .mermaid-diagram__error {
 	margin: 0;
 	padding: 0.75rem;
@@ -51,5 +82,5 @@
 }
 
 .markdown-article .mermaid-diagram {
-	margin: 1.25rem 0 1.75rem;
+	margin: 1rem 0 1.5rem;
 }

@@ -39,19 +39,5 @@
   ],
   "links": {},
   "images": [],
-  "visualAssets": {},
-  "flow": {
-    "title": "Capital & Profit-Share Flow",
-    "lanes": [
-      {
-        "label": "Capital & Profit-Share",
-        "nodes": [
-          { "title": "1. Capital Ledger", "detail": "Deposits, adjustments & withdrawals" },
-          { "title": "2. Shipment Share (%)", "detail": "Per-shipment cost allocation" },
-          { "title": "3. Realized Profit", "detail": "Proportional payout on close" },
-          { "title": "4. Cashbook & Portal", "detail": "Scoped portfolio & profit reports" }
-        ]
-      }
-    ]
-  }
+  "visualAssets": {}
 }

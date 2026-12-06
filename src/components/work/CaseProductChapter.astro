@@ -2,10 +2,9 @@
 import StrategyzerValueCanvas from './StrategyzerValueCanvas.astro';
 import MermaidDiagram from '../ui/MermaidDiagram.astro';
 import CaseBenefitMatrix from './CaseBenefitMatrix.astro';
-import CaseFlowDiagram from './CaseFlowDiagram.astro';
 import type { BenefitMatrixItem, Problem, ProductContext } from '../../types/project';
 import type { NodeKind, ResolvedChildGroup } from '../../lib/catalog';
-import type { ArchitectureData, DomainContext, FlowData } from '../../lib/projectSchema';
+import type { ArchitectureData, DomainContext } from '../../lib/projectSchema';
 
 interface Diagram {
 	id: string;
@@ -46,7 +45,6 @@ interface Props {
 	architecture?: ArchitectureData;
 	moduleGroups?: ResolvedChildGroup[];
 	domainContext?: DomainContext;
-	flow?: FlowData;
 	nodeKind?: NodeKind;
 }
 
@@ -61,7 +59,6 @@ const {
 	architecture,
 	moduleGroups = [],
 	domainContext,
-	flow,
 	nodeKind = 'standalone',
 } = Astro.props;
 
@@ -82,8 +79,7 @@ const hasStoryBlocks = showCaseStory && Boolean(caseStory);
 const hasKernels = Boolean(architecture?.kernels && architecture.kernels.length > 0);
 const hasModuleGroups = moduleGroups.length > 0;
 const hasDomainContext = Boolean(domainContext);
-const hasFlow = Boolean(flow && flow.lanes.length > 0);
-const show = hasProductCopy || hasVpcBlock || hasStoryBlocks || hasKernels || hasModuleGroups || hasDomainContext || hasFlow;
+const show = hasProductCopy || hasVpcBlock || hasStoryBlocks || hasKernels || hasModuleGroups || hasDomainContext;
 ---
 
 {show && (
@@ -266,8 +262,6 @@ const show = hasProductCopy || hasVpcBlock || hasStoryBlocks || hasKernels || ha
 				</div>
 			</>
 		)}
-
-		{hasFlow && flow && <CaseFlowDiagram flow={flow} />}
 
 		{hasModuleGroups && (
 			<>

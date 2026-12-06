@@ -12,7 +12,6 @@ import '../../styles/mermaid-diagram.css';
 	function mermaidCaptionFromCode(text: string): string | undefined {
 		if (text.startsWith('erDiagram')) return 'Database';
 		if (text.startsWith('sequenceDiagram')) return 'Sequence';
-		if (text.startsWith('flowchart') || text.startsWith('graph')) return 'Diagram';
 		if (text.startsWith('timeline')) return 'Timeline';
 		if (text.startsWith('pie')) return 'Chart';
 		return undefined;

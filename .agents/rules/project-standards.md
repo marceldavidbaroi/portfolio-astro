@@ -21,6 +21,7 @@ Do **not** give every folder the full 5-file treatment. Match depth to the node'
   - **`"contributed"`**: Team or partial work. Include `contribution` and `improvements` to clarify your exact slice.
 - Never repeat parent-suite impact metrics or platform-wide architecture in a module or submodule.
 - Never mention internal source file names, stores, composables, or code symbols (`.vue`, `.ts`, `useXStore`, `MODULE_REGISTRY`, etc.) in a module or submodule showcase—describe the user workflow, capability, and business rules instead.
+- **Flowcharts (`body.md`):** Author module and submodule flowcharts as ` ```mermaid ` blocks in `body.md` (rendered expanded by default with translucent card-styled nodes and no outer `DIAGRAM` box). Avoid `subgraph` frames (they clip headers and add visual clutter), and use 2-line labels (`["<b>Title</b><br/>Short subtitle"]`) so nodes read like clean cards.
 
 ---
 

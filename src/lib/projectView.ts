@@ -162,7 +162,6 @@ export function toCaseStudyView(
 	const hasModules = (proj.moduleGroups?.length ?? 0) > 0;
 	const hasArchitecture = Boolean(proj.architecture);
 	const hasDomainContext = Boolean(data.domainContext);
-	const hasFlow = Boolean(data.flow);
 
 	const hasProductChapter =
 		Boolean(product?.summary?.trim()) ||
@@ -173,8 +172,7 @@ export function toCaseStudyView(
 		showCaseStory ||
 		hasModules ||
 		hasArchitecture ||
-		hasDomainContext ||
-		hasFlow;
+		hasDomainContext;
 
 	const myImpact = deriveMyImpact(data);
 	const hasProofChapter = myImpact.length > 0 || opts.imageCount > 0;

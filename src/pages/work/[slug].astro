@@ -171,7 +171,6 @@ const productForChapter = resolveProductForDetail(data);
 						architecture={project.architecture}
 						moduleGroups={project.moduleGroups}
 						domainContext={data.domainContext}
-						flow={data.flow}
 						nodeKind={project.catalogMeta.nodeKind}
 					/>
 				)}
@@ -203,7 +202,7 @@ const productForChapter = resolveProductForDetail(data);
 				)}
 
 				{caseView.hasAppendixChapter && (
-					<CaseDeepDive defaultExpanded={false}>
+					<CaseDeepDive defaultExpanded={project.catalogMeta.nodeKind === 'module' || project.catalogMeta.nodeKind === 'submodule'}>
 						<CaseMarkdown>
 							{renderedMarkdownHtml ? (
 								<Fragment set:html={renderedMarkdownHtml} />

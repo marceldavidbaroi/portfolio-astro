@@ -18,3 +18,11 @@
 | **Company / Staff / PP Cargo** | `company`, `staff`, `pp_cargo` | Yes | No | Non-cashbook party types |
 | **End Customers (Recipients)** | *(delivery-only)* | No | No | Saved parcel delivery contact/address only; dropship money stays on the B2B customer profile |
 | **Tenant Members (Staff Logins)** | *(RBAC membership)* | No | No | Workspace access and role permissions (investor logins link to an investor profile) |
+
+```mermaid
+flowchart TD
+    PPL["<b>People Role</b><br/>Tenant, customer, vendor, etc."] -->|"Shared profiles spine"| PRF["<b>Money Profile</b><br/>Keyed by tenant, type &amp; subject"]
+    PRF -->|"cashbook_enabled = true"| CB["<b>Auto-Provisioned Cashbook</b><br/>Main location &amp; BDT bundle"]
+    PRF -->|"cashbook_enabled = false"| AP["<b>Bills-Only AP Profile</b><br/>One-sided payouts from company till"]
+    PPL -->|"End customer or RBAC login"| NO["<b>No Money Profile</b><br/>Delivery contact or workspace access"]
+```
