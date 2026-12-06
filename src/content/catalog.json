@@ -1,3 +1,252 @@
 {
-  "workGrid": []
+  "workGrid": [
+    {
+      "slug": "tradeflowbd",
+      "featured": true,
+      "showInWorkGrid": true,
+      "children": [
+        {
+          "group": "Modules",
+          "items": [
+            {
+              "slug": "multi-tenancy-access",
+              "showInWorkGrid": false,
+              "children": [
+                {
+                  "group": "Submodules",
+                  "items": [
+                    {
+                      "slug": "tenants-child-brands",
+                      "showInWorkGrid": false
+                    },
+                    {
+                      "slug": "feature-catalog",
+                      "showInWorkGrid": false
+                    },
+                    {
+                      "slug": "membership-rbac",
+                      "showInWorkGrid": false
+                    },
+                    {
+                      "slug": "global-reference-settings",
+                      "showInWorkGrid": false
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "slug": "money-treasury",
+              "showInWorkGrid": false,
+              "children": [
+                {
+                  "group": "Submodules",
+                  "items": [
+                    {
+                      "slug": "bills-pays",
+                      "showInWorkGrid": false
+                    },
+                    {
+                      "slug": "invoice-credit-notes",
+                      "showInWorkGrid": false
+                    },
+                    {
+                      "slug": "wallet-cashbook",
+                      "showInWorkGrid": false
+                    },
+                    {
+                      "slug": "reporting-treasury",
+                      "showInWorkGrid": false
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "slug": "procurement-stock",
+              "showInWorkGrid": false,
+              "children": [
+                {
+                  "group": "Submodules",
+                  "items": [
+                    {
+                      "slug": "inbound-shipments",
+                      "showInWorkGrid": false
+                    },
+                    {
+                      "slug": "landed-cost-fx",
+                      "showInWorkGrid": false
+                    },
+                    {
+                      "slug": "global-stock-atp",
+                      "showInWorkGrid": false
+                    },
+                    {
+                      "slug": "tags",
+                      "showInWorkGrid": false
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "slug": "shop-order",
+              "showInWorkGrid": false,
+              "children": [
+                {
+                  "group": "Submodules",
+                  "items": [
+                    {
+                      "slug": "wholesale",
+                      "showInWorkGrid": false
+                    },
+                    {
+                      "slug": "dropship-settlement",
+                      "showInWorkGrid": false
+                    },
+                    {
+                      "slug": "product-catalog",
+                      "showInWorkGrid": false
+                    },
+                    {
+                      "slug": "preorder-costing",
+                      "showInWorkGrid": false
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "slug": "people-capital",
+              "showInWorkGrid": false,
+              "children": [
+                {
+                  "group": "Submodules",
+                  "items": [
+                    {
+                      "slug": "customers",
+                      "showInWorkGrid": false
+                    },
+                    {
+                      "slug": "vendors",
+                      "showInWorkGrid": false
+                    },
+                    {
+                      "slug": "investor-capital-portal",
+                      "showInWorkGrid": false
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "slug": "proxy-purchase",
+              "showInWorkGrid": false,
+              "children": []
+            },
+            {
+              "slug": "kbeauty-koba",
+              "showInWorkGrid": false,
+              "children": [
+                {
+                  "group": "Submodules",
+                  "items": [
+                    {
+                      "slug": "koba-retail",
+                      "showInWorkGrid": false
+                    },
+                    {
+                      "slug": "koba-wholesale",
+                      "showInWorkGrid": false
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "slug": "thrift",
+              "showInWorkGrid": false,
+              "children": [
+                {
+                  "group": "Submodules",
+                  "items": [
+                    {
+                      "slug": "thrift-intake",
+                      "showInWorkGrid": false
+                    },
+                    {
+                      "slug": "thrift-pos-sales",
+                      "showInWorkGrid": false
+                    },
+                    {
+                      "slug": "thrift-courier-ledger",
+                      "showInWorkGrid": false
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "slug": "catalog-scrapers-uploaders",
+              "showInWorkGrid": false,
+              "children": [
+                {
+                  "group": "Submodules",
+                  "items": [
+                    {
+                      "slug": "elf-uploader",
+                      "showInWorkGrid": false
+                    },
+                    {
+                      "slug": "pc-uploader",
+                      "showInWorkGrid": false
+                    },
+                    {
+                      "slug": "wts-uploader",
+                      "showInWorkGrid": false
+                    },
+                    {
+                      "slug": "freshness-check",
+                      "showInWorkGrid": false
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "slug": "workspace-collaboration",
+              "showInWorkGrid": false,
+              "children": [
+                {
+                  "group": "Submodules",
+                  "items": [
+                    {
+                      "slug": "auth-scopes",
+                      "showInWorkGrid": false
+                    },
+                    {
+                      "slug": "dashboard-navigation",
+                      "showInWorkGrid": false
+                    },
+                    {
+                      "slug": "notifications",
+                      "showInWorkGrid": false
+                    },
+                    {
+                      "slug": "tasks-comments",
+                      "showInWorkGrid": false
+                    },
+                    {
+                      "slug": "docs-operating-manual",
+                      "showInWorkGrid": false
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
 }
