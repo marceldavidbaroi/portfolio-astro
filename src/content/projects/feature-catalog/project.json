@@ -1,5 +1,36 @@
 {
   "id": "feature-catalog",
   "title": "Feature Catalog",
-  "description": ""
+  "subtitle": "Defines the master list of modules and sub-features available across the platform.",
+  "description": "Manages the central directory of features—such as Thrift, Wholesale, or Procurement—and the smaller tools nested inside each one. Platform admins can add custom modules or turn features on and off, while built-in core features stay protected from accidental deletion.",
+  "chip": "Multi-Tenancy & Access",
+  "order": 3,
+  "featured": false,
+  "platformType": "desktop",
+  "ownership": "owned",
+  "domainContext": {
+    "kernels": ["access"],
+    "scopes": ["platform", "app", "shop"],
+    "dataDomains": ["modules"],
+    "invariants": [
+      "Built-in core features can be turned off, but their keys, names, and parent links cannot be edited or deleted so navigation never breaks.",
+      "Sub-features belong to a parent module (such as Thrift Sales under Thrift), so companies enable a main module first and toggle its sub-features underneath.",
+      "The catalog automatically warns platform admins if any built-in feature is missing from the database."
+    ]
+  },
+  "product": {
+    "summary": "Before a company can turn a feature on or off in its workspace, the platform needs one master list of what features exist. Feature Catalog gives platform admins that central directory—grouping sub-features under main modules and protecting built-in features from accidental deletion.",
+    "tagline": "One master directory of platform features and sub-features, safely synced with navigation."
+  },
+  "stack": [
+    "Vue 3.5",
+    "Quasar 2",
+    "TypeScript",
+    "Pinia",
+    "Supabase",
+    "PostgreSQL"
+  ],
+  "links": {},
+  "images": [],
+  "visualAssets": {}
 }

@@ -141,25 +141,21 @@ Between 2020 and early 2025 (Q1), provided dedicated academic tutoring and STEM 
 PROJECTS & CASE STUDIES (34 TOTAL)
 ============================================================================
 
-[01] TradeFlow BD — Multi-Tenant Wholesale & Commerce ERP · Enterprise ERP & SaaS · Mar 2026 — Present · Active Production
-Role: Lead Systems Architect & Full-Stack Engineer
-Subtitle: Multi-tenant SaaS ERP unifying wholesale, dropship, pre-order costing, and landed-cost accounting on four shared kernels.
-Overview: Architected a multi-tenant wholesale and commerce ERP from scratch achieving strict database-level tenant isolation and zero-overselling ATP stock control across 5 login scopes, 4 core kernels, and 187 PostgreSQL tables via 360+ RLS policies and 1,179+ atomic PL/pgSQL RPCs.
-Contribution: Sole Architect & Full-Stack Builder | owner | scratch | lead
-  Architected and built the entire multi-tenant ERP suite from scratch across 5 login surfaces, 4 shared kernels, and 10+ business modules.
-  - Scope: Multi-tenant access & RBAC kernel spanning 5 login scopes (platform, app, shop, investor, proxy)
-  - Scope: Unified Money Kernel v2 (bills, payments, settlements, cashbook, credit notes) across all sales channels
-  - Scope: Warehouse ATP & Landed Cost FX engines with immutable shipment lock and weighted unit costing
-  - Scope: Quasar 2 / Vue 3.5 SPA (748 components, 916 TypeScript files) with Pinia and TanStack Vue Query
-  - Scope: 527 active Supabase SQL migrations, 187 tables, 360+ RLS policies, and 1,179+ PL/pgSQL functions
-  - Scope: Python supplier catalog scrapers/uploaders and local Docker Supabase replay tooling
-Impact:
-  - Database & RPCs: 187 Tables · 1,179+ RPCs — 527 active SQL migrations (plus 1,390+ archived legacy migrations) powering atomic server-side workflows.
-  - Tenant & Scope Isolation: 360+ RLS Policies — Database-enforced Row-Level Security across 5 distinct login scopes: platform, app, shop, investor, and proxy.
-  - Frontend Codebase: 748 Vue · 916 TS Files — Modular Quasar 2 / Vue 3.5 SPA with Pinia stores, TanStack Vue Query caching, and automated contrast/perf budgets.
-  - Core Architecture: 4 Shared Kernels — Money, Warehouse ATP, Landed Cost FX, and Access kernels preventing cross-channel overselling and duplicate ledgers.
-  - Engineering Velocity: 860+ Commits — Solo-engineered end-to-end from March 2026 to present with declarative schema sync and local Docker replay.
-Tech Stack: Vue 3.5, Quasar 2, TypeScript, Supabase, PostgreSQL, Pinia, TanStack Query, Cloudflare Pages
+[01] TradeFlow BD
+
+----------------------------------------------------------------------------
+
+[tenant] Tenants · Multi-Tenancy & Access
+Subtitle: Gives every company its own isolated workspace, custom web address, and feature switches on one shared platform.
+Overview: Manages company workspaces across the platform—including parent holding companies and their sister businesses. Each company gets its own isolated inventory and accounting, its own storefront web link or custom domain, and controls to turn on only the features it uses.
+Tech Stack: Vue 3.5, Quasar 2, TypeScript, Pinia, TanStack Query, Supabase, PostgreSQL
+
+----------------------------------------------------------------------------
+
+[feature-catalog] Feature Catalog · Multi-Tenancy & Access
+Subtitle: Defines the master list of modules and sub-features available across the platform.
+Overview: Manages the central directory of features—such as Thrift, Wholesale, or Procurement—and the smaller tools nested inside each one. Platform admins can add custom modules or turn features on and off, while built-in core features stay protected from accidental deletion.
+Tech Stack: Vue 3.5, Quasar 2, TypeScript, Pinia, Supabase, PostgreSQL
 
 ----------------------------------------------------------------------------
 
@@ -188,10 +184,6 @@ Tech Stack: Vue 3.5, Quasar 2, TypeScript, Supabase, PostgreSQL, Pinia, TanStack
 ----------------------------------------------------------------------------
 
 [elf-uploader] ELF Uploader
-
-----------------------------------------------------------------------------
-
-[feature-catalog] Feature Catalog
 
 ----------------------------------------------------------------------------
 
@@ -260,10 +252,6 @@ Tech Stack: Vue 3.5, Quasar 2, TypeScript, Supabase, PostgreSQL, Pinia, TanStack
 ----------------------------------------------------------------------------
 
 [tasks-comments] Tasks & Comments
-
-----------------------------------------------------------------------------
-
-[tenants-child-brands] Tenants & Child Brands
 
 ----------------------------------------------------------------------------
 

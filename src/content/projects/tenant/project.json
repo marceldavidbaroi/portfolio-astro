@@ -1,8 +1,8 @@
 {
   "id": "tenant",
   "title": "Tenants",
-  "subtitle": "Gives every company its own private workspace, custom web address, and feature switches on one shared platform.",
-  "description": "Like separate locked apartments in one building: each company gets its own private workspace, custom storefront link, default currency, and only the tools it turns on—plus a safe reset button to clear test data without breaking setup.",
+  "subtitle": "Gives every company its own isolated workspace, custom web address, and feature switches on one shared platform.",
+  "description": "Manages company workspaces across the platform—including parent holding companies and their sister businesses. Each company gets its own isolated inventory and accounting, its own storefront web link or custom domain, and controls to turn on only the features it uses.",
   "chip": "Multi-Tenancy & Access",
   "order": 2,
   "featured": false,
@@ -13,14 +13,14 @@
     "scopes": ["platform", "app", "shop", "investor", "proxy"],
     "dataDomains": ["tenants"],
     "invariants": [
-      "Every company's data is locked to its own tenant_id at the database level.",
-      "Disabled or inactive companies are blocked before the app even loads.",
-      "Clearing test data requires previewing row counts and typing the company slug to confirm."
+      "Every company's records are isolated at the database level so one company can never see another's stock, orders, or books.",
+      "Disabled or inactive companies are blocked before the app loads, whether visited via a shared platform link or a custom domain.",
+      "Wiping test or operational data previews exact record counts first and requires typing the company slug to confirm, while preserving staff accounts and settings."
     ]
   },
   "product": {
-    "summary": "Think of a tenant as a company's private apartment inside TradeFlow BD. Each company has its own locked books and inventory, its own web link or custom domain, and switches to turn on only the features it uses.",
-    "tagline": "One shared platform, completely private workspaces for every company."
+    "summary": "A tenant is a company's private workspace inside TradeFlow BD. Platform admins create workspaces for parent and sister companies, connect custom storefront domains, configure default currencies and preferences, and turn modules on or off per company.",
+    "tagline": "One shared platform, completely isolated workspaces for every company."
   },
   "stack": [
     "Vue 3.5",
