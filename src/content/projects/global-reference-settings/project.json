@@ -1,5 +1,37 @@
 {
   "id": "global-reference-settings",
   "title": "Global Reference & Settings",
-  "description": ""
+  "subtitle": "Maintains shared currencies, country markets, payment methods, and units of measure across all companies.",
+  "description": "Provides one platform-wide set of reference lists—such as currencies (BDT, USD, KRW), sourcing markets, Bangladesh and international payment methods, and measurement units—managed by platform admins and shared read-only with every company workspace.",
+  "chip": "Multi-Tenancy & Access",
+  "order": 5,
+  "featured": false,
+  "platformType": "desktop",
+  "ownership": "owned",
+  "domainContext": {
+    "kernels": ["access"],
+    "scopes": ["platform", "app"],
+    "dataDomains": ["currencies", "markets", "payment_methods", "units_of_measure"],
+    "invariants": [
+      "Only platform admins can add or edit global reference catalogs; company workspaces receive read-only views so standards never drift.",
+      "System-seeded currencies, markets, payment methods, and units stay protected from deletion while active status controls availability.",
+      "Every company's default currencies, purchase orders, and payment ledgers reference these shared codes so multi-currency costing and reporting stay consistent."
+    ]
+  },
+  "product": {
+    "summary": "Instead of every company typing its own currency codes, country names, or payment channels from scratch, Global Reference & Settings keeps one shared master directory. Platform admins maintain the official lists, and every company workspace consumes them read-only.",
+    "tagline": "Shared currencies, markets, payment rails, and units—maintained once, used everywhere."
+  },
+  "stack": [
+    "Vue 3.5",
+    "Quasar 2",
+    "TypeScript",
+    "Pinia",
+    "TanStack Query",
+    "Supabase",
+    "PostgreSQL"
+  ],
+  "links": {},
+  "images": [],
+  "visualAssets": {}
 }

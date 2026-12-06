@@ -159,6 +159,20 @@ Tech Stack: Vue 3.5, Quasar 2, TypeScript, Pinia, Supabase, PostgreSQL
 
 ----------------------------------------------------------------------------
 
+[membership-rbac] Membership & Access Control (RBAC) · Multi-Tenancy & Access
+Subtitle: Controls who can sign into each company workspace, what role they hold, and which exact actions they can perform.
+Overview: Manages staff memberships, custom role templates, and per-user permission overrides across both internal operations and B2B customer portals. Company admins can allow a sales clerk to create orders while hiding landed costs or blocking payment voids—without creating separate accounts.
+Tech Stack: Vue 3.5, Quasar 2, TypeScript, Pinia, TanStack Query, Supabase, PostgreSQL
+
+----------------------------------------------------------------------------
+
+[global-reference-settings] Global Reference & Settings · Multi-Tenancy & Access
+Subtitle: Maintains shared currencies, country markets, payment methods, and units of measure across all companies.
+Overview: Provides one platform-wide set of reference lists—such as currencies (BDT, USD, KRW), sourcing markets, Bangladesh and international payment methods, and measurement units—managed by platform admins and shared read-only with every company workspace.
+Tech Stack: Vue 3.5, Quasar 2, TypeScript, Pinia, TanStack Query, Supabase, PostgreSQL
+
+----------------------------------------------------------------------------
+
 [auth-scopes] Auth & Scopes
 
 ----------------------------------------------------------------------------
@@ -191,10 +205,6 @@ Tech Stack: Vue 3.5, Quasar 2, TypeScript, Pinia, Supabase, PostgreSQL
 
 ----------------------------------------------------------------------------
 
-[global-reference-settings] Global Reference & Settings
-
-----------------------------------------------------------------------------
-
 [global-stock-atp] Global Stock & ATP
 
 ----------------------------------------------------------------------------
@@ -220,10 +230,6 @@ Tech Stack: Vue 3.5, Quasar 2, TypeScript, Pinia, Supabase, PostgreSQL
 ----------------------------------------------------------------------------
 
 [landed-cost-fx] Landed Cost & FX
-
-----------------------------------------------------------------------------
-
-[membership-rbac] Membership & Access Control (RBAC)
 
 ----------------------------------------------------------------------------
 

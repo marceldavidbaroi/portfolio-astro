@@ -1,5 +1,37 @@
 {
   "id": "membership-rbac",
   "title": "Membership & Access Control (RBAC)",
-  "description": ""
+  "subtitle": "Controls who can sign into each company workspace, what role they hold, and which exact actions they can perform.",
+  "description": "Manages staff memberships, custom role templates, and per-user permission overrides across both internal operations and B2B customer portals. Company admins can allow a sales clerk to create orders while hiding landed costs or blocking payment voids—without creating separate accounts.",
+  "chip": "Multi-Tenancy & Access",
+  "order": 4,
+  "featured": false,
+  "platformType": "desktop",
+  "ownership": "owned",
+  "domainContext": {
+    "kernels": ["access"],
+    "scopes": ["platform", "app", "shop", "investor"],
+    "dataDomains": ["memberships", "roles", "permissions"],
+    "invariants": [
+      "Permissions are scoped to the active company's enabled modules, so admins only configure actions for features that company actually uses.",
+      "Every user starts with their role's baseline permissions and can have explicit Allow or Deny overrides on individual actions without changing the shared role.",
+      "Internal staff roles and B2B customer shop roles are managed separately, and owner memberships cannot be deleted."
+    ]
+  },
+  "product": {
+    "summary": "Once a company has its own workspace and enabled modules, it needs to control what each person can see and do. Membership & Access Control lets admins invite staff, build role templates with action-level permissions, apply per-person exceptions, and manage B2B customer groups and investor portal access.",
+    "tagline": "Role-based permissions and per-user overrides across internal teams, B2B buyers, and investors."
+  },
+  "stack": [
+    "Vue 3.5",
+    "Quasar 2",
+    "TypeScript",
+    "Pinia",
+    "TanStack Query",
+    "Supabase",
+    "PostgreSQL"
+  ],
+  "links": {},
+  "images": [],
+  "visualAssets": {}
 }

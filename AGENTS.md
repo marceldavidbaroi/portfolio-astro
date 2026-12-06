@@ -17,3 +17,7 @@ Design system (tokens, type, components): [redesign/system.md](redesign/system.m
 Project case study / CV-card standards (when editing `src/content/projects/`): [.agents/rules/project-standards.md](.agents/rules/project-standards.md)
 
 Master CV context sync (when adding/updating `src/content/` or `scripts/cv-profile.json`): [.agents/rules/master-cv-sync.md](.agents/rules/master-cv-sync.md)
+
+## Source Repositories
+
+- **TradeFlow BD (`tradeflowbd` & its modules/submodules):** `/Users/daviditc/Documents/personal_projects/brandwala-wholesale-quasar-v2` — when asked to update or author TradeFlow BD project data, analyze this repository first.
