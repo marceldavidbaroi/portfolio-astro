@@ -138,10 +138,162 @@ Between 2020 and early 2025 (Q1), provided dedicated academic tutoring and STEM 
 ----------------------------------------------------------------------------
 
 ============================================================================
-PROJECTS & CASE STUDIES (0 TOTAL)
+PROJECTS & CASE STUDIES (34 TOTAL)
 ============================================================================
 
-No projects published yet.
+[01] TradeFlow BD — Multi-Tenant Wholesale & Commerce ERP · Enterprise ERP & SaaS · Mar 2026 — Present · Active Production
+Role: Lead Systems Architect & Full-Stack Engineer
+Subtitle: Multi-tenant SaaS ERP unifying wholesale, dropship, pre-order costing, and landed-cost accounting on four shared kernels.
+Overview: Architected a multi-tenant wholesale and commerce ERP from scratch achieving strict database-level tenant isolation and zero-overselling ATP stock control across 5 login scopes, 4 core kernels, and 187 PostgreSQL tables via 360+ RLS policies and 1,179+ atomic PL/pgSQL RPCs.
+Contribution: Sole Architect & Full-Stack Builder | owner | scratch | lead
+  Architected and built the entire multi-tenant ERP suite from scratch across 5 login surfaces, 4 shared kernels, and 10+ business modules.
+  - Scope: Multi-tenant access & RBAC kernel spanning 5 login scopes (platform, app, shop, investor, proxy)
+  - Scope: Unified Money Kernel v2 (bills, payments, settlements, cashbook, credit notes) across all sales channels
+  - Scope: Warehouse ATP & Landed Cost FX engines with immutable shipment lock and weighted unit costing
+  - Scope: Quasar 2 / Vue 3.5 SPA (748 components, 916 TypeScript files) with Pinia and TanStack Vue Query
+  - Scope: 527 active Supabase SQL migrations, 187 tables, 360+ RLS policies, and 1,179+ PL/pgSQL functions
+  - Scope: Python supplier catalog scrapers/uploaders and local Docker Supabase replay tooling
+Impact:
+  - Database & RPCs: 187 Tables · 1,179+ RPCs — 527 active SQL migrations (plus 1,390+ archived legacy migrations) powering atomic server-side workflows.
+  - Tenant & Scope Isolation: 360+ RLS Policies — Database-enforced Row-Level Security across 5 distinct login scopes: platform, app, shop, investor, and proxy.
+  - Frontend Codebase: 748 Vue · 916 TS Files — Modular Quasar 2 / Vue 3.5 SPA with Pinia stores, TanStack Vue Query caching, and automated contrast/perf budgets.
+  - Core Architecture: 4 Shared Kernels — Money, Warehouse ATP, Landed Cost FX, and Access kernels preventing cross-channel overselling and duplicate ledgers.
+  - Engineering Velocity: 860+ Commits — Solo-engineered end-to-end from March 2026 to present with declarative schema sync and local Docker replay.
+Tech Stack: Vue 3.5, Quasar 2, TypeScript, Supabase, PostgreSQL, Pinia, TanStack Query, Cloudflare Pages
+
+----------------------------------------------------------------------------
+
+[auth-scopes] Auth & Scopes
+
+----------------------------------------------------------------------------
+
+[bills-pays] Bills & Pays
+
+----------------------------------------------------------------------------
+
+[customers] Customers
+
+----------------------------------------------------------------------------
+
+[dashboard-navigation] Dashboard & Navigation
+
+----------------------------------------------------------------------------
+
+[docs-operating-manual] Docs & Operating Manual
+
+----------------------------------------------------------------------------
+
+[dropship-settlement] Dropship & Settlement
+
+----------------------------------------------------------------------------
+
+[elf-uploader] ELF Uploader
+
+----------------------------------------------------------------------------
+
+[feature-catalog] Feature Catalog
+
+----------------------------------------------------------------------------
+
+[freshness-check] Freshness Check
+
+----------------------------------------------------------------------------
+
+[global-reference-settings] Global Reference & Settings
+
+----------------------------------------------------------------------------
+
+[global-stock-atp] Global Stock & ATP
+
+----------------------------------------------------------------------------
+
+[inbound-shipments] Inbound Shipments
+
+----------------------------------------------------------------------------
+
+[investor-capital-portal] Investor Capital & Portal
+
+----------------------------------------------------------------------------
+
+[invoice-credit-notes] Invoice & Credit Notes
+
+----------------------------------------------------------------------------
+
+[koba-retail] Koba Retail
+
+----------------------------------------------------------------------------
+
+[koba-wholesale] Koba Wholesale
+
+----------------------------------------------------------------------------
+
+[landed-cost-fx] Landed Cost & FX
+
+----------------------------------------------------------------------------
+
+[membership-rbac] Membership & Access Control (RBAC)
+
+----------------------------------------------------------------------------
+
+[notifications] Notifications
+
+----------------------------------------------------------------------------
+
+[pc-uploader] PC Uploader
+
+----------------------------------------------------------------------------
+
+[preorder-costing] Pre-Order & Costing (PBC)
+
+----------------------------------------------------------------------------
+
+[product-catalog] Product Catalog
+
+----------------------------------------------------------------------------
+
+[reporting-treasury] Reporting & Treasury
+
+----------------------------------------------------------------------------
+
+[tags] Tags
+
+----------------------------------------------------------------------------
+
+[tasks-comments] Tasks & Comments
+
+----------------------------------------------------------------------------
+
+[tenants-child-brands] Tenants & Child Brands
+
+----------------------------------------------------------------------------
+
+[thrift-courier-ledger] Courier & Ledger
+
+----------------------------------------------------------------------------
+
+[thrift-intake] Intake (Boxes, Shelves, Barcodes)
+
+----------------------------------------------------------------------------
+
+[thrift-pos-sales] POS & Sales
+
+----------------------------------------------------------------------------
+
+[vendors] Vendors
+
+----------------------------------------------------------------------------
+
+[wallet-cashbook] Wallet & Cashbook
+
+----------------------------------------------------------------------------
+
+[wholesale] Wholesale
+
+----------------------------------------------------------------------------
+
+[wts-uploader] WTS Uploader
+
+----------------------------------------------------------------------------
 
 ============================================================================
 EDUCATION

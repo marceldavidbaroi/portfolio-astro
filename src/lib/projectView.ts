@@ -189,6 +189,12 @@ export function toCaseStudyView(
 	const chapters: CaseChapterNav[] = [{ id: 'case-top', label: 'Overview' }];
 	if (hasContributionChapter) chapters.push({ id: 'case-you', label: 'My contribution' });
 	if (hasProductChapter) chapters.push({ id: 'case-context', label: 'Product context' });
+	if (hasModules) {
+		chapters.push({
+			id: 'context-modules',
+			label: proj.catalogMeta?.nodeKind === 'module' ? 'Submodules' : 'Modules',
+		});
+	}
 	if (hasProofChapter) chapters.push({ id: 'case-proof', label: 'Proof' });
 	if (hasBuildChapter) chapters.push({ id: 'case-build', label: 'Build' });
 	if (hasTrustChapter) chapters.push({ id: 'case-trust', label: 'Trust' });

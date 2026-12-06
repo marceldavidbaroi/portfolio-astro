@@ -1,5 +1,127 @@
 {
-  "id": "tradeflowbd",
-  "title": "TradeFlow BD",
-  "description": ""
+  "id": "01",
+  "title": "TradeFlow BD — Multi-Tenant Wholesale & Commerce ERP",
+  "subtitle": "Multi-tenant SaaS ERP unifying wholesale, dropship, pre-order costing, and landed-cost accounting on four shared kernels.",
+  "description": "Architected a multi-tenant wholesale and commerce ERP from scratch achieving strict database-level tenant isolation and zero-overselling ATP stock control across 5 login scopes, 4 core kernels, and 187 PostgreSQL tables via 360+ RLS policies and 1,179+ atomic PL/pgSQL RPCs.",
+  "chip": "Enterprise ERP & SaaS",
+  "order": 1,
+  "featured": true,
+  "platformType": "desktop",
+  "role": "Lead Systems Architect & Full-Stack Engineer",
+  "timeline": "Mar 2026 — Present",
+  "status": "Active Production",
+  "classification": "🔒 Proprietary Enterprise IP",
+  "contribution": {
+    "mode": "owner",
+    "startedFrom": "scratch",
+    "myShare": "lead",
+    "teamSize": 1,
+    "label": "Sole Architect & Full-Stack Builder",
+    "headline": "Architected and built the entire multi-tenant ERP suite from scratch across 5 login surfaces, 4 shared kernels, and 10+ business modules.",
+    "scope": [
+      "Multi-tenant access & RBAC kernel spanning 5 login scopes (platform, app, shop, investor, proxy)",
+      "Unified Money Kernel v2 (bills, payments, settlements, cashbook, credit notes) across all sales channels",
+      "Warehouse ATP & Landed Cost FX engines with immutable shipment lock and weighted unit costing",
+      "Quasar 2 / Vue 3.5 SPA (748 components, 916 TypeScript files) with Pinia and TanStack Vue Query",
+      "527 active Supabase SQL migrations, 187 tables, 360+ RLS policies, and 1,179+ PL/pgSQL functions",
+      "Python supplier catalog scrapers/uploaders and local Docker Supabase replay tooling"
+    ]
+  },
+  "myImpact": [
+    {
+      "label": "Database & RPCs",
+      "value": "187 Tables · 1,179+ RPCs",
+      "detail": "527 active SQL migrations (plus 1,390+ archived legacy migrations) powering atomic server-side workflows.",
+      "attribution": "personal"
+    },
+    {
+      "label": "Tenant & Scope Isolation",
+      "value": "360+ RLS Policies",
+      "detail": "Database-enforced Row-Level Security across 5 distinct login scopes: platform, app, shop, investor, and proxy.",
+      "attribution": "personal"
+    },
+    {
+      "label": "Frontend Codebase",
+      "value": "748 Vue · 916 TS Files",
+      "detail": "Modular Quasar 2 / Vue 3.5 SPA with Pinia stores, TanStack Vue Query caching, and automated contrast/perf budgets.",
+      "attribution": "personal"
+    },
+    {
+      "label": "Core Architecture",
+      "value": "4 Shared Kernels",
+      "detail": "Money, Warehouse ATP, Landed Cost FX, and Access kernels preventing cross-channel overselling and duplicate ledgers.",
+      "attribution": "personal"
+    },
+    {
+      "label": "Engineering Velocity",
+      "value": "860+ Commits",
+      "detail": "Solo-engineered end-to-end from March 2026 to present with declarative schema sync and local Docker replay.",
+      "attribution": "personal"
+    }
+  ],
+  "product": {
+    "summary": "TradeFlow BD is a multi-tenant SaaS ERP built for import-export trading groups, unifying parent holdings, child brands, B2B wholesale, dropship resellers, pre-order costing, K-beauty, thrift POS, and proxy purchasing on one shared financial and inventory spine.",
+    "tagline": "One company, several ways to sell, one set of books.",
+    "problem": "Import-export and wholesale groups run parent holdings, sister desks, and resellers on disconnected spreadsheets, causing cross-channel overselling, mixed-currency landed-cost errors, and courier COD misreported as revenue."
+  },
+  "stack": [
+    "Vue 3.5",
+    "Quasar 2",
+    "TypeScript",
+    "Supabase",
+    "PostgreSQL",
+    "Pinia",
+    "TanStack Query",
+    "Cloudflare Pages"
+  ],
+  "techStack": {
+    "frontend": [
+      "Vue 3.5",
+      "Quasar 2.35",
+      "TypeScript 5.9",
+      "Pinia 3",
+      "TanStack Vue Query 5",
+      "Vue Router 5",
+      "Vue I18n",
+      "ApexCharts / Chart.js",
+      "ExcelJS / pdfmake / Mermaid"
+    ],
+    "mobile_hardware": [
+      "Responsive Mobile Storefront (Shop SPA)",
+      "JsBarcode Label Generation"
+    ],
+    "backend": [
+      "Supabase (Auth, Google OAuth, PostgREST)",
+      "PL/pgSQL Atomic RPCs (1,179+ functions)",
+      "PostgreSQL Row-Level Security (360+ policies)",
+      "Python Catalog Scrapers & Uploaders"
+    ],
+    "database": [
+      "PostgreSQL 15+ (187 tables)",
+      "527 Active Versioned Migrations"
+    ],
+    "devops": [
+      "Cloudflare Pages (Wrangler)",
+      "Docker Local Supabase",
+      "Vitest & Vue-TSC Type Checking",
+      "Custom UI Contrast & Perf-Budget Scripts"
+    ]
+  },
+  "images": [
+    "/images/projects/tradeflowbd/dashboard.webp",
+    "/images/projects/tradeflowbd/dropship-dossier.webp",
+    "/images/projects/tradeflowbd/shipment-details.webp",
+    "/images/projects/tradeflowbd/shop-catalog-config.webp",
+    "/images/projects/tradeflowbd/shop-mobile-storefront.webp"
+  ],
+  "visualAssets": {
+    "heroMockup": "/images/projects/tradeflowbd/dashboard.webp",
+    "screenshots": [
+      "/images/projects/tradeflowbd/dashboard.webp",
+      "/images/projects/tradeflowbd/dropship-dossier.webp",
+      "/images/projects/tradeflowbd/shipment-details.webp",
+      "/images/projects/tradeflowbd/shop-catalog-config.webp",
+      "/images/projects/tradeflowbd/shop-mobile-storefront.webp"
+    ]
+  }
 }
