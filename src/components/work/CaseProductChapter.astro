@@ -3,7 +3,7 @@ import StrategyzerValueCanvas from './StrategyzerValueCanvas.astro';
 import MermaidDiagram from '../ui/MermaidDiagram.astro';
 import CaseBenefitMatrix from './CaseBenefitMatrix.astro';
 import type { BenefitMatrixItem, Problem, ProductContext } from '../../types/project';
-import type { ResolvedChildGroup } from '../../lib/catalog';
+import type { NodeKind, ResolvedChildGroup } from '../../lib/catalog';
 import type { ArchitectureData, DomainContext } from '../../lib/projectSchema';
 
 interface Diagram {
@@ -45,6 +45,7 @@ interface Props {
 	architecture?: ArchitectureData;
 	moduleGroups?: ResolvedChildGroup[];
 	domainContext?: DomainContext;
+	nodeKind?: NodeKind;
 }
 
 const {
@@ -58,6 +59,7 @@ const {
 	architecture,
 	moduleGroups = [],
 	domainContext,
+	nodeKind = 'standalone',
 } = Astro.props;
 
 const vpcData = product.valueProposition?.canvas;
@@ -212,7 +214,7 @@ const show = hasProductCopy || hasVpcBlock || hasStoryBlocks || hasKernels || ha
 
 				{caseStory.modules.length > 0 && !hasModuleGroups && (
 					<>
-						<h3 id="context-modules" class="case-chapter__sub">Modules</h3>
+						<h3 id="context-modules" class="case-chapter__sub">{nodeKind === 'module' ? 'Submodules' : 'Modules'}</h3>
 						<div class="case-story-table-wrap">
 							<table class="case-story-table">
 								<thead>
@@ -263,7 +265,7 @@ const show = hasProductCopy || hasVpcBlock || hasStoryBlocks || hasKernels || ha
 
 		{hasModuleGroups && (
 			<>
-				<h3 id="context-modules" class="case-chapter__sub">Modules</h3>
+				<h3 id="context-modules" class="case-chapter__sub">{nodeKind === 'module' ? 'Submodules' : 'Modules'}</h3>
 				<div class="suite-groups-stack">
 					{moduleGroups.map((grp) => (
 						<div class="suite-group-block">
@@ -294,8 +296,13 @@ const show = hasProductCopy || hasVpcBlock || hasStoryBlocks || hasKernels || ha
 												<span class="font-mono suite-arrow">→</span>
 											</div>
 											<p class="suite-info-desc">{item.description || item.subtitle}</p>
-											{(item.kernels.length > 0 || item.scopes.length > 0) && (
+											{(item.kernels.length > 0 || item.scopes.length > 0 || (item.submoduleCount ?? 0) > 0) && (
 												<div class="suite-info-tags font-mono">
+													{(item.submoduleCount ?? 0) > 0 && (
+														<span class="suite-tag">
+															{item.submoduleCount} {item.submoduleCount === 1 ? 'submodule' : 'submodules'}
+														</span>
+													)}
 													{item.scopes.map((s) => (
 														<span class="suite-tag">scope:{s}</span>
 													))}

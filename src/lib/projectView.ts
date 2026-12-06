@@ -2,7 +2,7 @@ import { getProjectCategory, shots, stackNames } from './work';
 import type { BenefitMatrixItem, ImpactMetric, ImprovementItem, ProductContext } from '../types/project';
 import type { CollectionEntry } from 'astro:content';
 import type { Project } from './getProject';
-import type { ResolvedChildGroup } from './catalog';
+import type { NodeKind, ResolvedChildGroup } from './catalog';
 
 type ProjectData = CollectionEntry<'projects'>['data'];
 
@@ -24,7 +24,7 @@ export type ProjectListItem = {
 	contributionBadge: string;
 	listMetric: ImpactMetric | null;
 	listMetrics: ImpactMetric[];
-	nodeKind: 'suite' | 'module' | 'standalone';
+	nodeKind: NodeKind;
 	parentSlug?: string;
 	parentTitle?: string;
 	moduleCount: number;

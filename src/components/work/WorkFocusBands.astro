@@ -34,6 +34,11 @@ const { projects } = Astro.props;
 									Module · {project.parentTitle}
 								</span>
 							)}
+							{project.nodeKind === 'submodule' && project.parentTitle && (
+								<span class="badge-kind badge-kind--module font-mono">
+									Submodule · {project.parentTitle}
+								</span>
+							)}
 							{project.chip && <p class="label font-mono card-chip">{project.chip}</p>}
 							{project.contributionBadge && (
 								<span class="contribution-badge font-mono">{project.contributionBadge}</span>

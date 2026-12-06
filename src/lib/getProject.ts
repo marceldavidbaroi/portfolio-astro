@@ -35,6 +35,7 @@ export type Project = CollectionEntry<'projects'> & {
 	architecture?: ArchitectureData;
 	catalogMeta: CatalogNodeMeta;
 	parentProject?: { slug: string; title: string };
+	ancestors: { slug: string; title: string }[];
 	moduleGroups: ResolvedChildGroup[];
 };
 
@@ -110,7 +111,7 @@ function loadMarkdownBody(slug: string): string | undefined {
 function mergeProject(
 	entry: CollectionEntry<'projects'>,
 	catalogIndex: Map<string, CatalogNodeMeta>
-): Omit<Project, 'parentProject' | 'moduleGroups'> {
+): Omit<Project, 'parentProject' | 'ancestors' | 'moduleGroups'> {
 	const slug = entry.id;
 	const vp = entry.data.product.valueProposition;
 	const canvas = loadVpc(slug);
@@ -242,11 +243,17 @@ export async function getAllProjects(): Promise<Project[]> {
 		)
 	);
 
-	// Resolve parent references & grouped module lists
+	// Resolve parent references & grouped module/submodule lists
 	return baseList.map((proj) => {
 		const parentSlug = proj.catalogMeta.parentSlug;
 		const parentEntry = parentSlug ? bySlug.get(parentSlug) : undefined;
 		const parentProject = parentEntry ? { slug: parentEntry.id, title: parentEntry.data.title } : undefined;
+		const ancestors = (proj.catalogMeta.ancestorSlugs ?? [])
+			.map((slug) => {
+				const entry = bySlug.get(slug);
+				return entry ? { slug: entry.id, title: entry.data.title } : undefined;
+			})
+			.filter((item): item is { slug: string; title: string } => Boolean(item));
 
 		const rawGroups = getSuiteChildrenGroups(proj.id);
 		const moduleGroups: ResolvedChildGroup[] = rawGroups.map((g) => ({
@@ -256,6 +263,7 @@ export async function getAllProjects(): Promise<Project[]> {
 					return item;
 				}
 				const child = bySlug.get(item.slug);
+				const submoduleCount = (item.children ?? []).reduce((sum, cg) => sum + cg.items.length, 0);
 				return {
 					inline: false as const,
 					slug: item.slug,
@@ -265,6 +273,7 @@ export async function getAllProjects(): Promise<Project[]> {
 					description: child?.data.description ?? '',
 					kernels: child?.data.domainContext?.kernels ?? [],
 					scopes: child?.data.domainContext?.scopes ?? [],
+					submoduleCount,
 				};
 			}),
 		}));
@@ -272,6 +281,7 @@ export async function getAllProjects(): Promise<Project[]> {
 		return {
 			...proj,
 			parentProject,
+			ancestors,
 			moduleGroups,
 		};
 	});

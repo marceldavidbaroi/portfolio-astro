@@ -4,19 +4,26 @@ interface Props {
 	readingTimeText: string;
 	parentSlug?: string;
 	parentTitle?: string;
+	ancestors?: { slug: string; title: string }[];
 }
 
-const { title, readingTimeText, parentSlug, parentTitle } = Astro.props;
+const { title, readingTimeText, parentSlug, parentTitle, ancestors } = Astro.props;
+const trail =
+	ancestors && ancestors.length > 0
+		? ancestors
+		: parentSlug && parentTitle
+			? [{ slug: parentSlug, title: parentTitle }]
+			: [];
 ---
 
 <div class="crumb font-mono">
 	<a href="/work">Work</a>
-	{parentSlug && parentTitle && (
+	{trail.map((item) => (
 		<>
 			<span aria-hidden="true"> / </span>
-			<a href={`/work/${parentSlug}`}>{parentTitle}</a>
+			<a href={`/work/${item.slug}`}>{item.title}</a>
 		</>
-	)}
+	))}
 	<span aria-hidden="true"> / </span>
 	<span>{title}</span>
 	<span class="crumb-time">{readingTimeText}</span>

@@ -162,6 +162,30 @@ export const cvRuleSchema = z.object({
 	order: z.number().optional(),
 });
 
+export type CatalogInlineItem = {
+	inline: true;
+	id: string;
+	title: string;
+	summary: string;
+	kernels: string[];
+	scopes: string[];
+};
+
+export type CatalogModuleRef = {
+	inline?: false;
+	slug: string;
+	showInWorkGrid: boolean;
+	cv?: z.infer<typeof cvRuleSchema>;
+	children: CatalogChildGroup[];
+};
+
+export type CatalogChildItem = CatalogInlineItem | CatalogModuleRef;
+
+export type CatalogChildGroup = {
+	group: string;
+	items: CatalogChildItem[];
+};
+
 export const catalogInlineItemSchema = z.object({
 	inline: z.literal(true),
 	id: z.string(),
@@ -171,19 +195,26 @@ export const catalogInlineItemSchema = z.object({
 	scopes: z.array(z.string()).default([]),
 });
 
-export const catalogModuleRefSchema = z.object({
-	inline: z.literal(false).optional(),
-	slug: z.string(),
-	showInWorkGrid: z.boolean().default(true),
-	cv: cvRuleSchema.optional(),
-});
+export const catalogChildGroupSchema: z.ZodType<CatalogChildGroup> = z.lazy(() =>
+	z.object({
+		group: z.string(),
+		items: z.array(catalogChildItemSchema).default([]),
+	})
+);
 
-export const catalogChildItemSchema = z.union([catalogInlineItemSchema, catalogModuleRefSchema]);
+export const catalogModuleRefSchema: z.ZodType<CatalogModuleRef> = z.lazy(() =>
+	z.object({
+		inline: z.literal(false).optional(),
+		slug: z.string(),
+		showInWorkGrid: z.boolean().default(true),
+		cv: cvRuleSchema.optional(),
+		children: z.array(catalogChildGroupSchema).default([]),
+	})
+);
 
-export const catalogChildGroupSchema = z.object({
-	group: z.string(),
-	items: z.array(catalogChildItemSchema).default([]),
-});
+export const catalogChildItemSchema: z.ZodType<CatalogChildItem> = z.lazy(() =>
+	z.union([catalogInlineItemSchema, catalogModuleRefSchema])
+);
 
 export const catalogWorkItemSchema = z.object({
 	slug: z.string(),
@@ -199,8 +230,6 @@ export const catalogSchema = z.object({
 
 export type CatalogData = z.infer<typeof catalogSchema>;
 export type CatalogWorkItem = z.infer<typeof catalogWorkItemSchema>;
-export type CatalogChildGroup = z.infer<typeof catalogChildGroupSchema>;
-export type CatalogChildItem = z.infer<typeof catalogChildItemSchema>;
 
 /**
  * Appendix body blocks (`body.json` legacy fallback).

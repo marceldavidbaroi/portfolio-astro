@@ -10,6 +10,8 @@ interface Links {
 	docs?: string;
 }
 
+import type { NodeKind } from '../../lib/catalog';
+
 interface Props {
 	title: string;
 	subtitle?: string;
@@ -32,7 +34,7 @@ interface Props {
 	isPhone?: boolean;
 	outcomeLine?: string;
 	contributionLabel?: string;
-	nodeKind?: 'suite' | 'module' | 'standalone';
+	nodeKind?: NodeKind;
 	parentTitle?: string;
 	moduleCount?: number;
 }
@@ -76,7 +78,13 @@ const stackOverflow = stack.length - visibleStack.length;
 			</span>
 		)}
 		{nodeKind === 'module' && parentTitle && (
-			<span class="badge badge-chip">Module · {parentTitle}</span>
+			<span class="badge badge-chip">
+				Module · {parentTitle}
+				{moduleCount > 0 && ` · ${moduleCount} ${moduleCount === 1 ? 'Submodule' : 'Submodules'}`}
+			</span>
+		)}
+		{nodeKind === 'submodule' && parentTitle && (
+			<span class="badge badge-chip">Submodule · {parentTitle}</span>
 		)}
 		{chip && <span class="badge badge-chip">{chip}</span>}
 		{status && <span class="badge badge-status">{status}</span>}

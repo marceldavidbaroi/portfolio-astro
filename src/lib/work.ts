@@ -1,3 +1,4 @@
+import type { NodeKind } from './catalog';
 import { site } from '../data/site';
 
 export const FOCUS_IDS = ['tradeflowbd', 'servicedesk-widget', '01-tradeflowbd', '02-service-desk'] as const;
@@ -26,7 +27,7 @@ export function isRealUrl(url?: string) {
 
 export function getProjectCategory(p: {
 	id: string;
-	catalogMeta?: { nodeKind: 'suite' | 'module' | 'standalone' };
+	catalogMeta?: { nodeKind: NodeKind };
 	data: { chip?: string; title?: string; platformType?: string };
 }): WorkCategory[] {
 	const cats: WorkCategory[] = ['all'];
@@ -35,7 +36,7 @@ export function getProjectCategory(p: {
 	const id = (p.id || '').toLowerCase();
 	const pType = p.data.platformType;
 
-	if (p.catalogMeta?.nodeKind === 'module') {
+	if (p.catalogMeta?.nodeKind === 'module' || p.catalogMeta?.nodeKind === 'submodule') {
 		cats.push('modules');
 	}
 
