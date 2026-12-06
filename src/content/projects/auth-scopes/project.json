@@ -1,5 +1,43 @@
 {
   "id": "auth-scopes",
   "title": "Auth & Scopes",
-  "description": ""
+  "subtitle": "Routes superadmins, tenant staff, B2B buyers, investors, and proxy members through five isolated login surfaces with pre-load tenant, group, and permission guards.",
+  "description": "Manages scoped OAuth sign-in, three distinct member identity models, last-workspace restoration, multi-group buyer selection, native mobile app deep-link handoff, and route-level access guards across five login surfaces.",
+  "chip": "Workspace & Collaboration",
+  "order": 1,
+  "featured": false,
+  "platformType": "desktop",
+  "ownership": "owned",
+  "domainContext": {
+    "kernels": ["access"],
+    "scopes": ["platform", "app", "shop", "investor", "proxy"],
+    "dataDomains": [
+      "auth_sessions",
+      "tenants",
+      "memberships",
+      "customer_group_members",
+      "pp_people_group_members",
+      "effective_grants"
+    ],
+    "invariants": [
+      "Every route requires an active session matching its target login scope and an active tenant resolved by URL slug or custom storefront domain.",
+      "Shop buyers and proxy members who belong to multiple groups must select an active group before entering the portal, and route guards block cross-tenant slug mismatches.",
+      "Effective module grants, role hierarchies, and active-company preferences are hydrated at login and enforced before any screen mounts, with deduplicated 403 feedback on forbidden API calls."
+    ]
+  },
+  "product": {
+    "summary": "Auth & Scopes separates TradeFlow BD into five purpose-built entry doors—platform admin, company app, storefront shop (catalog, stock, or dropship), investor portal, and proxy portal. It resolves each user's actor type, restores their last company or prompts for customer-group selection, and guards every route before screens load.",
+    "tagline": "Five scoped login doors, three actor models, and pre-route access enforcement."
+  },
+  "stack": [
+    "Vue 3.5",
+    "Quasar 2",
+    "TypeScript",
+    "Pinia",
+    "Supabase",
+    "PostgreSQL"
+  ],
+  "links": {},
+  "images": [],
+  "visualAssets": {}
 }

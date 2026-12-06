@@ -1,5 +1,36 @@
 {
   "id": "comments",
   "title": "Comments",
-  "description": ""
+  "subtitle": "Embeds plain-text, tenant-isolated team notes onto any operational record without foreign-key coupling to host domain tables.",
+  "description": "Provides a reusable polymorphic commenting kernel keyed by tenant, entity type, and text entity ID, with RPC-only writes, chronological partial-indexed reads, and author-only soft deletion.",
+  "chip": "Workspace & Collaboration",
+  "order": 4,
+  "featured": false,
+  "platformType": "desktop",
+  "ownership": "owned",
+  "domainContext": {
+    "kernels": ["collaboration"],
+    "scopes": ["app"],
+    "dataDomains": ["comments"],
+    "invariants": [
+      "Comments attach polymorphically via entity type and text entity ID with no foreign keys to host tables, supporting both numeric and UUID primary keys.",
+      "All reads and writes verify active tenant membership; writes run exclusively through server RPCs that trim non-empty plain-text bodies and stamp the authenticated author.",
+      "Comments are immutable once posted and returned chronologically excluding soft-deleted rows, with soft deletion restricted strictly to the original author."
+    ]
+  },
+  "product": {
+    "summary": "Comments is a lightweight collaboration kernel that any detail screen—such as tasks, bills, shop orders, or shipments—can mount so staff can leave auditable plain-text notes directly on a record without altering its primary fields.",
+    "tagline": "Polymorphic, tenant-scoped team notes on any domain record."
+  },
+  "stack": [
+    "Vue 3.5",
+    "Quasar 2",
+    "TypeScript",
+    "TanStack Query",
+    "Supabase",
+    "PostgreSQL"
+  ],
+  "links": {},
+  "images": [],
+  "visualAssets": {}
 }

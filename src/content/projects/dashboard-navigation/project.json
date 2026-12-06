@@ -1,5 +1,42 @@
 {
   "id": "dashboard-navigation",
   "title": "Dashboard & Navigation",
-  "description": ""
+  "subtitle": "Powers the Today's Plan shift board, role-specific home dashboards, and permission-filtered hub navigation across platform, app, and shop scopes.",
+  "description": "Delivers prioritized daily work queues and parent/child operational runways on the staff home screen alongside a weighted, grant-filtered hub navigation system that enforces tenant hierarchy and module activation rules.",
+  "chip": "Workspace & Collaboration",
+  "order": 2,
+  "featured": false,
+  "platformType": "desktop",
+  "ownership": "owned",
+  "domainContext": {
+    "kernels": ["access"],
+    "scopes": ["platform", "app", "shop"],
+    "dataDomains": [
+      "app_dashboard_bundle",
+      "customer_dashboard_summary",
+      "module_registry",
+      "hub_navigation"
+    ],
+    "invariants": [
+      "The staff home renders only live server counts from shop and procurement bundles—never hardcoded sample rows or demo alerts.",
+      "Today's Plan enforces parent-versus-child visibility: child brands see delivery runways when shop orders are viewable, while parent companies see inbound shipment runways when warehouse stock is viewable.",
+      "Child companies are blocked from procurement configuration modules in navigation, retaining read-only visibility into parent warehouse stock and fulfillment."
+    ]
+  },
+  "product": {
+    "summary": "Dashboard & Navigation turns login into immediate action: staff land on a prioritized Today's Plan shift board with deep links to orders and shipments, buyers land on an order-and-cart storefront glance, and every sidebar link is filtered by company hierarchy, enabled modules, and user grants.",
+    "tagline": "Action-first shift boards and hierarchy-aware workspace navigation."
+  },
+  "stack": [
+    "Vue 3.5",
+    "Quasar 2",
+    "TypeScript",
+    "Pinia",
+    "TanStack Query",
+    "Supabase",
+    "PostgreSQL"
+  ],
+  "links": {},
+  "images": [],
+  "visualAssets": {}
 }

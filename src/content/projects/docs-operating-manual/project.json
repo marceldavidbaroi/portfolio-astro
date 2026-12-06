@@ -1,5 +1,35 @@
 {
   "id": "docs-operating-manual",
   "title": "Docs & Operating Manual",
-  "description": ""
+  "subtitle": "Powers a multi-site markdown knowledge base—uniting the Platform Guide, Operating Manual SOPs, and public/in-app Help—with Mermaid diagrams and interactive VPC charts.",
+  "description": "Delivers a shared multi-site documentation engine with static markdown registries, auto-generated tables of contents, previous/next pagers, Mermaid flowcharts, Value Proposition Canvas charts, and both public and authenticated help routes.",
+  "chip": "Workspace & Collaboration",
+  "order": 5,
+  "featured": false,
+  "platformType": "desktop",
+  "ownership": "owned",
+  "domainContext": {
+    "kernels": ["collaboration"],
+    "scopes": ["app", "shop"],
+    "dataDomains": ["platform_docs", "operating_manual_docs", "help_guides"],
+    "invariants": [
+      "Platform Guide and Operating Manual register into one shared site registry with cross-site switching, search, table-of-contents extraction, and pager navigation.",
+      "Public Help and Platform Guide routes stay accessible without exposing tenant operational data, while in-app Help enforces standard app-scope access guards.",
+      "All markdown articles, Mermaid diagrams, and Value Proposition Canvas blocks are statically bundled so documentation loads reliably without backend queries."
+    ]
+  },
+  "product": {
+    "summary": "Docs & Operating Manual embeds TradeFlow BD's complete product knowledge base directly in the app—combining a Platform Guide (covering kernels, scopes, and every domain module), an Operating Manual for staff SOPs, and public/in-app Help centers.",
+    "tagline": "Multi-site platform guides, SOP manuals, and help centers built into the workspace."
+  },
+  "stack": [
+    "Vue 3.5",
+    "Quasar 2",
+    "TypeScript",
+    "Markdown",
+    "Mermaid"
+  ],
+  "links": {},
+  "images": [],
+  "visualAssets": {}
 }

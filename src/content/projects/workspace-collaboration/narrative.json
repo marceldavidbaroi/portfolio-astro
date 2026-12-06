@@ -1,1 +1,29 @@
-{}
+{
+  "problem": {
+    "statement": "Multi-tenant ERP teams, storefront buyers, capital partners, and proxy members share one platform but need separate login doors, role-aware daily work queues, real-time alerts, and inline record discussions without exposing admin tools or leaking cross-company context.",
+    "evidence": "internal-use",
+    "whoHurts": [
+      "Company operations staff",
+      "Platform administrators",
+      "B2B shop buyers and resellers",
+      "Capital investors and proxy portal users"
+    ]
+  },
+  "keyDecisions": [
+    {
+      "challenge": "Serving five distinct user audiences on one web application without mixing permissions or routes.",
+      "decision": "Separated entry into five explicit login scopes with pre-route access guards and scope-specific themes, feeding into a central permission-filtered navigation registry.",
+      "outcome": "Staff, buyers, investors, proxy members, and platform admins each land on tailored workspaces with zero cross-scope leakage."
+    },
+    {
+      "challenge": "Preventing staff dashboards from becoming noisy vanity-metric walls.",
+      "decision": "Built the staff home around a prioritized Today's Plan queue and delivery/inbound runways backed by real server counts, hiding zero-permission sections and never falling back to demo data.",
+      "outcome": "Operators immediately see what needs action today and jump straight to the matching operational list."
+    },
+    {
+      "challenge": "Adding team comments and alerts across bills, orders, and shipments without coupling every domain table.",
+      "decision": "Implemented polymorphic record comments keyed by entity type and ID, paired with a tenant-scoped notification inbox supporting real-time updates and web push opt-in.",
+      "outcome": "Any domain detail screen can embed team notes and trigger deep-linked notifications without schema churn."
+    }
+  ]
+}

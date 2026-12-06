@@ -1,5 +1,43 @@
 {
   "id": "workspace-collaboration",
   "title": "Workspace & Collaboration",
-  "description": ""
+  "subtitle": "Governs scoped authentication, Today's Plan operational dashboards, hub navigation, real-time notifications, record comments, and in-app operating manuals.",
+  "description": "Unifies five login surfaces, permission-gated navigation, daily shift-board dashboards, real-time notifications, cross-record comments, and an embedded operating manual across every TradeFlow BD workspace.",
+  "chip": "TradeFlow BD · Module",
+  "order": 9,
+  "featured": false,
+  "platformType": "desktop",
+  "ownership": "owned",
+  "domainContext": {
+    "kernels": ["access", "collaboration"],
+    "scopes": ["platform", "app", "shop", "investor", "proxy"],
+    "dataDomains": [
+      "sessions",
+      "notifications",
+      "notification_preferences",
+      "comments",
+      "operating_manual"
+    ],
+    "invariants": [
+      "Every login surface (platform, app, shop, investor, proxy) resolves an explicit scope and validates tenant status and membership before loading any screen.",
+      "Navigation links and dashboard runways are filtered by the active company's enabled modules and the user's effective grants, never showing dead routes or sample alerts.",
+      "Comments attach polymorphically to any tenant-scoped record without foreign keys, and notifications respect per-user channel preferences and tenant boundaries."
+    ]
+  },
+  "product": {
+    "summary": "Provides the shared operational shell and collaboration layer across TradeFlow BD: scoped sign-in doors, Today's Plan shift boards, permission-aware hub navigation, real-time notification inboxes, plain-text record comments, and built-in help guides.",
+    "tagline": "Scoped entry, daily work queues, and shared team context in one workspace shell."
+  },
+  "stack": [
+    "Vue 3.5",
+    "Quasar 2",
+    "TypeScript",
+    "Pinia",
+    "TanStack Query",
+    "Supabase",
+    "PostgreSQL"
+  ],
+  "links": {},
+  "images": [],
+  "visualAssets": {}
 }
