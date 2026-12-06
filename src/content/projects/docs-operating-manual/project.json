@@ -1,6 +1,7 @@
 {
   "id": "docs-operating-manual",
   "title": "Docs & Operating Manual",
+  "lastUpdated": "2026-12-06",
   "subtitle": "Powers a multi-site markdown knowledge base—uniting the Platform Guide, Operating Manual SOPs, and public/in-app Help—with Mermaid diagrams and interactive VPC charts.",
   "description": "Delivers a shared multi-site documentation engine with static markdown registries, auto-generated tables of contents, previous/next pagers, Mermaid flowcharts, Value Proposition Canvas charts, and both public and authenticated help routes.",
   "chip": "Workspace & Collaboration",

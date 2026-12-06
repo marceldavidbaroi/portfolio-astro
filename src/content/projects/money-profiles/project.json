@@ -1,6 +1,7 @@
 {
   "id": "money-profiles",
   "title": "Money Profiles",
+  "lastUpdated": "2026-12-06",
   "subtitle": "Maps every People role to a unified money profile and governs which counterparties receive a cashbook versus bills-only settlement.",
   "description": "Serves as the identity bridge between People and Money & Treasury. Uniquely keys every financial party by tenant, party type, and subject ID, auto-provisioning cashbooks only for cashbook-enabled roles while keeping vendors, cargo partners, and delivery recipients cleanly separated.",
   "chip": "Money & Treasury",

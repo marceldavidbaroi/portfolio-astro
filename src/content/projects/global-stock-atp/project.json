@@ -1,6 +1,7 @@
 {
   "id": "global-stock-atp",
   "title": "Global Stock & ATP",
+  "lastUpdated": "2026-12-06",
   "subtitle": "Maintains a single parent-owned warehouse inventory pool across hierarchical bins with audited stock movements and zero-overselling availability checks.",
   "description": "Unifies warehouse inventory, bin locations, and Available-to-Promise (ATP) stock checks across wholesale and dropship sales channels. Tracks every lot from inbound put-away through bin transfers, grade changes, physical cycle counts, and FIFO bill deductions on one append-only movement ledger.",
   "chip": "Procurement & Stock",

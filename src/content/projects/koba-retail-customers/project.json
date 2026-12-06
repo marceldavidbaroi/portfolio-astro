@@ -1,6 +1,7 @@
 {
   "id": "koba-retail-customers",
   "title": "Koba Customer Analytics",
+  "lastUpdated": "2026-12-06",
   "subtitle": "Phone-keyed customer directory, repeat-order frequency classification, and brand/product demand analytics.",
   "description": "Aggregates K-Beauty retail order history by customer phone number via PostgreSQL RPCs to surface total spend, repeat-purchase cadence, brand affinity, and top-purchased SKUs for internal staff.",
   "chip": "K-Beauty (Koba)",

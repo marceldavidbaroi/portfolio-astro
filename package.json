@@ -7,9 +7,10 @@
   },
   "scripts": {
     "sync:media": "python3 scripts/sync-media-orientations.py",
+    "sync:dates": "node scripts/sync-project-dates.mjs",
     "export:cv": "node scripts/export-master-cv.mjs",
     "dev": "astro dev",
-    "build": "astro build",
+    "build": "node scripts/sync-project-dates.mjs && astro build",
     "preview": "astro preview",
     "astro": "astro",
     "deploy": "wrangler logout && wrangler login && astro build && wrangler pages deploy dist --project-name=marceldavidbaroi --commit-dirty=true"

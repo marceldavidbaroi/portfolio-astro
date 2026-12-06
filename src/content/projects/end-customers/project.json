@@ -1,6 +1,7 @@
 {
   "id": "end-customers",
   "title": "End Customers",
+  "lastUpdated": "2026-12-06",
   "subtitle": "Manages saved delivery recipient profiles—names, primary and secondary phones, districts, and street addresses—for retail and dropship orders.",
   "description": "Maintains reusable end-customer delivery profiles separate from B2B accounts-receivable customer groups. Supports fast search by name, phone, district, or address, parent-tenant filtering across child brands, and one-click phone copy in a read-only detail drawer.",
   "chip": "People",

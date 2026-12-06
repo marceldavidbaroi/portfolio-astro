@@ -5,6 +5,7 @@ import CaseBenefitMatrix from './CaseBenefitMatrix.astro';
 import type { BenefitMatrixItem, Problem, ProductContext } from '../../types/project';
 import type { NodeKind, ResolvedChildGroup } from '../../lib/catalog';
 import type { ArchitectureData, DomainContext } from '../../lib/projectSchema';
+import { formatProjectDate } from '../../lib/projectView';
 
 interface Diagram {
 	id: string;
@@ -282,7 +283,12 @@ const show = hasProductCopy || hasVpcBlock || hasStoryBlocks || hasKernels || ha
 												<a class="submodule-list__card is-link" href={`/work/${item.slug}`}>
 													<div class="submodule-list__head">
 														<strong class="submodule-list__title">{item.title}</strong>
-														<span class="submodule-list__arrow font-mono" aria-hidden="true">→</span>
+														<span class="submodule-list__meta font-mono">
+															{item.lastUpdated && (
+																<span class="submodule-list__date">Updated {formatProjectDate(item.lastUpdated)}</span>
+															)}
+															<span class="submodule-list__arrow" aria-hidden="true">→</span>
+														</span>
 													</div>
 													{shortDesc && <p class="submodule-list__desc">{shortDesc}</p>}
 												</a>
@@ -393,6 +399,19 @@ const show = hasProductCopy || hasVpcBlock || hasStoryBlocks || hasKernels || ha
 		align-items: baseline;
 		justify-content: space-between;
 		gap: 0.5rem;
+	}
+
+	.submodule-list__meta {
+		display: inline-flex;
+		align-items: baseline;
+		gap: 0.5rem;
+		flex-shrink: 0;
+	}
+
+	.submodule-list__date {
+		font-size: 0.68rem;
+		color: var(--ink-muted, var(--text-muted));
+		letter-spacing: 0.04em;
 	}
 
 	.submodule-list__title {

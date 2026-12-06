@@ -1,5 +1,6 @@
 ---
 import type { ProjectListItem } from '../../lib/projectView';
+import { formatProjectDate } from '../../lib/projectView';
 
 interface Props {
 	projects: ProjectListItem[];
@@ -49,6 +50,7 @@ for (const project of projects) {
 			const project = rootNode.project;
 			const modules = rootNode.children;
 			const submoduleTotal = modules.reduce((sum, m) => sum + m.children.length, 0);
+			const rootUpdated = formatProjectDate(project.lastUpdated);
 
 			return (
 				<div
@@ -66,6 +68,7 @@ for (const project of projects) {
 								</span>
 								{project.chip && <span class="label font-mono card-chip">{project.chip}</span>}
 								{project.timeline && <span class="feature-meta font-mono">{project.timeline}</span>}
+								{rootUpdated && <span class="feature-meta font-mono">Updated {rootUpdated}</span>}
 								{project.status && <span class="badge-status font-mono">{project.status}</span>}
 							</div>
 							<div class="feature-title-row">
@@ -95,6 +98,7 @@ for (const project of projects) {
 									const mod = modNode.project;
 									const submodules = modNode.children;
 									const modSummary = mod.subtitle || mod.description;
+									const modUpdated = formatProjectDate(mod.lastUpdated);
 
 									return (
 										<li
@@ -108,6 +112,7 @@ for (const project of projects) {
 														<div class="tree-item-kicker font-mono">
 															<span class="drawer-chevron" aria-hidden="true">▾</span>
 															<span>Module · {submodules.length} {submodules.length === 1 ? 'submodule' : 'submodules'}</span>
+															{modUpdated && <span class="tree-item-date">· Updated {modUpdated}</span>}
 														</div>
 														<div class="tree-item-head">
 															<a
@@ -133,6 +138,7 @@ for (const project of projects) {
 														{submodules.map((subNode) => {
 															const sub = subNode.project;
 															const subSummary = sub.subtitle || sub.description;
+															const subUpdated = formatProjectDate(sub.lastUpdated);
 															return (
 																<li
 																	class="tree-node tree-node--submodule catalog-item"
@@ -142,6 +148,7 @@ for (const project of projects) {
 																	<a class="tree-item tree-item--submodule" href={`/work/${sub.slug}`}>
 																		<div class="tree-item-kicker font-mono">
 																			<span>Submodule</span>
+																			{subUpdated && <span class="tree-item-date">· Updated {subUpdated}</span>}
 																		</div>
 																		<div class="tree-item-head">
 																			<span class="tree-item-title font-sans">{sub.title}</span>
@@ -158,6 +165,7 @@ for (const project of projects) {
 												<a class="tree-item tree-item--module tree-item--leaf" href={`/work/${mod.slug}`}>
 													<div class="tree-item-kicker font-mono">
 														<span>Module</span>
+														{modUpdated && <span class="tree-item-date">· Updated {modUpdated}</span>}
 													</div>
 													<div class="tree-item-head">
 														<span class="tree-item-title font-sans">{mod.title}</span>

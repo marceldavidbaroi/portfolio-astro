@@ -11,6 +11,7 @@ interface Links {
 }
 
 import type { NodeKind } from '../../lib/catalog';
+import { formatProjectDate } from '../../lib/projectView';
 
 interface Props {
 	title: string;
@@ -20,6 +21,7 @@ interface Props {
 	classLabel: string;
 	role?: string;
 	timeline?: string;
+	lastUpdated?: string;
 	description?: string;
 	links?: Links;
 	hasActions: boolean;
@@ -47,6 +49,7 @@ const {
 	classLabel,
 	role,
 	timeline,
+	lastUpdated,
 	links,
 	hasActions,
 	live,
@@ -67,6 +70,7 @@ const {
 
 const visibleStack = stack.slice(0, 5);
 const stackOverflow = stack.length - visibleStack.length;
+const formattedLastUpdated = formatProjectDate(lastUpdated);
 ---
 
 <div class="case-hero-band">
@@ -106,6 +110,12 @@ const stackOverflow = stack.length - visibleStack.length;
 			<div class="meta-pill">
 				<span class="meta-label">Timeline:</span>
 				<span class="meta-val">{timeline}</span>
+			</div>
+		)}
+		{formattedLastUpdated && (
+			<div class="meta-pill">
+				<span class="meta-label">Updated:</span>
+				<span class="meta-val">{formattedLastUpdated}</span>
 			</div>
 		)}
 	</div>

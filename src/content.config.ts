@@ -123,6 +123,10 @@ const projects = defineCollection({
 		// Project Lifecycle & Role Metadata
 		role: z.string().optional(),
 		timeline: z.string().optional(),
+		lastUpdated: z
+			.string()
+			.regex(/^\d{4}-\d{2}-\d{2}$/, 'lastUpdated must be YYYY-MM-DD')
+			.optional(),
 		status: z.string().optional().default('Completed'),
 		classification: z.string().optional().default('🔒 Proprietary Enterprise IP'),
 		platformType: z.enum(['desktop', 'mobile']).default('desktop'),

@@ -340,6 +340,7 @@ function formatProjects() {
       p.chip,
       p.timeline,
       p.status,
+      p.lastUpdated ? `Updated ${p.lastUpdated}` : null,
     ].filter(Boolean);
     lines.push(headerParts.join(' · '));
 

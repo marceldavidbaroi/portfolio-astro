@@ -1,6 +1,7 @@
 {
   "id": "thrift-mobile-warehouse",
   "title": "Mobile Warehouse & Audit App",
+  "lastUpdated": "2026-12-06",
   "subtitle": "Capacitor 8 Android warehouse app for ML Kit barcode scanning, camera garment intake, and shelf/box physical stock audits.",
   "description": "Extends the Thrift vertical to warehouse floor operators via a Quasar + Capacitor 8 Android app sharing the live Supabase backend. Supports continuous shipment-and-box garment registration with ML Kit barcode scanning and Cloudinary camera uploads, single/continuous barcode lookup, shelf-level physical stock auditing, native Google Sign-In, and English/Bengali localization.",
   "chip": "Thrift Vertical",

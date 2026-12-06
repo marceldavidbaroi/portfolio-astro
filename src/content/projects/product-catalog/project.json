@@ -1,6 +1,7 @@
 {
   "id": "product-catalog",
   "title": "Product Catalog",
+  "lastUpdated": "2026-12-06",
   "subtitle": "Maintains a parent-scoped master SKU, brand, and category catalog shared across wholesale, procurement, and storefront channels.",
   "description": "Centralizes master product records, barcodes, brand and category taxonomies, package weights, and currency-paired reference pricing at the parent company level. Supports cursor-paginated catalog search, bulk CSV/Excel sheet imports, and shared visibility across child brands and sales desks without duplicating SKUs or mixing catalog metadata with live warehouse stock.",
   "chip": "Shop & Order",

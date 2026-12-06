@@ -271,6 +271,7 @@ export async function getAllProjects(): Promise<Project[]> {
 					title: child?.data.title ?? item.slug,
 					subtitle: child?.data.subtitle,
 					description: child?.data.description ?? '',
+					lastUpdated: child?.data.lastUpdated,
 					kernels: child?.data.domainContext?.kernels ?? [],
 					scopes: child?.data.domainContext?.scopes ?? [],
 					submoduleCount,

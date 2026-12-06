@@ -1,6 +1,7 @@
 {
   "id": "wholesale",
   "title": "Wholesale",
+  "lastUpdated": "2026-12-06",
   "subtitle": "Composes and issues B2B and walk-in wholesale bills from parent warehouse stock with take, condition, and FIFO fulfillment.",
   "description": "Powers in-hand B2B trade and counter sales on top of the shared warehouse and money engines. Supports take (credit), condition (consignment), and walk-in billing, converts storefront catalog orders into issued bills with FIFO lot deduction, and keeps unpaid condition stock separate from recognized sales.",
   "chip": "Shop & Order",

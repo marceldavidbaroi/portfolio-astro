@@ -1,6 +1,7 @@
 {
   "id": "thrift-stock-barcodes",
   "title": "Thrift Stock, Barcodes & Hang-Tags",
+  "lastUpdated": "2026-12-06",
   "subtitle": "Sequential barcode pool generation, one-off garment catalog with measurements and holds, and configurable hang-tag printing.",
   "description": "Manages the full lifecycle of individual thrift garments from sequential bulk barcode generation and garment registration with inch measurements and fabric stretch, through inline pricing, hold/release reservations, CSV export, and per-shipment marketing hang-tag printing.",
   "chip": "Thrift Vertical",

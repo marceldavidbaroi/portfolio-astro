@@ -20,6 +20,7 @@ export type ProjectListItem = {
 	platformType: 'desktop' | 'mobile';
 	role?: string;
 	timeline?: string;
+	lastUpdated?: string;
 	status?: string;
 	contributionBadge: string;
 	listMetric: ImpactMetric | null;
@@ -218,6 +219,22 @@ export function resolveProductForDetail(data: ProjectData): ProductContext {
 	return data.product;
 }
 
+/** Format an ISO YYYY-MM-DD date string for editorial display (e.g. "Dec 6, 2026"). */
+export function formatProjectDate(isoDate?: string): string | undefined {
+	if (!isoDate) return undefined;
+	const match = /^(\d{4})-(\d{2})-(\d{2})$/.exec(isoDate.trim());
+	if (!match) return isoDate;
+	const [, y, m, d] = match;
+	const date = new Date(Date.UTC(Number(y), Number(m) - 1, Number(d)));
+	if (Number.isNaN(date.getTime())) return isoDate;
+	return date.toLocaleDateString('en-US', {
+		month: 'short',
+		day: 'numeric',
+		year: 'numeric',
+		timeZone: 'UTC',
+	});
+}
+
 export function toProjectListItem(entry: Project | CollectionEntry<'projects'>): ProjectListItem {
 	const { data } = entry;
 	const proj = entry as Partial<Project>;
@@ -239,6 +256,7 @@ export function toProjectListItem(entry: Project | CollectionEntry<'projects'>):
 		platformType: data.platformType,
 		role: data.role,
 		timeline: data.timeline,
+		lastUpdated: data.lastUpdated,
 		status: data.status,
 		contributionBadge: (data.contribution?.label ?? '').trim(),
 		listMetric: pickListMetric(myImpact),

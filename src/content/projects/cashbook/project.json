@@ -1,6 +1,7 @@
 {
   "id": "cashbook",
   "title": "Cashbook",
+  "lastUpdated": "2026-12-06",
   "subtitle": "Tracks real-money balances across company tills, bank locations, and party accounts with multi-currency FX lots.",
   "description": "Manages cashbooks, physical or logical cash locations, and currency bundles for the company, customers, couriers, suppliers, and investors. Records deposits, withdrawals, and point-to-point or cross-currency transfers with server-resolved books exchange rates and an immutable movement ledger.",
   "chip": "Money & Treasury",

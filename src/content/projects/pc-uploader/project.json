@@ -1,6 +1,7 @@
 {
   "id": "pc-uploader",
   "title": "PC Uploader",
+  "lastUpdated": "2026-12-06",
   "subtitle": "Validates UK supplier Excel catalogs, extracts embedded product images, normalizes naming and pack rules, and upserts full product records into the catalog.",
   "description": "Lets operations staff drop a UK wholesale supplier's Excel catalog, verify all 14 required column headers before execution, and run a full catalog upsert. Extracts embedded spreadsheet images to cloud storage, normalizes product names and pack quantities, flags hazardous items, and logs every upload.",
   "chip": "Catalog Scrapers & Uploaders",

@@ -325,6 +325,12 @@
           ]
         }
       ]
+    },
+    {
+      "slug": "portfolio-astro",
+      "featured": false,
+      "showInWorkGrid": true,
+      "children": []
     }
   ]
 }

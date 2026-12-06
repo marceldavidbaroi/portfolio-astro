@@ -1,6 +1,7 @@
 {
   "id": "wts-uploader",
   "title": "WTS Uploader",
+  "lastUpdated": "2026-12-06",
   "subtitle": "Validates UK supplier stock spreadsheets, converts pack counts into sellable units, filters out zero-stock rows, and syncs availability and GBP pricing.",
   "description": "Lets operations staff drop a UK wholesale supplier's Excel stock list, verify all six required headers before execution, and sync GBP unit prices, case-based minimum order quantities, and available unit counts into the catalog. Automatically filters out zero-stock rows, cleans product titles, and marks missing items unavailable.",
   "chip": "Catalog Scrapers & Uploaders",

@@ -1,6 +1,7 @@
 {
   "id": "global-reference-settings",
   "title": "Global Reference & Settings",
+  "lastUpdated": "2026-12-06",
   "subtitle": "Maintains shared currencies, country markets, payment methods, and units of measure across all companies.",
   "description": "Provides one platform-wide set of reference lists—such as currencies (BDT, USD, KRW), sourcing markets, Bangladesh and international payment methods, and measurement units—managed by platform admins and shared read-only with every company workspace.",
   "chip": "Multi-Tenancy & Access",

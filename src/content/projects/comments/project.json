@@ -1,6 +1,7 @@
 {
   "id": "comments",
   "title": "Comments",
+  "lastUpdated": "2026-12-06",
   "subtitle": "Embeds plain-text, tenant-isolated team notes onto any operational record without foreign-key coupling to host domain tables.",
   "description": "Provides a reusable polymorphic commenting kernel keyed by tenant, entity type, and text entity ID, with RPC-only writes, chronological partial-indexed reads, and author-only soft deletion.",
   "chip": "Workspace & Collaboration",

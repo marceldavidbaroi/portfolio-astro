@@ -1,6 +1,7 @@
 {
   "id": "proxy-customer-portal",
   "title": "Customer Requests & Portal",
+  "lastUpdated": "2026-12-06",
   "subtitle": "Self-service portal where proxy-purchase clients submit product link requests, track fulfillment lines, and view packed bundles and bills.",
   "description": "Gives external buying clients a dedicated portal to draft product-link purchase requests with store-specific instructions, lock and submit them for operator review, and track every item through fulfillment, packed bundles, and AR invoices.",
   "chip": "Proxy Purchase",

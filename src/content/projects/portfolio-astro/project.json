@@ -1,6 +1,103 @@
 {
   "id": "portfolio-astro",
   "title": "Portfolio Astro",
-  "description": "",
-  "featured": false
+  "subtitle": "Editorial stationery portfolio and multi-perspective case-study engine with hierarchical project topology and automated CV sync.",
+  "description": "Architected a static editorial portfolio and hierarchical case-study platform delivering 64+ project pages and 4 audience-tailored homepage modes with minimal client JavaScript, using Astro 7, Zod-validated content collections, and automated CV-export pipelines.",
+  "chip": "Web Architecture & UI",
+  "order": 2,
+  "featured": false,
+  "role": "Sole Author & Architect",
+  "timeline": "2026 — Present",
+  "lastUpdated": "2026-12-07",
+  "status": "Active Production",
+  "classification": "Independent · Personal Portfolio",
+  "platformType": "desktop",
+  "ownership": "owned",
+  "contribution": {
+    "mode": "owner",
+    "startedFrom": "scratch",
+    "myShare": "lead",
+    "teamSize": 1,
+    "label": "Sole Author & Architect",
+    "headline": "Designed and built the entire portfolio platform from scratch—spanning the editorial stationery design system, 4-mode homepage, Zod-validated project hierarchy, and automated master CV generator.",
+    "scope": [
+      "Editorial stationery design system with Light/Dark themes and four audience-specific homepage perspective modes",
+      "Schema-validated project topology supporting standalone apps as well as multi-tier suite, module, and submodule trees",
+      "Interactive command palette, client-side view transitions, and progressive Mermaid architecture diagram rendering",
+      "Automated build-time scripts for master CV text generation and media orientation/aspect-ratio syncing"
+    ]
+  },
+  "myImpact": [
+    {
+      "label": "Platform Scale",
+      "value": "20 Routes · 68 Components",
+      "detail": "Static multi-page site covering work case studies, career timeline, academic transcripts, ML thesis benchmarks, galleries, and civic archive.",
+      "attribution": "personal"
+    },
+    {
+      "label": "Audience Adaptation",
+      "value": "4 Shareable Perspective Modes",
+      "detail": "URL-synced Developer, Educator, Researcher, and Stories modes adapt hero copy, backdrop tokens, color washes, and page sections.",
+      "attribution": "personal"
+    },
+    {
+      "label": "Structured Content",
+      "value": "7 Typed Content Collections",
+      "detail": "Build-time Zod schemas validate every project, narrative, architecture spec, value canvas, and catalog link before deployment.",
+      "attribution": "personal"
+    },
+    {
+      "label": "Single Source of Truth",
+      "value": "Automated Master CV Export",
+      "detail": "One command compiles all career, project, education, and research records into an AI-ready plain-text master CV.",
+      "attribution": "personal"
+    }
+  ],
+  "product": {
+    "summary": "A fast, editorial-grade personal portfolio built to let engineering recruiters, academic reviewers, and collaborators triage deep technical work in seconds—combining a calm stationery aesthetic, a 4-mode homepage switcher, and a structured case-study engine that scales from standalone apps to 60+ module ERP hierarchies.",
+    "tagline": "Editorial stationery clarity meets schema-driven engineering case studies.",
+    "problem": "Standard developer portfolios force every visitor—engineering leads, academic researchers, and teaching teams—into one generic layout and let resume text drift out of sync with live project case studies.",
+    "valueProposition": {
+      "targetCustomer": "Engineering recruiters, hiring managers, and technical reviewers",
+      "showCanvas": true,
+      "items": []
+    }
+  },
+  "stack": [
+    "Astro 7",
+    "TypeScript",
+    "Zod",
+    "CSS Custom Properties",
+    "Cloudflare Pages",
+    "Wrangler"
+  ],
+  "techStack": {
+    "frontend": [
+      "Astro 7.2",
+      "TypeScript 6",
+      "Scoped CSS & Design Tokens",
+      "Astro ClientRouter",
+      "Mermaid (Lazy Client Rendering)"
+    ],
+    "mobile_hardware": [],
+    "backend": [
+      "Zod Build-Time Schema Validation",
+      "Static Site Generation (SSG)"
+    ],
+    "database": [
+      "7 Typed Content Collections (JSON & Markdown)",
+      "Central Catalog Topology Registry"
+    ],
+    "devops": [
+      "Cloudflare Pages",
+      "Wrangler CLI",
+      "Node & Python Content Sync Scripts"
+    ]
+  },
+  "links": {
+    "liveDemo": "https://marceldavidbaroi.pages.dev",
+    "github": "https://github.com/marceldavidbaroi/portfolio-astro"
+  },
+  "images": [],
+  "visualAssets": {}
 }

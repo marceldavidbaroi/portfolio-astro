@@ -1,6 +1,7 @@
 {
   "id": "tags",
   "title": "Tags",
+  "lastUpdated": "2026-12-06",
   "subtitle": "Provides a category-scoped taxonomy for warehouse stock grades, lot condition labels, and operational classifications.",
   "description": "Manages structured tag categories and reusable labels scoped by module and domain code. Powers warehouse stock grading, grade-change stock movements, and return disposition workflows from a single database-backed taxonomy with deduplicated client caching.",
   "chip": "Procurement & Stock",

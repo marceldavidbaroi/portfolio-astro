@@ -1,6 +1,7 @@
 {
   "id": "bills-pays",
   "title": "Bills & Pays",
+  "lastUpdated": "2026-12-06",
   "subtitle": "Unifies accounts receivable, accounts payable, and multi-bill cash settlements on one auditable money-bill bridge.",
   "description": "Manages the full obligation-to-settlement lifecycle across customer invoices, vendor bills, and multi-bill payments. Links every cash receipt or payout to exact bill allocations with frozen issued line items, same-currency payment enforcement, and atomic payment reversals.",
   "chip": "Money & Treasury",

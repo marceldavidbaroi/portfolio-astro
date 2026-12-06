@@ -1,6 +1,7 @@
 {
   "id": "proxy-cargo-fulfillment",
   "title": "Cargo Flights & Bundle Packing",
+  "lastUpdated": "2026-12-06",
   "subtitle": "Groups UK-received items into air-cargo shipments, reconciles BD warehouse arrival, and packs weighed customer delivery bundles.",
   "description": "Manages the international freight and Bangladesh warehouse leg of Proxy Purchase. Allocates verified UK units onto cargo flights, records BD arrival and transit losses, and packs arrived stock into weighed customer bundles with strict quantity-conservation and AR-billing guards.",
   "chip": "Proxy Purchase",

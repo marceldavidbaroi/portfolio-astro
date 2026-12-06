@@ -1,0 +1,83 @@
+{
+  "labels": {
+    "title": "Portfolio Astro — Value Proposition Canvas",
+    "valueProposition": "Editorial Stationery UI + Multi-Perspective Case-Study Engine",
+    "customerSegment": "Engineering Recruiters, Academic Reviewers & Portfolio Maintainer"
+  },
+  "customerJobs": [
+    {
+      "title": "Triage engineering competency in 30 seconds",
+      "note": "Verify exact role, ownership, scale numbers, and architectural trade-offs without reading walls of prose."
+    },
+    {
+      "title": "Inspect relevant background by discipline",
+      "note": "Jump straight to software case studies, STEM teaching history, or deep-learning thesis benchmarks."
+    },
+    {
+      "title": "Keep web portfolio and CV text synchronized",
+      "note": "Update project metrics or career roles once and keep downloadable CV context accurate automatically."
+    }
+  ],
+  "pains": [
+    {
+      "title": "Generic one-size-fits-all portfolios",
+      "note": "Engineering, teaching, and ML research blur together on a single static homepage."
+    },
+    {
+      "title": "Unclear personal contribution on team projects",
+      "note": "Product-wide metrics hide what the candidate personally designed, built, or improved."
+    },
+    {
+      "title": "Resume and portfolio drift",
+      "note": "Manually editing separate CV text files leads to outdated dates, counts, and descriptions."
+    }
+  ],
+  "gains": [
+    {
+      "title": "Four shareable audience modes",
+      "note": "Tailored URLs (?mode=developer|educator|researcher|stories) adapt the hero, palette, and sections on load."
+    },
+    {
+      "title": "Standardized Google XYZ & ownership proof",
+      "note": "Every project card and deep dive separates personal impact from product context and lists concrete decisions."
+    },
+    {
+      "title": "One-command master CV synchronization",
+      "note": "A single export pipeline compiles all verified portfolio records into an AI-ready plain-text CV."
+    }
+  ],
+  "productsAndServices": [
+    {
+      "title": "Editorial Stationery Design System",
+      "note": "High-contrast warm paper/ink typography, Light/Dark themes, and subtle mode-specific color washes."
+    },
+    {
+      "title": "Schema-Validated Case-Study Engine",
+      "note": "Supports standalone projects and deep multi-tier suite/module/submodule trees with Mermaid diagrams."
+    },
+    {
+      "title": "Navigation & Sync Tooling",
+      "note": "Keyboard-first command palette (Cmd+K), work category filters, media dimension sync, and master CV exporter."
+    }
+  ],
+  "painRelievers": [
+    {
+      "title": "URL-synced mode switcher",
+      "note": "Lets job applications, lab inquiries, and teaching pitches link directly to the most relevant homepage view."
+    },
+    {
+      "title": "Build-time Zod enforcement",
+      "note": "Catches missing metrics, broken catalog links, and unverified ownership claims before deployment."
+    }
+  ],
+  "gainCreators": [
+    {
+      "title": "Near-zero JS static delivery",
+      "note": "Pure Astro HTML/CSS with lazy-loaded diagrams ensures instant navigation across 20+ routes."
+    },
+    {
+      "title": "Unified content-to-CV pipeline",
+      "note": "Eliminates duplicate data entry across web pages and plain-text resume context."
+    }
+  ]
+}

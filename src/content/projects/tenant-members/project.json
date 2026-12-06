@@ -1,6 +1,7 @@
 {
   "id": "tenant-members",
   "title": "Tenant Members",
+  "lastUpdated": "2026-12-06",
   "subtitle": "Manages each company's internal team roster, role assignments, investor-profile links, and active workspace access.",
   "description": "Governs company-level user memberships and role-tier guardrails across internal operators and linked capital partners. Maps every member to a base membership tier or custom workspace role, links investor accounts to capital profiles, and protects owner and manager memberships from unauthorized removal.",
   "chip": "People",

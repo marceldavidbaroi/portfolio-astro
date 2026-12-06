@@ -1,6 +1,7 @@
 {
   "id": "proxy-uk-parcels-complaints",
   "title": "UK Parcels & Complaint Resolution",
+  "lastUpdated": "2026-12-06",
   "subtitle": "Tracks incoming UK courier parcels from batch tracking IDs, verifies good-condition quantities, and resolves missing, damaged, or wrong-item claims.",
   "description": "Bridges supplier checkout and international freight by turning batch tracking numbers into receivable UK origin parcels. Verifies good-condition units per purchase batch, logs five discrepancy types with return tracking, and routes refunds or write-offs to Store AP credit notes.",
   "chip": "Proxy Purchase",

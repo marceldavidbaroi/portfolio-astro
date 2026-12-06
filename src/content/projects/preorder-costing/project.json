@@ -1,6 +1,7 @@
 {
   "id": "preorder-costing",
   "title": "Pre-Order Costing File",
+  "lastUpdated": "2026-12-06",
   "subtitle": "Prepares URL-sourced pre-order costing sheets across Admin, Staff, Viewer, and Customer roles with tiered cargo rates and customer-facing offer views.",
   "description": "Manages standalone pre-order costing files for custom or website-sourced items outside the master SKU catalog. Supports 1kg/2kg tiered cargo rates, FX conversion, admin and customer profit margins, per-file viewer access grants, and dedicated storefront offer previews for customers.",
   "chip": "Shop & Order",

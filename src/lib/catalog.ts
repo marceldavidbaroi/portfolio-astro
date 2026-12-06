@@ -52,6 +52,7 @@ export type ResolvedChildItem =
 			title: string;
 			subtitle?: string;
 			description: string;
+			lastUpdated?: string;
 			kernels: string[];
 			scopes: string[];
 			submoduleCount?: number;

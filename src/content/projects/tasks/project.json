@@ -1,6 +1,7 @@
 {
   "id": "tasks",
   "title": "Tasks",
+  "lastUpdated": "2026-12-06",
   "subtitle": "Bullet Journal-inspired internal work tracking for actionable tasks, date-bound events, and shared operational notes.",
   "description": "Powers internal app-scoped work tracking across tasks, events, and notes using Ryder Carroll's Bullet Journal signifiers, database-enforced entry rules, keyset cursor pagination, and owner-managed project grouping.",
   "chip": "TradeFlow BD · Module",
