@@ -1,5 +1,35 @@
 {
   "id": "wts-uploader",
   "title": "WTS Uploader",
-  "description": ""
+  "subtitle": "Validates UK supplier stock spreadsheets, converts pack counts into sellable units, filters out zero-stock rows, and syncs availability and GBP pricing.",
+  "description": "Lets operations staff drop a UK wholesale supplier's Excel stock list, verify all six required headers before execution, and sync GBP unit prices, case-based minimum order quantities, and available unit counts into the catalog. Automatically filters out zero-stock rows, cleans product titles, and marks missing items unavailable.",
+  "chip": "Catalog Scrapers & Uploaders",
+  "order": 3,
+  "featured": false,
+  "platformType": "desktop",
+  "ownership": "owned",
+  "domainContext": {
+    "kernels": ["access"],
+    "scopes": ["app"],
+    "dataDomains": ["products", "vendors", "catalog_refresh_log"],
+    "invariants": [
+      "Every active row must carry a product code, barcode, and description, with all six required headers verified in a live preview before the pipeline can run.",
+      "Available unit count is computed by multiplying available cases by pack size, while pack size sets the minimum order quantity; rows with available count at or below zero are excluded.",
+      "Products present in the filtered sheet are marked available on sync, and any scoped supplier product absent from the file (including zero-stock rows) is automatically marked unavailable."
+    ]
+  },
+  "product": {
+    "summary": "A local upload desk for refreshing a UK wholesale supplier's stock list from Excel spreadsheets. Operators verify the header row and six required columns in a live preview, then run a backed-up pipeline that computes sellable unit counts from case packs, normalizes product titles, syncs GBP pricing and availability, and logs each upload.",
+    "tagline": "Header-verified UK supplier stock sync with case-to-unit conversion and zero-stock filtering."
+  },
+  "stack": [
+    "Python",
+    "Streamlit",
+    "OpenPyXL",
+    "Supabase",
+    "PostgreSQL"
+  ],
+  "links": {},
+  "images": [],
+  "visualAssets": {}
 }

@@ -1,5 +1,35 @@
 {
   "id": "elf-uploader",
   "title": "ELF Uploader",
-  "description": ""
+  "subtitle": "Validates UK supplier stock spreadsheets and runs update-only price, availability, and pack-size syncs without altering core catalog identities.",
+  "description": "Lets operations staff drop a UK supplier stock spreadsheet, verify required column headers before execution, and sync GBP prices, stock availability, and minimum order quantities into the UK catalog. Uses update-only matching by normalized barcode or prefix-stripped model code so core product records stay intact and missing items are automatically marked unavailable.",
+  "chip": "Catalog Scrapers & Uploaders",
+  "order": 1,
+  "featured": false,
+  "platformType": "desktop",
+  "ownership": "owned",
+  "domainContext": {
+    "kernels": ["access"],
+    "scopes": ["app"],
+    "dataDomains": ["products", "vendors", "catalog_refresh_log"],
+    "invariants": [
+      "Syncs are strictly update-only within the scoped UK supplier catalog: no new products are inserted, and product codes, barcodes, names, brands, and categories are never overwritten.",
+      "Catalog matching checks normalized barcodes first (stripping Excel float suffixes and leading zeros) and falls back to model numbers with vendor brand prefixes (such as RE- or REV-) stripped in memory.",
+      "Any scoped supplier product absent from the uploaded stock sheet is automatically marked unavailable so discontinued lines cannot be ordered."
+    ]
+  },
+  "product": {
+    "summary": "A local upload desk for refreshing a UK wholesale supplier's stock list from Excel or CSV files. Operators verify the header row and required columns in a live preview, then run a backed-up, update-only sync that refreshes GBP prices, pack sizes, and availability while logging each upload.",
+    "tagline": "Header-verified, update-only UK supplier stock sync from Excel or CSV."
+  },
+  "stack": [
+    "Python",
+    "Streamlit",
+    "OpenPyXL",
+    "Supabase",
+    "PostgreSQL"
+  ],
+  "links": {},
+  "images": [],
+  "visualAssets": {}
 }

@@ -1,5 +1,37 @@
 {
   "id": "freshness-check",
   "title": "Freshness Check",
-  "description": ""
+  "subtitle": "Tracks every supplier spreadsheet upload and web scrape in an append-only refresh log and surfaces per-vendor currency directly on admin shop cards.",
+  "description": "Gives operations teams instant visibility into how current each supplier catalog is before orders are taken. Records every spreadsheet upload and web scrape with its filename or source, updated product count, and run duration, then resolves the latest refresh date per vendor onto the storefront management screen.",
+  "chip": "Catalog Scrapers & Uploaders",
+  "order": 4,
+  "featured": false,
+  "platformType": "desktop",
+  "ownership": "owned",
+  "domainContext": {
+    "kernels": ["access"],
+    "scopes": ["app"],
+    "dataDomains": ["catalog_refresh_log", "shops", "vendors"],
+    "invariants": [
+      "Every refresh log entry enforces a strict payload rule: upload events must record an uploaded filename, while scrape events must record a source URL.",
+      "Refresh logging is non-blocking—if writing to the audit log fails, the catalog sync still completes without aborting.",
+      "When resolving freshness for a supplier with multiple ingestion paths, the latest spreadsheet upload takes precedence over earlier web scrapes."
+    ]
+  },
+  "product": {
+    "summary": "Freshness Check connects background catalog ingestion runs to the storefront admin desk. Each spreadsheet upload or web scrape logs its timestamp, updated count, and duration, and the shop management screen displays the latest refresh date and source file per supplier so staff can spot stale catalogs immediately.",
+    "tagline": "Per-vendor catalog freshness tracking across spreadsheet uploads and web scrapes."
+  },
+  "stack": [
+    "Vue 3.5",
+    "Quasar 2",
+    "TypeScript",
+    "TanStack Query",
+    "Python",
+    "Supabase",
+    "PostgreSQL"
+  ],
+  "links": {},
+  "images": [],
+  "visualAssets": {}
 }

@@ -1,5 +1,38 @@
 {
   "id": "catalog-scrapers-uploaders",
   "title": "Catalog Scrapers & Uploaders",
-  "description": ""
+  "subtitle": "Automates UK supplier catalog ingestion across header-verified spreadsheet uploaders, web scrapers, and shop-level freshness tracking.",
+  "description": "Coordinates four supplier-ingestion tools—update-only stock sync, full Excel catalog upsert with embedded image extraction, case-to-unit stock conversion, and per-vendor freshness tracking—so UK supplier GBP pricing, pack sizes, and availability stay current without corrupting master SKUs.",
+  "chip": "TradeFlow BD · Module",
+  "order": 7,
+  "featured": false,
+  "platformType": "desktop",
+  "ownership": "owned",
+  "domainContext": {
+    "kernels": ["access"],
+    "scopes": ["app"],
+    "dataDomains": ["products", "vendors", "shops", "catalog_refresh_log"],
+    "invariants": [
+      "Every spreadsheet uploader validates required column headers in a live preview and backs up the previous source file before running any database sync.",
+      "Unresolved Excel formulas are stripped during parsing, and each supplier pipeline enforces its own safety boundary—either strictly update-only on price and availability or full upsert with barcode and product-code matching.",
+      "Every completed upload or web scrape appends a non-blocking record to the catalog refresh log so storefront admins can see per-vendor currency at a glance."
+    ]
+  },
+  "product": {
+    "summary": "Keeps UK wholesale supplier catalogs synchronized with TradeFlow BD through local header-verified spreadsheet uploaders and automated refresh logging—bridging supplier stock files, image extraction, unit normalization, and storefront freshness visibility.",
+    "tagline": "Header-verified supplier catalog syncs and storefront freshness tracking."
+  },
+  "stack": [
+    "Python",
+    "Streamlit",
+    "OpenPyXL",
+    "Vue 3.5",
+    "Quasar 2",
+    "TypeScript",
+    "Supabase",
+    "PostgreSQL"
+  ],
+  "links": {},
+  "images": [],
+  "visualAssets": {}
 }

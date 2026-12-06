@@ -1,5 +1,35 @@
 {
   "id": "pc-uploader",
   "title": "PC Uploader",
-  "description": ""
+  "subtitle": "Validates UK supplier Excel catalogs, extracts embedded product images, normalizes naming and pack rules, and upserts full product records into the catalog.",
+  "description": "Lets operations staff drop a UK wholesale supplier's Excel catalog, verify all 14 required column headers before execution, and run a full catalog upsert. Extracts embedded spreadsheet images to cloud storage, normalizes product names and pack quantities, flags hazardous items, and logs every upload.",
+  "chip": "Catalog Scrapers & Uploaders",
+  "order": 2,
+  "featured": false,
+  "platformType": "desktop",
+  "ownership": "owned",
+  "domainContext": {
+    "kernels": ["access"],
+    "scopes": ["app"],
+    "dataDomains": ["products", "vendors", "catalog_refresh_log"],
+    "invariants": [
+      "Every uploaded row must carry a non-empty product code and description, and all 14 required column headers are verified in a live preview before the pipeline can run.",
+      "Normalization enforces a fixed minimum order quantity of 6 while preserving the sheet's inner case count as case size, strips VAT text from product names, and moves volume units (such as ml) to the end of the title.",
+      "Hazardous flags are reset across the scoped vendor catalog before applying YES/Y/TRUE/1 markers from the sheet, and embedded images under the IMAGE column are extracted and uploaded to cloud storage."
+    ]
+  },
+  "product": {
+    "summary": "A local upload desk for importing and refreshing a UK wholesale supplier's full Excel catalog. Operators verify the header row and all 14 required columns in a live preview, then run a backed-up pipeline that extracts embedded product photos, normalizes titles and case sizes, upserts products by barcode and product code, and records each run.",
+    "tagline": "Header-verified UK Excel catalog upsert with embedded image extraction and title normalization."
+  },
+  "stack": [
+    "Python",
+    "Streamlit",
+    "OpenPyXL",
+    "Supabase",
+    "PostgreSQL"
+  ],
+  "links": {},
+  "images": [],
+  "visualAssets": {}
 }

@@ -1,1 +1,28 @@
-{}
+{
+  "problem": {
+    "statement": "UK wholesale suppliers publish stock lists in inconsistent spreadsheet formats—varying header rows, embedded photos, case-versus-unit counts, and unresolved Excel formulas—making manual catalog updates slow and prone to broken prices, missing images, or stale availability on storefronts.",
+    "evidence": "internal-use",
+    "whoHurts": [
+      "Catalog and procurement operators",
+      "Storefront and sales desk administrators",
+      "Wholesale and dropship buyers relying on current stock"
+    ]
+  },
+  "keyDecisions": [
+    {
+      "challenge": "Handling vastly different supplier spreadsheet layouts without letting malformed headers or Excel formulas corrupt the live catalog.",
+      "decision": "Built dedicated local Streamlit uploaders that preview and verify required column headers against alias maps before execution, back up prior files, and strip unresolved formula strings.",
+      "outcome": "Operators catch missing columns before a sync starts and never push broken formula text or unverified sheets into production."
+    },
+    {
+      "challenge": "Balancing full catalog imports against suppliers whose master SKUs and descriptions must never be overwritten.",
+      "decision": "Separated supplier pipelines by risk profile: full upserts with embedded image extraction and title normalization where the sheet is authoritative, versus strictly update-only syncs that only patch GBP price, pack MOQ, and availability while sweeping absent items to unavailable.",
+      "outcome": "Discontinued items are automatically hidden from ordering while curated product names, barcodes, and categories remain protected."
+    },
+    {
+      "challenge": "Letting storefront operators know whether a supplier's prices and stock are current before accepting orders.",
+      "decision": "Added non-blocking ingestion logging for every upload and web scrape, then grouped sources per vendor code on the admin shops view (preferring the latest uploaded sheet over earlier scrapes).",
+      "outcome": "Staff see each supplier's latest refresh file and date directly on shop cards without digging through script logs."
+    }
+  ]
+}

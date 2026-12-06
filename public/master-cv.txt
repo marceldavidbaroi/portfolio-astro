@@ -145,6 +145,13 @@ PROJECTS & CASE STUDIES (45 TOTAL)
 
 ----------------------------------------------------------------------------
 
+[elf-uploader] ELF Uploader · Catalog Scrapers & Uploaders
+Subtitle: Validates UK supplier stock spreadsheets and runs update-only price, availability, and pack-size syncs without altering core catalog identities.
+Overview: Lets operations staff drop a UK supplier stock spreadsheet, verify required column headers before execution, and sync GBP prices, stock availability, and minimum order quantities into the UK catalog. Uses update-only matching by normalized barcode or prefix-stripped model code so core product records stay intact and missing items are automatically marked unavailable.
+Tech Stack: Python, Streamlit, OpenPyXL, Supabase, PostgreSQL
+
+----------------------------------------------------------------------------
+
 [proxy-people-access] Proxy Profiles & Portal Access · Proxy Purchase
 Subtitle: Manages proxy-purchase customer, supplier, and cargo profiles alongside email-based external portal access.
 Overview: Separates external proxy-purchase counterparties into Customer, Supplier, and Cargo groups with distinct billing, margin, and login rules. Issues scoped portal access to invited customer and supplier members while keeping cargo partners as bills-only freight parties without portal logins.
@@ -163,6 +170,13 @@ Tech Stack: Vue 3.5, Quasar 2, TypeScript, Pinia, TanStack Query, Supabase, Post
 Subtitle: Manages B2B customer groups, storefront member logins, financial billing profiles, and customer cashbook wallets.
 Overview: Unifies wholesale buyer identity, multi-user storefront access, and accounts-receivable tracking under customer group profiles. Links each buyer organization to its own storefront member roster, cashbook wallet, open invoices, and cash locations while keeping group definitions governed at the parent-tenant level.
 Tech Stack: Vue 3.5, Quasar 2, TypeScript, Pinia, TanStack Query, Supabase, PostgreSQL
+
+----------------------------------------------------------------------------
+
+[pc-uploader] PC Uploader · Catalog Scrapers & Uploaders
+Subtitle: Validates UK supplier Excel catalogs, extracts embedded product images, normalizes naming and pack rules, and upserts full product records into the catalog.
+Overview: Lets operations staff drop a UK wholesale supplier's Excel catalog, verify all 14 required column headers before execution, and run a full catalog upsert. Extracts embedded spreadsheet images to cloud storage, normalizes product names and pack quantities, flags hazardous items, and logs every upload.
+Tech Stack: Python, Streamlit, OpenPyXL, Supabase, PostgreSQL
 
 ----------------------------------------------------------------------------
 
@@ -201,10 +215,24 @@ Tech Stack: Vue 3.5, Quasar 2, TypeScript, Pinia, TanStack Query, Supabase, Post
 
 ----------------------------------------------------------------------------
 
+[wts-uploader] WTS Uploader · Catalog Scrapers & Uploaders
+Subtitle: Validates UK supplier stock spreadsheets, converts pack counts into sellable units, filters out zero-stock rows, and syncs availability and GBP pricing.
+Overview: Lets operations staff drop a UK wholesale supplier's Excel stock list, verify all six required headers before execution, and sync GBP unit prices, case-based minimum order quantities, and available unit counts into the catalog. Automatically filters out zero-stock rows, cleans product titles, and marks missing items unavailable.
+Tech Stack: Python, Streamlit, OpenPyXL, Supabase, PostgreSQL
+
+----------------------------------------------------------------------------
+
 [cargo-companies] Cargo Companies · People
 Subtitle: Manages international freight and cargo partners, freight accounts payable, and landed-cost payment settlements.
 Overview: Tracks freight forwarders and cargo companies as accounts-payable counterparties inside the People hub. Connects each cargo partner to its freight bills and multi-currency AP payouts from the company's cashbook so landed-cost freight charges reconcile cleanly without creating cargo wallets.
 Tech Stack: Vue 3.5, Quasar 2, TypeScript, Pinia, TanStack Query, Supabase, PostgreSQL
+
+----------------------------------------------------------------------------
+
+[freshness-check] Freshness Check · Catalog Scrapers & Uploaders
+Subtitle: Tracks every supplier spreadsheet upload and web scrape in an append-only refresh log and surfaces per-vendor currency directly on admin shop cards.
+Overview: Gives operations teams instant visibility into how current each supplier catalog is before orders are taken. Records every spreadsheet upload and web scrape with its filename or source, updated product count, and run duration, then resolves the latest refresh date per vendor onto the storefront management screen.
+Tech Stack: Vue 3.5, Quasar 2, TypeScript, TanStack Query, Python, Supabase, PostgreSQL
 
 ----------------------------------------------------------------------------
 
@@ -367,14 +395,6 @@ Tech Stack: Vue 3.5, Quasar 2, TypeScript, Pinia, TanStack Query, Supabase, Post
 
 ----------------------------------------------------------------------------
 
-[elf-uploader] ELF Uploader
-
-----------------------------------------------------------------------------
-
-[freshness-check] Freshness Check
-
-----------------------------------------------------------------------------
-
 [koba-retail] Koba Retail
 
 ----------------------------------------------------------------------------
@@ -384,10 +404,6 @@ Tech Stack: Vue 3.5, Quasar 2, TypeScript, Pinia, TanStack Query, Supabase, Post
 ----------------------------------------------------------------------------
 
 [notifications] Notifications
-
-----------------------------------------------------------------------------
-
-[pc-uploader] PC Uploader
 
 ----------------------------------------------------------------------------
 
@@ -404,10 +420,6 @@ Tech Stack: Vue 3.5, Quasar 2, TypeScript, Pinia, TanStack Query, Supabase, Post
 ----------------------------------------------------------------------------
 
 [thrift-pos-sales] POS & Sales
-
-----------------------------------------------------------------------------
-
-[wts-uploader] WTS Uploader
 
 ----------------------------------------------------------------------------
 
