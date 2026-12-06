@@ -1,5 +1,38 @@
 {
   "id": "proxy-cargo-fulfillment",
   "title": "Cargo Flights & Bundle Packing",
-  "description": ""
+  "subtitle": "Groups UK-received items into air-cargo shipments, reconciles BD warehouse arrival, and packs weighed customer delivery bundles.",
+  "description": "Manages the international freight and Bangladesh warehouse leg of Proxy Purchase. Allocates verified UK units onto cargo flights, records BD arrival and transit losses, and packs arrived stock into weighed customer bundles with strict quantity-conservation and AR-billing guards.",
+  "chip": "Proxy Purchase",
+  "order": 5,
+  "featured": false,
+  "platformType": "desktop",
+  "ownership": "owned",
+  "domainContext": {
+    "kernels": ["money"],
+    "scopes": ["app"],
+    "dataDomains": ["shipments", "bd_receiving", "bill_bundles"],
+    "invariants": [
+      "Only verified UK-received quantities can be loaded onto a UK-to-BD cargo flight shipment.",
+      "BD warehouse receiving records arrived good quantities and any BD transit losses per shipment line before items become packable.",
+      "Total packed quantity across all customer bundles for a shipment line is enforced by a database trigger to never exceed BD arrived quantity.",
+      "Items cannot be unpacked below their AR-billed quantity without first voiding unpaid AR bills or issuing an AR credit note."
+    ]
+  },
+  "product": {
+    "summary": "Cargo Flights & Bundle Packing connects UK receiving to final customer handover in Bangladesh. Operators load UK-received items onto cargo flights, record flight weight and BD arrival counts, and pack arrived items into weighed customer bundles ready for billing and delivery.",
+    "tagline": "Air-cargo flight loading, BD arrival reconciliation, weighed bundle packing, and customer handover."
+  },
+  "stack": [
+    "Vue 3.5",
+    "Quasar 2",
+    "TypeScript",
+    "Pinia",
+    "TanStack Query",
+    "Supabase",
+    "PostgreSQL"
+  ],
+  "links": {},
+  "images": [],
+  "visualAssets": {}
 }

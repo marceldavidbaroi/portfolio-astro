@@ -1,5 +1,38 @@
 {
   "id": "proxy-billing-settlement",
   "title": "Proxy Billing & Profit-Share",
-  "description": ""
+  "subtitle": "Reconciles multi-currency Store AP, Cargo AP, customer AR invoices in BDT with profit-rate markup, and profit-share reporting.",
+  "description": "Closes the financial loop across Proxy Purchase on the shared money kernel. Tracks Store AP bills and store extras in origin currency, Cargo AP bills per flight, BDT customer AR and cargo bills with profit-rate markup and remainder tracking, AR credit notes, and stale-aware billing/profit snapshots.",
+  "chip": "Proxy Purchase",
+  "order": 6,
+  "featured": false,
+  "platformType": "desktop",
+  "ownership": "owned",
+  "domainContext": {
+    "kernels": ["money"],
+    "scopes": ["app", "proxy"],
+    "dataDomains": ["store_ap_bills", "cargo_ap_bills", "customer_ar_bills", "billing_reports"],
+    "invariants": [
+      "Store AP bills settle origin store purchases and store extras (delivery, tax, other fees) in source currency against supplier money profiles.",
+      "Cargo AP bills settle international air-freight charges per flight against cargo money profiles.",
+      "Customer AR bills convert packed bundle items to BDT with the customer group's profit rate, track remaining unbilled store extras, and support AR credit notes.",
+      "Billing & Profit Report snapshots track staleness automatically when underlying bills change and refresh on demand across Paid to Stores, Billed to Customers, and Store Extras Net."
+    ]
+  },
+  "product": {
+    "summary": "Proxy Billing & Profit-Share ties purchasing, freight, and customer delivery into one auditable ledger. Operators pay UK suppliers via Store AP bills, pay freight carriers via Cargo AP bills, invoice customers in BDT with configurable profit rates, and monitor margin and recovery in the Billing & Profit Report.",
+    "tagline": "Multi-currency Store AP, Cargo AP, BDT customer AR with profit markup, credit notes, and profit-share reporting."
+  },
+  "stack": [
+    "Vue 3.5",
+    "Quasar 2",
+    "TypeScript",
+    "Pinia",
+    "TanStack Query",
+    "Supabase",
+    "PostgreSQL"
+  ],
+  "links": {},
+  "images": [],
+  "visualAssets": {}
 }

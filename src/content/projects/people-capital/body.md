@@ -1,5 +1,5 @@
 ```mermaid
-flowchart LR
+flowchart TD
     TM["<b>Tenant Members</b><br/>Internal staff &amp; RBAC"] --> RBAC["<b>Membership &amp; RBAC</b><br/>Workspace login &amp; grants"] --> APP["<b>App Workspace</b><br/>Staff operations &amp; ledger"]
 
     CU["<b>Customers</b><br/>B2B wholesale &amp; shop"] --> CB["<b>Money Profile + Cashbook</b><br/>Auto-provisioned wallet"]

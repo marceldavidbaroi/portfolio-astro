@@ -1,1 +1,29 @@
-{}
+{
+  "problem": {
+    "statement": "Concierge buying teams coordinating UK brand orders for Bangladesh clients often rely on chat threads and spreadsheets—losing track of split store checkouts, missing or wrong-item UK parcels, flight weights, and multi-currency store extras when billing customers.",
+    "evidence": "internal-use",
+    "whoHurts": [
+      "Proxy-purchase operators and merchandisers",
+      "External buying clients and boutiques",
+      "UK purchasing suppliers and receivers",
+      "Finance leads reconciling GBP payables and BDT receivables"
+    ]
+  },
+  "keyDecisions": [
+    {
+      "challenge": "Giving external buyers and UK suppliers self-service visibility without exposing internal company workspaces or other clients' orders.",
+      "decision": "Built a dedicated proxy portal scope backed by typed Customer, Supplier, and Cargo groups, with email-based invitations, multi-group switching, and bills-only restrictions on cargo parties.",
+      "outcome": "Clients submit link requests and view their own bundles and bills, suppliers manage only their assigned lines and UK parcels, and internal operations stay isolated."
+    },
+    {
+      "challenge": "Preventing over-ordering, uncounted UK shortages, and over-packing when one customer request splits across multiple store orders and air-cargo flights.",
+      "decision": "Enforced database-level quantity conservation from purchase batches through UK good-condition parcel receiving, BD arrival counts, and customer bundle packing, paired with liability-backed UK complaint resolution.",
+      "outcome": "Every unit is accounted for across splits, damaged or missing items trigger Store AP credit notes instead of silent write-offs, and packed items cannot be unpacked below AR-billed quantities."
+    },
+    {
+      "challenge": "Reconciling origin-currency store payments, delivery/tax extras, and international freight against BDT customer invoices and profit-share margins.",
+      "decision": "Settled Store AP in origin currency and Cargo AP per flight on the shared money kernel, while generating BDT Customer AR bills with per-customer profit rates, unbilled store-charge remainder tracking, and stale-aware billing snapshots.",
+      "outcome": "Operators see exact Paid to Stores, Billed to Customers, and Store Extras Net recovery in one report without manual spreadsheet reconciliation."
+    }
+  ]
+}

@@ -1,5 +1,38 @@
 {
   "id": "proxy-uk-parcels-complaints",
   "title": "UK Parcels & Complaint Resolution",
-  "description": ""
+  "subtitle": "Tracks incoming UK courier parcels from batch tracking IDs, verifies good-condition quantities, and resolves missing, damaged, or wrong-item claims.",
+  "description": "Bridges supplier checkout and international freight by turning batch tracking numbers into receivable UK origin parcels. Verifies good-condition units per purchase batch, logs five discrepancy types with return tracking, and routes refunds or write-offs to Store AP credit notes.",
+  "chip": "Proxy Purchase",
+  "order": 4,
+  "featured": false,
+  "platformType": "desktop",
+  "ownership": "owned",
+  "domainContext": {
+    "kernels": ["money"],
+    "scopes": ["app", "proxy"],
+    "dataDomains": ["origin_parcels", "uk_complaints", "ap_credit_notes"],
+    "invariants": [
+      "Incoming UK parcels are synced from purchase-batch tracking numbers and move from pending to received once good-condition quantities are recorded.",
+      "Only good-condition received quantities increment a batch's UK good-received count for downstream BD shipment allocation.",
+      "Complaints classify discrepancies as missing, damaged, wrong_item, parcel_lost, or store_cancelled_post_checkout and track return-to-store parcels.",
+      "Operators resolve complaints as replaced, refunded, or written_off and assign liability (store, uk_supplier, or brandwala), driving Store AP adjustments or vendor credit notes."
+    ]
+  },
+  "product": {
+    "summary": "UK Parcels & Complaint Resolution gives UK suppliers and internal operators a shared receiving checkpoint before goods fly to Bangladesh. Every synced tracking parcel is counted per purchase batch, and any shortfall or damage opens a tracked complaint that resolves cleanly into a replacement, refund, or Store AP credit note.",
+    "tagline": "Origin parcel receiving, discrepancy logging, return tracking, and liability-backed Store AP resolution."
+  },
+  "stack": [
+    "Vue 3.5",
+    "Quasar 2",
+    "TypeScript",
+    "Pinia",
+    "TanStack Query",
+    "Supabase",
+    "PostgreSQL"
+  ],
+  "links": {},
+  "images": [],
+  "visualAssets": {}
 }

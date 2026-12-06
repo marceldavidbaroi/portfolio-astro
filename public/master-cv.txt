@@ -138,10 +138,17 @@ Between 2020 and early 2025 (Q1), provided dedicated academic tutoring and STEM 
 ----------------------------------------------------------------------------
 
 ============================================================================
-PROJECTS & CASE STUDIES (38 TOTAL)
+PROJECTS & CASE STUDIES (45 TOTAL)
 ============================================================================
 
 [01] TradeFlow BD
+
+----------------------------------------------------------------------------
+
+[proxy-people-access] Proxy Profiles & Portal Access · Proxy Purchase
+Subtitle: Manages proxy-purchase customer, supplier, and cargo profiles alongside email-based external portal access.
+Overview: Separates external proxy-purchase counterparties into Customer, Supplier, and Cargo groups with distinct billing, margin, and login rules. Issues scoped portal access to invited customer and supplier members while keeping cargo partners as bills-only freight parties without portal logins.
+Tech Stack: Vue 3.5, Quasar 2, TypeScript, Pinia, TanStack Query, Supabase, PostgreSQL
 
 ----------------------------------------------------------------------------
 
@@ -155,6 +162,13 @@ Tech Stack: Vue 3.5, Quasar 2, TypeScript, Pinia, TanStack Query, Supabase, Post
 [customers] Customers · People
 Subtitle: Manages B2B customer groups, storefront member logins, financial billing profiles, and customer cashbook wallets.
 Overview: Unifies wholesale buyer identity, multi-user storefront access, and accounts-receivable tracking under customer group profiles. Links each buyer organization to its own storefront member roster, cashbook wallet, open invoices, and cash locations while keeping group definitions governed at the parent-tenant level.
+Tech Stack: Vue 3.5, Quasar 2, TypeScript, Pinia, TanStack Query, Supabase, PostgreSQL
+
+----------------------------------------------------------------------------
+
+[proxy-customer-portal] Customer Requests & Portal · Proxy Purchase
+Subtitle: Self-service portal where proxy-purchase clients submit product link requests, track fulfillment lines, and view packed bundles and bills.
+Overview: Gives external buying clients a dedicated portal to draft product-link purchase requests with store-specific instructions, lock and submit them for operator review, and track every item through fulfillment, packed bundles, and AR invoices.
 Tech Stack: Vue 3.5, Quasar 2, TypeScript, Pinia, TanStack Query, Supabase, PostgreSQL
 
 ----------------------------------------------------------------------------
@@ -180,9 +194,16 @@ Tech Stack: Vue 3.5, Quasar 2, TypeScript, Pinia, Supabase, PostgreSQL
 
 ----------------------------------------------------------------------------
 
+[proxy-order-placement] Cart Prep & Supplier Placement · Proxy Purchase
+Subtitle: Routes submitted customer product links through cart preparation, supplier assignment, and split-batch order placement.
+Overview: Coordinates internal operators and external UK suppliers from request intake through checkout. Supports Excel line import, cart-ready staging, same-store bulk order placement, split purchase batches with quantity conservation, and per-batch tracking numbers.
+Tech Stack: Vue 3.5, Quasar 2, TypeScript, Pinia, TanStack Query, Supabase, PostgreSQL
+
+----------------------------------------------------------------------------
+
 [cargo-companies] Cargo Companies · People
-Subtitle: Manages international freight and cargo partners, freight accounts payable, and payment-rate cashbook accounts.
-Overview: Tracks freight forwarders and cargo companies as accounts-payable counterparties inside the People hub. Connects each cargo partner to its freight bills, multi-currency payment history, and cash locations so landed-cost freight charges reconcile against actual payouts.
+Subtitle: Manages international freight and cargo partners, freight accounts payable, and landed-cost payment settlements.
+Overview: Tracks freight forwarders and cargo companies as accounts-payable counterparties inside the People hub. Connects each cargo partner to its freight bills and multi-currency AP payouts from the company's cashbook so landed-cost freight charges reconcile cleanly without creating cargo wallets.
 Tech Stack: Vue 3.5, Quasar 2, TypeScript, Pinia, TanStack Query, Supabase, PostgreSQL
 
 ----------------------------------------------------------------------------
@@ -190,6 +211,20 @@ Tech Stack: Vue 3.5, Quasar 2, TypeScript, Pinia, TanStack Query, Supabase, Post
 [membership-rbac] Membership & Access Control (RBAC) · Multi-Tenancy & Access
 Subtitle: Controls who can sign into each company workspace, what role they hold, and which exact actions they can perform.
 Overview: Manages staff memberships, custom role templates, and per-user permission overrides across both internal operations and B2B customer portals. Company admins can allow a sales clerk to create orders while hiding landed costs or blocking payment voids—without creating separate accounts.
+Tech Stack: Vue 3.5, Quasar 2, TypeScript, Pinia, TanStack Query, Supabase, PostgreSQL
+
+----------------------------------------------------------------------------
+
+[money-profiles] Money Profiles · Money & Treasury
+Subtitle: Maps every People role to a unified money profile and governs which counterparties receive a cashbook versus bills-only settlement.
+Overview: Serves as the identity bridge between People and Money & Treasury. Uniquely keys every financial party by tenant, party type, and subject ID, auto-provisioning cashbooks only for cashbook-enabled roles while keeping vendors, cargo partners, and delivery recipients cleanly separated.
+Tech Stack: Vue 3.5, Quasar 2, TypeScript, Pinia, TanStack Query, Supabase, PostgreSQL
+
+----------------------------------------------------------------------------
+
+[proxy-uk-parcels-complaints] UK Parcels & Complaint Resolution · Proxy Purchase
+Subtitle: Tracks incoming UK courier parcels from batch tracking IDs, verifies good-condition quantities, and resolves missing, damaged, or wrong-item claims.
+Overview: Bridges supplier checkout and international freight by turning batch tracking numbers into receivable UK origin parcels. Verifies good-condition units per purchase batch, logs five discrepancy types with return tracking, and routes refunds or write-offs to Store AP credit notes.
 Tech Stack: Vue 3.5, Quasar 2, TypeScript, Pinia, TanStack Query, Supabase, PostgreSQL
 
 ----------------------------------------------------------------------------
@@ -208,9 +243,16 @@ Tech Stack: Vue 3.5, Quasar 2, TypeScript, Pinia, TanStack Query, Supabase, Post
 
 ----------------------------------------------------------------------------
 
+[proxy-cargo-fulfillment] Cargo Flights & Bundle Packing · Proxy Purchase
+Subtitle: Groups UK-received items into air-cargo shipments, reconciles BD warehouse arrival, and packs weighed customer delivery bundles.
+Overview: Manages the international freight and Bangladesh warehouse leg of Proxy Purchase. Allocates verified UK units onto cargo flights, records BD arrival and transit losses, and packs arrived stock into weighed customer bundles with strict quantity-conservation and AR-billing guards.
+Tech Stack: Vue 3.5, Quasar 2, TypeScript, Pinia, TanStack Query, Supabase, PostgreSQL
+
+----------------------------------------------------------------------------
+
 [vendors] Vendors · People
-Subtitle: Manages upstream suppliers, sourcing contacts, accounts-payable balances, and multi-currency supplier settlements.
-Overview: Centralizes supplier profiles, sourcing details, and accounts-payable cashbook accounts for procurement operations. Connects vendor records to inbound shipment purchase bills, payment exchange-rate locking, and supplier cash locations so material payables reconcile cleanly from purchase to payout.
+Subtitle: Manages upstream suppliers, sourcing contacts, accounts-payable bills, and multi-currency supplier settlements.
+Overview: Centralizes supplier profiles, sourcing details, and accounts-payable money profiles for procurement operations. Connects vendor records to inbound shipment purchase bills, settlement exchange-rate locking, and company-funded AP payouts without creating unbacked vendor cashbooks.
 Tech Stack: Vue 3.5, Quasar 2, TypeScript, Pinia, TanStack Query, Supabase, PostgreSQL
 
 ----------------------------------------------------------------------------
@@ -225,6 +267,13 @@ Tech Stack: Vue 3.5, Quasar 2, TypeScript, Pinia, TanStack Query, Supabase, Post
 [investor-capital-portal] Investor Capital & Portal · People
 Subtitle: Tracks capital partners, deposits and withdrawals, shipment cost-share allocations, and a scoped external investor portal.
 Overview: Pairs internal capital-partner administration with a read-only external Investor Portal. Records investor capital ledger transactions, assigns per-shipment cost-share percentages, calculates realized shipment profit shares, and lets linked investor logins view their portfolio, allocations, and activity without accessing internal operations.
+Tech Stack: Vue 3.5, Quasar 2, TypeScript, Pinia, TanStack Query, Supabase, PostgreSQL
+
+----------------------------------------------------------------------------
+
+[proxy-billing-settlement] Proxy Billing & Profit-Share · Proxy Purchase
+Subtitle: Reconciles multi-currency Store AP, Cargo AP, customer AR invoices in BDT with profit-rate markup, and profit-share reporting.
+Overview: Closes the financial loop across Proxy Purchase on the shared money kernel. Tracks Store AP bills and store extras in origin currency, Cargo AP bills per flight, BDT customer AR and cargo bills with profit-rate markup and remainder tracking, AR credit notes, and stale-aware billing/profit snapshots.
 Tech Stack: Vue 3.5, Quasar 2, TypeScript, Pinia, TanStack Query, Supabase, PostgreSQL
 
 ----------------------------------------------------------------------------

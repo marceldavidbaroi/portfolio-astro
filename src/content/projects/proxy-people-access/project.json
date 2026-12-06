@@ -1,5 +1,38 @@
 {
   "id": "proxy-people-access",
   "title": "Proxy Profiles & Portal Access",
-  "description": ""
+  "subtitle": "Manages proxy-purchase customer, supplier, and cargo profiles alongside email-based external portal access.",
+  "description": "Separates external proxy-purchase counterparties into Customer, Supplier, and Cargo groups with distinct billing, margin, and login rules. Issues scoped portal access to invited customer and supplier members while keeping cargo partners as bills-only freight parties without portal logins.",
+  "chip": "Proxy Purchase",
+  "order": 1,
+  "featured": false,
+  "platformType": "desktop",
+  "ownership": "owned",
+  "domainContext": {
+    "kernels": ["access", "money"],
+    "scopes": ["app", "proxy"],
+    "dataDomains": ["proxy_people", "profiles", "portal_auth"],
+    "invariants": [
+      "Every proxy people group is typed as customer, supplier, or cargo and links to its own money profile for billing and settlement.",
+      "Customer groups carry a non-negative default profit rate (8% by default) used when calculating customer AR bills.",
+      "Cargo groups are bills-only freight parties; adding portal members to a cargo group is blocked at the database layer.",
+      "Proxy portal logins are gated by active membership, active group and company status, and an active proxy-purchase module, resolving into one of four scoped roles (customer or supplier, admin or staff)."
+    ]
+  },
+  "product": {
+    "summary": "Proxy Profiles & Portal Access lets operators onboard external buying clients, UK purchasing suppliers, and cargo carriers from one directory. Customer and supplier groups get a shareable portal login URL and per-member access roles, while users belonging to multiple groups pick their active group at sign-in.",
+    "tagline": "External customer, supplier, and cargo profiles with scoped proxy-portal login and group switching."
+  },
+  "stack": [
+    "Vue 3.5",
+    "Quasar 2",
+    "TypeScript",
+    "Pinia",
+    "TanStack Query",
+    "Supabase",
+    "PostgreSQL"
+  ],
+  "links": {},
+  "images": [],
+  "visualAssets": {}
 }

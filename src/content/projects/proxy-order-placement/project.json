@@ -1,5 +1,38 @@
 {
   "id": "proxy-order-placement",
   "title": "Cart Prep & Supplier Placement",
-  "description": ""
+  "subtitle": "Routes submitted customer product links through cart preparation, supplier assignment, and split-batch order placement.",
+  "description": "Coordinates internal operators and external UK suppliers from request intake through checkout. Supports Excel line import, cart-ready staging, same-store bulk order placement, split purchase batches with quantity conservation, and per-batch tracking numbers.",
+  "chip": "Proxy Purchase",
+  "order": 3,
+  "featured": false,
+  "platformType": "desktop",
+  "ownership": "owned",
+  "domainContext": {
+    "kernels": ["money"],
+    "scopes": ["app", "proxy"],
+    "dataDomains": ["order_lines", "purchase_batches", "tracking"],
+    "invariants": [
+      "Order lines move from requested to processing once assigned and placed, and track placement separately (none, order_placed, not_available).",
+      "Total placed quantity across all purchase batches for an order line is enforced by a database trigger to never exceed the customer's needed quantity.",
+      "Bulk order placement groups selected lines from the same store under one origin order number with store delivery, tax, and fee fields.",
+      "Each purchase batch stores its own origin order number, web purchase price, payment reference, and arrays of tracking URLs and tracking IDs."
+    ]
+  },
+  "product": {
+    "summary": "Cart Prep & Supplier Placement is the purchasing execution engine of Proxy Purchase. Operators prepare carts, assign lines to UK supplier groups, or import bulk lines from Excel; suppliers (or staff acting for them) then place same-store orders and record split purchase batches with origin order numbers and tracking.",
+    "tagline": "Cart staging, supplier assignment, split purchase batches with quantity conservation, and tracking sync."
+  },
+  "stack": [
+    "Vue 3.5",
+    "Quasar 2",
+    "TypeScript",
+    "Pinia",
+    "TanStack Query",
+    "Supabase",
+    "PostgreSQL"
+  ],
+  "links": {},
+  "images": [],
+  "visualAssets": {}
 }

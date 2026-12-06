@@ -90,13 +90,20 @@ const { projects } = Astro.props;
 										{grp.items.map((item) =>
 											item.inline ? (
 												<div class="suite-module-chip is-inline">
-													<span class="suite-module-name">{item.title}</span>
-													<span class="suite-module-summary">{item.summary}</span>
+													<div class="suite-module-head">
+														<strong class="suite-module-name">{item.title}</strong>
+													</div>
+													{item.summary && <p class="suite-module-summary">{item.summary}</p>}
 												</div>
 											) : (
-												<a class="suite-module-chip" href={`/work/${item.slug}`}>
-													<span class="suite-module-name">{item.title} →</span>
-													<span class="suite-module-summary">{item.description}</span>
+												<a class="suite-module-chip is-link" href={`/work/${item.slug}`}>
+													<div class="suite-module-head">
+														<strong class="suite-module-name">{item.title}</strong>
+														<span class="suite-module-arrow font-mono" aria-hidden="true">→</span>
+													</div>
+													{(item.subtitle || item.description) && (
+														<p class="suite-module-summary">{item.subtitle || item.description}</p>
+													)}
 												</a>
 											)
 										)}
@@ -234,35 +241,73 @@ const { projects } = Astro.props;
 	.suite-module-grid {
 		display: grid;
 		grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
-		gap: 0.55rem;
+		gap: 0.75rem;
 	}
 
 	.suite-module-chip {
 		display: flex;
 		flex-direction: column;
-		gap: 0.2rem;
-		padding: 0.6rem 0.75rem;
+		justify-content: flex-start;
+		gap: 0.35rem;
+		padding: 0.85rem 1rem;
 		border: 1px solid var(--card-border);
-		border-radius: var(--radius-sm);
+		border-radius: var(--radius-md);
 		text-decoration: none;
 		color: inherit;
-		background: var(--card-bg-elevated, transparent);
-		transition: border-color 0.15s ease;
+		background: color-mix(in srgb, var(--card-bg-elevated, #ffffff) 52%, transparent);
+		transition:
+			background-color var(--dur-fast, 150ms) ease,
+			border-color var(--dur-fast, 150ms) ease,
+			transform var(--dur-fast, 150ms) ease;
 	}
 
-	.suite-module-chip:not(.is-inline):hover {
-		border-color: var(--accent);
+	.suite-module-chip.is-link:hover {
+		background: color-mix(in srgb, var(--card-bg-elevated, #ffffff) 74%, transparent);
+		border-color: var(--card-border-hover, var(--accent));
+		transform: translateY(-1px);
+	}
+
+	.suite-module-head {
+		display: flex;
+		align-items: baseline;
+		justify-content: space-between;
+		gap: 0.5rem;
 	}
 
 	.suite-module-name {
 		font-weight: 600;
-		font-size: 0.85rem;
+		font-size: 0.92rem;
+		line-height: 1.3;
+		transition: color var(--dur-fast, 150ms) ease;
+	}
+
+	.suite-module-arrow {
+		flex-shrink: 0;
+		font-size: 0.9rem;
+		line-height: 1;
+		color: var(--ink-muted);
+		transition: color var(--dur-fast, 150ms) ease, transform var(--dur-fast, 150ms) ease;
+	}
+
+	.suite-module-chip.is-link:hover .suite-module-name,
+	.suite-module-chip.is-link:hover .suite-module-arrow {
+		color: var(--accent);
+	}
+
+	.suite-module-chip.is-link:hover .suite-module-arrow {
+		transform: translateX(2px);
 	}
 
 	.suite-module-summary {
-		font-size: 0.76rem;
-		color: var(--ink-muted);
-		line-height: 1.35;
+		margin: 0;
+		font-size: 0.8rem;
+		color: var(--text-muted, var(--ink-muted));
+		opacity: 0.82;
+		line-height: 1.45;
+		display: -webkit-box;
+		-webkit-line-clamp: 2;
+		-webkit-box-orient: vertical;
+		overflow: hidden;
 	}
 	.focus-section {
 		padding: 0.5rem 0 1.5rem;

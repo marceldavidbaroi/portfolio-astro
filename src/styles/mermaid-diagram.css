@@ -74,6 +74,28 @@
 	stroke: none !important;
 }
 
+.mermaid-diagram__canvas .edgeLabel rect,
+.mermaid-diagram__canvas .edgeLabel .labelBkg,
+.mermaid-diagram__canvas .labelBkg {
+	fill: transparent !important;
+	stroke: none !important;
+	background: transparent !important;
+	background-color: transparent !important;
+}
+
+.mermaid-diagram__canvas .edgeLabel,
+.mermaid-diagram__canvas .edgeLabel span,
+.mermaid-diagram__canvas .edgeLabel p,
+.mermaid-diagram__canvas .edgeLabel foreignObject div {
+	background: transparent !important;
+	background-color: transparent !important;
+	color: var(--text-muted, var(--ink-muted)) !important;
+	fill: var(--text-muted, var(--ink-muted)) !important;
+	font-family: var(--font-sans, Inter, system-ui, sans-serif) !important;
+	font-size: 12px !important;
+	font-weight: 500 !important;
+}
+
 .mermaid-diagram__error {
 	margin: 0;
 	padding: 0.75rem;

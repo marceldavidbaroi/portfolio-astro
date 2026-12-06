@@ -5,7 +5,7 @@
 - **Cashbook Actions & Locations:** Supports direct cash deposits, withdrawals, and saved cash-location management for reconciling COD remittances and courier fee payouts.
 
 ```mermaid
-flowchart LR
+flowchart TD
     DSP["<b>Parcel Handover</b><br/>Dropship &amp; retail dispatch"] --> HLD["<b>Held COD Balance</b><br/>Collected cash on courier books"]
     HLD --> REM["<b>Bank Remittance</b><br/>COD minus delivery &amp; COD fees"]
     REM --> CB["<b>Courier Cashbook</b><br/>Cash locations &amp; balance"]

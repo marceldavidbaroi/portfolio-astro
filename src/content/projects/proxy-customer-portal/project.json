@@ -1,5 +1,38 @@
 {
   "id": "proxy-customer-portal",
   "title": "Customer Requests & Portal",
-  "description": ""
+  "subtitle": "Self-service portal where proxy-purchase clients submit product link requests, track fulfillment lines, and view packed bundles and bills.",
+  "description": "Gives external buying clients a dedicated portal to draft product-link purchase requests with store-specific instructions, lock and submit them for operator review, and track every item through fulfillment, packed bundles, and AR invoices.",
+  "chip": "Proxy Purchase",
+  "order": 2,
+  "featured": false,
+  "platformType": "desktop",
+  "ownership": "owned",
+  "domainContext": {
+    "kernels": ["access", "money"],
+    "scopes": ["proxy"],
+    "dataDomains": ["purchase_requests", "order_lines", "ar_bills"],
+    "invariants": [
+      "Purchase requests start in draft so customers can freely add, edit, or delete product links and store-bucket instructions before submitting.",
+      "Submitting a request assigns a unique tenant-scoped request number, locks the draft from further customer edits, and moves all order lines into pending review.",
+      "Every order line requires a non-blank product URL and a strictly positive quantity.",
+      "Customers only see requests, order lines, packed bundles, and AR bills belonging to their active customer group."
+    ]
+  },
+  "product": {
+    "summary": "Customer Requests & Portal is the client-facing workspace of Proxy Purchase. Buyers submit UK or international product URLs with quantities and per-store buying notes, then monitor each item from review and purchasing through BD arrival, bundle packing, and final billing.",
+    "tagline": "Client self-service for drafting link requests, store-bucket instructions, order tracking, and AR bills."
+  },
+  "stack": [
+    "Vue 3.5",
+    "Quasar 2",
+    "TypeScript",
+    "Pinia",
+    "TanStack Query",
+    "Supabase",
+    "PostgreSQL"
+  ],
+  "links": {},
+  "images": [],
+  "visualAssets": {}
 }

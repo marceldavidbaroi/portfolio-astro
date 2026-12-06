@@ -215,26 +215,18 @@ const show = hasProductCopy || hasVpcBlock || hasStoryBlocks || hasKernels || ha
 				{caseStory.modules.length > 0 && !hasModuleGroups && (
 					<>
 						<h3 id="context-modules" class="case-chapter__sub">{nodeKind === 'module' ? 'Submodules' : 'Modules'}</h3>
-						<div class="case-story-table-wrap">
-							<table class="case-story-table">
-								<thead>
-									<tr>
-										<th scope="col">Module</th>
-										<th scope="col">Job</th>
-										<th scope="col">Kernels</th>
-									</tr>
-								</thead>
-								<tbody>
-									{caseStory.modules.map((row) => (
-										<tr>
-											<td><strong>{row.name}</strong></td>
-											<td>{row.summary}</td>
-											<td>{row.kernels ?? '—'}</td>
-										</tr>
-									))}
-								</tbody>
-							</table>
-						</div>
+						<ul class="submodule-list">
+							{caseStory.modules.map((row) => (
+								<li class="submodule-list__item">
+									<div class="submodule-list__card">
+										<div class="submodule-list__head">
+											<strong class="submodule-list__title">{row.name}</strong>
+										</div>
+										{row.summary && <p class="submodule-list__desc">{row.summary}</p>}
+									</div>
+								</li>
+							))}
+						</ul>
 						{caseStory.diagrams
 							.filter((d) => d.id === 'modules')
 							.map((d) => (
@@ -281,16 +273,18 @@ const show = hasProductCopy || hasVpcBlock || hasStoryBlocks || hasKernels || ha
 										<li class="submodule-list__item">
 											{item.inline ? (
 												<div class="submodule-list__card">
-													<strong class="submodule-list__title">{item.title}</strong>
+													<div class="submodule-list__head">
+														<strong class="submodule-list__title">{item.title}</strong>
+													</div>
 													{shortDesc && <p class="submodule-list__desc">{shortDesc}</p>}
 												</div>
 											) : (
 												<a class="submodule-list__card is-link" href={`/work/${item.slug}`}>
-													<strong class="submodule-list__title">{item.title}</strong>
-													<div class="submodule-list__desc-row">
-														{shortDesc && <p class="submodule-list__desc">{shortDesc}</p>}
+													<div class="submodule-list__head">
+														<strong class="submodule-list__title">{item.title}</strong>
 														<span class="submodule-list__arrow font-mono" aria-hidden="true">→</span>
 													</div>
+													{shortDesc && <p class="submodule-list__desc">{shortDesc}</p>}
 												</a>
 											)}
 										</li>
@@ -358,8 +352,8 @@ const show = hasProductCopy || hasVpcBlock || hasStoryBlocks || hasKernels || ha
 
 	.submodule-list {
 		list-style: none;
-		display: flex;
-		flex-direction: column;
+		display: grid;
+		grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
 		gap: 0.75rem;
 		margin: 0 0 1.25rem;
 		padding: 0;
@@ -367,13 +361,16 @@ const show = hasProductCopy || hasVpcBlock || hasStoryBlocks || hasKernels || ha
 
 	.submodule-list__item {
 		margin: 0;
+		display: flex;
 	}
 
 	.submodule-list__card {
 		display: flex;
 		flex-direction: column;
-		gap: 0.25rem;
-		padding: 0.9rem 1.15rem;
+		justify-content: flex-start;
+		gap: 0.35rem;
+		width: 100%;
+		padding: 0.85rem 1rem;
 		border: 1px solid var(--card-border);
 		border-radius: var(--radius-md);
 		background: color-mix(in srgb, var(--card-bg-elevated, #ffffff) 52%, transparent);
@@ -391,16 +388,15 @@ const show = hasProductCopy || hasVpcBlock || hasStoryBlocks || hasKernels || ha
 		transform: translateY(-1px);
 	}
 
-	.submodule-list__desc-row {
+	.submodule-list__head {
 		display: flex;
-		align-items: center;
-		justify-content: flex-start;
+		align-items: baseline;
+		justify-content: space-between;
 		gap: 0.5rem;
-		min-width: 0;
 	}
 
 	.submodule-list__title {
-		font-size: 0.96rem;
+		font-size: 0.92rem;
 		font-weight: 600;
 		line-height: 1.3;
 		transition: color var(--dur-fast, 150ms) ease;
@@ -408,7 +404,7 @@ const show = hasProductCopy || hasVpcBlock || hasStoryBlocks || hasKernels || ha
 
 	.submodule-list__arrow {
 		flex-shrink: 0;
-		font-size: 0.95rem;
+		font-size: 0.9rem;
 		line-height: 1;
 		color: var(--ink-muted);
 		transition: color var(--dur-fast, 150ms) ease, transform var(--dur-fast, 150ms) ease;
@@ -425,15 +421,14 @@ const show = hasProductCopy || hasVpcBlock || hasStoryBlocks || hasKernels || ha
 
 	.submodule-list__desc {
 		margin: 0;
-		min-width: 0;
-		flex: 0 1 auto;
-		font-size: 0.84rem;
+		font-size: 0.8rem;
 		color: var(--text-muted, var(--ink-muted));
-		opacity: 0.78;
+		opacity: 0.82;
 		line-height: 1.45;
-		white-space: nowrap;
+		display: -webkit-box;
+		-webkit-line-clamp: 2;
+		-webkit-box-orient: vertical;
 		overflow: hidden;
-		text-overflow: ellipsis;
 	}
 
 	.suite-info-card {

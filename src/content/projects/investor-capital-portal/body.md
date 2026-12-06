@@ -6,7 +6,7 @@
 - **Operating Account Integration:** Connects each investor profile to the shared cashbook spine for balance visibility, cash locations, and payout movements.
 
 ```mermaid
-flowchart LR
+flowchart TD
     DEP["<b>Capital Deposit / Withdrawal</b><br/>Audited entry"] --> LED["<b>Investor Capital Ledger</b><br/>Running balance"]
     LED --> SHR["<b>Shipment Share (%)</b><br/>Per-shipment cost split"]
     SHP["<b>Shipment Closes</b><br/>Net realized profit"] --> PRF["<b>Realized Profit Share</b><br/>Proportional allocation"]

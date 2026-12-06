@@ -8,3 +8,25 @@
 ## Settlement Flow Example
 
 - On an order with a **1,500** wholesale bill, **2,200** end-customer COD, and **80** courier fee, the courier remits **2,120** net to the supplier's bank. Recording that remittance clears the courier balance, settles the **1,500** dropshipper wholesale bill, and credits the remaining **620** profit to the dropshipper's cashbook for payout.
+
+## Fulfillment & Remittance Flow
+
+```mermaid
+flowchart TD
+  Order["<b>Dropshipper Places Order</b><br/>Sets COD sell price ≥ floor & delivery address"]
+  Gate{"<b>Verification Gate</b><br/>Phone verified + discount approved?"}
+  Hold["<b>Hold Before Picking</b><br/>Unverified orders never leave shelf"]
+  Pick["<b>Pick & Dispatch</b><br/>FIFO parent stock + packing slip + B2B bill"]
+  COD["<b>Courier Delivers & Collects</b><br/>Collects 2,200 COD; deducts 80 fee"]
+  Remit["<b>Net Bank Remittance (2,120)</b><br/>Clears courier balance on supplier books"]
+  SplitB2B["<b>Settle B2B Bill (1,500)</b><br/>Closes dropshipper's wholesale invoice"]
+  SplitProfit["<b>Credit Cashbook (620)</b><br/>Remaining profit ready for payout"]
+
+  Order --> Gate
+  Gate -->|No| Hold
+  Gate -->|Yes| Pick
+  Pick --> COD
+  COD --> Remit
+  Remit --> SplitB2B
+  Remit --> SplitProfit
+```

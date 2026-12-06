@@ -1,5 +1,47 @@
 {
   "id": "proxy-purchase",
   "title": "Proxy Purchase",
-  "description": ""
+  "subtitle": "Runs UK-to-Bangladesh concierge buying end to end—from external client and supplier portals to parcel receiving, cargo flights, bundle packing, and multi-currency profit-share billing.",
+  "description": "Connects external buying clients, UK purchasing suppliers, and freight carriers into one audited workflow. Enforces quantity conservation across split purchase batches, UK parcel verification, BD bundle packing, and multi-currency Store AP, Cargo AP, and BDT Customer AR settlement.",
+  "chip": "TradeFlow BD · Module",
+  "order": 4,
+  "featured": false,
+  "platformType": "desktop",
+  "ownership": "owned",
+  "domainContext": {
+    "kernels": ["access", "money"],
+    "scopes": ["app", "proxy"],
+    "dataDomains": [
+      "proxy_people",
+      "purchase_requests",
+      "order_lines",
+      "purchase_batches",
+      "origin_parcels",
+      "uk_complaints",
+      "shipments",
+      "bill_bundles",
+      "billing_reports"
+    ],
+    "invariants": [
+      "External customers and UK suppliers authenticate through a dedicated proxy portal scoped to their active group, while cargo carriers remain bills-only AP parties.",
+      "Quantity conservation is enforced across every handoff: split purchase batches cannot exceed requested units, and BD bundle packing cannot exceed BD arrived units.",
+      "Store AP and Cargo AP settle in origin currencies on the shared money kernel, while Customer AR bills convert packed bundles to BDT with each customer's profit rate and track unbilled store extras."
+    ]
+  },
+  "product": {
+    "summary": "Manages the complete proxy-buying lifecycle inside TradeFlow BD—giving external clients and UK suppliers dedicated portals while keeping operators in control of cart prep, UK parcel receiving, complaint resolution, cargo flights, bundle packing, and profit-share billing.",
+    "tagline": "From client link requests and UK parcel verification to cargo flights, weighed bundles, and profit-share billing."
+  },
+  "stack": [
+    "Vue 3.5",
+    "Quasar 2",
+    "TypeScript",
+    "Pinia",
+    "TanStack Query",
+    "Supabase",
+    "PostgreSQL"
+  ],
+  "links": {},
+  "images": [],
+  "visualAssets": {}
 }
