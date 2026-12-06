@@ -1,0 +1,49 @@
+{
+  "problem": {
+    "statement": "Internal wholesale and operations teams need to track daily follow-ups, scheduled milestones, and non-actionable operational notes in one place—without the bloat of multi-board Agile tools or mixing internal staff chatter into buyer and investor portals.",
+    "evidence": "internal-use",
+    "whoHurts": [
+      "Tenant owners overseeing daily operations",
+      "App-scoped staff coordinating follow-ups and shipments",
+      "Cross-functional teammates sharing context on notes and events"
+    ]
+  },
+  "benefitMatrix": [
+    {
+      "persona": "App-scoped operations staff",
+      "pain": "Actionable to-dos, meeting dates, and quick observations get mixed together or lost across external chat apps.",
+      "before": "Ad-hoc messages and disconnected checklists with no clear distinction between tasks, dates, and notes.",
+      "after": "One rapid-log list using Bullet Journal signifiers (• / × for tasks, ○ for events, - for notes) with instant completion toggles and shared discussion threads.",
+      "attribution": "personal"
+    },
+    {
+      "persona": "Tenant owners",
+      "pain": "Staff create inconsistent categories or clutter when everyone can alter project structures.",
+      "before": "Uncontrolled category proliferation or rigid per-feature permission setup.",
+      "after": "Owner-only project management via a dedicated configuration dialog while all app-scoped members can log, assign, filter, and group entries.",
+      "attribution": "personal"
+    }
+  ],
+  "keyDecisions": [
+    {
+      "challenge": "Supporting actionable tasks, scheduled events, and non-actionable notes in one list without creating separate tables or forcing meaningless status/priority fields onto notes.",
+      "decision": "Modeled all three as a single Bullet Journal entry table with a database check constraint that requires status and priority for tasks while enforcing null values for events and notes.",
+      "outcome": "Teams rapid-log all three entry types in one unified feed and filter or group them cleanly without invalid states."
+    },
+    {
+      "challenge": "Keeping the work log fast and lightweight as entries grow while supporting multi-criteria filtering and grouping.",
+      "decision": "Implemented keyset cursor pagination with server-side filters (entry type, status, priority, assignee, project, and text search) and client-side grouping over loaded pages.",
+      "outcome": "Consistent page load performance regardless of history depth, with instant switching between flat, type, status, priority, and project views."
+    },
+    {
+      "challenge": "Enabling internal collaboration and discussion on any entry without duplicating comment infrastructure or exposing internal notes to buyers.",
+      "decision": "Gated the module to active app-scoped tenant members with tenant-wide visibility and mounted the shared comment thread panel directly inside the entry detail drawer.",
+      "outcome": "Any app-scoped teammate can pick up, assign, and discuss tasks, events, or notes while shop, investor, and customer accounts remain completely isolated."
+    }
+  ],
+  "securityReliability": [
+    "Row-level security restricts all reads, writes, and soft deletes to active app-scoped members of the tenant, excluding shop, investor, and customer roles.",
+    "Project creation, renaming, and deletion are enforced exclusively for tenant owners at both the UI and database policy layers.",
+    "Deleting a project clears the project reference on linked entries rather than cascading deletes, preserving work history."
+  ]
+}

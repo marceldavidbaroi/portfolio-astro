@@ -307,7 +307,7 @@
                       "showInWorkGrid": false
                     },
                     {
-                      "slug": "tasks-comments",
+                      "slug": "comments",
                       "showInWorkGrid": false
                     },
                     {
@@ -317,6 +317,10 @@
                   ]
                 }
               ]
+            },
+            {
+              "slug": "tasks",
+              "showInWorkGrid": false
             }
           ]
         }

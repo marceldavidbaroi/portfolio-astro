@@ -1,0 +1,36 @@
+{
+  "id": "tasks",
+  "title": "Tasks",
+  "subtitle": "Bullet Journal-inspired internal work tracking for actionable tasks, date-bound events, and shared operational notes.",
+  "description": "Powers internal app-scoped work tracking across tasks, events, and notes using Ryder Carroll's Bullet Journal signifiers, database-enforced entry rules, keyset cursor pagination, and owner-managed project grouping.",
+  "chip": "TradeFlow BD · Module",
+  "order": 11,
+  "featured": false,
+  "platformType": "desktop",
+  "ownership": "owned",
+  "domainContext": {
+    "kernels": ["collaboration"],
+    "scopes": ["app"],
+    "dataDomains": ["tasks", "task_projects", "comments"],
+    "invariants": [
+      "Every entry is strictly typed as a task (• / ×), event (○), or note (-), with database constraints requiring status and priority on tasks and forbidding them on events and notes.",
+      "Access is restricted to active app-scoped tenant members (excluding shop, investor, and customer scopes) with tenant-wide visibility and soft deletion.",
+      "Lightweight project buckets are unique per tenant, managed exclusively by tenant owners, and set to null on entries if a project is deleted."
+    ]
+  },
+  "product": {
+    "summary": "A single-page Bullet Journal work log for internal tenant teams to capture, assign, filter, group, and discuss tasks, events, and notes without heavy project-management overhead.",
+    "tagline": "Rapid-log tasks, events, and notes with Bullet Journal clarity."
+  },
+  "stack": [
+    "Vue 3.5",
+    "Quasar 2",
+    "TypeScript",
+    "TanStack Query",
+    "Supabase",
+    "PostgreSQL"
+  ],
+  "links": {},
+  "images": [],
+  "visualAssets": {}
+}
