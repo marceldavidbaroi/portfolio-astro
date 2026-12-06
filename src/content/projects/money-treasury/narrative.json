@@ -1,1 +1,29 @@
-{}
+{
+  "problem": {
+    "statement": "Wholesale and import teams often blur invoiced sales, partial payments, courier COD remittances, and actual cash on hand across spreadsheets—making it hard to know who owes what, which currency pots hold real funds, and whether a shipment was truly profitable.",
+    "evidence": "internal-use",
+    "whoHurts": [
+      "Finance and accounting leads",
+      "Operations and procurement managers",
+      "Company owners reviewing monthly cash and profit",
+      "B2B buyers and dropshippers checking balances"
+    ]
+  },
+  "keyDecisions": [
+    {
+      "challenge": "Preventing uncollected invoices or credit adjustments from distorting real cash balances in tills and bank accounts.",
+      "decision": "Separated obligation paper (bills, credit/debit notes, write-offs) from real-money cashbooks, joining them only through explicit bill settlements and append-only pay lines.",
+      "outcome": "Cashbook balances only move on posted cash events, while bill dues update atomically on every payment, credit note, or reversal."
+    },
+    {
+      "challenge": "Settling multi-currency payables and receivables without muddying FX rates at payment time.",
+      "decision": "Enforced same-currency settlement between a payment and its allocated bills, with currency conversion handled explicitly in Cashbook transfers before payment.",
+      "outcome": "Each currency bundle preserves its recorded books exchange rate, and multi-bill payments allocate cleanly without rounding drift."
+    },
+    {
+      "challenge": "Giving owners and finance leads trustworthy profit and cash-in visibility across shipments, customers, and payment channels.",
+      "decision": "Built dedicated reporting desks that read issued bills for sales, landed costs for shipment margins, and posted cashbook receipts for cash-in.",
+      "outcome": "Teams can drill from a monthly owner snapshot into individual shipments, customer dues, or cash-in channels without manual reconciliation."
+    }
+  ]
+}

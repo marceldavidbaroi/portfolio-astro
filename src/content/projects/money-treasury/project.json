@@ -1,5 +1,46 @@
 {
   "id": "money-treasury",
   "title": "Money & Treasury",
-  "description": ""
+  "subtitle": "Separates obligation paper from real-money cashbooks and reconciles sales, dues, and shipment profit across every business unit.",
+  "description": "Unifies accounts receivable, accounts payable, multi-currency cashbooks, and financial reporting on one auditable money spine—connecting issued bills, cash settlements, and treasury visibility without mixing uncollected invoices into cash on hand.",
+  "chip": "TradeFlow BD · Module",
+  "order": 2,
+  "featured": false,
+  "platformType": "desktop",
+  "ownership": "owned",
+  "domainContext": {
+    "kernels": ["money"],
+    "scopes": ["app", "shop"],
+    "dataDomains": [
+      "bills",
+      "bill_lines",
+      "bill_settlements",
+      "pays",
+      "cashbooks",
+      "cash_locations",
+      "cash_bundles",
+      "shipments"
+    ],
+    "invariants": [
+      "Obligations (bills) and real cash (cashbook bundles) are tracked separately and joined only through explicit settlements and posted pay lines.",
+      "Every payment matches the currency of the bills it settles, and voiding a payment atomically reverses both cashbook movements and open bill dues.",
+      "Reporting separates booked sales from collected cash-in so uncollected invoices are never counted as cash in the till."
+    ]
+  },
+  "product": {
+    "summary": "Manages the full financial lifecycle inside TradeFlow BD—from issuing receivable and payable bills, credit/debit adjustments, and multi-bill settlements to tracking multi-currency cashbooks and reconciling shipment profitability.",
+    "tagline": "Clear separation between what is owed, what is in the till, and what each shipment earned."
+  },
+  "stack": [
+    "Vue 3.5",
+    "Quasar 2",
+    "TypeScript",
+    "Pinia",
+    "TanStack Query",
+    "Supabase",
+    "PostgreSQL"
+  ],
+  "links": {},
+  "images": [],
+  "visualAssets": {}
 }

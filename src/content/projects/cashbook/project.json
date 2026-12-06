@@ -1,0 +1,37 @@
+{
+  "id": "cashbook",
+  "title": "Cashbook",
+  "subtitle": "Tracks real-money balances across company tills, bank locations, and party accounts with multi-currency FX lots.",
+  "description": "Manages cashbooks, physical or logical cash locations, and currency bundles for the company, customers, couriers, suppliers, and investors. Records deposits, withdrawals, and point-to-point or cross-currency transfers with server-resolved books exchange rates and an immutable movement ledger.",
+  "chip": "Money & Treasury",
+  "order": 6,
+  "featured": false,
+  "platformType": "desktop",
+  "ownership": "owned",
+  "domainContext": {
+    "kernels": ["money"],
+    "scopes": ["app", "shop"],
+    "dataDomains": ["cashbooks", "cash_locations", "cash_bundles", "pays"],
+    "invariants": [
+      "Cashbook balances only change through posted pay lines—never by direct balance edits—keeping every BDT, USD, or GBP traceable to a deposit, withdrawal, transfer, or bill payment.",
+      "Each cash location can hold separate currency bundles (BDT, USD, GBP) with their own books exchange rate at the time of entry.",
+      "Vendors and cargo carriers operate on bills without cashbooks, so payments to them debit the company's own cashbook without creating unbacked vendor wallets."
+    ]
+  },
+  "product": {
+    "summary": "Cashbook is where teams see where actual money sits across tills, bank accounts, and party balances. Operators can inspect balances by party, organize cash locations, record deposits or withdrawals, and run internal or FX transfers before paying bills.",
+    "tagline": "Every till, bank location, and multi-currency balance backed by an append-only ledger."
+  },
+  "stack": [
+    "Vue 3.5",
+    "Quasar 2",
+    "TypeScript",
+    "Pinia",
+    "TanStack Query",
+    "Supabase",
+    "PostgreSQL"
+  ],
+  "links": {},
+  "images": [],
+  "visualAssets": {}
+}

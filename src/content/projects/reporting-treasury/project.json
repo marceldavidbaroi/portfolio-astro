@@ -1,5 +1,36 @@
 {
   "id": "reporting-treasury",
-  "title": "Reporting & Treasury",
-  "description": ""
+  "title": "Reports & Treasury",
+  "subtitle": "Reconciles shipment profitability, sales invoices, customer dues, and cash-in across the entire company.",
+  "description": "Provides executive and finance reporting desks covering shipment-level revenue and profit, the issued invoice book, customer dues and payment history, actual cash-in by method, and monthly owner snapshots.",
+  "chip": "Money & Treasury",
+  "order": 7,
+  "featured": false,
+  "platformType": "desktop",
+  "ownership": "owned",
+  "domainContext": {
+    "kernels": ["money"],
+    "scopes": ["app"],
+    "dataDomains": ["bills", "pays", "cash_bundles", "shipments"],
+    "invariants": [
+      "Sales figures come from issued bills while cash-in figures come from posted cashbook receipts, preventing uncollected invoices from being counted as cash on hand.",
+      "Shipment profit reports combine landed costs with invoiced sales and returns so margin reflects true settled economics."
+    ]
+  },
+  "product": {
+    "summary": "Reports & Treasury gives owners and finance leads a clear view of business health without mixing up booked sales and collected cash. Teams can drill from a monthly owner snapshot into shipment profitability, the invoice book, customer aging and dues, or daily cash-in by payment channel.",
+    "tagline": "Clear separation between booked sales, open dues, shipment profit, and cash in the till."
+  },
+  "stack": [
+    "Vue 3.5",
+    "Quasar 2",
+    "TypeScript",
+    "Pinia",
+    "TanStack Query",
+    "Supabase",
+    "PostgreSQL"
+  ],
+  "links": {},
+  "images": [],
+  "visualAssets": {}
 }

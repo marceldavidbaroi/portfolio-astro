@@ -47,11 +47,7 @@
                       "showInWorkGrid": false
                     },
                     {
-                      "slug": "invoice-credit-notes",
-                      "showInWorkGrid": false
-                    },
-                    {
-                      "slug": "wallet-cashbook",
+                      "slug": "cashbook",
                       "showInWorkGrid": false
                     },
                     {
