@@ -138,7 +138,7 @@ Between 2020 and early 2025 (Q1), provided dedicated academic tutoring and STEM 
 ----------------------------------------------------------------------------
 
 ============================================================================
-PROJECTS & CASE STUDIES (34 TOTAL)
+PROJECTS & CASE STUDIES (33 TOTAL)
 ============================================================================
 
 [01] TradeFlow BD
@@ -166,6 +166,13 @@ Tech Stack: Vue 3.5, Quasar 2, TypeScript, Pinia, TanStack Query, Supabase, Post
 
 ----------------------------------------------------------------------------
 
+[bills-pays] Bills & Pays · Money & Treasury
+Subtitle: Unifies accounts receivable, accounts payable, and multi-bill cash settlements on one auditable money-bill bridge.
+Overview: Manages the full obligation-to-settlement lifecycle across customer invoices, vendor bills, and multi-bill payments. Links every cash receipt or payout to exact bill allocations with frozen issued line items, same-currency payment enforcement, and atomic payment reversals.
+Tech Stack: Vue 3.5, Quasar 2, TypeScript, Pinia, TanStack Query, Supabase, PostgreSQL
+
+----------------------------------------------------------------------------
+
 [global-reference-settings] Global Reference & Settings · Multi-Tenancy & Access
 Subtitle: Maintains shared currencies, country markets, payment methods, and units of measure across all companies.
 Overview: Provides one platform-wide set of reference lists—such as currencies (BDT, USD, KRW), sourcing markets, Bangladesh and international payment methods, and measurement units—managed by platform admins and shared read-only with every company workspace.
@@ -173,11 +180,49 @@ Tech Stack: Vue 3.5, Quasar 2, TypeScript, Pinia, TanStack Query, Supabase, Post
 
 ----------------------------------------------------------------------------
 
-[auth-scopes] Auth & Scopes
+[cashbook] Cashbook · Money & Treasury
+Subtitle: Tracks real-money balances across company tills, bank locations, and party accounts with multi-currency FX lots.
+Overview: Manages cashbooks, physical or logical cash locations, and currency bundles for the company, customers, couriers, suppliers, and investors. Records deposits, withdrawals, and point-to-point or cross-currency transfers with server-resolved books exchange rates and an immutable movement ledger.
+Tech Stack: Vue 3.5, Quasar 2, TypeScript, Pinia, TanStack Query, Supabase, PostgreSQL
 
 ----------------------------------------------------------------------------
 
-[bills-pays] Bills & Pays
+[reporting-treasury] Reports & Treasury · Money & Treasury
+Subtitle: Reconciles shipment profitability, sales invoices, customer dues, and cash-in across the entire company.
+Overview: Provides executive and finance reporting desks covering shipment-level revenue and profit, the issued invoice book, customer dues and payment history, actual cash-in by method, and monthly owner snapshots.
+Tech Stack: Vue 3.5, Quasar 2, TypeScript, Pinia, TanStack Query, Supabase, PostgreSQL
+
+----------------------------------------------------------------------------
+
+[inbound-shipments] Inbound Shipments · Procurement & Stock
+Subtitle: Manages import shipments from vendor order manifest and transit tracking to warehouse receiving, outcome splits, and vendor returns.
+Overview: Runs the full inbound procurement lifecycle from ordered manifests and multi-stage transit tracking to warehouse put-away. Enforces exact quantity reconciliation on arrival by splitting ordered lines into sellable stock, damaged goods, missing units, or vendor discounts before posting lots into warehouse bins.
+Tech Stack: Vue 3.5, Quasar 2, TypeScript, Pinia, TanStack Query, Supabase, PostgreSQL
+
+----------------------------------------------------------------------------
+
+[landed-cost-fx] Landed Cost & FX · Procurement & Stock
+Subtitle: Derives weighted foreign exchange rates from settled payables and stamps true BDT unit costs across six cost buckets.
+Overview: Calculates defensible BDT unit costs on every imported SKU by pooling capitalizable costs across material, freight, customs, handling, finance, and other buckets. Derives weighted FX rates directly from settled accounts-payable payments, locks cost inputs on issue, and restamps warehouse lots whenever payments or credit notes settle.
+Tech Stack: Vue 3.5, Quasar 2, TypeScript, Pinia, TanStack Query, Supabase, PostgreSQL
+
+----------------------------------------------------------------------------
+
+[global-stock-atp] Global Stock & ATP · Procurement & Stock
+Subtitle: Maintains a single parent-owned warehouse inventory pool across hierarchical bins with audited stock movements and zero-overselling availability checks.
+Overview: Unifies warehouse inventory, bin locations, and Available-to-Promise (ATP) stock checks across wholesale and dropship sales channels. Tracks every lot from inbound put-away through bin transfers, grade changes, physical cycle counts, and FIFO bill deductions on one append-only movement ledger.
+Tech Stack: Vue 3.5, Quasar 2, TypeScript, Pinia, TanStack Query, Supabase, PostgreSQL
+
+----------------------------------------------------------------------------
+
+[tags] Tags · Procurement & Stock
+Subtitle: Provides a category-scoped taxonomy for warehouse stock grades, lot condition labels, and operational classifications.
+Overview: Manages structured tag categories and reusable labels scoped by module and domain code. Powers warehouse stock grading, grade-change stock movements, and return disposition workflows from a single database-backed taxonomy with deduplicated client caching.
+Tech Stack: Vue 3.5, Quasar 2, TypeScript, Pinia, Supabase, PostgreSQL
+
+----------------------------------------------------------------------------
+
+[auth-scopes] Auth & Scopes
 
 ----------------------------------------------------------------------------
 
@@ -205,19 +250,7 @@ Tech Stack: Vue 3.5, Quasar 2, TypeScript, Pinia, TanStack Query, Supabase, Post
 
 ----------------------------------------------------------------------------
 
-[global-stock-atp] Global Stock & ATP
-
-----------------------------------------------------------------------------
-
-[inbound-shipments] Inbound Shipments
-
-----------------------------------------------------------------------------
-
 [investor-capital-portal] Investor Capital & Portal
-
-----------------------------------------------------------------------------
-
-[invoice-credit-notes] Invoice & Credit Notes
 
 ----------------------------------------------------------------------------
 
@@ -226,10 +259,6 @@ Tech Stack: Vue 3.5, Quasar 2, TypeScript, Pinia, TanStack Query, Supabase, Post
 ----------------------------------------------------------------------------
 
 [koba-wholesale] Koba Wholesale
-
-----------------------------------------------------------------------------
-
-[landed-cost-fx] Landed Cost & FX
 
 ----------------------------------------------------------------------------
 
@@ -246,14 +275,6 @@ Tech Stack: Vue 3.5, Quasar 2, TypeScript, Pinia, TanStack Query, Supabase, Post
 ----------------------------------------------------------------------------
 
 [product-catalog] Product Catalog
-
-----------------------------------------------------------------------------
-
-[reporting-treasury] Reporting & Treasury
-
-----------------------------------------------------------------------------
-
-[tags] Tags
 
 ----------------------------------------------------------------------------
 
@@ -274,10 +295,6 @@ Tech Stack: Vue 3.5, Quasar 2, TypeScript, Pinia, TanStack Query, Supabase, Post
 ----------------------------------------------------------------------------
 
 [vendors] Vendors
-
-----------------------------------------------------------------------------
-
-[wallet-cashbook] Wallet & Cashbook
 
 ----------------------------------------------------------------------------
 

@@ -1,1 +1,29 @@
-{}
+{
+  "problem": {
+    "statement": "Import and wholesale teams often track supplier shipments, freight and customs bills, FX rates, and warehouse stock in disconnected spreadsheets—hiding arrival shortages, distorting per-unit BDT costs, and causing overselling across sales channels.",
+    "evidence": "internal-use",
+    "whoHurts": [
+      "Import and procurement managers",
+      "Warehouse and receiving teams",
+      "Finance leads reconciling landed costs",
+      "Wholesale and dropship sales desks"
+    ]
+  },
+  "keyDecisions": [
+    {
+      "challenge": "Preventing arrival shortages and transit damage from silently entering sellable warehouse inventory.",
+      "decision": "Required every inbound shipment line to split into sellable stock, missing units, damaged goods, or vendor discounts before posting lots into warehouse bins.",
+      "outcome": "Arrivals reconcile to exact ordered quantities, while shortages and damaged units are tracked for vendor claims instead of inflating sellable ATP."
+    },
+    {
+      "challenge": "Computing true BDT unit costs when supplier invoices, freight, and customs settle across multiple currencies and partial payments.",
+      "decision": "Derived weighted FX rates directly from settled accounts-payable payments across six cost buckets and restamped warehouse lots automatically as payments or credit notes clear.",
+      "outcome": "Every SKU carries a defensible landed unit cost without manual rate guesses or spreadsheet recalculations."
+    },
+    {
+      "challenge": "Eliminating overselling and untraceable quantity edits when multiple sales channels draw from the same warehouse.",
+      "decision": "Unified inventory into one parent-owned Available-to-Promise (ATP) pool on leaf storage bins, restricting quantity, bin, and grade-tag changes to audited stock movements and cycle counts.",
+      "outcome": "Wholesale invoicing and dropship picking share live stock safely without duplicate allocations, with a complete audit trail for every movement."
+    }
+  ]
+}

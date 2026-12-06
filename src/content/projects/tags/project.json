@@ -1,5 +1,36 @@
 {
   "id": "tags",
   "title": "Tags",
-  "description": ""
+  "subtitle": "Provides a category-scoped taxonomy for warehouse stock grades, lot condition labels, and operational classifications.",
+  "description": "Manages structured tag categories and reusable labels scoped by module and domain code. Powers warehouse stock grading, grade-change stock movements, and return disposition workflows from a single database-backed taxonomy with deduplicated client caching.",
+  "chip": "Procurement & Stock",
+  "order": 11,
+  "featured": false,
+  "platformType": "desktop",
+  "ownership": "owned",
+  "domainContext": {
+    "kernels": ["warehouse"],
+    "scopes": ["app"],
+    "dataDomains": ["tag_categories", "tags", "warehouse_lots"],
+    "invariants": [
+      "Tags are organized under module- and code-scoped categories so warehouse stock grades never collide with unrelated operational labels.",
+      "Warehouse lots are graded through audited stock movements using canonical database tags rather than free-text strings or hardcoded client lists.",
+      "Category lookups deduplicate concurrent requests and cache results by category scope so pickers across stock, movement, and return screens stay consistent."
+    ]
+  },
+  "product": {
+    "summary": "Tags gives operations teams a consistent set of database-backed labels for classifying inventory condition and grade. Staff use these standardized grade tags when inspecting warehouse lots, recording grade-change movements, or deciding how returned dropship items re-enter stock.",
+    "tagline": "Database-backed tag categories for warehouse stock grading and return disposition."
+  },
+  "stack": [
+    "Vue 3.5",
+    "Quasar 2",
+    "TypeScript",
+    "Pinia",
+    "Supabase",
+    "PostgreSQL"
+  ],
+  "links": {},
+  "images": [],
+  "visualAssets": {}
 }

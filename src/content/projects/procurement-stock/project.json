@@ -1,5 +1,48 @@
 {
   "id": "procurement-stock",
   "title": "Procurement & Stock",
-  "description": ""
+  "subtitle": "Connects inbound import shipments, payment-derived landed costing, and a single parent-owned warehouse stock pool across every sales channel.",
+  "description": "Runs the end-to-end supply chain from supplier manifests and arrival outcome splits to six-bucket landed cost stamping and Available-to-Promise (ATP) warehouse inventory—preventing overselling and keeping BDT unit costs accurate as payables settle.",
+  "chip": "TradeFlow BD · Module",
+  "order": 3,
+  "featured": false,
+  "platformType": "desktop",
+  "ownership": "owned",
+  "domainContext": {
+    "kernels": ["warehouse", "landed-cost", "money", "access"],
+    "scopes": ["app"],
+    "dataDomains": [
+      "shipments",
+      "shipment_items",
+      "shipment_outcomes",
+      "shipment_cost_entries",
+      "warehouse_lots",
+      "stock_locations",
+      "stock_movements",
+      "physical_counts",
+      "tag_categories",
+      "tags"
+    ],
+    "invariants": [
+      "Inbound shipments only move to Received when sellable arrival lines are reconciled against ordered quantities and posted into leaf warehouse bins.",
+      "Landed unit costs derive weighted FX rates from settled accounts-payable payments and automatically restamp on-hand warehouse lots when payments or vendor credits settle.",
+      "Parent-owned warehouse lots form a single Available-to-Promise (ATP) pool across sales channels, where quantities, bins, and grade tags only change through audited stock movements."
+    ]
+  },
+  "product": {
+    "summary": "Manages the full procurement-to-warehouse pipeline inside TradeFlow BD—tracking import shipments from order manifest and arrival inspection to multi-currency landed costing, hierarchical bin storage, physical cycle counts, and standardized stock grading.",
+    "tagline": "From supplier manifests and landed cost buckets to one audited warehouse ATP pool."
+  },
+  "stack": [
+    "Vue 3.5",
+    "Quasar 2",
+    "TypeScript",
+    "Pinia",
+    "TanStack Query",
+    "Supabase",
+    "PostgreSQL"
+  ],
+  "links": {},
+  "images": [],
+  "visualAssets": {}
 }

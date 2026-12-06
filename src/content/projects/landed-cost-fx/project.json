@@ -1,5 +1,37 @@
 {
   "id": "landed-cost-fx",
   "title": "Landed Cost & FX",
-  "description": ""
+  "subtitle": "Derives weighted foreign exchange rates from settled payables and stamps true BDT unit costs across six cost buckets.",
+  "description": "Calculates defensible BDT unit costs on every imported SKU by pooling capitalizable costs across material, freight, customs, handling, finance, and other buckets. Derives weighted FX rates directly from settled accounts-payable payments, locks cost inputs on issue, and restamps warehouse lots whenever payments or credit notes settle.",
+  "chip": "Procurement & Stock",
+  "order": 9,
+  "featured": false,
+  "platformType": "desktop",
+  "ownership": "owned",
+  "domainContext": {
+    "kernels": ["landed-cost", "money", "warehouse"],
+    "scopes": ["app"],
+    "dataDomains": ["shipment_cost_entries", "ap_bills", "ap_pays", "warehouse_lots"],
+    "invariants": [
+      "Weighted FX rates are computed from settled accounts-payable payments (total BDT paid divided by total foreign currency paid), never stored as a manual rate on the shipment header.",
+      "Only capitalizable cost entries enter the SKU unit cost stamp; non-capitalizable local expenses affect shipment profit and loss without inflating on-hand inventory valuation.",
+      "Each cost bucket spreads across SKUs by its own rule: material by purchase price and surplus share, freight by gross weight, customs by CIF Taka value, finance by goods value, and handling or other by unit quantity."
+    ]
+  },
+  "product": {
+    "summary": "Landed Cost & FX turns multi-currency supplier invoices, cargo charges, customs duties, and bank fees into accurate per-unit BDT costs on warehouse stock. Finance and import teams record bucketed costs, lock them to issue payable bills, and let actual payment settlements automatically restamp inventory unit costs.",
+    "tagline": "Multi-bucket landed costing with payment-derived FX and automatic lot restamping."
+  },
+  "stack": [
+    "Vue 3.5",
+    "Quasar 2",
+    "TypeScript",
+    "Pinia",
+    "TanStack Query",
+    "Supabase",
+    "PostgreSQL"
+  ],
+  "links": {},
+  "images": [],
+  "visualAssets": {}
 }

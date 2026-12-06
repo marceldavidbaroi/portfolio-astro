@@ -1,5 +1,37 @@
 {
   "id": "global-stock-atp",
   "title": "Global Stock & ATP",
-  "description": ""
+  "subtitle": "Maintains a single parent-owned warehouse inventory pool across hierarchical bins with audited stock movements and zero-overselling availability checks.",
+  "description": "Unifies warehouse inventory, bin locations, and Available-to-Promise (ATP) stock checks across wholesale and dropship sales channels. Tracks every lot from inbound put-away through bin transfers, grade changes, physical cycle counts, and FIFO bill deductions on one append-only movement ledger.",
+  "chip": "Procurement & Stock",
+  "order": 10,
+  "featured": false,
+  "platformType": "desktop",
+  "ownership": "owned",
+  "domainContext": {
+    "kernels": ["warehouse", "access", "landed-cost"],
+    "scopes": ["app"],
+    "dataDomains": ["warehouse_lots", "stock_locations", "stock_movements", "physical_counts"],
+    "invariants": [
+      "Parent-owned warehouse lots serve as the single Available-to-Promise (ATP) pool shared by wholesale invoicing and dropship order picking, preventing duplicate allocations across channels.",
+      "Stock quantities, bin locations, and sellable grades only change through audited stock movements or bill-issue commits—never by direct quantity edits.",
+      "Physical inventory is stored strictly on leaf bins inside the Warehouse → Zone → Shelf → Level → Bin hierarchy, keeping put-away and picking locations unambiguous."
+    ]
+  },
+  "product": {
+    "summary": "Global Stock & ATP is the central warehouse control desk where operations teams see what is on hand, where it sits, and whether it is sellable. Staff can organize storage bins, search lot availability across shipments, move or re-grade stock, run physical cycle counts, and review a full movement audit trail.",
+    "tagline": "One parent-pooled warehouse ledger for bin put-away, stock movements, and cross-channel ATP."
+  },
+  "stack": [
+    "Vue 3.5",
+    "Quasar 2",
+    "TypeScript",
+    "Pinia",
+    "TanStack Query",
+    "Supabase",
+    "PostgreSQL"
+  ],
+  "links": {},
+  "images": [],
+  "visualAssets": {}
 }

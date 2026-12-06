@@ -1,5 +1,37 @@
 {
   "id": "inbound-shipments",
   "title": "Inbound Shipments",
-  "description": ""
+  "subtitle": "Manages import shipments from vendor order manifest and transit tracking to warehouse receiving, outcome splits, and vendor returns.",
+  "description": "Runs the full inbound procurement lifecycle from ordered manifests and multi-stage transit tracking to warehouse put-away. Enforces exact quantity reconciliation on arrival by splitting ordered lines into sellable stock, damaged goods, missing units, or vendor discounts before posting lots into warehouse bins.",
+  "chip": "Procurement & Stock",
+  "order": 8,
+  "featured": false,
+  "platformType": "desktop",
+  "ownership": "owned",
+  "domainContext": {
+    "kernels": ["warehouse", "landed-cost", "money"],
+    "scopes": ["app"],
+    "dataDomains": ["shipments", "shipment_items", "shipment_outcomes", "warehouse_lots"],
+    "invariants": [
+      "A shipment only moves to Received when at least one sellable arrival line is posted into warehouse stock, never by blindly copying ordered quantities.",
+      "Arrival outcome splits must reconcile to the ordered quantity per line so shortages, damage, and vendor discounts are accounted for explicitly.",
+      "Closing a shipment locks all lines, costs, and outcomes as read-only; post-receiving shelf damage is recorded as a warehouse stock movement rather than altering the shipment."
+    ]
+  },
+  "product": {
+    "summary": "Inbound Shipments is the receiving desk where import teams organize supplier manifests into sections, track cargo milestones, and inspect goods on arrival. Staff can bulk-paste order lines, split arrivals into sellable lots or damaged and missing exceptions, share read-only public tracking links, and issue vendor returns or credits.",
+    "tagline": "From supplier order manifests and transit milestones to reconciled warehouse stock lots."
+  },
+  "stack": [
+    "Vue 3.5",
+    "Quasar 2",
+    "TypeScript",
+    "Pinia",
+    "TanStack Query",
+    "Supabase",
+    "PostgreSQL"
+  ],
+  "links": {},
+  "images": [],
+  "visualAssets": {}
 }
