@@ -1,6 +1,25 @@
 # Project Case Study Data Standards & Authoring Rules
 
-This document defines the standard for authoring, updating, and refactoring project case studies. All projects live in `src/content/projects/<slug>/` with `project.json`, `body.json`, and optional `vpc.json`. All files are validated by Zod schemas to ensure recruiters, hiring managers, and product leaders can triage candidate competency in under 30 seconds.
+This document defines the standard for authoring, updating, and refactoring project case studies. All projects live in `src/content/projects/<slug>/` (with hierarchy defined in `src/content/catalog.json`) and are validated by Zod schemas to ensure recruiters, hiring managers, and product leaders can triage candidate competency in under 30 seconds.
+
+---
+
+## 0. Content Tiers & Size Budget (Suite vs. Module vs. Submodule)
+
+Do **not** give every folder the full 5-file treatment. Match depth to the node's tier in `src/content/catalog.json` and avoid duplicating details across levels:
+
+| Tier | Examples | Required / Allowed Files | What Belongs Here (and What to Omit) |
+| :--- | :--- | :--- | :--- |
+| **Suite** (Flagship) | `tradeflowbd`, standalone apps | `project.json`, `narrative.json`, `architecture.json`, `vpc.json`, `body.md` | **Executive summary & architecture map.** Platform thesis, shared kernels, login scopes, top-level impact, and links to modules. Do **not** dump submodule internals here. |
+| **Module** (Domain) | `multi-tenancy-access`, `money-treasury`, `procurement-stock` | `project.json`, `narrative.json`, optional short `body.md` | **Domain chapter.** Domain problem, 2–3 key architectural decisions/invariants, and how its submodules fit together. **Omit `vpc.json` and `architecture.json`.** |
+| **Submodule** (Leaf) | `tenant`, `bills-pays`, `tags` | `project.json`, optional short `body.md` *(or `inline: true` in `catalog.json`)* | **Focused 1-page spec.** Concise 1–2 sentence summary, `domainContext`, 2–4 scope bullets, and brief technical/RPC/math notes in `body.md` only if notable. **Omit `narrative.json`, `architecture.json`, and `vpc.json`.** |
+
+**Rule of thumb for AI authors:**
+- Use `"ownership": "owned" | "contributed"` in `project.json` (defaults to inheriting from the parent suite in `catalog.json` if omitted).
+  - **`"owned"`**: Built end-to-end by you. Only fill `contribution` and `myImpact` on the **Suite** (or standalone project)—omit them on child modules/submodules.
+  - **`"contributed"`**: Team or partial work. Include `contribution` and `improvements` to clarify your exact slice.
+- Never repeat parent-suite impact metrics or platform-wide architecture in a module or submodule.
+- Never document every internal store, composable, or file in a submodule—summarize only what it owns and its key technical boundary.
 
 ---
 

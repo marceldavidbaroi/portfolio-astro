@@ -1,71 +1,26 @@
 {
   "id": "tenant",
   "title": "Tenants",
-  "subtitle": "Multi-tenant organization provisioning, custom-domain & slug entry resolution, module gating, and workspace lifecycle.",
-  "description": "Engineered the multi-tenant organization backbone for TradeFlow BD, enforcing strict database-level tenant isolation, hostname and slug entry resolution across 5 login scopes, per-tenant module/submodule gating, and slug-confirmed operational data resets via PostgreSQL RLS and atomic RPCs.",
+  "subtitle": "Gives every company its own private workspace, custom web address, and feature switches on one shared platform.",
+  "description": "Like separate locked apartments in one building: each company gets its own private workspace, custom storefront link, default currency, and only the tools it turns on—plus a safe reset button to clear test data without breaking setup.",
   "chip": "Multi-Tenancy & Access",
   "order": 2,
   "featured": false,
   "platformType": "desktop",
-  "role": "Lead Systems Architect & Full-Stack Engineer",
-  "timeline": "Mar 2026 — Present",
-  "status": "Active Production",
-  "classification": "🔒 Proprietary Enterprise IP",
+  "ownership": "owned",
   "domainContext": {
     "kernels": ["access"],
     "scopes": ["platform", "app", "shop", "investor", "proxy"],
     "dataDomains": ["tenants"],
     "invariants": [
-      "Every operational table and RPC is anchored to tenant_id with PostgreSQL RLS isolation.",
-      "Entry resolution checks both slug and public_domain and rejects inactive tenants before shell bootstrap.",
-      "Platform superadmins provision tenants and toggle tenant_modules without operating company books or stock."
+      "Every company's data is locked to its own tenant_id at the database level.",
+      "Disabled or inactive companies are blocked before the app even loads.",
+      "Clearing test data requires previewing row counts and typing the company slug to confirm."
     ]
   },
-  "contribution": {
-    "mode": "owner",
-    "startedFrom": "scratch",
-    "myShare": "lead",
-    "teamSize": 1,
-    "label": "Sole Architect & Full-Stack Builder",
-    "headline": "Designed and implemented end-to-end tenant provisioning, hostname/slug routing, module feature flags, preferences, and operational purge workflows.",
-    "scope": [
-      "Tenant entity lifecycle (create, update, activate/deactivate, custom public_domain, base_currency_code)",
-      "Multi-scope entry resolution via resolve_tenant_for_entry RPC and route context utilities",
-      "Per-tenant module and submodule enablement (tenant_modules, tenant_module_submodules)",
-      "Typed tenant preferences store and dynamic preference field renderer",
-      "Previewed, slug-confirmed operational data purge workflow for safe tenant resets"
-    ]
-  },
-  "myImpact": [
-    {
-      "label": "Scoped Entry Surfaces",
-      "value": "5 Login Scopes",
-      "detail": "Resolves tenant context cleanly across platform, app, shop, investor, and proxy routes or custom domains.",
-      "attribution": "personal"
-    },
-    {
-      "label": "Tenant Isolation",
-      "value": "100% RLS Enforced",
-      "detail": "All tenant lookups, provisioning, and operational mutations execute through security-scoped PostgreSQL RPCs.",
-      "attribution": "personal"
-    },
-    {
-      "label": "Modular Feature Packs",
-      "value": "2-Tier Module Flags",
-      "detail": "Gates top-level packs (BW core, Pre-order, Koba, Thrift) and granular submodules per tenant.",
-      "attribution": "personal"
-    },
-    {
-      "label": "Safe Lifecycle Reset",
-      "value": "Preview + Slug Guard",
-      "detail": "Pre-flight row counts and explicit slug confirmation protect destructive operational data wipes.",
-      "attribution": "personal"
-    }
-  ],
   "product": {
-    "summary": "The Tenants module is the organizational root of TradeFlow BD—provisioning isolated companies, mapping slugs and custom domains to the right portal scope, gating enabled business packs, and managing company-level preferences and resets.",
-    "tagline": "One isolated workspace per company, tailored to the packs they actually run.",
-    "problem": "Multi-company wholesale and retail operators need isolated books, custom storefront domains, and different vertical module sets (e.g., BW wholesale vs. Koba vs. Thrift) without deploying separate instances or exposing cross-tenant data."
+    "summary": "Think of a tenant as a company's private apartment inside TradeFlow BD. Each company has its own locked books and inventory, its own web link or custom domain, and switches to turn on only the features it uses.",
+    "tagline": "One shared platform, completely private workspaces for every company."
   },
   "stack": [
     "Vue 3.5",
@@ -76,29 +31,6 @@
     "Supabase",
     "PostgreSQL"
   ],
-  "techStack": {
-    "frontend": [
-      "Vue 3.5",
-      "Quasar 2.35",
-      "TypeScript 5.9",
-      "Pinia 3",
-      "TanStack Vue Query 5"
-    ],
-    "backend": [
-      "Supabase RPCs (PL/pgSQL)",
-      "PostgreSQL Row-Level Security (RLS)"
-    ],
-    "database": [
-      "PostgreSQL 15+",
-      "tenants & tenant_modules tables",
-      "JSONB preference schema"
-    ],
-    "devops": [
-      "Cloudflare Pages",
-      "Docker Local Supabase"
-    ],
-    "mobile_hardware": []
-  },
   "links": {},
   "images": [],
   "visualAssets": {}

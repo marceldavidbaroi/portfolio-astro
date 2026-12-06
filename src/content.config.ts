@@ -125,6 +125,7 @@ const projects = defineCollection({
 		status: z.string().optional().default('Completed'),
 		classification: z.string().optional().default('🔒 Proprietary Enterprise IP'),
 		platformType: z.enum(['desktop', 'mobile']).default('desktop'),
+		ownership: z.enum(['owned', 'contributed']).optional(),
 
 		/** What you owned vs product context (required shape; empty until content Phase 5–6). */
 		contribution: contributionSchema,
