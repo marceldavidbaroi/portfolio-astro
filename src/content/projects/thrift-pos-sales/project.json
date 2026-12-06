@@ -1,5 +1,36 @@
 {
   "id": "thrift-pos-sales",
   "title": "POS & Sales",
-  "description": ""
+  "subtitle": "Barcode-scan POS checkout, courier COD risk screening, invoice lifecycle tracking, and post-pay returns.",
+  "description": "Powers in-store POS and online courier COD sales for unique thrift garments. Features atomic barcode-scan invoice creation, unsaved online draft recovery, phone-based customer delivery risk checks, dual payment/delivery status tracking, customer profile auto-upserts, and post-pay returns.",
+  "chip": "Thrift Vertical",
+  "order": 5,
+  "featured": false,
+  "platformType": "desktop",
+  "ownership": "owned",
+  "domainContext": {
+    "kernels": ["thrift-vertical"],
+    "scopes": ["app"],
+    "dataDomains": ["thrift_sales_invoices", "thrift_sales_returns", "thrift_customers", "thrift_stocks"],
+    "invariants": [
+      "Sales invoices are created atomically so garment stock quantities and statuses transition together with invoice lines, preventing double-selling unique items.",
+      "Customer phone numbers are screened against historical order completion and cancellation/RTO rates before dispatching courier COD orders, while customer profiles are upserted automatically from invoices.",
+      "Pre-payment courier Return-to-Origin (RTO) events are tracked separately from post-pay customer returns, which record returned garment condition."
+    ]
+  },
+  "product": {
+    "summary": "POS & Sales is the order and checkout desk for thrift retail—handling both walk-in POS and online courier COD orders. Clerks scan garment barcodes, check customer phone risk before shipping COD, manage payment and delivery tracks, print invoices, and process post-pay returns.",
+    "tagline": "Atomic barcode POS, COD phone risk screening, and dual payment/delivery invoice tracking."
+  },
+  "stack": [
+    "Vue 3.5",
+    "Quasar 2",
+    "TypeScript",
+    "TanStack Query",
+    "Supabase",
+    "PostgreSQL"
+  ],
+  "links": {},
+  "images": [],
+  "visualAssets": {}
 }

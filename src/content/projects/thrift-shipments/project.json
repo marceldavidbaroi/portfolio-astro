@@ -1,0 +1,36 @@
+{
+  "id": "thrift-shipments",
+  "title": "Thrift Shipments & Costing",
+  "subtitle": "Weight-apportioned landed unit costing, multi-currency conversion, and retail ceiling pricing for inbound thrift shipments.",
+  "description": "Manages inbound thrift shipments independently from wholesale procurement, converting origin and cargo costs into local cost currency, apportioning freight by garment weight and operations by unit count, and computing retail prices rounded to psychological 50/90 endings.",
+  "chip": "Thrift Vertical",
+  "order": 1,
+  "featured": false,
+  "platformType": "desktop",
+  "ownership": "owned",
+  "domainContext": {
+    "kernels": ["thrift-vertical"],
+    "scopes": ["app"],
+    "dataDomains": ["thrift_shipments", "thrift_stocks", "thrift_pricings", "thrift_settings"],
+    "invariants": [
+      "Thrift shipments operate independently of wholesale global shipments and parent warehouse lots, keeping thrift inventory and COGS isolated.",
+      "Cargo freight is apportioned by garment weight (product plus extra packaging weight) whenever item weights are recorded, falling back to an equal per-unit split when total shipment weight is zero.",
+      "Sold garments with zero remaining quantity still count as 1 costing unit so historical shipment COGS and unit shares remain stable after checkout."
+    ]
+  },
+  "product": {
+    "summary": "Thrift Shipments & Costing turns raw bale and box imports into defensible per-garment unit costs and ready-to-tag retail prices. Managers enter cargo weight, freight rates, exchange rates, and local labor, transport, and washing bills on the shipment desk, then review per-item landed cost breakdowns, ceiling-rounded retail suggestions, and Google Drive photo backups.",
+    "tagline": "Weight-apportioned freight, per-unit ops pooling, and 50/90 ceiling pricing for thrift imports."
+  },
+  "stack": [
+    "Vue 3.5",
+    "Quasar 2",
+    "TypeScript",
+    "TanStack Query",
+    "Supabase",
+    "PostgreSQL"
+  ],
+  "links": {},
+  "images": [],
+  "visualAssets": {}
+}

@@ -1,5 +1,54 @@
 {
   "id": "thrift",
   "title": "Thrift",
-  "description": ""
+  "subtitle": "End-to-end one-off garment vertical combining web ERP costing, POS, and reporting with a Capacitor Android warehouse floor app.",
+  "description": "Powers second-hand and one-off garment operations across two synchronized clients sharing one Supabase backend—covering inbound shipment landed costing, box/shelf intake, sequential barcode pools, Android ML Kit floor scanning and shelf audits, barcode POS with COD risk checks, couriers, ledger, and profit reports.",
+  "chip": "TradeFlow BD · Module",
+  "order": 8,
+  "featured": false,
+  "platformType": "desktop",
+  "ownership": "owned",
+  "domainContext": {
+    "kernels": ["thrift-vertical", "access"],
+    "scopes": ["app", "mobile-app"],
+    "dataDomains": [
+      "thrift_shipments",
+      "thrift_boxes",
+      "thrift_shelves",
+      "thrift_barcodes",
+      "thrift_stocks",
+      "thrift_pricings",
+      "thrift_sales_invoices",
+      "thrift_sales_returns",
+      "thrift_customers",
+      "thrift_couriers",
+      "thrift_ledger",
+      "thrift_settings"
+    ],
+    "invariants": [
+      "Thrift runs as an isolated vertical outside wholesale global_stocks, FIFO compose, and universal cashbook kernels so unique one-off garments never mix with batch warehouse lots.",
+      "The web ERP and the Capacitor 8 Android warehouse app read and write the exact same live Supabase thrift tables and RPCs, preventing inventory drift between floor intake and POS checkout.",
+      "Every garment moves through a traceable barcode-backed lifecycle from shipment costing and box/shelf placement to atomic POS checkout, COD risk screening, and post-pay returns."
+    ]
+  },
+  "product": {
+    "summary": "Thrift is a complete vertical inside TradeFlow BD built for unique, one-off garments—from bale and shipment landed costing, box/shelf intake, and hang-tag printing on the web to ML Kit barcode scanning, Cloudinary photo capture, and shelf audits on Android, through to barcode POS, courier COD risk checks, and margin reporting.",
+    "tagline": "One-off garment ERP and Android warehouse floor app from bale intake to COD settlement."
+  },
+  "stack": [
+    "Vue 3.5",
+    "Quasar 2",
+    "Capacitor 8",
+    "TypeScript",
+    "Pinia",
+    "TanStack Query",
+    "ML Kit",
+    "JsBarcode",
+    "Cloudinary",
+    "Supabase",
+    "PostgreSQL"
+  ],
+  "links": {},
+  "images": [],
+  "visualAssets": {}
 }

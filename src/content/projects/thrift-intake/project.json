@@ -1,5 +1,36 @@
 {
   "id": "thrift-intake",
-  "title": "Intake (Boxes, Shelves, Barcodes)",
-  "description": ""
+  "title": "Intake, Boxes & Shelves",
+  "subtitle": "Shipment-linked intake boxes, physical shelf locations, and hybrid global/tenant garment taxonomy.",
+  "description": "Structures inbound thrift intake before garment tagging by linking physical boxes with expected and received weights to shipments, organizing storage shelves by shelf code, and providing a read-only global catalog of garment categories and dress types alongside tenant-customizable entries.",
+  "chip": "Thrift Vertical",
+  "order": 2,
+  "featured": false,
+  "platformType": "desktop",
+  "ownership": "owned",
+  "domainContext": {
+    "kernels": ["thrift-vertical"],
+    "scopes": ["app"],
+    "dataDomains": ["thrift_boxes", "thrift_shelves", "thrift_categories", "thrift_types"],
+    "invariants": [
+      "Thrift boxes belong to a specific inbound shipment and track both declared weight and received weight in kilograms before garments are unpacked.",
+      "Categories and garment types combine read-only global defaults with tenant-owned custom entries so every company shares a baseline taxonomy without losing local flexibility.",
+      "Shelves and boxes serve as the physical location keys shared between the web admin desk and the mobile warehouse audit workflow."
+    ]
+  },
+  "product": {
+    "summary": "Intake, Boxes & Shelves establishes the physical and catalog structure for thrift operations. Warehouse admins log incoming boxes against shipments, map physical storage shelves, and maintain garment categories and types used during mobile registration, stock filtering, and physical audits.",
+    "tagline": "Shipment-linked intake boxes, shelf codes, and global-plus-tenant garment taxonomy."
+  },
+  "stack": [
+    "Vue 3.5",
+    "Quasar 2",
+    "TypeScript",
+    "TanStack Query",
+    "Supabase",
+    "PostgreSQL"
+  ],
+  "links": {},
+  "images": [],
+  "visualAssets": {}
 }

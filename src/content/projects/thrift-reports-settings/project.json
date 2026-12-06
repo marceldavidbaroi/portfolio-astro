@@ -1,0 +1,36 @@
+{
+  "id": "thrift-reports-settings",
+  "title": "Thrift Reports & Settings",
+  "subtitle": "Question-driven earnings, COD receivable, and per-shipment P&L reports paired with thrift costing and return defaults.",
+  "description": "Provides thrift-specific financial visibility and configuration outside the wholesale P&L kernel. Includes a question-driven reports hub (period earnings, open COD receivables, and per-shipment profitability), a live shop-glance strip, tenant-level registration/return defaults, per-unit hand-tag and sticker cost settings, and reference currencies.",
+  "chip": "Thrift Vertical",
+  "order": 7,
+  "featured": false,
+  "platformType": "desktop",
+  "ownership": "owned",
+  "domainContext": {
+    "kernels": ["thrift-vertical"],
+    "scopes": ["app"],
+    "dataDomains": ["thrift_sales_invoices", "thrift_shipments", "thrift_settings", "thrift_currencies"],
+    "invariants": [
+      "Thrift margins and COGS are computed strictly from thrift landed unit costs and sales invoices—never mapped to wholesale shipment P&L.",
+      "Pending COD receivables ('Money still coming') are tracked across all open parcels separately from realized period earnings ('Waiting is not earned yet').",
+      "Hand-tag unit cost, sticker unit cost, default origin price, and customer return window days are configured per tenant in Thrift Settings and feed directly into shipment costing and returns."
+    ]
+  },
+  "product": {
+    "summary": "Thrift Reports & Settings gives shop owners plain-language answers to their three core questions—period profit, cash still owed by couriers, and whether a specific shipment paid off—alongside the operational cost and return-window defaults that govern the vertical.",
+    "tagline": "Earnings, open COD, and shipment P&L reports with tenant costing and return defaults."
+  },
+  "stack": [
+    "Vue 3.5",
+    "Quasar 2",
+    "TypeScript",
+    "TanStack Query",
+    "Supabase",
+    "PostgreSQL"
+  ],
+  "links": {},
+  "images": [],
+  "visualAssets": {}
+}

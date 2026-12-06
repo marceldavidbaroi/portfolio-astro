@@ -221,7 +221,19 @@
                   "group": "Submodules",
                   "items": [
                     {
+                      "slug": "thrift-shipments",
+                      "showInWorkGrid": false
+                    },
+                    {
                       "slug": "thrift-intake",
+                      "showInWorkGrid": false
+                    },
+                    {
+                      "slug": "thrift-stock-barcodes",
+                      "showInWorkGrid": false
+                    },
+                    {
+                      "slug": "thrift-mobile-warehouse",
                       "showInWorkGrid": false
                     },
                     {
@@ -230,6 +242,10 @@
                     },
                     {
                       "slug": "thrift-courier-ledger",
+                      "showInWorkGrid": false
+                    },
+                    {
+                      "slug": "thrift-reports-settings",
                       "showInWorkGrid": false
                     }
                   ]

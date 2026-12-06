@@ -1,5 +1,35 @@
 {
   "id": "thrift-courier-ledger",
   "title": "Courier & Ledger",
-  "description": ""
+  "subtitle": "System and tenant-custom courier providers for online COD orders alongside a read-only thrift accounting ledger.",
+  "description": "Manages thrift-specific courier providers (read-only system defaults plus custom tenant couriers) for online COD fulfillment, paired with a read-only, date- and type-filterable thrift financial ledger isolated from the wholesale cashbook.",
+  "chip": "Thrift Vertical",
+  "order": 6,
+  "featured": false,
+  "platformType": "desktop",
+  "ownership": "owned",
+  "domainContext": {
+    "kernels": ["thrift-vertical"],
+    "scopes": ["app"],
+    "dataDomains": ["thrift_couriers", "thrift_ledger"],
+    "invariants": [
+      "System courier entries are locked and read-only, while tenants can add, edit, and toggle custom couriers for their own online sales.",
+      "Thrift couriers and the thrift ledger stay decoupled from the wholesale dropship remittance and universal cashbook kernels."
+    ]
+  },
+  "product": {
+    "summary": "Courier & Ledger gives thrift shop managers a dedicated courier directory for online COD dispatch and an immutable financial ledger for auditing thrift money movements by date range, entry type, and source.",
+    "tagline": "System-plus-custom courier directory and read-only thrift financial ledger."
+  },
+  "stack": [
+    "Vue 3.5",
+    "Quasar 2",
+    "TypeScript",
+    "TanStack Query",
+    "Supabase",
+    "PostgreSQL"
+  ],
+  "links": {},
+  "images": [],
+  "visualAssets": {}
 }

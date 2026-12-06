@@ -1,0 +1,39 @@
+{
+  "id": "thrift-mobile-warehouse",
+  "title": "Mobile Warehouse & Audit App",
+  "subtitle": "Capacitor 8 Android warehouse app for ML Kit barcode scanning, camera garment intake, and shelf/box physical stock audits.",
+  "description": "Extends the Thrift vertical to warehouse floor operators via a Quasar + Capacitor 8 Android app sharing the live Supabase backend. Supports continuous shipment-and-box garment registration with ML Kit barcode scanning and Cloudinary camera uploads, single/continuous barcode lookup, shelf-level physical stock auditing, native Google Sign-In, and English/Bengali localization.",
+  "chip": "Thrift Vertical",
+  "order": 4,
+  "featured": false,
+  "platformType": "mobile",
+  "ownership": "owned",
+  "domainContext": {
+    "kernels": ["thrift-vertical"],
+    "scopes": ["mobile-app"],
+    "dataDomains": ["thrift_stocks", "thrift_barcodes", "thrift_shipments", "thrift_boxes", "thrift_shelves"],
+    "invariants": [
+      "Shares the same live Supabase thrift tables and RPCs as the web ERP, acting as a mobile floor client rather than a separate stock database.",
+      "Garment registration requires an active shipment and box context and validates each scanned barcode against the pre-generated barcode pool before saving.",
+      "Enum values for garment condition and section match PostgreSQL domain types strictly so mobile intake rows flow directly into web costing and POS."
+    ]
+  },
+  "product": {
+    "summary": "Mobile Warehouse & Audit App puts thrift garment intake and inventory auditing directly in warehouse clerks' hands on Android phones and tablets. Operators lock onto a shipment and box, scan barcodes with ML Kit or hardware scanners, snap garment photos to Cloudinary, and run shelf-by-shelf physical audits in English or Bengali.",
+    "tagline": "Android Capacitor warehouse floor app for ML Kit scanning, photo intake, and shelf audits."
+  },
+  "stack": [
+    "Vue 3.5",
+    "Quasar 2",
+    "Capacitor 8",
+    "TypeScript",
+    "Pinia",
+    "TanStack Query",
+    "ML Kit",
+    "Cloudinary",
+    "Supabase"
+  ],
+  "links": {},
+  "images": [],
+  "visualAssets": {}
+}

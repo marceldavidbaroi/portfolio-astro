@@ -1,1 +1,29 @@
-{}
+{
+  "problem": {
+    "statement": "Second-hand and one-off garment businesses cannot use standard SKU-quantity wholesale ERPs because every piece has its own condition, measurements, photos, weight-apportioned cost, and single-unit barcode—creating bottlenecks between bale intake, floor tagging, physical shelf audits, and courier COD sales.",
+    "evidence": "internal-use",
+    "whoHurts": [
+      "Thrift shop managers and buyers",
+      "Warehouse intake and tagging clerks",
+      "POS and online COD order clerks",
+      "Shop owners auditing COD receivables and shipment margins"
+    ]
+  },
+  "keyDecisions": [
+    {
+      "challenge": "Modeling unique, single-unit garments without forcing them into TradeFlow BD's parent-pooled wholesale warehouse and FIFO billing kernels.",
+      "decision": "Built Thrift as a dedicated vertical with its own shipment, box, shelf, barcode, stock, POS invoice, courier, and ledger tables scoped per tenant.",
+      "outcome": "One-off garments keep individual measurements, condition grades, photos, and hold states without polluting wholesale ATP or cashbook workflows."
+    },
+    {
+      "challenge": "Making high-volume garment registration, photo capture, and shelf audits fast on the warehouse floor while keeping admin costing and POS on desktop.",
+      "decision": "Paired the web ERP module with a companion Capacitor 8 Android app sharing the same live Supabase backend for ML Kit barcode scanning, Cloudinary camera uploads, and shelf/box physical audits.",
+      "outcome": "Floor clerks register and audit garments directly from phones in English or Bengali, and items become immediately available for hang-tag printing and POS checkout."
+    },
+    {
+      "challenge": "Turning multi-currency bale expenses into consistent retail prices while protecting online COD dispatch against repeat cancellations.",
+      "decision": "Apportioned cargo costs by garment weight, pooled operational costs per unit, ceiled suggested retail prices to 50/90 endings, and added phone-history COD risk screening at POS checkout.",
+      "outcome": "Every garment carries a transparent landed cost and margin, while POS clerks flag high-risk COD orders before handing parcels to couriers."
+    }
+  ]
+}

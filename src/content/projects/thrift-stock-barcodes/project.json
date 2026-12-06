@@ -1,0 +1,37 @@
+{
+  "id": "thrift-stock-barcodes",
+  "title": "Thrift Stock, Barcodes & Hang-Tags",
+  "subtitle": "Sequential barcode pool generation, one-off garment catalog with measurements and holds, and configurable hang-tag printing.",
+  "description": "Manages the full lifecycle of individual thrift garments from sequential bulk barcode generation and garment registration with inch measurements and fabric stretch, through inline pricing, hold/release reservations, CSV export, and per-shipment marketing hang-tag printing.",
+  "chip": "Thrift Vertical",
+  "order": 3,
+  "featured": false,
+  "platformType": "desktop",
+  "ownership": "owned",
+  "domainContext": {
+    "kernels": ["thrift-vertical"],
+    "scopes": ["app"],
+    "dataDomains": ["thrift_stocks", "thrift_barcodes", "thrift_stock_measurements", "thrift_pricings"],
+    "invariants": [
+      "Barcodes are generated in sequential prefix-and-year batches and tracked by printed/assigned state before garments are registered.",
+      "Every garment carries its own unique barcode, condition grade, section, and optional inch-based fit measurements and fabric stretch metadata.",
+      "Garments support temporary customer holds and inline price or markup overrides without breaking shipment-level landed cost traceability."
+    ]
+  },
+  "product": {
+    "summary": "Thrift Stock, Barcodes & Hang-Tags is the central inventory and tagging desk for unique second-hand garments. Clerks generate sequential barcode batches, register or inline-edit garments with detailed measurements and condition grades, place or release holds, inspect per-item landed cost breakdowns, and print customized marketing hang-tags per shipment.",
+    "tagline": "Sequential barcode pools, measured garment catalog, hold management, and hang-tag printing."
+  },
+  "stack": [
+    "Vue 3.5",
+    "Quasar 2",
+    "TypeScript",
+    "TanStack Query",
+    "JsBarcode",
+    "Supabase",
+    "PostgreSQL"
+  ],
+  "links": {},
+  "images": [],
+  "visualAssets": {}
+}
