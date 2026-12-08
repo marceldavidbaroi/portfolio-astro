@@ -1,0 +1,86 @@
+{
+  "id": "10",
+  "title": "WildPlan",
+  "subtitle": "Early full-stack collaborative camping & trip planner built with Quasar, Vue 3, Firebase, Leaflet, and an experimental FastAPI + Ollama backend.",
+  "description": "Built a collaborative outdoor trip planner across 83 solo commits (Jun–Aug 2025) from Release 1.0.0 to an experimental local-LLM backend, using Quasar, Vue 3, Firebase, Leaflet, FastAPI, and PostgreSQL.",
+  "chip": "Early Prototype · Trip Planner",
+  "order": 10,
+  "featured": false,
+  "role": "Creator & Sole Engineer",
+  "timeline": "Jun 2025 — Aug 2025",
+  "lastUpdated": "2026-12-08",
+  "status": "Archived",
+  "classification": "Personal Learning Project",
+  "platformType": "desktop",
+  "ownership": "owned",
+  "contribution": {
+    "mode": "owner",
+    "startedFrom": "scratch",
+    "myShare": "lead",
+    "teamSize": 1,
+    "label": "Creator & Sole Engineer",
+    "headline": "Designed and built the entire application solo across three commit phases—shipping Release 1.0.0 (trips & roles), Release 2.0.0 (planning suite), and an experimental FastAPI + Ollama travel assistant.",
+    "scope": [
+      "Jun 14–23, 2025 (Release 1.0.0): Firebase authentication, paginated trip dashboard, interactive Leaflet map picker, role-based access, and member join-request approvals",
+      "Jun 24–Jul 8, 2025 (Release 2.0.0): Day-by-day itinerary scheduler with admin guards, print-friendly trip previews, categorized packing checklists, and a trip task board",
+      "Jul 9–Aug 15, 2025 (AI Backend): Split repository into frontend and FastAPI + async PostgreSQL backend with Firebase token verification, live weather lookup, and local Ollama streaming"
+    ]
+  },
+  "myImpact": [
+    {
+      "label": "Development Cadence",
+      "value": "83 Solo Commits",
+      "detail": "Built across 9 weeks (June 14 to August 15, 2025), progressing through two tagged product releases and a Python AI backend prototype.",
+      "attribution": "personal"
+    },
+    {
+      "label": "Release 1.0.0 & 2.0.0",
+      "value": "7 App Modules",
+      "detail": "Shipped authentication, trip management, interactive mapping, day-by-day itinerary scheduling, packing lists, task tracking, and an experimental AI chat view.",
+      "attribution": "personal"
+    },
+    {
+      "label": "Architectural Stepping Stone",
+      "value": "Firebase → PostgreSQL",
+      "detail": "Hitting client-query and test-coverage limits here directly motivated strict relational schemas, automated test suites, and server-enforced access control in MindVault and The Commons.",
+      "attribution": "personal"
+    }
+  ],
+  "product": {
+    "summary": "An early learning project for organizing group camping and outdoor trips—combining role-based trip coordination, interactive map pinpointing, printable daily schedules, shared packing lists, and a prototype local-LLM assistant with live weather lookup.",
+    "tagline": "From a modular Firebase trip planner to an experimental FastAPI + Ollama assistant—the stepping stone behind later full-stack systems."
+  },
+  "stack": [
+    "Quasar 2",
+    "Vue 3",
+    "TypeScript",
+    "Pinia",
+    "Firebase",
+    "Leaflet",
+    "FastAPI",
+    "PostgreSQL",
+    "Ollama"
+  ],
+  "techStack": {
+    "frontend": [
+      "Quasar 2",
+      "Vue 3",
+      "TypeScript",
+      "Pinia",
+      "Leaflet & OpenStreetMap"
+    ],
+    "mobile_hardware": [],
+    "backend": [
+      "Firebase Auth & Firestore",
+      "FastAPI",
+      "SQLAlchemy (asyncpg)",
+      "Firebase Admin SDK",
+      "Ollama (phi3)"
+    ],
+    "database": [
+      "Cloud Firestore",
+      "PostgreSQL"
+    ],
+    "devops": []
+  }
+}

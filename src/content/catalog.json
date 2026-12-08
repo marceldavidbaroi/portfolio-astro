@@ -1522,6 +1522,12 @@
       "featured": false,
       "showInWorkGrid": true,
       "children": []
+    },
+    {
+      "slug": "wildplan",
+      "featured": false,
+      "showInWorkGrid": true,
+      "children": []
     }
   ]
 }

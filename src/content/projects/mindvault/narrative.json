@@ -1,39 +1,39 @@
 {
   "problem": {
-    "statement": "Personal finance tools often suffer from floating-point rounding drift in balance calculations, slow dashboard analytics when aggregating growing transaction histories on the fly, and coarse global permissions that cannot distinguish between a personal account and a shared household account.",
+    "statement": "Personal finance tools often suffer from floating-point rounding drift in balance calculations, slow dashboard analytics when aggregating growing transaction histories on the fly, duplicate submissions on retries, and coarse global permissions that cannot distinguish between a personal account and a shared household account.",
     "evidence": "internal-use",
     "whoHurts": [
-      "Individuals tracking multi-currency accounts and savings goals who need exact balance reconciliation",
+      "Individuals tracking multi-currency accounts, recurring bills, and savings goals who need exact balance reconciliation and audit trails",
       "Shared account collaborators (such as a household or partner) needing distinct Owner, Admin, Editor, and Viewer permissions per account",
-      "Frontend users experiencing layout flicker or boilerplate errors from uncoordinated client-side auth checks and scattered toast notifications"
+      "Frontend users experiencing layout flicker, inconsistent form validation, or opaque error feedback across multi-view financial dashboards"
     ]
   },
   "keyDecisions": [
     {
-      "challenge": "Native JavaScript floating-point arithmetic introduces rounding drift across repeated deposits, withdrawals, and transfers.",
-      "decision": "Stored monetary amounts as string-backed decimals and routed all balance updates through arbitrary-precision addition and subtraction helpers with non-negative balance checks.",
-      "outcome": "Eliminated floating-point rounding errors and prevented balance underflows across account ledgers and savings goals."
+      "challenge": "Native JavaScript floating-point arithmetic introduces rounding drift across repeated deposits, withdrawals, and bulk imports, while partial failures between balance updates and audit logs risk inconsistent state.",
+      "decision": "Wrapped transaction mutations in PostgreSQL ACID transactions that verify external reference IDs for idempotency, compute balances with arbitrary-precision decimal arithmetic and non-negative guards, write immutable ledger entries, and update summary rollups atomically.",
+      "outcome": "Eliminated floating-point rounding drift, prevented duplicate transaction writes, and guaranteed ledger-to-balance consistency."
     },
     {
       "challenge": "Computing daily, weekly, monthly, yearly, and category spending trends dynamically with aggregate SQL queries slows down as transaction history grows.",
-      "decision": "Created six dedicated summary tables (daily, weekly, monthly, yearly, daily-category, and monthly-category) updated incrementally whenever transactions change, trading a small write-path cost for fast reads.",
-      "outcome": "Dashboard cash-flow charts and comparative period breakdowns read pre-aggregated rows directly without scanning full transaction history."
+      "decision": "Created six dedicated summary tables (daily, weekly, monthly, yearly, daily-category, and monthly-category) updated incrementally by a summary worker whenever transactions change, trading write-path work for fast reads.",
+      "outcome": "Powers 8 dedicated report, statement, and trend views with pre-aggregated rows instead of scanning full transaction history."
     },
     {
-      "challenge": "Users need different permission levels on different accounts—for example, full Owner rights on a personal wallet but Viewer-only access on a shared family account.",
-      "decision": "Separated global user authentication from per-account authorization using an explicit account-user-role mapping enforced by backend guards and reflected in the frontend workspace switcher.",
-      "outcome": "Isolated multi-user operations per account without duplicating user profiles or elevating global privileges."
+      "challenge": "Users need different permission levels on different accounts—for example, full Owner rights on a personal wallet but Viewer-only access on a shared family account—alongside reliable account recovery without email-only dependencies.",
+      "decision": "Decoupled global JWT/cookie authentication from per-account role assignments enforced by backend guards, and added passkey verification, security questions, active session tracking, and password-reset logging.",
+      "outcome": "Isolated multi-user operations per account without duplicating user profiles and provided auditable multi-factor recovery flows."
     },
     {
       "challenge": "Client-side auth redirects caused a brief flash of protected dashboard UI, while duplicating create/edit modals and toast handlers across 32 routes created maintenance drift.",
-      "decision": "Validated authentication cookies in the server-side protected layout prior to hydration, split client state into 11 domain Zustand stores, unified create/edit form dialogs, and wired API services to a single root toast listener.",
+      "decision": "Validated authentication cookies in the server-side protected layout prior to hydration, split client state into 11 domain Zustand stores, unified create/edit form dialogs with React Hook Form + Zod, and wired all 10 API services to a single root toast listener.",
       "outcome": "Removed unauthenticated layout flash and kept form validation and API feedback consistent across 92 UI components."
     }
   ],
   "securityReliability": [
-    "JWT bearer and HTTP-only cookie authentication paired with passkey verification, security questions, active session tracking, and password reset logging.",
-    "Global DTO validation pipes across 44 request schemas and per-account RBAC role checks on account-scoped endpoints.",
-    "81 automated Jest and Supertest test cases across 9 spec files covering core auth, account roles, and finance services."
+    "JWT bearer and HTTP-only cookie authentication paired with passkey verification, security questions, active session tracking, and password-reset audit logs.",
+    "ACID database transactions with external reference idempotency checks, global DTO validation pipes across 44 request schemas, and per-account RBAC checks.",
+    "81 automated Jest and Supertest test cases across 9 spec files covering auth, account roles, and core finance services, plus 6 CLI database seeders for reproducible environments."
   ],
   "futureRoadmap": [
     "Capture and embed live dashboard and Swagger UI screenshots once deployed to a hosted demo environment.",

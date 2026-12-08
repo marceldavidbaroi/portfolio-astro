@@ -1,0 +1,35 @@
+{
+  "problem": {
+    "statement": "Group outdoor and camping trips often scatter across chat threads, spreadsheets, and separate map links—making it hard for organizers to coordinate member approvals, daily schedules, shared gear, and preparation tasks in one place.",
+    "evidence": "internal-use",
+    "whoHurts": [
+      "Trip organizers managing member join requests, roles, and day-by-day event schedules",
+      "Group participants tracking shared packing items, assigned tasks, and offline-friendly printable itineraries"
+    ]
+  },
+  "keyDecisions": [
+    {
+      "challenge": "Needed rapid full-stack iteration for authentication, trip CRUD, and collaborative join requests without standing up custom infrastructure on day one.",
+      "decision": "Built Release 1.0.0 and Release 2.0.0 directly on Firebase Auth and Cloud Firestore with modular Pinia stores, role checks on trip actions, and Leaflet + OpenStreetMap for location picking.",
+      "outcome": "Shipped core trip collaboration, itinerary scheduling, packing checklists, and task boards within the first four weeks (June 14 to July 8, 2025)."
+    },
+    {
+      "challenge": "Adding a stateful AI travel assistant with local LLM inference and weather context didn't fit cleanly inside client-side Firestore calls.",
+      "decision": "Introduced a dedicated FastAPI + async PostgreSQL backend (July 18–August 15, 2025) that verifies Firebase ID tokens, persists chat sessions and rolling message history, fetches live weather via Nominatim and Open-Meteo, and streams replies from local Ollama.",
+      "outcome": "Validated end-to-end token-authenticated chat and weather-augmented prompting in the backend, while leaving the chat frontend and preference tuning as an unfinished prototype."
+    },
+    {
+      "challenge": "Client-heavy Firestore queries, manual testing, and prototype UI shortcuts became harder to maintain as modules grew.",
+      "decision": "Archived WildPlan after the August 2025 backend milestone rather than over-engineering a prototype, carrying those lessons forward into stricter backend architectures.",
+      "outcome": "Directly shaped the automated test suites, arbitrary-precision ledgers, and PostgreSQL-first security models used in MindVault and The Commons."
+    }
+  ],
+  "securityReliability": [
+    "Firebase ID token verification enforced on FastAPI session, message, and chat endpoints via the Firebase Admin SDK.",
+    "Role-based trip action guards restricting itinerary edits and member approvals to trip administrators.",
+    "No automated unit or integration test suite—verified manually during development and archived as an early learning prototype."
+  ],
+  "futureRoadmap": [
+    "Archived as a milestone project; no further feature development planned."
+  ]
+}
