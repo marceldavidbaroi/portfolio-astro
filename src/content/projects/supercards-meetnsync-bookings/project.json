@@ -1,0 +1,49 @@
+{
+  "id": "supercards-meetnsync-bookings",
+  "title": "MeetNSync Bookings",
+  "subtitle": "Public booking pages, availability, and reservations",
+  "description": "Contributor on the Supercards MeetNSync Bookings module (Frontend (@itc/meetnsync-bookings) & Backend (itc/meetnsync-bookings)). Detailed case study pending.",
+  "chip": "Supercards · Contributor",
+  "order": 75,
+  "featured": false,
+  "lastUpdated": "2026-12-08",
+  "status": "Active Production",
+  "classification": "🔒 Proprietary Enterprise IP",
+  "platformType": "desktop",
+  "ownership": "contributed",
+  "contribution": {
+    "mode": "contributor",
+    "label": "Contributor",
+    "headline": "Contributor for Supercards MeetNSync Bookings (Frontend (@itc/meetnsync-bookings) & Backend (itc/meetnsync-bookings)); details pending.",
+    "scope": []
+  },
+  "product": {
+    "summary": "Public booking pages, availability, and reservations"
+  },
+  "stack": [
+    "Vue 3",
+    "Quasar 2",
+    "Laravel"
+  ],
+  "techStack": {
+    "frontend": [
+      "Vue 3",
+      "Quasar 2"
+    ],
+    "backend": [
+      "Laravel"
+    ],
+    "database": [],
+    "devops": [],
+    "mobile_hardware": []
+  },
+  "improvements": [
+    {
+      "area": "MeetNSync Bookings module (pending details)",
+      "before": "Baseline module state",
+      "after": "Contributions to be documented",
+      "how": "To be detailed from Supercards git history",
+      "attribution": "personal"
+    }
+  ]
+}

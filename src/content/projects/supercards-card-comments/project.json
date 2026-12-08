@@ -1,0 +1,49 @@
+{
+  "id": "supercards-card-comments",
+  "title": "Card Comments",
+  "subtitle": "Polymorphic comments on cards (MongoDB, ownership-gated edit/delete)",
+  "description": "Built / Primary Author on the Supercards Card Comments module (Frontend (@itc/card-comments) & Backend (itc/card-comments)). Detailed case study pending.",
+  "chip": "Supercards · Built / Primary Author",
+  "order": 11,
+  "featured": false,
+  "lastUpdated": "2026-12-08",
+  "status": "Active Production",
+  "classification": "🔒 Proprietary Enterprise IP",
+  "platformType": "desktop",
+  "ownership": "contributed",
+  "contribution": {
+    "mode": "contributor",
+    "label": "Built / Primary Author",
+    "headline": "Built / Primary Author for Supercards Card Comments (Frontend (@itc/card-comments) & Backend (itc/card-comments)); details pending.",
+    "scope": []
+  },
+  "product": {
+    "summary": "Polymorphic comments on cards (MongoDB, ownership-gated edit/delete)"
+  },
+  "stack": [
+    "Vue 3",
+    "Quasar 2",
+    "Laravel"
+  ],
+  "techStack": {
+    "frontend": [
+      "Vue 3",
+      "Quasar 2"
+    ],
+    "backend": [
+      "Laravel"
+    ],
+    "database": [],
+    "devops": [],
+    "mobile_hardware": []
+  },
+  "improvements": [
+    {
+      "area": "Card Comments module (pending details)",
+      "before": "Baseline module state",
+      "after": "Contributions to be documented",
+      "how": "To be detailed from Supercards git history",
+      "attribution": "personal"
+    }
+  ]
+}

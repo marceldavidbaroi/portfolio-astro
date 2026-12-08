@@ -1,0 +1,49 @@
+{
+  "id": "supercards-office-bounty",
+  "title": "Office Bounty",
+  "subtitle": "Office bounty management: awards, allocations, leaderboards, automated calculation",
+  "description": "Built / Primary Author on the Supercards Office Bounty module (Frontend (@itc/office-bounty) & Backend (itc/office-bounty)). Detailed case study pending.",
+  "chip": "Supercards · Built / Primary Author",
+  "order": 86,
+  "featured": false,
+  "lastUpdated": "2026-12-08",
+  "status": "Active Production",
+  "classification": "🔒 Proprietary Enterprise IP",
+  "platformType": "desktop",
+  "ownership": "contributed",
+  "contribution": {
+    "mode": "contributor",
+    "label": "Built / Primary Author",
+    "headline": "Built / Primary Author for Supercards Office Bounty (Frontend (@itc/office-bounty) & Backend (itc/office-bounty)); details pending.",
+    "scope": []
+  },
+  "product": {
+    "summary": "Office bounty management: awards, allocations, leaderboards, automated calculation"
+  },
+  "stack": [
+    "Vue 3",
+    "Quasar 2",
+    "Laravel"
+  ],
+  "techStack": {
+    "frontend": [
+      "Vue 3",
+      "Quasar 2"
+    ],
+    "backend": [
+      "Laravel"
+    ],
+    "database": [],
+    "devops": [],
+    "mobile_hardware": []
+  },
+  "improvements": [
+    {
+      "area": "Office Bounty module (pending details)",
+      "before": "Baseline module state",
+      "after": "Contributions to be documented",
+      "how": "To be detailed from Supercards git history",
+      "attribution": "personal"
+    }
+  ]
+}

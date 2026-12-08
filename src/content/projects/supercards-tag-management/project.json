@@ -1,0 +1,49 @@
+{
+  "id": "supercards-tag-management",
+  "title": "Tag Management",
+  "subtitle": "MySQL tags, tag categories, and `taggables` for relational models",
+  "description": "Contributor on the Supercards Tag Management module (Frontend (@itc/tag-management) & Backend (itc/tag-management)). Detailed case study pending.",
+  "chip": "Supercards · Contributor",
+  "order": 130,
+  "featured": false,
+  "lastUpdated": "2026-12-08",
+  "status": "Active Production",
+  "classification": "🔒 Proprietary Enterprise IP",
+  "platformType": "desktop",
+  "ownership": "contributed",
+  "contribution": {
+    "mode": "contributor",
+    "label": "Contributor",
+    "headline": "Contributor for Supercards Tag Management (Frontend (@itc/tag-management) & Backend (itc/tag-management)); details pending.",
+    "scope": []
+  },
+  "product": {
+    "summary": "MySQL tags, tag categories, and `taggables` for relational models"
+  },
+  "stack": [
+    "Vue 3",
+    "Quasar 2",
+    "Laravel"
+  ],
+  "techStack": {
+    "frontend": [
+      "Vue 3",
+      "Quasar 2"
+    ],
+    "backend": [
+      "Laravel"
+    ],
+    "database": [],
+    "devops": [],
+    "mobile_hardware": []
+  },
+  "improvements": [
+    {
+      "area": "Tag Management module (pending details)",
+      "before": "Baseline module state",
+      "after": "Contributions to be documented",
+      "how": "To be detailed from Supercards git history",
+      "attribution": "personal"
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "id": "supercards-release-planning",
+  "title": "Release Planning",
+  "subtitle": "Release planning page",
+  "description": "Contributor on the Supercards Release Planning module (Frontend (@itc/release-planning)). Detailed case study pending.",
+  "chip": "Supercards · Contributor",
+  "order": 108,
+  "featured": false,
+  "lastUpdated": "2026-12-08",
+  "status": "Active Production",
+  "classification": "🔒 Proprietary Enterprise IP",
+  "platformType": "desktop",
+  "ownership": "contributed",
+  "contribution": {
+    "mode": "contributor",
+    "label": "Contributor",
+    "headline": "Contributor for Supercards Release Planning (Frontend (@itc/release-planning)); details pending.",
+    "scope": []
+  },
+  "product": {
+    "summary": "Release planning page"
+  },
+  "stack": [
+    "Vue 3",
+    "Quasar 2"
+  ],
+  "techStack": {
+    "frontend": [
+      "Vue 3",
+      "Quasar 2"
+    ],
+    "backend": [],
+    "database": [],
+    "devops": [],
+    "mobile_hardware": []
+  },
+  "improvements": [
+    {
+      "area": "Release Planning module (pending details)",
+      "before": "Baseline module state",
+      "after": "Contributions to be documented",
+      "how": "To be detailed from Supercards git history",
+      "attribution": "personal"
+    }
+  ]
+}

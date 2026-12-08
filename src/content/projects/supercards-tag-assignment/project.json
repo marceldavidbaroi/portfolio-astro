@@ -1,0 +1,49 @@
+{
+  "id": "supercards-tag-assignment",
+  "title": "Tag Assignment",
+  "subtitle": "Permissioned tag user assignments via `user_tag_permission`",
+  "description": "Built / Primary Author on the Supercards Tag Assignment module (Frontend (@itc/tag-assignment) & Backend (itc/tag-assignment)). Detailed case study pending.",
+  "chip": "Supercards · Built / Primary Author",
+  "order": 124,
+  "featured": false,
+  "lastUpdated": "2026-12-08",
+  "status": "Active Production",
+  "classification": "🔒 Proprietary Enterprise IP",
+  "platformType": "desktop",
+  "ownership": "contributed",
+  "contribution": {
+    "mode": "contributor",
+    "label": "Built / Primary Author",
+    "headline": "Built / Primary Author for Supercards Tag Assignment (Frontend (@itc/tag-assignment) & Backend (itc/tag-assignment)); details pending.",
+    "scope": []
+  },
+  "product": {
+    "summary": "Permissioned tag user assignments via `user_tag_permission`"
+  },
+  "stack": [
+    "Vue 3",
+    "Quasar 2",
+    "Laravel"
+  ],
+  "techStack": {
+    "frontend": [
+      "Vue 3",
+      "Quasar 2"
+    ],
+    "backend": [
+      "Laravel"
+    ],
+    "database": [],
+    "devops": [],
+    "mobile_hardware": []
+  },
+  "improvements": [
+    {
+      "area": "Tag Assignment module (pending details)",
+      "before": "Baseline module state",
+      "after": "Contributions to be documented",
+      "how": "To be detailed from Supercards git history",
+      "attribution": "personal"
+    }
+  ]
+}

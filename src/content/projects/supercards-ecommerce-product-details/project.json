@@ -1,0 +1,46 @@
+{
+  "id": "supercards-ecommerce-product-details",
+  "title": "Ecommerce Product Details",
+  "subtitle": "Product detail editing panel (price, quantity, slug, images)",
+  "description": "Contributor on the Supercards Ecommerce Product Details module (Frontend (@itc/ecommerce-product-details)). Detailed case study pending.",
+  "chip": "Supercards · Contributor",
+  "order": 51,
+  "featured": false,
+  "lastUpdated": "2026-12-08",
+  "status": "Active Production",
+  "classification": "🔒 Proprietary Enterprise IP",
+  "platformType": "desktop",
+  "ownership": "contributed",
+  "contribution": {
+    "mode": "contributor",
+    "label": "Contributor",
+    "headline": "Contributor for Supercards Ecommerce Product Details (Frontend (@itc/ecommerce-product-details)); details pending.",
+    "scope": []
+  },
+  "product": {
+    "summary": "Product detail editing panel (price, quantity, slug, images)"
+  },
+  "stack": [
+    "Vue 3",
+    "Quasar 2"
+  ],
+  "techStack": {
+    "frontend": [
+      "Vue 3",
+      "Quasar 2"
+    ],
+    "backend": [],
+    "database": [],
+    "devops": [],
+    "mobile_hardware": []
+  },
+  "improvements": [
+    {
+      "area": "Ecommerce Product Details module (pending details)",
+      "before": "Baseline module state",
+      "after": "Contributions to be documented",
+      "how": "To be detailed from Supercards git history",
+      "attribution": "personal"
+    }
+  ]
+}

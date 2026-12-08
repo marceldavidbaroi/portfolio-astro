@@ -1,0 +1,49 @@
+{
+  "id": "supercards-profile-settings",
+  "title": "Profile Settings",
+  "subtitle": "User profile edit UI",
+  "description": "Contributor on the Supercards Profile Settings module (Frontend (@itc/profile-settings) & Backend (itc/profile-settings)). Detailed case study pending.",
+  "chip": "Supercards · Contributor",
+  "order": 105,
+  "featured": false,
+  "lastUpdated": "2026-12-08",
+  "status": "Active Production",
+  "classification": "🔒 Proprietary Enterprise IP",
+  "platformType": "desktop",
+  "ownership": "contributed",
+  "contribution": {
+    "mode": "contributor",
+    "label": "Contributor",
+    "headline": "Contributor for Supercards Profile Settings (Frontend (@itc/profile-settings) & Backend (itc/profile-settings)); details pending.",
+    "scope": []
+  },
+  "product": {
+    "summary": "User profile edit UI"
+  },
+  "stack": [
+    "Vue 3",
+    "Quasar 2",
+    "Laravel"
+  ],
+  "techStack": {
+    "frontend": [
+      "Vue 3",
+      "Quasar 2"
+    ],
+    "backend": [
+      "Laravel"
+    ],
+    "database": [],
+    "devops": [],
+    "mobile_hardware": []
+  },
+  "improvements": [
+    {
+      "area": "Profile Settings module (pending details)",
+      "before": "Baseline module state",
+      "after": "Contributions to be documented",
+      "how": "To be detailed from Supercards git history",
+      "attribution": "personal"
+    }
+  ]
+}

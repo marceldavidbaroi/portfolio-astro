@@ -1,0 +1,46 @@
+{
+  "id": "supercards-settings",
+  "title": "Settings",
+  "subtitle": "Tenant settings UI for roles and team management",
+  "description": "Contributor on the Supercards Settings module (Frontend (@itc/settings)). Detailed case study pending.",
+  "chip": "Supercards · Contributor",
+  "order": 119,
+  "featured": false,
+  "lastUpdated": "2026-12-08",
+  "status": "Active Production",
+  "classification": "🔒 Proprietary Enterprise IP",
+  "platformType": "desktop",
+  "ownership": "contributed",
+  "contribution": {
+    "mode": "contributor",
+    "label": "Contributor",
+    "headline": "Contributor for Supercards Settings (Frontend (@itc/settings)); details pending.",
+    "scope": []
+  },
+  "product": {
+    "summary": "Tenant settings UI for roles and team management"
+  },
+  "stack": [
+    "Vue 3",
+    "Quasar 2"
+  ],
+  "techStack": {
+    "frontend": [
+      "Vue 3",
+      "Quasar 2"
+    ],
+    "backend": [],
+    "database": [],
+    "devops": [],
+    "mobile_hardware": []
+  },
+  "improvements": [
+    {
+      "area": "Settings module (pending details)",
+      "before": "Baseline module state",
+      "after": "Contributions to be documented",
+      "how": "To be detailed from Supercards git history",
+      "attribution": "personal"
+    }
+  ]
+}

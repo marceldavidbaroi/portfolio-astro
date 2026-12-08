@@ -1,0 +1,49 @@
+{
+  "id": "supercards-view-manager",
+  "title": "View Manager",
+  "subtitle": "Saved list views (boards) and `/api/v1/views` REST API",
+  "description": "Built / Primary Author on the Supercards View Manager module (Frontend (@itc/view-manager) & Backend (itc/view-manager)). Detailed case study pending.",
+  "chip": "Supercards · Built / Primary Author",
+  "order": 142,
+  "featured": false,
+  "lastUpdated": "2026-12-08",
+  "status": "Active Production",
+  "classification": "🔒 Proprietary Enterprise IP",
+  "platformType": "desktop",
+  "ownership": "contributed",
+  "contribution": {
+    "mode": "contributor",
+    "label": "Built / Primary Author",
+    "headline": "Built / Primary Author for Supercards View Manager (Frontend (@itc/view-manager) & Backend (itc/view-manager)); details pending.",
+    "scope": []
+  },
+  "product": {
+    "summary": "Saved list views (boards) and `/api/v1/views` REST API"
+  },
+  "stack": [
+    "Vue 3",
+    "Quasar 2",
+    "Laravel"
+  ],
+  "techStack": {
+    "frontend": [
+      "Vue 3",
+      "Quasar 2"
+    ],
+    "backend": [
+      "Laravel"
+    ],
+    "database": [],
+    "devops": [],
+    "mobile_hardware": []
+  },
+  "improvements": [
+    {
+      "area": "View Manager module (pending details)",
+      "before": "Baseline module state",
+      "after": "Contributions to be documented",
+      "how": "To be detailed from Supercards git history",
+      "attribution": "personal"
+    }
+  ]
+}

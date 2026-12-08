@@ -1,0 +1,46 @@
+{
+  "id": "supercards-dialogue",
+  "title": "Dialogue",
+  "subtitle": "Reusable modal/dialog component (compat shim → `@itc/ui-kit`)",
+  "description": "Contributor on the Supercards Dialogue module (Frontend (@itc/dialogue)). Detailed case study pending.",
+  "chip": "Supercards · Contributor",
+  "order": 41,
+  "featured": false,
+  "lastUpdated": "2026-12-08",
+  "status": "Active Production",
+  "classification": "🔒 Proprietary Enterprise IP",
+  "platformType": "desktop",
+  "ownership": "contributed",
+  "contribution": {
+    "mode": "contributor",
+    "label": "Contributor",
+    "headline": "Contributor for Supercards Dialogue (Frontend (@itc/dialogue)); details pending.",
+    "scope": []
+  },
+  "product": {
+    "summary": "Reusable modal/dialog component (compat shim → `@itc/ui-kit`)"
+  },
+  "stack": [
+    "Vue 3",
+    "Quasar 2"
+  ],
+  "techStack": {
+    "frontend": [
+      "Vue 3",
+      "Quasar 2"
+    ],
+    "backend": [],
+    "database": [],
+    "devops": [],
+    "mobile_hardware": []
+  },
+  "improvements": [
+    {
+      "area": "Dialogue module (pending details)",
+      "before": "Baseline module state",
+      "after": "Contributions to be documented",
+      "how": "To be detailed from Supercards git history",
+      "attribution": "personal"
+    }
+  ]
+}

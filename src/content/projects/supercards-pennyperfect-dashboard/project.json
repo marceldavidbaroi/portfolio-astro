@@ -1,0 +1,46 @@
+{
+  "id": "supercards-pennyperfect-dashboard",
+  "title": "Pennyperfect Dashboard",
+  "subtitle": "Supercards Pennyperfect Dashboard module (Frontend (@itc/pennyperfect-dashboard)).",
+  "description": "Built / Primary Author on the Supercards Pennyperfect Dashboard module (Frontend (@itc/pennyperfect-dashboard)). Detailed case study pending.",
+  "chip": "Supercards · Built / Primary Author",
+  "order": 91,
+  "featured": false,
+  "lastUpdated": "2026-12-08",
+  "status": "Active Production",
+  "classification": "🔒 Proprietary Enterprise IP",
+  "platformType": "desktop",
+  "ownership": "contributed",
+  "contribution": {
+    "mode": "contributor",
+    "label": "Built / Primary Author",
+    "headline": "Built / Primary Author for Supercards Pennyperfect Dashboard (Frontend (@itc/pennyperfect-dashboard)); details pending.",
+    "scope": []
+  },
+  "product": {
+    "summary": "Supercards Pennyperfect Dashboard module (Frontend (@itc/pennyperfect-dashboard))."
+  },
+  "stack": [
+    "Vue 3",
+    "Quasar 2"
+  ],
+  "techStack": {
+    "frontend": [
+      "Vue 3",
+      "Quasar 2"
+    ],
+    "backend": [],
+    "database": [],
+    "devops": [],
+    "mobile_hardware": []
+  },
+  "improvements": [
+    {
+      "area": "Pennyperfect Dashboard module (pending details)",
+      "before": "Baseline module state",
+      "after": "Contributions to be documented",
+      "how": "To be detailed from Supercards git history",
+      "attribution": "personal"
+    }
+  ]
+}

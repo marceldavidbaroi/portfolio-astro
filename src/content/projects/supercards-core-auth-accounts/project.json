@@ -1,0 +1,44 @@
+{
+  "id": "supercards-core-auth-accounts",
+  "title": "Core Auth Accounts",
+  "subtitle": "User, tenant, and membership domain models",
+  "description": "Contributor on the Supercards Core Auth Accounts module (Backend (itc/core-auth-accounts)). Detailed case study pending.",
+  "chip": "Supercards · Contributor",
+  "order": 29,
+  "featured": false,
+  "lastUpdated": "2026-12-08",
+  "status": "Active Production",
+  "classification": "🔒 Proprietary Enterprise IP",
+  "platformType": "desktop",
+  "ownership": "contributed",
+  "contribution": {
+    "mode": "contributor",
+    "label": "Contributor",
+    "headline": "Contributor for Supercards Core Auth Accounts (Backend (itc/core-auth-accounts)); details pending.",
+    "scope": []
+  },
+  "product": {
+    "summary": "User, tenant, and membership domain models"
+  },
+  "stack": [
+    "Laravel"
+  ],
+  "techStack": {
+    "frontend": [],
+    "backend": [
+      "Laravel"
+    ],
+    "database": [],
+    "devops": [],
+    "mobile_hardware": []
+  },
+  "improvements": [
+    {
+      "area": "Core Auth Accounts module (pending details)",
+      "before": "Baseline module state",
+      "after": "Contributions to be documented",
+      "how": "To be detailed from Supercards git history",
+      "attribution": "personal"
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "id": "supercards-auth-signup",
+  "title": "Auth Signup",
+  "subtitle": "Registration and email verification for `@itc/auth`",
+  "description": "Built / Primary Author on the Supercards Auth Signup module (Frontend (@itc/auth-signup)). Detailed case study pending.",
+  "chip": "Supercards · Built / Primary Author",
+  "order": 7,
+  "featured": false,
+  "lastUpdated": "2026-12-08",
+  "status": "Active Production",
+  "classification": "🔒 Proprietary Enterprise IP",
+  "platformType": "desktop",
+  "ownership": "contributed",
+  "contribution": {
+    "mode": "contributor",
+    "label": "Built / Primary Author",
+    "headline": "Built / Primary Author for Supercards Auth Signup (Frontend (@itc/auth-signup)); details pending.",
+    "scope": []
+  },
+  "product": {
+    "summary": "Registration and email verification for `@itc/auth`"
+  },
+  "stack": [
+    "Vue 3",
+    "Quasar 2"
+  ],
+  "techStack": {
+    "frontend": [
+      "Vue 3",
+      "Quasar 2"
+    ],
+    "backend": [],
+    "database": [],
+    "devops": [],
+    "mobile_hardware": []
+  },
+  "improvements": [
+    {
+      "area": "Auth Signup module (pending details)",
+      "before": "Baseline module state",
+      "after": "Contributions to be documented",
+      "how": "To be detailed from Supercards git history",
+      "attribution": "personal"
+    }
+  ]
+}

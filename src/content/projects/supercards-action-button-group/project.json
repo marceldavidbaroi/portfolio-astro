@@ -1,0 +1,46 @@
+{
+  "id": "supercards-action-button-group",
+  "title": "Action Button Group",
+  "subtitle": "Reusable action button group (tooltips, confirm dialogs)",
+  "description": "Built / Primary Author on the Supercards Action Button Group module (Frontend (@itc/action-button-group)). Detailed case study pending.",
+  "chip": "Supercards · Built / Primary Author",
+  "order": 2,
+  "featured": false,
+  "lastUpdated": "2026-12-08",
+  "status": "Active Production",
+  "classification": "🔒 Proprietary Enterprise IP",
+  "platformType": "desktop",
+  "ownership": "contributed",
+  "contribution": {
+    "mode": "contributor",
+    "label": "Built / Primary Author",
+    "headline": "Built / Primary Author for Supercards Action Button Group (Frontend (@itc/action-button-group)); details pending.",
+    "scope": []
+  },
+  "product": {
+    "summary": "Reusable action button group (tooltips, confirm dialogs)"
+  },
+  "stack": [
+    "Vue 3",
+    "Quasar 2"
+  ],
+  "techStack": {
+    "frontend": [
+      "Vue 3",
+      "Quasar 2"
+    ],
+    "backend": [],
+    "database": [],
+    "devops": [],
+    "mobile_hardware": []
+  },
+  "improvements": [
+    {
+      "area": "Action Button Group module (pending details)",
+      "before": "Baseline module state",
+      "after": "Contributions to be documented",
+      "how": "To be detailed from Supercards git history",
+      "attribution": "personal"
+    }
+  ]
+}

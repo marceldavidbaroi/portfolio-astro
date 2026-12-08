@@ -1,0 +1,46 @@
+{
+  "id": "supercards-menu-system",
+  "title": "Menu System",
+  "subtitle": "Menu auto-discovery, routing, and layout for ITC apps",
+  "description": "Contributor on the Supercards Menu System module (Frontend (@itc/menu-system)). Detailed case study pending.",
+  "chip": "Supercards · Contributor",
+  "order": 82,
+  "featured": false,
+  "lastUpdated": "2026-12-08",
+  "status": "Active Production",
+  "classification": "🔒 Proprietary Enterprise IP",
+  "platformType": "desktop",
+  "ownership": "contributed",
+  "contribution": {
+    "mode": "contributor",
+    "label": "Contributor",
+    "headline": "Contributor for Supercards Menu System (Frontend (@itc/menu-system)); details pending.",
+    "scope": []
+  },
+  "product": {
+    "summary": "Menu auto-discovery, routing, and layout for ITC apps"
+  },
+  "stack": [
+    "Vue 3",
+    "Quasar 2"
+  ],
+  "techStack": {
+    "frontend": [
+      "Vue 3",
+      "Quasar 2"
+    ],
+    "backend": [],
+    "database": [],
+    "devops": [],
+    "mobile_hardware": []
+  },
+  "improvements": [
+    {
+      "area": "Menu System module (pending details)",
+      "before": "Baseline module state",
+      "after": "Contributions to be documented",
+      "how": "To be detailed from Supercards git history",
+      "attribution": "personal"
+    }
+  ]
+}

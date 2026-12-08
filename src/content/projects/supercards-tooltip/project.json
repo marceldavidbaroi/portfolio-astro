@@ -1,0 +1,46 @@
+{
+  "id": "supercards-tooltip",
+  "title": "Tooltip",
+  "subtitle": "Typed QTooltip wrapper",
+  "description": "Contributor on the Supercards Tooltip module (Frontend (@itc/tooltip)). Detailed case study pending.",
+  "chip": "Supercards · Contributor",
+  "order": 137,
+  "featured": false,
+  "lastUpdated": "2026-12-08",
+  "status": "Active Production",
+  "classification": "🔒 Proprietary Enterprise IP",
+  "platformType": "desktop",
+  "ownership": "contributed",
+  "contribution": {
+    "mode": "contributor",
+    "label": "Contributor",
+    "headline": "Contributor for Supercards Tooltip (Frontend (@itc/tooltip)); details pending.",
+    "scope": []
+  },
+  "product": {
+    "summary": "Typed QTooltip wrapper"
+  },
+  "stack": [
+    "Vue 3",
+    "Quasar 2"
+  ],
+  "techStack": {
+    "frontend": [
+      "Vue 3",
+      "Quasar 2"
+    ],
+    "backend": [],
+    "database": [],
+    "devops": [],
+    "mobile_hardware": []
+  },
+  "improvements": [
+    {
+      "area": "Tooltip module (pending details)",
+      "before": "Baseline module state",
+      "after": "Contributions to be documented",
+      "how": "To be detailed from Supercards git history",
+      "attribution": "personal"
+    }
+  ]
+}

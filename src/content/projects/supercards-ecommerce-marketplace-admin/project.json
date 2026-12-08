@@ -1,0 +1,46 @@
+{
+  "id": "supercards-ecommerce-marketplace-admin",
+  "title": "Ecommerce Marketplace Admin",
+  "subtitle": "Marketplace Admin Panel — dashboard, users, sellers, products, orders, categories, reports, settings",
+  "description": "Contributor on the Supercards Ecommerce Marketplace Admin module (Frontend (@itc/ecommerce-marketplace-admin)). Detailed case study pending.",
+  "chip": "Supercards · Contributor",
+  "order": 49,
+  "featured": false,
+  "lastUpdated": "2026-12-08",
+  "status": "Active Production",
+  "classification": "🔒 Proprietary Enterprise IP",
+  "platformType": "desktop",
+  "ownership": "contributed",
+  "contribution": {
+    "mode": "contributor",
+    "label": "Contributor",
+    "headline": "Contributor for Supercards Ecommerce Marketplace Admin (Frontend (@itc/ecommerce-marketplace-admin)); details pending.",
+    "scope": []
+  },
+  "product": {
+    "summary": "Marketplace Admin Panel — dashboard, users, sellers, products, orders, categories, reports, settings"
+  },
+  "stack": [
+    "Vue 3",
+    "Quasar 2"
+  ],
+  "techStack": {
+    "frontend": [
+      "Vue 3",
+      "Quasar 2"
+    ],
+    "backend": [],
+    "database": [],
+    "devops": [],
+    "mobile_hardware": []
+  },
+  "improvements": [
+    {
+      "area": "Ecommerce Marketplace Admin module (pending details)",
+      "before": "Baseline module state",
+      "after": "Contributions to be documented",
+      "how": "To be detailed from Supercards git history",
+      "attribution": "personal"
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "id": "supercards-loadmore",
+  "title": "Load More",
+  "subtitle": "Load-more button for Vue 3 + Quasar pagination",
+  "description": "Built / Primary Author on the Supercards Load More module (Frontend (@itc/loadmore)). Detailed case study pending.",
+  "chip": "Supercards · Built / Primary Author",
+  "order": 72,
+  "featured": false,
+  "lastUpdated": "2026-12-08",
+  "status": "Active Production",
+  "classification": "🔒 Proprietary Enterprise IP",
+  "platformType": "desktop",
+  "ownership": "contributed",
+  "contribution": {
+    "mode": "contributor",
+    "label": "Built / Primary Author",
+    "headline": "Built / Primary Author for Supercards Load More (Frontend (@itc/loadmore)); details pending.",
+    "scope": []
+  },
+  "product": {
+    "summary": "Load-more button for Vue 3 + Quasar pagination"
+  },
+  "stack": [
+    "Vue 3",
+    "Quasar 2"
+  ],
+  "techStack": {
+    "frontend": [
+      "Vue 3",
+      "Quasar 2"
+    ],
+    "backend": [],
+    "database": [],
+    "devops": [],
+    "mobile_hardware": []
+  },
+  "improvements": [
+    {
+      "area": "Load More module (pending details)",
+      "before": "Baseline module state",
+      "after": "Contributions to be documented",
+      "how": "To be detailed from Supercards git history",
+      "attribution": "personal"
+    }
+  ]
+}

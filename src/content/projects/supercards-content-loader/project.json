@@ -1,0 +1,46 @@
+{
+  "id": "supercards-content-loader",
+  "title": "Content Loader",
+  "subtitle": "Content loading overlay",
+  "description": "Contributor on the Supercards Content Loader module (Frontend (@itc/content-loader)). Detailed case study pending.",
+  "chip": "Supercards · Contributor",
+  "order": 27,
+  "featured": false,
+  "lastUpdated": "2026-12-08",
+  "status": "Active Production",
+  "classification": "🔒 Proprietary Enterprise IP",
+  "platformType": "desktop",
+  "ownership": "contributed",
+  "contribution": {
+    "mode": "contributor",
+    "label": "Contributor",
+    "headline": "Contributor for Supercards Content Loader (Frontend (@itc/content-loader)); details pending.",
+    "scope": []
+  },
+  "product": {
+    "summary": "Content loading overlay"
+  },
+  "stack": [
+    "Vue 3",
+    "Quasar 2"
+  ],
+  "techStack": {
+    "frontend": [
+      "Vue 3",
+      "Quasar 2"
+    ],
+    "backend": [],
+    "database": [],
+    "devops": [],
+    "mobile_hardware": []
+  },
+  "improvements": [
+    {
+      "area": "Content Loader module (pending details)",
+      "before": "Baseline module state",
+      "after": "Contributions to be documented",
+      "how": "To be detailed from Supercards git history",
+      "attribution": "personal"
+    }
+  ]
+}

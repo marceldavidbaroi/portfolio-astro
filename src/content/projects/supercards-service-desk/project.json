@@ -1,0 +1,49 @@
+{
+  "id": "supercards-service-desk",
+  "title": "Service Desk",
+  "subtitle": "Supercards Service Desk module (Frontend (@itc/service-desk) & Backend (itc/service-desk)).",
+  "description": "Built / Primary Author on the Supercards Service Desk module (Frontend (@itc/service-desk) & Backend (itc/service-desk)). Detailed case study pending.",
+  "chip": "Supercards · Built / Primary Author",
+  "order": 115,
+  "featured": false,
+  "lastUpdated": "2026-12-08",
+  "status": "Active Production",
+  "classification": "🔒 Proprietary Enterprise IP",
+  "platformType": "desktop",
+  "ownership": "contributed",
+  "contribution": {
+    "mode": "contributor",
+    "label": "Built / Primary Author",
+    "headline": "Built / Primary Author for Supercards Service Desk (Frontend (@itc/service-desk) & Backend (itc/service-desk)); details pending.",
+    "scope": []
+  },
+  "product": {
+    "summary": "Supercards Service Desk module (Frontend (@itc/service-desk) & Backend (itc/service-desk))."
+  },
+  "stack": [
+    "Vue 3",
+    "Quasar 2",
+    "Laravel"
+  ],
+  "techStack": {
+    "frontend": [
+      "Vue 3",
+      "Quasar 2"
+    ],
+    "backend": [
+      "Laravel"
+    ],
+    "database": [],
+    "devops": [],
+    "mobile_hardware": []
+  },
+  "improvements": [
+    {
+      "area": "Service Desk module (pending details)",
+      "before": "Baseline module state",
+      "after": "Contributions to be documented",
+      "how": "To be detailed from Supercards git history",
+      "attribution": "personal"
+    }
+  ]
+}

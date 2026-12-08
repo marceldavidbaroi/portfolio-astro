@@ -1,0 +1,46 @@
+{
+  "id": "supercards-work",
+  "title": "Work",
+  "subtitle": "Supercards Work module (Frontend (@itc/work)).",
+  "description": "Contributor on the Supercards Work module (Frontend (@itc/work)). Detailed case study pending.",
+  "chip": "Supercards · Contributor",
+  "order": 146,
+  "featured": false,
+  "lastUpdated": "2026-12-08",
+  "status": "Active Production",
+  "classification": "🔒 Proprietary Enterprise IP",
+  "platformType": "desktop",
+  "ownership": "contributed",
+  "contribution": {
+    "mode": "contributor",
+    "label": "Contributor",
+    "headline": "Contributor for Supercards Work (Frontend (@itc/work)); details pending.",
+    "scope": []
+  },
+  "product": {
+    "summary": "Supercards Work module (Frontend (@itc/work))."
+  },
+  "stack": [
+    "Vue 3",
+    "Quasar 2"
+  ],
+  "techStack": {
+    "frontend": [
+      "Vue 3",
+      "Quasar 2"
+    ],
+    "backend": [],
+    "database": [],
+    "devops": [],
+    "mobile_hardware": []
+  },
+  "improvements": [
+    {
+      "area": "Work module (pending details)",
+      "before": "Baseline module state",
+      "after": "Contributions to be documented",
+      "how": "To be detailed from Supercards git history",
+      "attribution": "personal"
+    }
+  ]
+}

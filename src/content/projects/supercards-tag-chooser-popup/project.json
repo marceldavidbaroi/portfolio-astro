@@ -1,0 +1,46 @@
+{
+  "id": "supercards-tag-chooser-popup",
+  "title": "Tag Chooser Popup",
+  "subtitle": "Reusable tag chooser dialog UI",
+  "description": "Built / Primary Author on the Supercards Tag Chooser Popup module (Frontend (@itc/tag-chooser-popup)). Detailed case study pending.",
+  "chip": "Supercards · Built / Primary Author",
+  "order": 127,
+  "featured": false,
+  "lastUpdated": "2026-12-08",
+  "status": "Active Production",
+  "classification": "🔒 Proprietary Enterprise IP",
+  "platformType": "desktop",
+  "ownership": "contributed",
+  "contribution": {
+    "mode": "contributor",
+    "label": "Built / Primary Author",
+    "headline": "Built / Primary Author for Supercards Tag Chooser Popup (Frontend (@itc/tag-chooser-popup)); details pending.",
+    "scope": []
+  },
+  "product": {
+    "summary": "Reusable tag chooser dialog UI"
+  },
+  "stack": [
+    "Vue 3",
+    "Quasar 2"
+  ],
+  "techStack": {
+    "frontend": [
+      "Vue 3",
+      "Quasar 2"
+    ],
+    "backend": [],
+    "database": [],
+    "devops": [],
+    "mobile_hardware": []
+  },
+  "improvements": [
+    {
+      "area": "Tag Chooser Popup module (pending details)",
+      "before": "Baseline module state",
+      "after": "Contributions to be documented",
+      "how": "To be detailed from Supercards git history",
+      "attribution": "personal"
+    }
+  ]
+}

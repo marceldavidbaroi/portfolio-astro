@@ -1,0 +1,46 @@
+{
+  "id": "supercards-meetnsync-standup",
+  "title": "MeetNSync Standup",
+  "subtitle": "Meet N Sync Standup — list/create standups filtered by Standup type tag",
+  "description": "Contributor on the Supercards MeetNSync Standup module (Frontend (@itc/meetnsync-standup)). Detailed case study pending.",
+  "chip": "Supercards · Contributor",
+  "order": 79,
+  "featured": false,
+  "lastUpdated": "2026-12-08",
+  "status": "Active Production",
+  "classification": "🔒 Proprietary Enterprise IP",
+  "platformType": "desktop",
+  "ownership": "contributed",
+  "contribution": {
+    "mode": "contributor",
+    "label": "Contributor",
+    "headline": "Contributor for Supercards MeetNSync Standup (Frontend (@itc/meetnsync-standup)); details pending.",
+    "scope": []
+  },
+  "product": {
+    "summary": "Meet N Sync Standup — list/create standups filtered by Standup type tag"
+  },
+  "stack": [
+    "Vue 3",
+    "Quasar 2"
+  ],
+  "techStack": {
+    "frontend": [
+      "Vue 3",
+      "Quasar 2"
+    ],
+    "backend": [],
+    "database": [],
+    "devops": [],
+    "mobile_hardware": []
+  },
+  "improvements": [
+    {
+      "area": "MeetNSync Standup module (pending details)",
+      "before": "Baseline module state",
+      "after": "Contributions to be documented",
+      "how": "To be detailed from Supercards git history",
+      "attribution": "personal"
+    }
+  ]
+}

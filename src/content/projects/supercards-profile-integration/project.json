@@ -1,0 +1,46 @@
+{
+  "id": "supercards-profile-integration",
+  "title": "Profile Integration",
+  "subtitle": "Supercards Profile Integration module (Frontend (@itc/profile-integration)).",
+  "description": "Contributor on the Supercards Profile Integration module (Frontend (@itc/profile-integration)). Detailed case study pending.",
+  "chip": "Supercards · Contributor",
+  "order": 103,
+  "featured": false,
+  "lastUpdated": "2026-12-08",
+  "status": "Active Production",
+  "classification": "🔒 Proprietary Enterprise IP",
+  "platformType": "desktop",
+  "ownership": "contributed",
+  "contribution": {
+    "mode": "contributor",
+    "label": "Contributor",
+    "headline": "Contributor for Supercards Profile Integration (Frontend (@itc/profile-integration)); details pending.",
+    "scope": []
+  },
+  "product": {
+    "summary": "Supercards Profile Integration module (Frontend (@itc/profile-integration))."
+  },
+  "stack": [
+    "Vue 3",
+    "Quasar 2"
+  ],
+  "techStack": {
+    "frontend": [
+      "Vue 3",
+      "Quasar 2"
+    ],
+    "backend": [],
+    "database": [],
+    "devops": [],
+    "mobile_hardware": []
+  },
+  "improvements": [
+    {
+      "area": "Profile Integration module (pending details)",
+      "before": "Baseline module state",
+      "after": "Contributions to be documented",
+      "how": "To be detailed from Supercards git history",
+      "attribution": "personal"
+    }
+  ]
+}

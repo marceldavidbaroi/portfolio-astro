@@ -1,0 +1,46 @@
+{
+  "id": "supercards-pennyperfect-settings",
+  "title": "Pennyperfect Settings",
+  "subtitle": "PennyPerfect settings (loan app configuration)",
+  "description": "Built / Primary Author on the Supercards Pennyperfect Settings module (Frontend (@itc/pennyperfect-settings)). Detailed case study pending.",
+  "chip": "Supercards · Built / Primary Author",
+  "order": 99,
+  "featured": false,
+  "lastUpdated": "2026-12-08",
+  "status": "Active Production",
+  "classification": "🔒 Proprietary Enterprise IP",
+  "platformType": "desktop",
+  "ownership": "contributed",
+  "contribution": {
+    "mode": "contributor",
+    "label": "Built / Primary Author",
+    "headline": "Built / Primary Author for Supercards Pennyperfect Settings (Frontend (@itc/pennyperfect-settings)); details pending.",
+    "scope": []
+  },
+  "product": {
+    "summary": "PennyPerfect settings (loan app configuration)"
+  },
+  "stack": [
+    "Vue 3",
+    "Quasar 2"
+  ],
+  "techStack": {
+    "frontend": [
+      "Vue 3",
+      "Quasar 2"
+    ],
+    "backend": [],
+    "database": [],
+    "devops": [],
+    "mobile_hardware": []
+  },
+  "improvements": [
+    {
+      "area": "Pennyperfect Settings module (pending details)",
+      "before": "Baseline module state",
+      "after": "Contributions to be documented",
+      "how": "To be detailed from Supercards git history",
+      "attribution": "personal"
+    }
+  ]
+}

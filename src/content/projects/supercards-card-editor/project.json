@@ -1,0 +1,46 @@
+{
+  "id": "supercards-card-editor",
+  "title": "Card Editor",
+  "subtitle": "Supercards Card Editor module (Frontend (@itc/card-editor)).",
+  "description": "Built / Primary Author on the Supercards Card Editor module (Frontend (@itc/card-editor)). Detailed case study pending.",
+  "chip": "Supercards · Built / Primary Author",
+  "order": 13,
+  "featured": false,
+  "lastUpdated": "2026-12-08",
+  "status": "Active Production",
+  "classification": "🔒 Proprietary Enterprise IP",
+  "platformType": "desktop",
+  "ownership": "contributed",
+  "contribution": {
+    "mode": "contributor",
+    "label": "Built / Primary Author",
+    "headline": "Built / Primary Author for Supercards Card Editor (Frontend (@itc/card-editor)); details pending.",
+    "scope": []
+  },
+  "product": {
+    "summary": "Supercards Card Editor module (Frontend (@itc/card-editor))."
+  },
+  "stack": [
+    "Vue 3",
+    "Quasar 2"
+  ],
+  "techStack": {
+    "frontend": [
+      "Vue 3",
+      "Quasar 2"
+    ],
+    "backend": [],
+    "database": [],
+    "devops": [],
+    "mobile_hardware": []
+  },
+  "improvements": [
+    {
+      "area": "Card Editor module (pending details)",
+      "before": "Baseline module state",
+      "after": "Contributions to be documented",
+      "how": "To be detailed from Supercards git history",
+      "attribution": "personal"
+    }
+  ]
+}

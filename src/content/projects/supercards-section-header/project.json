@@ -1,0 +1,46 @@
+{
+  "id": "supercards-section-header",
+  "title": "Section Header",
+  "subtitle": "Section title row with action slot",
+  "description": "Contributor on the Supercards Section Header module (Frontend (@itc/section-header)). Detailed case study pending.",
+  "chip": "Supercards · Contributor",
+  "order": 113,
+  "featured": false,
+  "lastUpdated": "2026-12-08",
+  "status": "Active Production",
+  "classification": "🔒 Proprietary Enterprise IP",
+  "platformType": "desktop",
+  "ownership": "contributed",
+  "contribution": {
+    "mode": "contributor",
+    "label": "Contributor",
+    "headline": "Contributor for Supercards Section Header (Frontend (@itc/section-header)); details pending.",
+    "scope": []
+  },
+  "product": {
+    "summary": "Section title row with action slot"
+  },
+  "stack": [
+    "Vue 3",
+    "Quasar 2"
+  ],
+  "techStack": {
+    "frontend": [
+      "Vue 3",
+      "Quasar 2"
+    ],
+    "backend": [],
+    "database": [],
+    "devops": [],
+    "mobile_hardware": []
+  },
+  "improvements": [
+    {
+      "area": "Section Header module (pending details)",
+      "before": "Baseline module state",
+      "after": "Contributions to be documented",
+      "how": "To be detailed from Supercards git history",
+      "attribution": "personal"
+    }
+  ]
+}

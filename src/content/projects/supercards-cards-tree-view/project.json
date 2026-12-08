@@ -1,0 +1,46 @@
+{
+  "id": "supercards-cards-tree-view",
+  "title": "Cards Tree View",
+  "subtitle": "Supercards Cards Tree View module (Frontend (@itc/cards-tree-view)).",
+  "description": "Built / Primary Author on the Supercards Cards Tree View module (Frontend (@itc/cards-tree-view)). Detailed case study pending.",
+  "chip": "Supercards · Built / Primary Author",
+  "order": 15,
+  "featured": false,
+  "lastUpdated": "2026-12-08",
+  "status": "Active Production",
+  "classification": "🔒 Proprietary Enterprise IP",
+  "platformType": "desktop",
+  "ownership": "contributed",
+  "contribution": {
+    "mode": "contributor",
+    "label": "Built / Primary Author",
+    "headline": "Built / Primary Author for Supercards Cards Tree View (Frontend (@itc/cards-tree-view)); details pending.",
+    "scope": []
+  },
+  "product": {
+    "summary": "Supercards Cards Tree View module (Frontend (@itc/cards-tree-view))."
+  },
+  "stack": [
+    "Vue 3",
+    "Quasar 2"
+  ],
+  "techStack": {
+    "frontend": [
+      "Vue 3",
+      "Quasar 2"
+    ],
+    "backend": [],
+    "database": [],
+    "devops": [],
+    "mobile_hardware": []
+  },
+  "improvements": [
+    {
+      "area": "Cards Tree View module (pending details)",
+      "before": "Baseline module state",
+      "after": "Contributions to be documented",
+      "how": "To be detailed from Supercards git history",
+      "attribution": "personal"
+    }
+  ]
+}

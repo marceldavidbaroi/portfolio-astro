@@ -1,0 +1,44 @@
+{
+  "id": "supercards-itc-laravel-event-broker",
+  "title": "ITC Laravel Event Broker",
+  "subtitle": "Optional RabbitMQ event broker and `event_logs` (see [README](../../backend/packages/itc/itc-laravel-event-broker/README.md))",
+  "description": "Contributor on the Supercards ITC Laravel Event Broker module (Backend (itc/itc-laravel-event-broker)). Detailed case study pending.",
+  "chip": "Supercards · Contributor",
+  "order": 68,
+  "featured": false,
+  "lastUpdated": "2026-12-08",
+  "status": "Active Production",
+  "classification": "🔒 Proprietary Enterprise IP",
+  "platformType": "desktop",
+  "ownership": "contributed",
+  "contribution": {
+    "mode": "contributor",
+    "label": "Contributor",
+    "headline": "Contributor for Supercards ITC Laravel Event Broker (Backend (itc/itc-laravel-event-broker)); details pending.",
+    "scope": []
+  },
+  "product": {
+    "summary": "Optional RabbitMQ event broker and `event_logs` (see [README](../../backend/packages/itc/itc-laravel-event-broker/README.md))"
+  },
+  "stack": [
+    "Laravel"
+  ],
+  "techStack": {
+    "frontend": [],
+    "backend": [
+      "Laravel"
+    ],
+    "database": [],
+    "devops": [],
+    "mobile_hardware": []
+  },
+  "improvements": [
+    {
+      "area": "ITC Laravel Event Broker module (pending details)",
+      "before": "Baseline module state",
+      "after": "Contributions to be documented",
+      "how": "To be detailed from Supercards git history",
+      "attribution": "personal"
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "id": "supercards-email-templete",
+  "title": "Email Template",
+  "subtitle": "Mail template editor (subject/body, variables, preview, attachments)",
+  "description": "Built / Primary Author on the Supercards Email Template module (Frontend (@itc/email-templete)). Detailed case study pending.",
+  "chip": "Supercards · Built / Primary Author",
+  "order": 60,
+  "featured": false,
+  "lastUpdated": "2026-12-08",
+  "status": "Active Production",
+  "classification": "🔒 Proprietary Enterprise IP",
+  "platformType": "desktop",
+  "ownership": "contributed",
+  "contribution": {
+    "mode": "contributor",
+    "label": "Built / Primary Author",
+    "headline": "Built / Primary Author for Supercards Email Template (Frontend (@itc/email-templete)); details pending.",
+    "scope": []
+  },
+  "product": {
+    "summary": "Mail template editor (subject/body, variables, preview, attachments)"
+  },
+  "stack": [
+    "Vue 3",
+    "Quasar 2"
+  ],
+  "techStack": {
+    "frontend": [
+      "Vue 3",
+      "Quasar 2"
+    ],
+    "backend": [],
+    "database": [],
+    "devops": [],
+    "mobile_hardware": []
+  },
+  "improvements": [
+    {
+      "area": "Email Template module (pending details)",
+      "before": "Baseline module state",
+      "after": "Contributions to be documented",
+      "how": "To be detailed from Supercards git history",
+      "attribution": "personal"
+    }
+  ]
+}

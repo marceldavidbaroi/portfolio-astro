@@ -1,0 +1,46 @@
+{
+  "id": "supercards-coreservices",
+  "title": "Core Services",
+  "subtitle": "Shared frontend services (Axios client, auth helpers, tenant context)",
+  "description": "Contributor on the Supercards Core Services module (Frontend (@itc/coreservices)). Detailed case study pending.",
+  "chip": "Supercards · Contributor",
+  "order": 36,
+  "featured": false,
+  "lastUpdated": "2026-12-08",
+  "status": "Active Production",
+  "classification": "🔒 Proprietary Enterprise IP",
+  "platformType": "desktop",
+  "ownership": "contributed",
+  "contribution": {
+    "mode": "contributor",
+    "label": "Contributor",
+    "headline": "Contributor for Supercards Core Services (Frontend (@itc/coreservices)); details pending.",
+    "scope": []
+  },
+  "product": {
+    "summary": "Shared frontend services (Axios client, auth helpers, tenant context)"
+  },
+  "stack": [
+    "Vue 3",
+    "Quasar 2"
+  ],
+  "techStack": {
+    "frontend": [
+      "Vue 3",
+      "Quasar 2"
+    ],
+    "backend": [],
+    "database": [],
+    "devops": [],
+    "mobile_hardware": []
+  },
+  "improvements": [
+    {
+      "area": "Core Services module (pending details)",
+      "before": "Baseline module state",
+      "after": "Contributions to be documented",
+      "how": "To be detailed from Supercards git history",
+      "attribution": "personal"
+    }
+  ]
+}

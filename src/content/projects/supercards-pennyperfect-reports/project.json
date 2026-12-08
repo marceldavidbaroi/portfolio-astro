@@ -1,0 +1,46 @@
+{
+  "id": "supercards-pennyperfect-reports",
+  "title": "Pennyperfect Reports",
+  "subtitle": "Supercards Pennyperfect Reports module (Frontend (@itc/pennyperfect-reports)).",
+  "description": "Built / Primary Author on the Supercards Pennyperfect Reports module (Frontend (@itc/pennyperfect-reports)). Detailed case study pending.",
+  "chip": "Supercards · Built / Primary Author",
+  "order": 98,
+  "featured": false,
+  "lastUpdated": "2026-12-08",
+  "status": "Active Production",
+  "classification": "🔒 Proprietary Enterprise IP",
+  "platformType": "desktop",
+  "ownership": "contributed",
+  "contribution": {
+    "mode": "contributor",
+    "label": "Built / Primary Author",
+    "headline": "Built / Primary Author for Supercards Pennyperfect Reports (Frontend (@itc/pennyperfect-reports)); details pending.",
+    "scope": []
+  },
+  "product": {
+    "summary": "Supercards Pennyperfect Reports module (Frontend (@itc/pennyperfect-reports))."
+  },
+  "stack": [
+    "Vue 3",
+    "Quasar 2"
+  ],
+  "techStack": {
+    "frontend": [
+      "Vue 3",
+      "Quasar 2"
+    ],
+    "backend": [],
+    "database": [],
+    "devops": [],
+    "mobile_hardware": []
+  },
+  "improvements": [
+    {
+      "area": "Pennyperfect Reports module (pending details)",
+      "before": "Baseline module state",
+      "after": "Contributions to be documented",
+      "how": "To be detailed from Supercards git history",
+      "attribution": "personal"
+    }
+  ]
+}

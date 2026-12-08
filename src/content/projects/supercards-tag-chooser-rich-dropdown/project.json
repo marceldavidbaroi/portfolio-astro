@@ -1,0 +1,46 @@
+{
+  "id": "supercards-tag-chooser-rich-dropdown",
+  "title": "Tag Chooser Rich Dropdown",
+  "subtitle": "Rich tag chooser dropdown",
+  "description": "Built / Primary Author on the Supercards Tag Chooser Rich Dropdown module (Frontend (@itc/tag-chooser-rich-dropdown)). Detailed case study pending.",
+  "chip": "Supercards · Built / Primary Author",
+  "order": 128,
+  "featured": false,
+  "lastUpdated": "2026-12-08",
+  "status": "Active Production",
+  "classification": "🔒 Proprietary Enterprise IP",
+  "platformType": "desktop",
+  "ownership": "contributed",
+  "contribution": {
+    "mode": "contributor",
+    "label": "Built / Primary Author",
+    "headline": "Built / Primary Author for Supercards Tag Chooser Rich Dropdown (Frontend (@itc/tag-chooser-rich-dropdown)); details pending.",
+    "scope": []
+  },
+  "product": {
+    "summary": "Rich tag chooser dropdown"
+  },
+  "stack": [
+    "Vue 3",
+    "Quasar 2"
+  ],
+  "techStack": {
+    "frontend": [
+      "Vue 3",
+      "Quasar 2"
+    ],
+    "backend": [],
+    "database": [],
+    "devops": [],
+    "mobile_hardware": []
+  },
+  "improvements": [
+    {
+      "area": "Tag Chooser Rich Dropdown module (pending details)",
+      "before": "Baseline module state",
+      "after": "Contributions to be documented",
+      "how": "To be detailed from Supercards git history",
+      "attribution": "personal"
+    }
+  ]
+}

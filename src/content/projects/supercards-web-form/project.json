@@ -1,0 +1,46 @@
+{
+  "id": "supercards-web-form",
+  "title": "Web Form",
+  "subtitle": "Google Forms–style form builder (canvas, editor, preview, themes) — pairs with `@itc/custom-fields`",
+  "description": "Built / Primary Author on the Supercards Web Form module (Frontend (@itc/web-form)). Detailed case study pending.",
+  "chip": "Supercards · Built / Primary Author",
+  "order": 144,
+  "featured": false,
+  "lastUpdated": "2026-12-08",
+  "status": "Active Production",
+  "classification": "🔒 Proprietary Enterprise IP",
+  "platformType": "desktop",
+  "ownership": "contributed",
+  "contribution": {
+    "mode": "contributor",
+    "label": "Built / Primary Author",
+    "headline": "Built / Primary Author for Supercards Web Form (Frontend (@itc/web-form)); details pending.",
+    "scope": []
+  },
+  "product": {
+    "summary": "Google Forms–style form builder (canvas, editor, preview, themes) — pairs with `@itc/custom-fields`"
+  },
+  "stack": [
+    "Vue 3",
+    "Quasar 2"
+  ],
+  "techStack": {
+    "frontend": [
+      "Vue 3",
+      "Quasar 2"
+    ],
+    "backend": [],
+    "database": [],
+    "devops": [],
+    "mobile_hardware": []
+  },
+  "improvements": [
+    {
+      "area": "Web Form module (pending details)",
+      "before": "Baseline module state",
+      "after": "Contributions to be documented",
+      "how": "To be detailed from Supercards git history",
+      "attribution": "personal"
+    }
+  ]
+}

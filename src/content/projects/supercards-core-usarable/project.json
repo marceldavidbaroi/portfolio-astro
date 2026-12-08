@@ -1,0 +1,44 @@
+{
+  "id": "supercards-core-usarable",
+  "title": "Core Userable",
+  "subtitle": "Polymorphic assign-user API (`userable`) for cards and other entities",
+  "description": "Contributor on the Supercards Core Userable module (Backend (itc/core-usarable)). Detailed case study pending.",
+  "chip": "Supercards · Contributor",
+  "order": 35,
+  "featured": false,
+  "lastUpdated": "2026-12-08",
+  "status": "Active Production",
+  "classification": "🔒 Proprietary Enterprise IP",
+  "platformType": "desktop",
+  "ownership": "contributed",
+  "contribution": {
+    "mode": "contributor",
+    "label": "Contributor",
+    "headline": "Contributor for Supercards Core Userable (Backend (itc/core-usarable)); details pending.",
+    "scope": []
+  },
+  "product": {
+    "summary": "Polymorphic assign-user API (`userable`) for cards and other entities"
+  },
+  "stack": [
+    "Laravel"
+  ],
+  "techStack": {
+    "frontend": [],
+    "backend": [
+      "Laravel"
+    ],
+    "database": [],
+    "devops": [],
+    "mobile_hardware": []
+  },
+  "improvements": [
+    {
+      "area": "Core Userable module (pending details)",
+      "before": "Baseline module state",
+      "after": "Contributions to be documented",
+      "how": "To be detailed from Supercards git history",
+      "attribution": "personal"
+    }
+  ]
+}

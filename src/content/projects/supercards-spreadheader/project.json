@@ -1,0 +1,46 @@
+{
+  "id": "supercards-spreadheader",
+  "title": "Spread Header",
+  "subtitle": "Quasar SpreadHeader Vue component",
+  "description": "Contributor on the Supercards Spread Header module (Frontend (@itc/spreadheader)). Detailed case study pending.",
+  "chip": "Supercards · Contributor",
+  "order": 122,
+  "featured": false,
+  "lastUpdated": "2026-12-08",
+  "status": "Active Production",
+  "classification": "🔒 Proprietary Enterprise IP",
+  "platformType": "desktop",
+  "ownership": "contributed",
+  "contribution": {
+    "mode": "contributor",
+    "label": "Contributor",
+    "headline": "Contributor for Supercards Spread Header (Frontend (@itc/spreadheader)); details pending.",
+    "scope": []
+  },
+  "product": {
+    "summary": "Quasar SpreadHeader Vue component"
+  },
+  "stack": [
+    "Vue 3",
+    "Quasar 2"
+  ],
+  "techStack": {
+    "frontend": [
+      "Vue 3",
+      "Quasar 2"
+    ],
+    "backend": [],
+    "database": [],
+    "devops": [],
+    "mobile_hardware": []
+  },
+  "improvements": [
+    {
+      "area": "Spread Header module (pending details)",
+      "before": "Baseline module state",
+      "after": "Contributions to be documented",
+      "how": "To be detailed from Supercards git history",
+      "attribution": "personal"
+    }
+  ]
+}

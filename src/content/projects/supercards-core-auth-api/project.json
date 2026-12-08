@@ -1,0 +1,44 @@
+{
+  "id": "supercards-core-auth-api",
+  "title": "Core Auth API",
+  "subtitle": "REST authentication API compatible with `@itc/auth` frontend",
+  "description": "Contributor on the Supercards Core Auth API module (Backend (itc/core-auth-api)). Detailed case study pending.",
+  "chip": "Supercards · Contributor",
+  "order": 30,
+  "featured": false,
+  "lastUpdated": "2026-12-08",
+  "status": "Active Production",
+  "classification": "🔒 Proprietary Enterprise IP",
+  "platformType": "desktop",
+  "ownership": "contributed",
+  "contribution": {
+    "mode": "contributor",
+    "label": "Contributor",
+    "headline": "Contributor for Supercards Core Auth API (Backend (itc/core-auth-api)); details pending.",
+    "scope": []
+  },
+  "product": {
+    "summary": "REST authentication API compatible with `@itc/auth` frontend"
+  },
+  "stack": [
+    "Laravel"
+  ],
+  "techStack": {
+    "frontend": [],
+    "backend": [
+      "Laravel"
+    ],
+    "database": [],
+    "devops": [],
+    "mobile_hardware": []
+  },
+  "improvements": [
+    {
+      "area": "Core Auth API module (pending details)",
+      "before": "Baseline module state",
+      "after": "Contributions to be documented",
+      "how": "To be detailed from Supercards git history",
+      "attribution": "personal"
+    }
+  ]
+}

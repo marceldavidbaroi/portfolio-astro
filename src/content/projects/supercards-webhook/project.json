@@ -1,0 +1,49 @@
+{
+  "id": "supercards-webhook",
+  "title": "Webhook",
+  "subtitle": "Webhook integration settings and ingress scaffold",
+  "description": "Contributor on the Supercards Webhook module (Frontend (@itc/webhook) & Backend (itc/webhook)). Detailed case study pending.",
+  "chip": "Supercards · Contributor",
+  "order": 145,
+  "featured": false,
+  "lastUpdated": "2026-12-08",
+  "status": "Active Production",
+  "classification": "🔒 Proprietary Enterprise IP",
+  "platformType": "desktop",
+  "ownership": "contributed",
+  "contribution": {
+    "mode": "contributor",
+    "label": "Contributor",
+    "headline": "Contributor for Supercards Webhook (Frontend (@itc/webhook) & Backend (itc/webhook)); details pending.",
+    "scope": []
+  },
+  "product": {
+    "summary": "Webhook integration settings and ingress scaffold"
+  },
+  "stack": [
+    "Vue 3",
+    "Quasar 2",
+    "Laravel"
+  ],
+  "techStack": {
+    "frontend": [
+      "Vue 3",
+      "Quasar 2"
+    ],
+    "backend": [
+      "Laravel"
+    ],
+    "database": [],
+    "devops": [],
+    "mobile_hardware": []
+  },
+  "improvements": [
+    {
+      "area": "Webhook module (pending details)",
+      "before": "Baseline module state",
+      "after": "Contributions to be documented",
+      "how": "To be detailed from Supercards git history",
+      "attribution": "personal"
+    }
+  ]
+}

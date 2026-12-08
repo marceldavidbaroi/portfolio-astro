@@ -1,0 +1,49 @@
+{
+  "id": "supercards-ecommerce",
+  "title": "Ecommerce",
+  "subtitle": "E-commerce — products, stores, categories, approval, SEO",
+  "description": "Contributor on the Supercards Ecommerce module (Frontend (@itc/ecommerce) & Backend (itc/ecommerce)). Detailed case study pending.",
+  "chip": "Supercards · Contributor",
+  "order": 46,
+  "featured": false,
+  "lastUpdated": "2026-12-08",
+  "status": "Active Production",
+  "classification": "🔒 Proprietary Enterprise IP",
+  "platformType": "desktop",
+  "ownership": "contributed",
+  "contribution": {
+    "mode": "contributor",
+    "label": "Contributor",
+    "headline": "Contributor for Supercards Ecommerce (Frontend (@itc/ecommerce) & Backend (itc/ecommerce)); details pending.",
+    "scope": []
+  },
+  "product": {
+    "summary": "E-commerce — products, stores, categories, approval, SEO"
+  },
+  "stack": [
+    "Vue 3",
+    "Quasar 2",
+    "Laravel"
+  ],
+  "techStack": {
+    "frontend": [
+      "Vue 3",
+      "Quasar 2"
+    ],
+    "backend": [
+      "Laravel"
+    ],
+    "database": [],
+    "devops": [],
+    "mobile_hardware": []
+  },
+  "improvements": [
+    {
+      "area": "Ecommerce module (pending details)",
+      "before": "Baseline module state",
+      "after": "Contributions to be documented",
+      "how": "To be detailed from Supercards git history",
+      "attribution": "personal"
+    }
+  ]
+}

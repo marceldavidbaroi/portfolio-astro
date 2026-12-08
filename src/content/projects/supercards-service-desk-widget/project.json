@@ -1,0 +1,46 @@
+{
+  "id": "supercards-service-desk-widget",
+  "title": "Service Desk Widget",
+  "subtitle": "Supercards Service Desk Widget module (Frontend (@itc/service-desk-widget)).",
+  "description": "Built / Primary Author on the Supercards Service Desk Widget module (Frontend (@itc/service-desk-widget)). Detailed case study pending.",
+  "chip": "Supercards · Built / Primary Author",
+  "order": 117,
+  "featured": false,
+  "lastUpdated": "2026-12-08",
+  "status": "Active Production",
+  "classification": "🔒 Proprietary Enterprise IP",
+  "platformType": "desktop",
+  "ownership": "contributed",
+  "contribution": {
+    "mode": "contributor",
+    "label": "Built / Primary Author",
+    "headline": "Built / Primary Author for Supercards Service Desk Widget (Frontend (@itc/service-desk-widget)); details pending.",
+    "scope": []
+  },
+  "product": {
+    "summary": "Supercards Service Desk Widget module (Frontend (@itc/service-desk-widget))."
+  },
+  "stack": [
+    "Vue 3",
+    "Quasar 2"
+  ],
+  "techStack": {
+    "frontend": [
+      "Vue 3",
+      "Quasar 2"
+    ],
+    "backend": [],
+    "database": [],
+    "devops": [],
+    "mobile_hardware": []
+  },
+  "improvements": [
+    {
+      "area": "Service Desk Widget module (pending details)",
+      "before": "Baseline module state",
+      "after": "Contributions to be documented",
+      "how": "To be detailed from Supercards git history",
+      "attribution": "personal"
+    }
+  ]
+}

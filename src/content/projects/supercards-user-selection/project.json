@@ -1,0 +1,46 @@
+{
+  "id": "supercards-user-selection",
+  "title": "User Selection",
+  "subtitle": "Global user selection dropdown for tenant users",
+  "description": "Built / Primary Author on the Supercards User Selection module (Frontend (@itc/user-selection)). Detailed case study pending.",
+  "chip": "Supercards · Built / Primary Author",
+  "order": 141,
+  "featured": false,
+  "lastUpdated": "2026-12-08",
+  "status": "Active Production",
+  "classification": "🔒 Proprietary Enterprise IP",
+  "platformType": "desktop",
+  "ownership": "contributed",
+  "contribution": {
+    "mode": "contributor",
+    "label": "Built / Primary Author",
+    "headline": "Built / Primary Author for Supercards User Selection (Frontend (@itc/user-selection)); details pending.",
+    "scope": []
+  },
+  "product": {
+    "summary": "Global user selection dropdown for tenant users"
+  },
+  "stack": [
+    "Vue 3",
+    "Quasar 2"
+  ],
+  "techStack": {
+    "frontend": [
+      "Vue 3",
+      "Quasar 2"
+    ],
+    "backend": [],
+    "database": [],
+    "devops": [],
+    "mobile_hardware": []
+  },
+  "improvements": [
+    {
+      "area": "User Selection module (pending details)",
+      "before": "Baseline module state",
+      "after": "Contributions to be documented",
+      "how": "To be detailed from Supercards git history",
+      "attribution": "personal"
+    }
+  ]
+}

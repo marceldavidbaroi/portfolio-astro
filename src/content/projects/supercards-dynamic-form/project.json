@@ -1,0 +1,46 @@
+{
+  "id": "supercards-dynamic-form",
+  "title": "Dynamic Form",
+  "subtitle": "Schema-driven form (repo dynamics-form)",
+  "description": "Contributor on the Supercards Dynamic Form module (Frontend (@itc/dynamic-form)). Detailed case study pending.",
+  "chip": "Supercards · Contributor",
+  "order": 45,
+  "featured": false,
+  "lastUpdated": "2026-12-08",
+  "status": "Active Production",
+  "classification": "🔒 Proprietary Enterprise IP",
+  "platformType": "desktop",
+  "ownership": "contributed",
+  "contribution": {
+    "mode": "contributor",
+    "label": "Contributor",
+    "headline": "Contributor for Supercards Dynamic Form (Frontend (@itc/dynamic-form)); details pending.",
+    "scope": []
+  },
+  "product": {
+    "summary": "Schema-driven form (repo dynamics-form)"
+  },
+  "stack": [
+    "Vue 3",
+    "Quasar 2"
+  ],
+  "techStack": {
+    "frontend": [
+      "Vue 3",
+      "Quasar 2"
+    ],
+    "backend": [],
+    "database": [],
+    "devops": [],
+    "mobile_hardware": []
+  },
+  "improvements": [
+    {
+      "area": "Dynamic Form module (pending details)",
+      "before": "Baseline module state",
+      "after": "Contributions to be documented",
+      "how": "To be detailed from Supercards git history",
+      "attribution": "personal"
+    }
+  ]
+}

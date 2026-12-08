@@ -338,43 +338,227 @@
       "showInWorkGrid": true,
       "children": [
         {
-          "group": "Built",
+          "group": "Built / Primary Author",
           "items": [
             {
-              "inline": true,
-              "id": "office-bounty",
-              "title": "Office Bounty",
-              "summary": "Full-stack (Frontend & Backend) awards, allocations, and team leaderboards."
+              "slug": "supercards-action-button-group",
+              "showInWorkGrid": false,
+              "children": []
             },
             {
-              "inline": true,
-              "id": "service-desk",
-              "title": "Service Desk & Widget",
-              "summary": "Full-stack (Frontend & Backend) support ticketing and embeddable service-desk widget."
+              "slug": "supercards-attachment-previewer",
+              "showInWorkGrid": false,
+              "children": []
             },
             {
-              "inline": true,
-              "id": "pennyperfect",
-              "title": "PennyPerfect Accounting & GL",
-              "summary": "Frontend accounting suite: dashboard, chart of accounts, transactions, general ledger, balance sheet, income statement, reports, and settings."
+              "slug": "supercards-auth-signup",
+              "showInWorkGrid": false,
+              "children": []
             },
             {
-              "inline": true,
-              "id": "cards-workspace",
-              "title": "Cards, Tasks & Attachments",
-              "summary": "Card editor, preview, details, tree view, table view, task lists, card comments (FE/BE), file uploader, attachment previewer, and core attachments backend."
+              "slug": "supercards-card-comments",
+              "showInWorkGrid": false,
+              "children": []
             },
             {
-              "inline": true,
-              "id": "view-manager-tags",
-              "title": "View Manager, Tags & Custom Fields",
-              "summary": "Frontend board view manager, tag assignment, tag chips/choosers, and dynamic custom fields."
+              "slug": "supercards-card-editor",
+              "showInWorkGrid": false,
+              "children": []
             },
             {
-              "inline": true,
-              "id": "shared-ui-components",
-              "title": "Shared UI Components",
-              "summary": "Reusable frontend components: action button group, carousel, chip dropdown, contact card, email template, loadmore, user chip, and user selection."
+              "slug": "supercards-card-preview",
+              "showInWorkGrid": false,
+              "children": []
+            },
+            {
+              "slug": "supercards-cards-tree-view",
+              "showInWorkGrid": false,
+              "children": []
+            },
+            {
+              "slug": "supercards-carousel",
+              "showInWorkGrid": false,
+              "children": []
+            },
+            {
+              "slug": "supercards-chip-dropdown",
+              "showInWorkGrid": false,
+              "children": []
+            },
+            {
+              "slug": "supercards-component-pkg-preview",
+              "showInWorkGrid": false,
+              "children": []
+            },
+            {
+              "slug": "supercards-contact-card",
+              "showInWorkGrid": false,
+              "children": []
+            },
+            {
+              "slug": "supercards-core-attachments",
+              "showInWorkGrid": false,
+              "children": []
+            },
+            {
+              "slug": "supercards-core-card-details",
+              "showInWorkGrid": false,
+              "children": []
+            },
+            {
+              "slug": "supercards-custom-fields",
+              "showInWorkGrid": false,
+              "children": []
+            },
+            {
+              "slug": "supercards-email-templete",
+              "showInWorkGrid": false,
+              "children": []
+            },
+            {
+              "slug": "supercards-file-uploader",
+              "showInWorkGrid": false,
+              "children": []
+            },
+            {
+              "slug": "supercards-loadmore",
+              "showInWorkGrid": false,
+              "children": []
+            },
+            {
+              "slug": "supercards-meetnsync-workshop",
+              "showInWorkGrid": false,
+              "children": []
+            },
+            {
+              "slug": "supercards-notes",
+              "showInWorkGrid": false,
+              "children": []
+            },
+            {
+              "slug": "supercards-office-bounty",
+              "showInWorkGrid": false,
+              "children": []
+            },
+            {
+              "slug": "supercards-pennyperfect-balancesheet",
+              "showInWorkGrid": false,
+              "children": []
+            },
+            {
+              "slug": "supercards-pennyperfect-chartofaccounts",
+              "showInWorkGrid": false,
+              "children": []
+            },
+            {
+              "slug": "supercards-pennyperfect-dashboard",
+              "showInWorkGrid": false,
+              "children": []
+            },
+            {
+              "slug": "supercards-pennyperfect-general-ledger",
+              "showInWorkGrid": false,
+              "children": []
+            },
+            {
+              "slug": "supercards-pennyperfect-generalledger",
+              "showInWorkGrid": false,
+              "children": []
+            },
+            {
+              "slug": "supercards-pennyperfect-incomestatement",
+              "showInWorkGrid": false,
+              "children": []
+            },
+            {
+              "slug": "supercards-pennyperfect-reports",
+              "showInWorkGrid": false,
+              "children": []
+            },
+            {
+              "slug": "supercards-pennyperfect-settings",
+              "showInWorkGrid": false,
+              "children": []
+            },
+            {
+              "slug": "supercards-pennyperfect-transactions",
+              "showInWorkGrid": false,
+              "children": []
+            },
+            {
+              "slug": "supercards-service-desk",
+              "showInWorkGrid": false,
+              "children": []
+            },
+            {
+              "slug": "supercards-service-desk-widget",
+              "showInWorkGrid": false,
+              "children": []
+            },
+            {
+              "slug": "supercards-table-view",
+              "showInWorkGrid": false,
+              "children": []
+            },
+            {
+              "slug": "supercards-tag-assignment",
+              "showInWorkGrid": false,
+              "children": []
+            },
+            {
+              "slug": "supercards-tag-chip",
+              "showInWorkGrid": false,
+              "children": []
+            },
+            {
+              "slug": "supercards-tag-chooser-menu",
+              "showInWorkGrid": false,
+              "children": []
+            },
+            {
+              "slug": "supercards-tag-chooser-popup",
+              "showInWorkGrid": false,
+              "children": []
+            },
+            {
+              "slug": "supercards-tag-chooser-rich-dropdown",
+              "showInWorkGrid": false,
+              "children": []
+            },
+            {
+              "slug": "supercards-task-list",
+              "showInWorkGrid": false,
+              "children": []
+            },
+            {
+              "slug": "supercards-ticket-list",
+              "showInWorkGrid": false,
+              "children": []
+            },
+            {
+              "slug": "supercards-ui-kit",
+              "showInWorkGrid": false,
+              "children": []
+            },
+            {
+              "slug": "supercards-user-chip",
+              "showInWorkGrid": false,
+              "children": []
+            },
+            {
+              "slug": "supercards-user-selection",
+              "showInWorkGrid": false,
+              "children": []
+            },
+            {
+              "slug": "supercards-view-manager",
+              "showInWorkGrid": false,
+              "children": []
+            },
+            {
+              "slug": "supercards-web-form",
+              "showInWorkGrid": false,
+              "children": []
             }
           ]
         },
@@ -382,34 +566,583 @@
           "group": "Contributed",
           "items": [
             {
+              "slug": "supercards-auth",
+              "showInWorkGrid": false,
+              "children": []
+            },
+            {
+              "slug": "supercards-bottom-taskbar",
+              "showInWorkGrid": false,
+              "children": []
+            },
+            {
+              "slug": "supercards-card-duplicate",
+              "showInWorkGrid": false,
+              "children": []
+            },
+            {
+              "slug": "supercards-content-loader",
+              "showInWorkGrid": false,
+              "children": []
+            },
+            {
+              "slug": "supercards-core-auth-accounts",
+              "showInWorkGrid": false,
+              "children": []
+            },
+            {
+              "slug": "supercards-core-auth-api",
+              "showInWorkGrid": false,
+              "children": []
+            },
+            {
+              "slug": "supercards-core-auth-permissions",
+              "showInWorkGrid": false,
+              "children": []
+            },
+            {
+              "slug": "supercards-core-cards",
+              "showInWorkGrid": false,
+              "children": []
+            },
+            {
+              "slug": "supercards-core-usarable",
+              "showInWorkGrid": false,
+              "children": []
+            },
+            {
+              "slug": "supercards-coreservices",
+              "showInWorkGrid": false,
+              "children": []
+            },
+            {
+              "slug": "supercards-create-card-dialog",
+              "showInWorkGrid": false,
+              "children": []
+            },
+            {
+              "slug": "supercards-dialogue",
+              "showInWorkGrid": false,
+              "children": []
+            },
+            {
+              "slug": "supercards-dynamic-form",
+              "showInWorkGrid": false,
+              "children": []
+            },
+            {
+              "slug": "supercards-ecommerce",
+              "showInWorkGrid": false,
+              "children": []
+            },
+            {
+              "slug": "supercards-ecommerce-marketplace-admin",
+              "showInWorkGrid": false,
+              "children": []
+            },
+            {
+              "slug": "supercards-ecommerce-product-details",
+              "showInWorkGrid": false,
+              "children": []
+            },
+            {
+              "slug": "supercards-editor",
+              "showInWorkGrid": false,
+              "children": []
+            },
+            {
+              "slug": "supercards-global-search",
+              "showInWorkGrid": false,
+              "children": []
+            },
+            {
+              "slug": "supercards-hover-card",
+              "showInWorkGrid": false,
+              "children": []
+            },
+            {
+              "slug": "supercards-itc-laravel-event-broker",
+              "showInWorkGrid": false,
+              "children": []
+            },
+            {
+              "slug": "supercards-meetnsync",
+              "showInWorkGrid": false,
+              "children": []
+            },
+            {
+              "slug": "supercards-meetnsync-bookings",
+              "showInWorkGrid": false,
+              "children": []
+            },
+            {
+              "slug": "supercards-meetnsync-dashboard",
+              "showInWorkGrid": false,
+              "children": []
+            },
+            {
+              "slug": "supercards-meetnsync-standup",
+              "showInWorkGrid": false,
+              "children": []
+            },
+            {
+              "slug": "supercards-menu-system",
+              "showInWorkGrid": false,
+              "children": []
+            },
+            {
+              "slug": "supercards-pennyperfect",
+              "showInWorkGrid": false,
+              "children": []
+            },
+            {
+              "slug": "supercards-profile-integration",
+              "showInWorkGrid": false,
+              "children": []
+            },
+            {
+              "slug": "supercards-profile-settings",
+              "showInWorkGrid": false,
+              "children": []
+            },
+            {
+              "slug": "supercards-release-planning",
+              "showInWorkGrid": false,
+              "children": []
+            },
+            {
+              "slug": "supercards-section-header",
+              "showInWorkGrid": false,
+              "children": []
+            },
+            {
+              "slug": "supercards-settings",
+              "showInWorkGrid": false,
+              "children": []
+            },
+            {
+              "slug": "supercards-sites-docstash",
+              "showInWorkGrid": false,
+              "children": []
+            },
+            {
+              "slug": "supercards-spreadheader",
+              "showInWorkGrid": false,
+              "children": []
+            },
+            {
+              "slug": "supercards-tag-management",
+              "showInWorkGrid": false,
+              "children": []
+            },
+            {
+              "slug": "supercards-time-entries",
+              "showInWorkGrid": false,
+              "children": []
+            },
+            {
+              "slug": "supercards-tooltip",
+              "showInWorkGrid": false,
+              "children": []
+            },
+            {
+              "slug": "supercards-webhook",
+              "showInWorkGrid": false,
+              "children": []
+            },
+            {
+              "slug": "supercards-work",
+              "showInWorkGrid": false,
+              "children": []
+            }
+          ]
+        },
+        {
+          "group": "Platform Modules (No Direct Contribution)",
+          "items": [
+            {
               "inline": true,
-              "id": "notes",
-              "title": "Notes",
-              "summary": "Notes backend module (built) and frontend workspace integration (contributed)."
+              "id": "access-tokens",
+              "title": "Access Tokens",
+              "summary": "Supercards Frontend (@itc/access-tokens) module (no direct contribution)."
             },
             {
               "inline": true,
-              "id": "core-cards",
-              "title": "Core Cards",
-              "summary": "Partial frontend and backend contributions to the core card engine."
+              "id": "appchart",
+              "title": "App Chart",
+              "summary": "ApexCharts area/line/bar wrapper for Quasar"
             },
             {
               "inline": true,
-              "id": "core-auth-api",
-              "title": "Core Auth (Signup, Logout & OTP)",
-              "summary": "Frontend auth-signup module (built) and partial backend core-auth-api contributions (signup, logout, OTP)."
+              "id": "auth-logout",
+              "title": "Auth Logout",
+              "summary": "Auth logout button and service for Quasar/Vue apps"
             },
             {
               "inline": true,
-              "id": "coreservices",
-              "title": "Core Services",
-              "summary": "Frontend contributions to the shared core services layer."
+              "id": "breadcrumb",
+              "title": "Breadcrumb",
+              "summary": "Breadcrumb trail with optional back button"
             },
             {
               "inline": true,
-              "id": "packaging-system",
-              "title": "Packaging System",
-              "summary": "Platform and tooling testing and improvements across the modular package system."
+              "id": "calendar",
+              "title": "Calendar",
+              "summary": "Date range picker with presets"
+            },
+            {
+              "inline": true,
+              "id": "chat",
+              "title": "Chat",
+              "summary": "Supercards Frontend (@itc/chat) & Backend (itc/chat) module (no direct contribution)."
+            },
+            {
+              "inline": true,
+              "id": "cms",
+              "title": "CMS",
+              "summary": "Website CMS — identity, menus, pages, typed sections, draft/publish (pairs with `@itc/cms`)"
+            },
+            {
+              "inline": true,
+              "id": "commontimecounter",
+              "title": "Common Time Counter",
+              "summary": "Compact start/stop time counter"
+            },
+            {
+              "inline": true,
+              "id": "company-branding",
+              "title": "Company Branding",
+              "summary": "Domain logo with fallback"
+            },
+            {
+              "inline": true,
+              "id": "connected-files",
+              "title": "Connected Files",
+              "summary": "Personal Google Drive / OneDrive connect + tenant-owner shared report files"
+            },
+            {
+              "inline": true,
+              "id": "contact",
+              "title": "Contact",
+              "summary": "Supercards Backend (itc/contact) module (no direct contribution)."
+            },
+            {
+              "inline": true,
+              "id": "contacts",
+              "title": "Contacts",
+              "summary": "Team directory contact cards powered by tenant users"
+            },
+            {
+              "inline": true,
+              "id": "core-global-components",
+              "title": "Core Global Components",
+              "summary": "Shared Vue/Quasar UI components (OverflowMenu, LightBox)"
+            },
+            {
+              "inline": true,
+              "id": "custom-domain",
+              "title": "Custom Domain",
+              "summary": "Supercards Frontend (@itc/custom-domain) & Backend (itc/custom-domain) module (no direct contribution)."
+            },
+            {
+              "inline": true,
+              "id": "dashboard",
+              "title": "Dashboard",
+              "summary": "Customizable home dashboard at `/` (Our Stars, My Tasks, Starred, Watching widgets), user Customize mode, Settings > Dashboard admin builder, `registerDashboardWidget()`; pairs with `itc/dashboard`"
+            },
+            {
+              "inline": true,
+              "id": "docstash",
+              "title": "DocStash",
+              "summary": "DocStash BFF API — docs/doc routes, preview access, visitors, DNS, card delegation"
+            },
+            {
+              "inline": true,
+              "id": "docstash-preview",
+              "title": "DocStash Preview",
+              "summary": "Docstash-style public site preview (sections, drawer nav, markdown)"
+            },
+            {
+              "inline": true,
+              "id": "draggablepopup",
+              "title": "Draggable Popup",
+              "summary": "Draggable/resizable popup"
+            },
+            {
+              "inline": true,
+              "id": "ecommerce-cart",
+              "title": "Ecommerce Cart",
+              "summary": "Storefront cart + wishlist (guest session, merge on login, stock checks)"
+            },
+            {
+              "inline": true,
+              "id": "ecommerce-live-auction",
+              "title": "Ecommerce Live Auction",
+              "summary": "Supercards Frontend (@itc/ecommerce-live-auction) & Backend (itc/ecommerce-live-auction) module (no direct contribution)."
+            },
+            {
+              "inline": true,
+              "id": "ecommerce-orders",
+              "title": "Ecommerce Orders",
+              "summary": "Storefront checkout and buyer orders; shipping profiles via `itc/contact` (`/ecommerce/addresses*`)"
+            },
+            {
+              "inline": true,
+              "id": "ecommerce-product-preview",
+              "title": "Ecommerce Product Preview",
+              "summary": "E-commerce product preview — browse/grid API for admin product preview"
+            },
+            {
+              "inline": true,
+              "id": "ecommerce-promotion",
+              "title": "Ecommerce Promotion",
+              "summary": "Supercards Frontend (@itc/ecommerce-promotion) & Backend (itc/ecommerce-promotion) module (no direct contribution)."
+            },
+            {
+              "inline": true,
+              "id": "ecommerce-shipping",
+              "title": "Ecommerce Shipping",
+              "summary": "Storefront shipping profiles, zones, rates, packages, quotes, and consignments (pairs with `@itc/ecommerce-shipping`)"
+            },
+            {
+              "inline": true,
+              "id": "ecommerce-store-preview",
+              "title": "Ecommerce Store Preview",
+              "summary": "E-commerce store preview — public storefront resolver and browse API"
+            },
+            {
+              "inline": true,
+              "id": "ecommerce-storefront",
+              "title": "Ecommerce Storefront",
+              "summary": "Storefront RBAC — roles seeder, register tenant join, become-seller"
+            },
+            {
+              "inline": true,
+              "id": "ecommerce-storefront-cms",
+              "title": "Ecommerce Storefront Cms",
+              "summary": "Supercards Backend (itc/ecommerce-storefront-cms) module (no direct contribution)."
+            },
+            {
+              "inline": true,
+              "id": "ecommerce-storefront-web",
+              "title": "Ecommerce Storefront Web",
+              "summary": "Host-routed, server-rendered Blade directory and public ecommerce storefronts"
+            },
+            {
+              "inline": true,
+              "id": "error-not-found",
+              "title": "Error Not Found",
+              "summary": "Fullscreen 404 page"
+            },
+            {
+              "inline": true,
+              "id": "file-management",
+              "title": "File Management",
+              "summary": "Flysystem-based folder and file management API"
+            },
+            {
+              "inline": true,
+              "id": "inbox",
+              "title": "Inbox",
+              "summary": "Per-user inbox (`/api/v1/inboxes`, `user.{id}` broadcast) with app profiles (`INBOX_PROFILE=supercards` \\"
+            },
+            {
+              "inline": true,
+              "id": "inventory",
+              "title": "Inventory",
+              "summary": "Warehouse inventory — vendors, products, lots, bins, orders, invoices, returns"
+            },
+            {
+              "inline": true,
+              "id": "job-hunt",
+              "title": "Job Hunt",
+              "summary": "Job Hunt ATS — jobs as cards, applications with profile snapshots (see [JOB_HUNT_ARCHITECTURE.md](./JOB_HUNT_ARCHITECTURE.md))"
+            },
+            {
+              "inline": true,
+              "id": "list-item",
+              "title": "List Item",
+              "summary": "List row UI for cards/tasks (composite; uses tag/user pickers)"
+            },
+            {
+              "inline": true,
+              "id": "loading-component",
+              "title": "Loading Component",
+              "summary": "Quasar spinner wrapper"
+            },
+            {
+              "inline": true,
+              "id": "marketing",
+              "title": "Marketing",
+              "summary": "Supercards Backend (itc/marketing) module (no direct contribution)."
+            },
+            {
+              "inline": true,
+              "id": "meetnsync-invitations",
+              "title": "MeetNSync Invitations",
+              "summary": "Supercards Backend (itc/meetnsync-invitations) module (no direct contribution)."
+            },
+            {
+              "inline": true,
+              "id": "meetnsync-preview",
+              "title": "MeetNSync Preview",
+              "summary": "Server-rendered external meeting preview for Meet N Sync"
+            },
+            {
+              "inline": true,
+              "id": "menu-checkbox",
+              "title": "Menu Checkbox",
+              "summary": "Multi-select checkbox dropdown menu"
+            },
+            {
+              "inline": true,
+              "id": "myoffice",
+              "title": "MyOffice",
+              "summary": "Leave balances, applications, holidays, and announcements"
+            },
+            {
+              "inline": true,
+              "id": "oauth-server",
+              "title": "OAuth Server",
+              "summary": "Supercards Backend (itc/oauth-server) module (no direct contribution)."
+            },
+            {
+              "inline": true,
+              "id": "outbound-mail",
+              "title": "Outbound Mail",
+              "summary": "Supercards Backend (itc/outbound-mail) module (no direct contribution)."
+            },
+            {
+              "inline": true,
+              "id": "pennyperfect-payroll",
+              "title": "Pennyperfect Payroll",
+              "summary": "Canadian payroll core — employees, pay runs, stubs, vendors, compliance"
+            },
+            {
+              "inline": true,
+              "id": "pennyperfect-payroll-ca",
+              "title": "PennyPerfect Payroll (Canada)",
+              "summary": "Canada federal payroll (CPP/CPP2, EI, federal tax)"
+            },
+            {
+              "inline": true,
+              "id": "pennyperfect-payroll-ca-on",
+              "title": "PennyPerfect Payroll (Ontario)",
+              "summary": "Ontario payroll (provincial tax, ESA, TD1/ROE)"
+            },
+            {
+              "inline": true,
+              "id": "pkg-gl-card",
+              "title": "GL Card Package",
+              "summary": "Reusable Vue/Quasar card wrapper"
+            },
+            {
+              "inline": true,
+              "id": "professional-directory",
+              "title": "Professional Directory",
+              "summary": "Public professionals directory API — users with a profession and a public link-mode profile (consumed by the standalone `professionals-directory` app)"
+            },
+            {
+              "inline": true,
+              "id": "profile-integrations",
+              "title": "Profile Integrations",
+              "summary": "Supercards Backend (itc/profile-integrations) module (no direct contribution)."
+            },
+            {
+              "inline": true,
+              "id": "quickbooks-web-connector",
+              "title": "Quickbooks Web Connector",
+              "summary": "Supercards Backend (itc/quickbooks-web-connector) module (no direct contribution)."
+            },
+            {
+              "inline": true,
+              "id": "rating-review",
+              "title": "Rating Review",
+              "summary": "Generic star+text ratings (morph entity); pairs with `@itc/rating-review`"
+            },
+            {
+              "inline": true,
+              "id": "rocket-chat",
+              "title": "Rocket Chat",
+              "summary": "Supercards Frontend (@itc/rocket-chat) & Backend (itc/rocket-chat) module (no direct contribution)."
+            },
+            {
+              "inline": true,
+              "id": "scholaris",
+              "title": "Scholaris",
+              "summary": "Scholaris school fee management — schools as tenants, students, programs (cards), invoices, payments, backoffice, cross-school parent portal (see [README](../../backend/packages/itc/scholaris/README.md))"
+            },
+            {
+              "inline": true,
+              "id": "scholaris-billing",
+              "title": "Scholaris Billing",
+              "summary": "Scholaris fee structures, invoices (generate, detail, advance pay), payments and receipts"
+            },
+            {
+              "inline": true,
+              "id": "scholaris-portal",
+              "title": "Scholaris Portal",
+              "summary": "Scholaris cross-school parent/student portal — children, open invoices, online and advance payment, program requests"
+            },
+            {
+              "inline": true,
+              "id": "select",
+              "title": "Select",
+              "summary": "Typed QSelect wrapper"
+            },
+            {
+              "inline": true,
+              "id": "service-desk-agent",
+              "title": "Service Desk Agent",
+              "summary": "Read-only, cross-tenant support-ticket context API and scoped tokens for AI agents (MCP)."
+            },
+            {
+              "inline": true,
+              "id": "services",
+              "title": "Services",
+              "summary": "Supercards Frontend (@itc/services) & Backend (itc/services) module (no direct contribution)."
+            },
+            {
+              "inline": true,
+              "id": "sites",
+              "title": "Sites",
+              "summary": "Sites shell — reserved for future site-type modules"
+            },
+            {
+              "inline": true,
+              "id": "tag-data",
+              "title": "Tag Data",
+              "summary": "Supercards Frontend (@itc/tag-data) module (no direct contribution)."
+            },
+            {
+              "inline": true,
+              "id": "tenant-management",
+              "title": "Tenant Management",
+              "summary": "Tenant and branch management UI"
+            },
+            {
+              "inline": true,
+              "id": "tenant-oauth-credentials",
+              "title": "Tenant Oauth Credentials",
+              "summary": "Encrypted tenant-scoped OAuth and integration credentials with platform fallback"
+            },
+            {
+              "inline": true,
+              "id": "tools",
+              "title": "Tools",
+              "summary": "Operational tools: database stats, Laravel error logs, and Docker stack status"
+            },
+            {
+              "inline": true,
+              "id": "uniquesluginput",
+              "title": "Unique Slug Input",
+              "summary": "Slug input with async availability check"
+            },
+            {
+              "inline": true,
+              "id": "weather-forecast",
+              "title": "Weather Forecast",
+              "summary": "Supercards Frontend (@itc/weather-forecast) & Backend (itc/weather-forecast) module (no direct contribution)."
             }
           ]
         }

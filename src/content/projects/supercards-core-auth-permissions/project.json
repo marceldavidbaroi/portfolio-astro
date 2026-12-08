@@ -1,0 +1,44 @@
+{
+  "id": "supercards-core-auth-permissions",
+  "title": "Core Auth Permissions",
+  "subtitle": "Optional tenant RBAC (roles, actions, team management)",
+  "description": "Contributor on the Supercards Core Auth Permissions module (Backend (itc/core-auth-permissions)). Detailed case study pending.",
+  "chip": "Supercards · Contributor",
+  "order": 31,
+  "featured": false,
+  "lastUpdated": "2026-12-08",
+  "status": "Active Production",
+  "classification": "🔒 Proprietary Enterprise IP",
+  "platformType": "desktop",
+  "ownership": "contributed",
+  "contribution": {
+    "mode": "contributor",
+    "label": "Contributor",
+    "headline": "Contributor for Supercards Core Auth Permissions (Backend (itc/core-auth-permissions)); details pending.",
+    "scope": []
+  },
+  "product": {
+    "summary": "Optional tenant RBAC (roles, actions, team management)"
+  },
+  "stack": [
+    "Laravel"
+  ],
+  "techStack": {
+    "frontend": [],
+    "backend": [
+      "Laravel"
+    ],
+    "database": [],
+    "devops": [],
+    "mobile_hardware": []
+  },
+  "improvements": [
+    {
+      "area": "Core Auth Permissions module (pending details)",
+      "before": "Baseline module state",
+      "after": "Contributions to be documented",
+      "how": "To be detailed from Supercards git history",
+      "attribution": "personal"
+    }
+  ]
+}

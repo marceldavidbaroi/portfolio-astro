@@ -1,0 +1,46 @@
+{
+  "id": "supercards-sites-docstash",
+  "title": "Sites DocStash",
+  "subtitle": "DocStash sub-module for `@itc/sites`: document-stash site management UI",
+  "description": "Contributor on the Supercards Sites DocStash module (Frontend (@itc/sites-docstash)). Detailed case study pending.",
+  "chip": "Supercards · Contributor",
+  "order": 121,
+  "featured": false,
+  "lastUpdated": "2026-12-08",
+  "status": "Active Production",
+  "classification": "🔒 Proprietary Enterprise IP",
+  "platformType": "desktop",
+  "ownership": "contributed",
+  "contribution": {
+    "mode": "contributor",
+    "label": "Contributor",
+    "headline": "Contributor for Supercards Sites DocStash (Frontend (@itc/sites-docstash)); details pending.",
+    "scope": []
+  },
+  "product": {
+    "summary": "DocStash sub-module for `@itc/sites`: document-stash site management UI"
+  },
+  "stack": [
+    "Vue 3",
+    "Quasar 2"
+  ],
+  "techStack": {
+    "frontend": [
+      "Vue 3",
+      "Quasar 2"
+    ],
+    "backend": [],
+    "database": [],
+    "devops": [],
+    "mobile_hardware": []
+  },
+  "improvements": [
+    {
+      "area": "Sites DocStash module (pending details)",
+      "before": "Baseline module state",
+      "after": "Contributions to be documented",
+      "how": "To be detailed from Supercards git history",
+      "attribution": "personal"
+    }
+  ]
+}

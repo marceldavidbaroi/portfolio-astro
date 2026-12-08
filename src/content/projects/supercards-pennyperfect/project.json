@@ -1,0 +1,49 @@
+{
+  "id": "supercards-pennyperfect",
+  "title": "PennyPerfect",
+  "subtitle": "PennyPerfect accounting APIs (accounts, tax codes, transactions, reports)",
+  "description": "Contributor on the Supercards PennyPerfect module (Frontend (@itc/pennyperfect) & Backend (itc/pennyperfect)). Detailed case study pending.",
+  "chip": "Supercards · Contributor",
+  "order": 88,
+  "featured": false,
+  "lastUpdated": "2026-12-08",
+  "status": "Active Production",
+  "classification": "🔒 Proprietary Enterprise IP",
+  "platformType": "desktop",
+  "ownership": "contributed",
+  "contribution": {
+    "mode": "contributor",
+    "label": "Contributor",
+    "headline": "Contributor for Supercards PennyPerfect (Frontend (@itc/pennyperfect) & Backend (itc/pennyperfect)); details pending.",
+    "scope": []
+  },
+  "product": {
+    "summary": "PennyPerfect accounting APIs (accounts, tax codes, transactions, reports)"
+  },
+  "stack": [
+    "Vue 3",
+    "Quasar 2",
+    "Laravel"
+  ],
+  "techStack": {
+    "frontend": [
+      "Vue 3",
+      "Quasar 2"
+    ],
+    "backend": [
+      "Laravel"
+    ],
+    "database": [],
+    "devops": [],
+    "mobile_hardware": []
+  },
+  "improvements": [
+    {
+      "area": "PennyPerfect module (pending details)",
+      "before": "Baseline module state",
+      "after": "Contributions to be documented",
+      "how": "To be detailed from Supercards git history",
+      "attribution": "personal"
+    }
+  ]
+}

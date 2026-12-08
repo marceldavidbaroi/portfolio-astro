@@ -1,0 +1,46 @@
+{
+  "id": "supercards-pennyperfect-generalledger",
+  "title": "PennyPerfect General Ledger (Legacy)",
+  "subtitle": "Supercards PennyPerfect General Ledger (Legacy) module (Frontend (@itc/pennyperfect-generalledger)).",
+  "description": "Built / Primary Author on the Supercards PennyPerfect General Ledger (Legacy) module (Frontend (@itc/pennyperfect-generalledger)). Detailed case study pending.",
+  "chip": "Supercards · Built / Primary Author",
+  "order": 93,
+  "featured": false,
+  "lastUpdated": "2026-12-08",
+  "status": "Active Production",
+  "classification": "🔒 Proprietary Enterprise IP",
+  "platformType": "desktop",
+  "ownership": "contributed",
+  "contribution": {
+    "mode": "contributor",
+    "label": "Built / Primary Author",
+    "headline": "Built / Primary Author for Supercards PennyPerfect General Ledger (Legacy) (Frontend (@itc/pennyperfect-generalledger)); details pending.",
+    "scope": []
+  },
+  "product": {
+    "summary": "Supercards PennyPerfect General Ledger (Legacy) module (Frontend (@itc/pennyperfect-generalledger))."
+  },
+  "stack": [
+    "Vue 3",
+    "Quasar 2"
+  ],
+  "techStack": {
+    "frontend": [
+      "Vue 3",
+      "Quasar 2"
+    ],
+    "backend": [],
+    "database": [],
+    "devops": [],
+    "mobile_hardware": []
+  },
+  "improvements": [
+    {
+      "area": "PennyPerfect General Ledger (Legacy) module (pending details)",
+      "before": "Baseline module state",
+      "after": "Contributions to be documented",
+      "how": "To be detailed from Supercards git history",
+      "attribution": "personal"
+    }
+  ]
+}

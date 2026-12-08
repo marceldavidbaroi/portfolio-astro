@@ -1,0 +1,44 @@
+{
+  "id": "supercards-core-attachments",
+  "title": "Core Attachments",
+  "subtitle": "Generic entity attachments API (Spatie Media Library)",
+  "description": "Built / Primary Author on the Supercards Core Attachments module (Backend (itc/core-attachments)). Detailed case study pending.",
+  "chip": "Supercards · Built / Primary Author",
+  "order": 28,
+  "featured": false,
+  "lastUpdated": "2026-12-08",
+  "status": "Active Production",
+  "classification": "🔒 Proprietary Enterprise IP",
+  "platformType": "desktop",
+  "ownership": "contributed",
+  "contribution": {
+    "mode": "contributor",
+    "label": "Built / Primary Author",
+    "headline": "Built / Primary Author for Supercards Core Attachments (Backend (itc/core-attachments)); details pending.",
+    "scope": []
+  },
+  "product": {
+    "summary": "Generic entity attachments API (Spatie Media Library)"
+  },
+  "stack": [
+    "Laravel"
+  ],
+  "techStack": {
+    "frontend": [],
+    "backend": [
+      "Laravel"
+    ],
+    "database": [],
+    "devops": [],
+    "mobile_hardware": []
+  },
+  "improvements": [
+    {
+      "area": "Core Attachments module (pending details)",
+      "before": "Baseline module state",
+      "after": "Contributions to be documented",
+      "how": "To be detailed from Supercards git history",
+      "attribution": "personal"
+    }
+  ]
+}

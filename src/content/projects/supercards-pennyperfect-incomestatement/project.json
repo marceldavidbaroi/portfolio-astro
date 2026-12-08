@@ -1,0 +1,46 @@
+{
+  "id": "supercards-pennyperfect-incomestatement",
+  "title": "PennyPerfect Income Statement",
+  "subtitle": "Supercards PennyPerfect Income Statement module (Frontend (@itc/pennyperfect-incomestatement)).",
+  "description": "Built / Primary Author on the Supercards PennyPerfect Income Statement module (Frontend (@itc/pennyperfect-incomestatement)). Detailed case study pending.",
+  "chip": "Supercards · Built / Primary Author",
+  "order": 94,
+  "featured": false,
+  "lastUpdated": "2026-12-08",
+  "status": "Active Production",
+  "classification": "🔒 Proprietary Enterprise IP",
+  "platformType": "desktop",
+  "ownership": "contributed",
+  "contribution": {
+    "mode": "contributor",
+    "label": "Built / Primary Author",
+    "headline": "Built / Primary Author for Supercards PennyPerfect Income Statement (Frontend (@itc/pennyperfect-incomestatement)); details pending.",
+    "scope": []
+  },
+  "product": {
+    "summary": "Supercards PennyPerfect Income Statement module (Frontend (@itc/pennyperfect-incomestatement))."
+  },
+  "stack": [
+    "Vue 3",
+    "Quasar 2"
+  ],
+  "techStack": {
+    "frontend": [
+      "Vue 3",
+      "Quasar 2"
+    ],
+    "backend": [],
+    "database": [],
+    "devops": [],
+    "mobile_hardware": []
+  },
+  "improvements": [
+    {
+      "area": "PennyPerfect Income Statement module (pending details)",
+      "before": "Baseline module state",
+      "after": "Contributions to be documented",
+      "how": "To be detailed from Supercards git history",
+      "attribution": "personal"
+    }
+  ]
+}

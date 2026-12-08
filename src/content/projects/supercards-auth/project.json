@@ -1,0 +1,46 @@
+{
+  "id": "supercards-auth",
+  "title": "Auth",
+  "subtitle": "Login UI and session handling (pairs with `itc/core-auth-api`)",
+  "description": "Contributor on the Supercards Auth module (Frontend (@itc/auth)). Detailed case study pending.",
+  "chip": "Supercards · Contributor",
+  "order": 5,
+  "featured": false,
+  "lastUpdated": "2026-12-08",
+  "status": "Active Production",
+  "classification": "🔒 Proprietary Enterprise IP",
+  "platformType": "desktop",
+  "ownership": "contributed",
+  "contribution": {
+    "mode": "contributor",
+    "label": "Contributor",
+    "headline": "Contributor for Supercards Auth (Frontend (@itc/auth)); details pending.",
+    "scope": []
+  },
+  "product": {
+    "summary": "Login UI and session handling (pairs with `itc/core-auth-api`)"
+  },
+  "stack": [
+    "Vue 3",
+    "Quasar 2"
+  ],
+  "techStack": {
+    "frontend": [
+      "Vue 3",
+      "Quasar 2"
+    ],
+    "backend": [],
+    "database": [],
+    "devops": [],
+    "mobile_hardware": []
+  },
+  "improvements": [
+    {
+      "area": "Auth module (pending details)",
+      "before": "Baseline module state",
+      "after": "Contributions to be documented",
+      "how": "To be detailed from Supercards git history",
+      "attribution": "personal"
+    }
+  ]
+}

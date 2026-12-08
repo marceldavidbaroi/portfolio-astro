@@ -1,0 +1,49 @@
+{
+  "id": "supercards-core-cards",
+  "title": "Core Cards",
+  "subtitle": "MongoDB card documents and `/api/v1/cards` REST API",
+  "description": "Contributor on the Supercards Core Cards module (Frontend (@itc/core-cards) & Backend (itc/core-cards)). Detailed case study pending.",
+  "chip": "Supercards · Contributor",
+  "order": 33,
+  "featured": false,
+  "lastUpdated": "2026-12-08",
+  "status": "Active Production",
+  "classification": "🔒 Proprietary Enterprise IP",
+  "platformType": "desktop",
+  "ownership": "contributed",
+  "contribution": {
+    "mode": "contributor",
+    "label": "Contributor",
+    "headline": "Contributor for Supercards Core Cards (Frontend (@itc/core-cards) & Backend (itc/core-cards)); details pending.",
+    "scope": []
+  },
+  "product": {
+    "summary": "MongoDB card documents and `/api/v1/cards` REST API"
+  },
+  "stack": [
+    "Vue 3",
+    "Quasar 2",
+    "Laravel"
+  ],
+  "techStack": {
+    "frontend": [
+      "Vue 3",
+      "Quasar 2"
+    ],
+    "backend": [
+      "Laravel"
+    ],
+    "database": [],
+    "devops": [],
+    "mobile_hardware": []
+  },
+  "improvements": [
+    {
+      "area": "Core Cards module (pending details)",
+      "before": "Baseline module state",
+      "after": "Contributions to be documented",
+      "how": "To be detailed from Supercards git history",
+      "attribution": "personal"
+    }
+  ]
+}

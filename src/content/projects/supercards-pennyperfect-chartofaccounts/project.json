@@ -1,0 +1,46 @@
+{
+  "id": "supercards-pennyperfect-chartofaccounts",
+  "title": "PennyPerfect Chart of Accounts",
+  "subtitle": "Chart of accounts UI",
+  "description": "Built / Primary Author on the Supercards PennyPerfect Chart of Accounts module (Frontend (@itc/pennyperfect-chartofaccounts)). Detailed case study pending.",
+  "chip": "Supercards · Built / Primary Author",
+  "order": 90,
+  "featured": false,
+  "lastUpdated": "2026-12-08",
+  "status": "Active Production",
+  "classification": "🔒 Proprietary Enterprise IP",
+  "platformType": "desktop",
+  "ownership": "contributed",
+  "contribution": {
+    "mode": "contributor",
+    "label": "Built / Primary Author",
+    "headline": "Built / Primary Author for Supercards PennyPerfect Chart of Accounts (Frontend (@itc/pennyperfect-chartofaccounts)); details pending.",
+    "scope": []
+  },
+  "product": {
+    "summary": "Chart of accounts UI"
+  },
+  "stack": [
+    "Vue 3",
+    "Quasar 2"
+  ],
+  "techStack": {
+    "frontend": [
+      "Vue 3",
+      "Quasar 2"
+    ],
+    "backend": [],
+    "database": [],
+    "devops": [],
+    "mobile_hardware": []
+  },
+  "improvements": [
+    {
+      "area": "PennyPerfect Chart of Accounts module (pending details)",
+      "before": "Baseline module state",
+      "after": "Contributions to be documented",
+      "how": "To be detailed from Supercards git history",
+      "attribution": "personal"
+    }
+  ]
+}

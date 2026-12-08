@@ -1,0 +1,49 @@
+{
+  "id": "supercards-time-entries",
+  "title": "Time Entries",
+  "subtitle": "Time tracking API (`activities` table, `/api/v1/times` routes)",
+  "description": "Contributor on the Supercards Time Entries module (Frontend (@itc/time-entries) & Backend (itc/time-entries)). Detailed case study pending.",
+  "chip": "Supercards · Contributor",
+  "order": 135,
+  "featured": false,
+  "lastUpdated": "2026-12-08",
+  "status": "Active Production",
+  "classification": "🔒 Proprietary Enterprise IP",
+  "platformType": "desktop",
+  "ownership": "contributed",
+  "contribution": {
+    "mode": "contributor",
+    "label": "Contributor",
+    "headline": "Contributor for Supercards Time Entries (Frontend (@itc/time-entries) & Backend (itc/time-entries)); details pending.",
+    "scope": []
+  },
+  "product": {
+    "summary": "Time tracking API (`activities` table, `/api/v1/times` routes)"
+  },
+  "stack": [
+    "Vue 3",
+    "Quasar 2",
+    "Laravel"
+  ],
+  "techStack": {
+    "frontend": [
+      "Vue 3",
+      "Quasar 2"
+    ],
+    "backend": [
+      "Laravel"
+    ],
+    "database": [],
+    "devops": [],
+    "mobile_hardware": []
+  },
+  "improvements": [
+    {
+      "area": "Time Entries module (pending details)",
+      "before": "Baseline module state",
+      "after": "Contributions to be documented",
+      "how": "To be detailed from Supercards git history",
+      "attribution": "personal"
+    }
+  ]
+}

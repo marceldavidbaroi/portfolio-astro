@@ -1,0 +1,46 @@
+{
+  "id": "supercards-component-pkg-preview",
+  "title": "Component Pkg Preview",
+  "subtitle": "Live prop-driven catalog for ITC frontend component packages (`/package-preview`)",
+  "description": "Built / Primary Author on the Supercards Component Pkg Preview module (Frontend (@itc/component-pkg-preview)). Detailed case study pending.",
+  "chip": "Supercards · Built / Primary Author",
+  "order": 22,
+  "featured": false,
+  "lastUpdated": "2026-12-08",
+  "status": "Active Production",
+  "classification": "🔒 Proprietary Enterprise IP",
+  "platformType": "desktop",
+  "ownership": "contributed",
+  "contribution": {
+    "mode": "contributor",
+    "label": "Built / Primary Author",
+    "headline": "Built / Primary Author for Supercards Component Pkg Preview (Frontend (@itc/component-pkg-preview)); details pending.",
+    "scope": []
+  },
+  "product": {
+    "summary": "Live prop-driven catalog for ITC frontend component packages (`/package-preview`)"
+  },
+  "stack": [
+    "Vue 3",
+    "Quasar 2"
+  ],
+  "techStack": {
+    "frontend": [
+      "Vue 3",
+      "Quasar 2"
+    ],
+    "backend": [],
+    "database": [],
+    "devops": [],
+    "mobile_hardware": []
+  },
+  "improvements": [
+    {
+      "area": "Component Pkg Preview module (pending details)",
+      "before": "Baseline module state",
+      "after": "Contributions to be documented",
+      "how": "To be detailed from Supercards git history",
+      "attribution": "personal"
+    }
+  ]
+}

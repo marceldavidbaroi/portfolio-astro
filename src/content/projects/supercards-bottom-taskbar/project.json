@@ -1,0 +1,46 @@
+{
+  "id": "supercards-bottom-taskbar",
+  "title": "Bottom Taskbar",
+  "subtitle": "Shared minimized-window taskbar",
+  "description": "Contributor on the Supercards Bottom Taskbar module (Frontend (@itc/bottom-taskbar)). Detailed case study pending.",
+  "chip": "Supercards · Contributor",
+  "order": 8,
+  "featured": false,
+  "lastUpdated": "2026-12-08",
+  "status": "Active Production",
+  "classification": "🔒 Proprietary Enterprise IP",
+  "platformType": "desktop",
+  "ownership": "contributed",
+  "contribution": {
+    "mode": "contributor",
+    "label": "Contributor",
+    "headline": "Contributor for Supercards Bottom Taskbar (Frontend (@itc/bottom-taskbar)); details pending.",
+    "scope": []
+  },
+  "product": {
+    "summary": "Shared minimized-window taskbar"
+  },
+  "stack": [
+    "Vue 3",
+    "Quasar 2"
+  ],
+  "techStack": {
+    "frontend": [
+      "Vue 3",
+      "Quasar 2"
+    ],
+    "backend": [],
+    "database": [],
+    "devops": [],
+    "mobile_hardware": []
+  },
+  "improvements": [
+    {
+      "area": "Bottom Taskbar module (pending details)",
+      "before": "Baseline module state",
+      "after": "Contributions to be documented",
+      "how": "To be detailed from Supercards git history",
+      "attribution": "personal"
+    }
+  ]
+}

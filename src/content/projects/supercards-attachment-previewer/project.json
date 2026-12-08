@@ -1,0 +1,46 @@
+{
+  "id": "supercards-attachment-previewer",
+  "title": "Attachment Previewer",
+  "subtitle": "Generic browser-local image, PDF, DOCX, spreadsheet, and CSV attachment previews",
+  "description": "Built / Primary Author on the Supercards Attachment Previewer module (Frontend (@itc/attachment-previewer)). Detailed case study pending.",
+  "chip": "Supercards · Built / Primary Author",
+  "order": 4,
+  "featured": false,
+  "lastUpdated": "2026-12-08",
+  "status": "Active Production",
+  "classification": "🔒 Proprietary Enterprise IP",
+  "platformType": "desktop",
+  "ownership": "contributed",
+  "contribution": {
+    "mode": "contributor",
+    "label": "Built / Primary Author",
+    "headline": "Built / Primary Author for Supercards Attachment Previewer (Frontend (@itc/attachment-previewer)); details pending.",
+    "scope": []
+  },
+  "product": {
+    "summary": "Generic browser-local image, PDF, DOCX, spreadsheet, and CSV attachment previews"
+  },
+  "stack": [
+    "Vue 3",
+    "Quasar 2"
+  ],
+  "techStack": {
+    "frontend": [
+      "Vue 3",
+      "Quasar 2"
+    ],
+    "backend": [],
+    "database": [],
+    "devops": [],
+    "mobile_hardware": []
+  },
+  "improvements": [
+    {
+      "area": "Attachment Previewer module (pending details)",
+      "before": "Baseline module state",
+      "after": "Contributions to be documented",
+      "how": "To be detailed from Supercards git history",
+      "attribution": "personal"
+    }
+  ]
+}

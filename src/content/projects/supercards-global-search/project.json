@@ -1,0 +1,46 @@
+{
+  "id": "supercards-global-search",
+  "title": "Global Search",
+  "subtitle": "Header-mounted global search for cards",
+  "description": "Contributor on the Supercards Global Search module (Frontend (@itc/global-search)). Detailed case study pending.",
+  "chip": "Supercards · Contributor",
+  "order": 64,
+  "featured": false,
+  "lastUpdated": "2026-12-08",
+  "status": "Active Production",
+  "classification": "🔒 Proprietary Enterprise IP",
+  "platformType": "desktop",
+  "ownership": "contributed",
+  "contribution": {
+    "mode": "contributor",
+    "label": "Contributor",
+    "headline": "Contributor for Supercards Global Search (Frontend (@itc/global-search)); details pending.",
+    "scope": []
+  },
+  "product": {
+    "summary": "Header-mounted global search for cards"
+  },
+  "stack": [
+    "Vue 3",
+    "Quasar 2"
+  ],
+  "techStack": {
+    "frontend": [
+      "Vue 3",
+      "Quasar 2"
+    ],
+    "backend": [],
+    "database": [],
+    "devops": [],
+    "mobile_hardware": []
+  },
+  "improvements": [
+    {
+      "area": "Global Search module (pending details)",
+      "before": "Baseline module state",
+      "after": "Contributions to be documented",
+      "how": "To be detailed from Supercards git history",
+      "attribution": "personal"
+    }
+  ]
+}

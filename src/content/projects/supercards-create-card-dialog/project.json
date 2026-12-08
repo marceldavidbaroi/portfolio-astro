@@ -1,0 +1,46 @@
+{
+  "id": "supercards-create-card-dialog",
+  "title": "Create Card Dialog",
+  "subtitle": "Create ticket/card modal",
+  "description": "Contributor on the Supercards Create Card Dialog module (Frontend (@itc/create-card-dialog)). Detailed case study pending.",
+  "chip": "Supercards · Contributor",
+  "order": 37,
+  "featured": false,
+  "lastUpdated": "2026-12-08",
+  "status": "Active Production",
+  "classification": "🔒 Proprietary Enterprise IP",
+  "platformType": "desktop",
+  "ownership": "contributed",
+  "contribution": {
+    "mode": "contributor",
+    "label": "Contributor",
+    "headline": "Contributor for Supercards Create Card Dialog (Frontend (@itc/create-card-dialog)); details pending.",
+    "scope": []
+  },
+  "product": {
+    "summary": "Create ticket/card modal"
+  },
+  "stack": [
+    "Vue 3",
+    "Quasar 2"
+  ],
+  "techStack": {
+    "frontend": [
+      "Vue 3",
+      "Quasar 2"
+    ],
+    "backend": [],
+    "database": [],
+    "devops": [],
+    "mobile_hardware": []
+  },
+  "improvements": [
+    {
+      "area": "Create Card Dialog module (pending details)",
+      "before": "Baseline module state",
+      "after": "Contributions to be documented",
+      "how": "To be detailed from Supercards git history",
+      "attribution": "personal"
+    }
+  ]
+}
