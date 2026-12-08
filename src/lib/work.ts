@@ -3,7 +3,7 @@ import { site } from '../data/site';
 
 export const FOCUS_IDS = ['tradeflowbd', 'servicedesk-widget', '01-tradeflowbd', '02-service-desk'] as const;
 
-export type WorkCategory = 'all' | 'modules' | 'enterprise-saas' | 'fintech' | 'mobile-iot' | 'devtools-arch';
+export type WorkCategory = 'all' | 'owned' | 'enterprise-saas' | 'fintech' | 'mobile-iot' | 'devtools-arch';
 
 export function shots(images?: string[]) {
 	return (images || []).filter((img) => img && !img.includes('thumb-') && !img.includes('dummy')).slice(0, 3);
@@ -28,7 +28,7 @@ export function isRealUrl(url?: string) {
 export function getProjectCategory(p: {
 	id: string;
 	catalogMeta?: { nodeKind: NodeKind };
-	data: { chip?: string; title?: string; platformType?: string };
+	data: { chip?: string; title?: string; platformType?: string; ownership?: 'owned' | 'contributed' };
 }): WorkCategory[] {
 	const cats: WorkCategory[] = ['all'];
 	const chip = (p.data.chip || '').toLowerCase();
@@ -36,19 +36,42 @@ export function getProjectCategory(p: {
 	const id = (p.id || '').toLowerCase();
 	const pType = p.data.platformType;
 
-	if (p.catalogMeta?.nodeKind === 'module' || p.catalogMeta?.nodeKind === 'submodule') {
-		cats.push('modules');
+	if (p.data.ownership !== 'contributed') {
+		cats.push('owned');
+	}
+
+	const isToolsOrUi =
+		/\bui\b/.test(chip) ||
+		chip.includes('architecture') ||
+		chip.includes('doc engine') ||
+		chip.includes('packaging') ||
+		chip.includes('learning') ||
+		chip.includes('tool') ||
+		id.includes('ui-kit') ||
+		id.includes('dialogue') ||
+		id.includes('tooltip') ||
+		id.includes('loadmore') ||
+		id.includes('carousel') ||
+		id.includes('uploader') ||
+		id.includes('scraper') ||
+		id.includes('event-broker') ||
+		id.includes('webhook') ||
+		id.includes('portfolio-astro');
+
+	if (isToolsOrUi) {
+		cats.push('devtools-arch');
 	}
 
 	if (
-		chip.includes('saas') ||
-		chip.includes('erp') ||
-		chip.includes('retail') ||
-		chip.includes('support') ||
-		chip.includes('suite') ||
-		id.includes('tradeflow') ||
-		id.includes('service-desk') ||
-		id.includes('supercards')
+		!isToolsOrUi &&
+		(chip.includes('saas') ||
+			chip.includes('erp') ||
+			chip.includes('retail') ||
+			chip.includes('support') ||
+			chip.includes('suite') ||
+			id.includes('tradeflow') ||
+			id.includes('service-desk') ||
+			id.includes('supercards'))
 	) {
 		cats.push('enterprise-saas');
 	}
@@ -60,25 +83,28 @@ export function getProjectCategory(p: {
 		title.includes('finance') ||
 		title.includes('loan') ||
 		id.includes('money') ||
-		id.includes('mindvault') ||
-		id.includes('pennyperfect')
+		id.includes('pennyperfect') ||
+		id.includes('penny-perfect') ||
+		id.includes('loan') ||
+		id.includes('bills-pays') ||
+		id.includes('cashbook') ||
+		id.includes('costing') ||
+		id.includes('landed-cost') ||
+		id.includes('settlement') ||
+		id.includes('treasury') ||
+		id.includes('investor-capital')
 	) {
 		cats.push('fintech');
 	}
 
-	if (pType === 'mobile' || chip.includes('mobile') || chip.includes('iot') || id.includes('thrift')) {
-		cats.push('mobile-iot');
-	}
-
 	if (
-		chip.includes('architecture') ||
-		chip.includes('doc engine') ||
-		chip.includes('packaging') ||
-		chip.includes('learning') ||
-		chip.includes('tool') ||
-		chip.includes('ui')
+		pType === 'mobile' ||
+		chip.includes('mobile') ||
+		chip.includes('iot') ||
+		id.includes('loan-app') ||
+		id.includes('thrift-mobile')
 	) {
-		cats.push('devtools-arch');
+		cats.push('mobile-iot');
 	}
 
 	return cats;

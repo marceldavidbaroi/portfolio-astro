@@ -18,28 +18,36 @@ for (const project of projects) {
 	nodeBySlug.set(project.slug, { project, children: [] });
 }
 
+const rootSlugs = new Set(
+	projects.filter((p) => !p.parentSlug || !nodeBySlug.has(p.parentSlug)).map((p) => p.slug)
+);
+
+const isPinnedModule = (project: ProjectListItem) =>
+	Boolean(project.parentSlug && rootSlugs.has(project.parentSlug) && (project.pinned || project.showInWorkGrid));
+
 const rootNodes: ProjectTreeNode[] = [];
 let pinnedCount = 0;
 for (const project of projects) {
 	const node = nodeBySlug.get(project.slug)!;
 	if (project.parentSlug && nodeBySlug.has(project.parentSlug)) {
 		nodeBySlug.get(project.parentSlug)!.children.push(node);
-		if (project.pinned || project.showInWorkGrid) {
-			rootNodes.push(node);
+		if (isPinnedModule(project)) {
 			pinnedCount += 1;
 		}
 	} else {
 		rootNodes.push(node);
 	}
 }
-const rootSuiteCount = rootNodes.length - pinnedCount;
+for (const rootNode of rootNodes) {
+	rootNode.children.sort((a, b) => (isPinnedModule(a.project) ? 0 : 1) - (isPinnedModule(b.project) ? 0 : 1));
+}
 ---
 
 <section class="focus-section" aria-label="Project hierarchy">
 	{projects.length > 0 && (
 		<div class="tree-toolbar font-mono">
 			<span class="tree-toolbar-meta">
-				{rootSuiteCount} {rootSuiteCount === 1 ? 'root project' : 'root projects'}{pinnedCount > 0 ? ` · ${pinnedCount} pinned` : ''} · {projects.length} total nodes
+				{rootNodes.length} {rootNodes.length === 1 ? 'root project' : 'root projects'}{pinnedCount > 0 ? ` · ${pinnedCount} pinned` : ''} · {projects.length} total nodes
 			</span>
 			<div class="tree-toolbar-actions">
 				<button type="button" class="tree-action-btn font-mono" id="tree-expand-all">Expand all</button>
@@ -57,11 +65,11 @@ const rootSuiteCount = rootNodes.length - pinnedCount;
 			const modules = rootNode.children;
 			const submoduleTotal = modules.reduce((sum, m) => sum + m.children.length, 0);
 			const rootUpdated = formatProjectDate(project.lastUpdated);
-			const isPinnedChild = Boolean(project.parentSlug && (project.pinned || project.showInWorkGrid));
+			const rootHasPinned = modules.some((m) => isPinnedModule(m.project));
 
 			return (
 				<div
-					class:list={['feature-band-wrap', 'tree-node', 'tree-node--root', 'catalog-item', isPinnedChild && 'tree-node--pinned']}
+					class="feature-band-wrap tree-node tree-node--root catalog-item"
 					data-categories={project.categories.join(' ')}
 					data-search-content={project.searchString}
 				>
@@ -72,18 +80,10 @@ const rootSuiteCount = rootNodes.length - pinnedCount;
 									class:list={[
 										'badge-kind',
 										'font-mono',
-										isPinnedChild
-											? 'badge-kind--pinned'
-											: modules.length > 0
-												? 'badge-kind--suite'
-												: 'badge-kind--module'
+										modules.length > 0 ? 'badge-kind--suite' : 'badge-kind--module'
 									]}
 								>
-									{isPinnedChild
-										? `Pinned · ${project.parentTitle || project.parentSlug}${modules.length > 0 ? ` · ${modules.length} ${modules.length === 1 ? 'Submodule' : 'Submodules'}` : ''}`
-										: modules.length > 0
-											? `Root · ${modules.length} ${modules.length === 1 ? 'Module' : 'Modules'}${submoduleTotal > 0 ? ` · ${submoduleTotal} Submodules` : ''}`
-											: 'Root · Standalone'}
+									{modules.length > 0 ? 'Root Suite' : 'Root · Standalone'}
 								</span>
 								{project.chip && <span class="label font-mono card-chip">{project.chip}</span>}
 								{project.timeline && <span class="feature-meta font-mono">{project.timeline}</span>}
@@ -103,25 +103,49 @@ const rootSuiteCount = rootNodes.length - pinnedCount;
 								</div>
 							)}
 						</div>
+						{modules.length > 0 && (
+							<div
+								class="parent-stat"
+								aria-label={`${modules.length} ${modules.length === 1 ? 'module' : 'modules'} ${project.ownership === 'contributed' ? 'contributed' : 'built'}`}
+							>
+								<span class="parent-stat-num font-sans">{modules.length}</span>
+								<span class="parent-stat-label font-mono">
+									{modules.length === 1 ? 'Module' : 'Modules'} {project.ownership === 'contributed' ? 'contributed' : 'built'}
+								</span>
+								{submoduleTotal > 0 && (
+									<span class="parent-stat-sub font-mono">
+										+ {submoduleTotal} {submoduleTotal === 1 ? 'submodule' : 'submodules'}
+									</span>
+								)}
+							</div>
+						)}
 					</a>
 
 					{modules.length > 0 && (
-						<details class="tree-branch tree-branch--root">
+						<details class="tree-branch tree-branch--root" open={rootHasPinned || undefined}>
 							<summary class="tree-branch-toggle font-mono">
 								<span class="drawer-chevron" aria-hidden="true">▾</span>
 								<span>{modules.length} {modules.length === 1 ? 'Module' : 'Modules'}</span>
 							</summary>
 
 							<ul class="tree-list tree-list--modules">
-								{modules.map((modNode) => {
+								{modules.map((modNode, modIndex) => {
 									const mod = modNode.project;
 									const submodules = modNode.children;
 									const modSummary = mod.subtitle || mod.description;
 									const modUpdated = formatProjectDate(mod.lastUpdated);
+									const modPinned = isPinnedModule(mod);
+									const isOverflow = modIndex >= 3;
 
 									return (
 										<li
-											class="tree-node tree-node--module catalog-item"
+											class:list={[
+												'tree-node',
+												'tree-node--module',
+												'catalog-item',
+												modPinned && 'tree-node--pinned',
+												isOverflow && 'tree-node--overflow'
+											]}
 											data-categories={mod.categories.join(' ')}
 											data-search-content={mod.searchString}
 										>
@@ -130,6 +154,7 @@ const rootSuiteCount = rootNodes.length - pinnedCount;
 													<summary class="tree-item tree-item--module">
 														<div class="tree-item-kicker font-mono">
 															<span class="drawer-chevron" aria-hidden="true">▾</span>
+															{modPinned && <span class="badge-kind badge-kind--pinned badge-kind--inline">Pinned</span>}
 															<span>Module · {submodules.length} {submodules.length === 1 ? 'submodule' : 'submodules'}</span>
 															{modUpdated && <span class="tree-item-date">· Updated {modUpdated}</span>}
 														</div>
@@ -183,6 +208,7 @@ const rootSuiteCount = rootNodes.length - pinnedCount;
 											) : (
 												<a class="tree-item tree-item--module tree-item--leaf" href={`/work/${mod.slug}`}>
 													<div class="tree-item-kicker font-mono">
+														{modPinned && <span class="badge-kind badge-kind--pinned badge-kind--inline">Pinned</span>}
 														<span>Module</span>
 														{modUpdated && <span class="tree-item-date">· Updated {modUpdated}</span>}
 													</div>
@@ -197,6 +223,17 @@ const rootSuiteCount = rootNodes.length - pinnedCount;
 									);
 								})}
 							</ul>
+							{modules.length > 3 && (
+								<button
+									type="button"
+									class="tree-more-btn font-mono"
+									data-total-count={modules.length}
+									data-more-count={modules.length - 3}
+									aria-expanded="false"
+								>
+									Show all {modules.length} modules (+{modules.length - 3} more)
+								</button>
+							)}
 						</details>
 					)}
 				</div>
@@ -210,27 +247,27 @@ const rootSuiteCount = rootNodes.length - pinnedCount;
 </section>
 
 <script>
+	let revealObserver: IntersectionObserver | null = null;
+
 	function setupScrollReveal() {
 		const items = document.querySelectorAll<HTMLElement>('.feature-band');
 		if (!items.length) return;
 
-		// Respect prefers-reduced-motion
-		if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+		if (
+			window.matchMedia('(prefers-reduced-motion: reduce)').matches ||
+			!('IntersectionObserver' in window)
+		) {
 			items.forEach((item) => item.classList.add('is-revealed'));
 			return;
 		}
 
-		if (!('IntersectionObserver' in window)) {
-			items.forEach((item) => item.classList.add('is-revealed'));
-			return;
-		}
-
-		const observer = new IntersectionObserver(
+		revealObserver?.disconnect();
+		revealObserver = new IntersectionObserver(
 			(entries) => {
 				entries.forEach((entry) => {
 					if (entry.isIntersecting) {
 						entry.target.classList.add('is-revealed');
-						observer.unobserve(entry.target);
+						revealObserver?.unobserve(entry.target);
 					}
 				});
 			},
@@ -243,8 +280,14 @@ const rootSuiteCount = rootNodes.length - pinnedCount;
 
 		items.forEach((item) => {
 			if (!item.classList.contains('is-revealed')) {
-				observer.observe(item);
+				revealObserver?.observe(item);
 			}
+		});
+	}
+
+	function revealFilteredBands() {
+		document.querySelectorAll<HTMLElement>('.tree-node--root:not([hidden]) .feature-band').forEach((band) => {
+			band.classList.add('is-revealed');
 		});
 	}
 
@@ -264,6 +307,22 @@ const rootSuiteCount = rootNodes.length - pinnedCount;
 				d.open = false;
 			});
 		});
+
+		document.querySelectorAll<HTMLButtonElement>('.tree-more-btn').forEach((btn) => {
+			if (btn.dataset.bound === 'true') return;
+			btn.dataset.bound = 'true';
+			btn.addEventListener('click', () => {
+				const list = btn.previousElementSibling as HTMLElement | null;
+				if (!list) return;
+				const expanded = list.classList.toggle('is-expanded');
+				btn.setAttribute('aria-expanded', expanded ? 'true' : 'false');
+				const total = btn.dataset.totalCount || '';
+				const more = btn.dataset.moreCount || '';
+				btn.textContent = expanded
+					? 'Show top 3 modules'
+					: `Show all ${total} modules (+${more} more)`;
+			});
+		});
 	}
 
 	// Run on initial load and view transitions
@@ -273,7 +332,7 @@ const rootSuiteCount = rootNodes.length - pinnedCount;
 		setupScrollReveal();
 		setupTreeControls();
 	});
-	document.addEventListener('work:filter-applied', setupScrollReveal);
+	document.addEventListener('work:filter-applied', revealFilteredBands);
 </script>
 
 <style>
@@ -368,6 +427,18 @@ const rootSuiteCount = rootNodes.length - pinnedCount;
 		color: var(--accent);
 	}
 
+	.badge-kind--inline {
+		font-size: 0.62rem;
+		padding: 0.08rem 0.38rem;
+		line-height: 1.25;
+	}
+
+	.tree-node--pinned > .tree-item,
+	.tree-node--pinned > .tree-branch > summary.tree-item {
+		background: color-mix(in srgb, var(--accent) 4%, transparent);
+		border-left: 2px solid color-mix(in srgb, var(--accent) 55%, transparent);
+	}
+
 	/* ── Collapsible Editorial Tree View ── */
 	.tree-branch--root {
 		background: transparent;
@@ -418,6 +489,35 @@ const rootSuiteCount = rootNodes.length - pinnedCount;
 		display: flex;
 		flex-direction: column;
 		gap: 0.65rem;
+	}
+
+	.tree-list--modules:not(.is-expanded):not(.is-filtered) > .tree-node--overflow {
+		display: none;
+	}
+
+	.tree-more-btn {
+		margin: 0.65rem 0 0 1.5rem;
+		background: transparent;
+		border: 1px solid var(--card-border);
+		border-radius: var(--radius-sm);
+		padding: 0.32rem 0.75rem;
+		font-size: 0.74rem;
+		color: var(--ink-muted);
+		cursor: pointer;
+		transition:
+			color var(--dur-fast, 150ms) ease,
+			border-color var(--dur-fast, 150ms) ease,
+			background-color var(--dur-fast, 150ms) ease;
+	}
+
+	.tree-more-btn:hover {
+		color: var(--accent);
+		border-color: var(--card-border-hover, var(--accent));
+		background: color-mix(in srgb, var(--accent) 6%, transparent);
+	}
+
+	.tree-more-btn[hidden] {
+		display: none;
 	}
 
 	.tree-list--submodules {
@@ -527,7 +627,36 @@ const rootSuiteCount = rootNodes.length - pinnedCount;
 
 	@media (max-width: 720px) {
 		.tree-list,
-		.tree-list--submodules {
+		.tree-list--modules:not(.is-expanded):not(.is-filtered) > .tree-node--overflow {
+		display: none;
+	}
+
+	.tree-more-btn {
+		margin: 0.65rem 0 0 1.5rem;
+		background: transparent;
+		border: 1px solid var(--card-border);
+		border-radius: var(--radius-sm);
+		padding: 0.32rem 0.75rem;
+		font-size: 0.74rem;
+		color: var(--ink-muted);
+		cursor: pointer;
+		transition:
+			color var(--dur-fast, 150ms) ease,
+			border-color var(--dur-fast, 150ms) ease,
+			background-color var(--dur-fast, 150ms) ease;
+	}
+
+	.tree-more-btn:hover {
+		color: var(--accent);
+		border-color: var(--card-border-hover, var(--accent));
+		background: color-mix(in srgb, var(--accent) 6%, transparent);
+	}
+
+	.tree-more-btn[hidden] {
+		display: none;
+	}
+
+	.tree-list--submodules {
 			padding-left: 0.85rem;
 		}
 	}
@@ -548,7 +677,10 @@ const rootSuiteCount = rootNodes.length - pinnedCount;
 
 	.feature-band {
 		position: relative;
-		display: block;
+		display: flex;
+		align-items: flex-start;
+		justify-content: space-between;
+		gap: 2rem;
 		text-decoration: none;
 		color: inherit;
 		padding: 1.35rem 0 0.9rem;
@@ -560,6 +692,43 @@ const rootSuiteCount = rootNodes.length - pinnedCount;
 			transform 0.5s var(--ease-out),
 			border-color var(--dur-fast) ease;
 		will-change: opacity, transform;
+	}
+
+	.parent-stat {
+		flex-shrink: 0;
+		display: flex;
+		flex-direction: column;
+		align-items: flex-end;
+		text-align: right;
+		gap: 0.2rem;
+		padding: 0.65rem 0.95rem;
+		border-radius: var(--radius-md);
+		background: color-mix(in srgb, var(--accent) 7%, transparent);
+		border: 1px solid color-mix(in srgb, var(--accent) 26%, transparent);
+		min-width: 9.5rem;
+	}
+
+	.parent-stat-num {
+		font-size: clamp(1.9rem, 3vw, 2.5rem);
+		font-weight: 800;
+		line-height: 1;
+		letter-spacing: -0.04em;
+		color: var(--accent);
+		font-variant-numeric: tabular-nums;
+	}
+
+	.parent-stat-label {
+		font-size: 0.7rem;
+		font-weight: 600;
+		letter-spacing: 0.05em;
+		text-transform: uppercase;
+		color: var(--text-main);
+	}
+
+	.parent-stat-sub {
+		font-size: 0.66rem;
+		letter-spacing: 0.03em;
+		color: var(--text-muted);
 	}
 
 	.feature-title-row {
@@ -596,6 +765,7 @@ const rootSuiteCount = rootNodes.length - pinnedCount;
 		display: flex;
 		flex-direction: column;
 		gap: 0.75rem;
+		flex: 1;
 		min-width: 0;
 	}
 
@@ -771,8 +941,23 @@ const rootSuiteCount = rootNodes.length - pinnedCount;
 		}
 
 		.feature-band {
+			flex-direction: column;
 			padding: 1.5rem 0;
-			gap: 1.25rem;
+			gap: 1.1rem;
+		}
+
+		.parent-stat {
+			flex-direction: row;
+			align-items: baseline;
+			text-align: left;
+			gap: 0.55rem;
+			flex-wrap: wrap;
+			min-width: 0;
+			padding: 0.5rem 0.75rem;
+		}
+
+		.parent-stat-num {
+			font-size: 1.65rem;
 		}
 
 		.feature-title {

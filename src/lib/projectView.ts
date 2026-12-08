@@ -22,6 +22,7 @@ export type ProjectListItem = {
 	timeline?: string;
 	lastUpdated?: string;
 	status?: string;
+	ownership: 'owned' | 'contributed';
 	contributionBadge: string;
 	listMetric: ImpactMetric | null;
 	listMetrics: ImpactMetric[];
@@ -259,6 +260,7 @@ export function toProjectListItem(entry: Project | CollectionEntry<'projects'>):
 		timeline: data.timeline,
 		lastUpdated: data.lastUpdated,
 		status: data.status,
+		ownership: data.ownership === 'contributed' ? 'contributed' : 'owned',
 		contributionBadge: (data.contribution?.label ?? '').trim(),
 		listMetric: pickListMetric(myImpact),
 		listMetrics: pickListMetrics(myImpact, 3),

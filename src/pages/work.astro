@@ -5,9 +5,11 @@ import WorkFocusBands from '../components/work/WorkFocusBands.astro';
 import WorkFilters from '../components/work/WorkFilters.astro';
 import WorkArchiveTeaser from '../components/work/WorkArchiveTeaser.astro';
 import { getAllProjects } from '../lib/getProject';
+import { getCatalogIndex } from '../lib/catalog';
 import { toProjectListItem } from '../lib/projectView';
 
-const allProjects = await getAllProjects();
+const catalogIndex = getCatalogIndex();
+const allProjects = (await getAllProjects()).filter((p) => catalogIndex.has(p.id));
 
 const projects = allProjects
 	.sort((a, b) => a.data.order - b.data.order)
@@ -17,7 +19,7 @@ const workCount = projects.length;
 
 const counts = {
 	all: workCount,
-	modules: projects.filter((p) => p.categories.includes('modules')).length,
+	owned: projects.filter((p) => p.categories.includes('owned')).length,
 	'enterprise-saas': projects.filter((p) => p.categories.includes('enterprise-saas')).length,
 	fintech: projects.filter((p) => p.categories.includes('fintech')).length,
 	'mobile-iot': projects.filter((p) => p.categories.includes('mobile-iot')).length,
@@ -26,24 +28,24 @@ const counts = {
 
 const tabs = [
 	{ id: 'all', label: 'All', count: counts.all },
-	{ id: 'modules', label: 'Modules', count: counts.modules },
+	{ id: 'owned', label: 'Owned', count: counts.owned },
 	{ id: 'enterprise-saas', label: 'Enterprise', count: counts['enterprise-saas'] },
 	{ id: 'fintech', label: 'FinTech', count: counts.fintech },
 	{ id: 'mobile-iot', label: 'Mobile', count: counts['mobile-iot'] },
-	{ id: 'devtools-arch', label: 'Tools', count: counts['devtools-arch'] }
+	{ id: 'devtools-arch', label: 'Tools & UI', count: counts['devtools-arch'] }
 ];
 
 const stackLinks = [
-	{ label: 'Next.js', query: 'next' },
-	{ label: 'NestJS', query: 'nest' },
-	{ label: 'React', query: 'react' },
-	{ label: 'Vue 3', query: 'vue' },
+	{ label: 'Vue 3', query: 'vue 3' },
 	{ label: 'Quasar', query: 'quasar' },
-	{ label: 'Flutter', query: 'flutter' },
+	{ label: 'TypeScript', query: 'typescript' },
+	{ label: 'Laravel', query: 'laravel' },
 	{ label: 'PHP', query: 'php' },
+	{ label: 'Pinia', query: 'pinia' },
 	{ label: 'Capacitor', query: 'capacitor' },
-	{ label: 'Firebase', query: 'firebase' },
-	{ label: 'PostgreSQL', query: 'postgresql' }
+	{ label: 'PostgreSQL', query: 'postgresql' },
+	{ label: 'Supabase', query: 'supabase' },
+	{ label: 'Astro', query: 'astro' }
 ];
 ---
 
