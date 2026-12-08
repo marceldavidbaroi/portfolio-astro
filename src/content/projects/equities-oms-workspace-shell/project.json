@@ -1,0 +1,59 @@
+{
+  "id": "equities-oms-workspace-shell",
+  "title": "Trading Workspace & Mobile Shell",
+  "lastUpdated": "2026-12-08",
+  "subtitle": "Customizable multi-panel trading workspace, Capacitor mobile shell, splash branding, theming, and bilingual preferences.",
+  "description": "Redesigned the login page, fixed F5 reload state and fullscreen overlay z-index stacking, refactored early splash branding, and unified headers, skeletons, and button styles across the workspace.",
+  "chip": "Equities OMS · Module",
+  "order": 4,
+  "featured": false,
+  "platformType": "desktop",
+  "ownership": "contributed",
+  "contribution": {
+    "mode": "contributor",
+    "startedFrom": "existing",
+    "myShare": "major",
+    "team": "Proficient Information Systems",
+    "label": "Frontend Lead Contributor",
+    "headline": "Drove the v2 workspace UI/UX overhaul—standardizing splash branding, navigation, overlay stacking, loading skeletons, and theming.",
+    "scope": [
+      "Redesigned the login screen, implemented collapsible sidebar navigation, and fixed F5 page-reload state and logout bleed issues",
+      "Refactored early app splash screen rendering and branding fetch logic, and unified dialog headers, settings cards, and button styling",
+      "Fixed fullscreen panel z-index stacking below Quasar dropdowns/dialogs and authored overlay z-index guidelines",
+      "Added skeleton loading components across workspace widgets, improved draggable popup sizing, and synchronized EN/BN localization"
+    ]
+  },
+  "improvements": [
+    {
+      "area": "Overlay stacking & splash hydration",
+      "before": "Fullscreen panels covered dropdowns/dialogs and splash branding flickered on boot",
+      "after": "Documented z-index layering below modals and early splash branding parity",
+      "how": "Adjusted fullscreen panel z-index and refactored early splash initialization",
+      "measure": { "metric": "Overlay & boot stability", "from": "Clipped menus", "to": "Unobstructed overlays", "proof": "designed" },
+      "userBenefit": "Smooth startup and reliable dropdown interaction in fullscreen trading views",
+      "attribution": "personal"
+    }
+  ],
+  "status": "Active Production",
+  "classification": "🔒 Proprietary Client IP (NDA)",
+  "domainContext": {
+    "scopes": ["desktop-web", "mobile-capacitor"],
+    "dataDomains": ["layouts", "themes", "preferences", "i18n"],
+    "invariants": [
+      "Workspace panels, draggable popups, and mobile menus share unified theme tokens and EN/BN translations.",
+      "Fullscreen panels remain layered below modal dialogs and dropdown menus.",
+      "Early splash-screen rendering matches branded logo and theme state before the main bundle hydrates."
+    ]
+  },
+  "product": {
+    "summary": "Multi-platform UI shell supporting customizable desktop trading workspaces and Capacitor-packaged Android/iOS mobile apps."
+  },
+  "stack": ["Vue 3", "Quasar 2", "Pinia", "Capacitor 8"],
+  "techStack": {
+    "frontend": ["Vue 3", "Quasar 2", "Pinia", "Vue I18n"],
+    "backend": [],
+    "database": [],
+    "devops": ["Vite", "ESLint"],
+    "mobile_hardware": ["Capacitor 8"]
+  }
+}

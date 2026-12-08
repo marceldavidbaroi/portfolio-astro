@@ -1,0 +1,168 @@
+{
+  "id": "equities-oms",
+  "title": "Equities OMS",
+  "lastUpdated": "2026-12-08",
+  "subtitle": "Multi-platform stock brokerage order management and real-time market data suite built on Spring Boot microservices and a Vue 3 / Quasar workspace.",
+  "description": "Contributed across 136 commits to an enterprise Equities OMS for Proficient Information Systems, spanning order-ticket workflows, live ITCH market widgets, terminal-order execution fixes, Microsoft Graph profile photos, and bilingual EN/BN localization.",
+  "chip": "FinTech & Trading OMS",
+  "order": 4,
+  "featured": false,
+  "platformType": "desktop",
+  "role": "Software Engineer · Proficient Information Systems",
+  "timeline": "Nov 2026 — Present",
+  "status": "Active Production",
+  "classification": "🔒 Proprietary Client IP (NDA)",
+  "ownership": "contributed",
+  "contribution": {
+    "mode": "contributor",
+    "startedFrom": "existing",
+    "myShare": "major",
+    "team": "Proficient Information Systems",
+    "label": "Full-Stack Contributor (136 Commits)",
+    "headline": "Delivered full-stack features and UX standardization across 117 frontend commits, 16 backend microservice commits, and 3 configuration commits.",
+    "scope": [
+      "Order Ticket & Execution Reliability: Prefilled buy/sell tickets from workspace panels, added buying-power usage bars and board chips, enforced investor/dealer client-scoping, and normalized remaining-quantity (leaves) to zero on terminal backend execution reports",
+      "Market Data & Analytics Widgets: Built the market screener widget and filter dialog, fullscreen sector heatmap with empty/error states, market-depth dialog layouts, news feeds, and skeleton loading states",
+      "Workspace Shell & Mobile UX: Redesigned the login screen, fixed F5 reload state and fullscreen overlay z-index stacking, refactored early splash branding, unified dialog headers/buttons, and fixed mobile notification theming",
+      "Onboarding, Treasury & Profile APIs: Built Beneficial Owner (BO) opening-fee configuration tables and admin/public APIs, attachment storage and access policies, Microsoft Graph profile photo sync, and FIX/ITCH protocol version chips",
+      "Bilingual Localization (EN/BN): Authored English and Bengali copy across order-review fee notices, watchlist actions, news, profile identity, and empty states"
+    ]
+  },
+  "improvements": [
+    {
+      "area": "Workspace empty states, skeletons & overlay stacking",
+      "before": "Inconsistent blank panels, missing loading skeletons, and fullscreen panels covering dropdowns/dialogs",
+      "after": "Unified empty-state/error components, dashboard widget skeletons, and documented z-index layering across all workspace panels",
+      "how": "Extracted shared header, skeleton, and empty-state patterns and aligned fullscreen panel z-index below modal overlays",
+      "measure": {
+        "metric": "Widget UX consistency",
+        "from": "Ad-hoc per widget",
+        "to": "Standardized across core panels",
+        "proof": "designed"
+      },
+      "userBenefit": "Traders and dealers get responsive loading feedback, clear error states, and unobstructed dropdowns",
+      "attribution": "personal"
+    },
+    {
+      "area": "Terminal order state accuracy",
+      "before": "Terminal orders could retain stale remaining-quantity values on execution reports",
+      "after": "Remaining-quantity (leaves) values are normalized to zero and order status is updated consistently on terminal reports",
+      "how": "Added terminal-state normalization in the backend execution report pipeline with unit tests",
+      "measure": {
+        "metric": "Terminal order leaves consistency",
+        "from": "Potential stale leaves",
+        "to": "Zero-normalized on terminal status",
+        "proof": "measured"
+      },
+      "userBenefit": "Prevents phantom open quantities in the dealer blotter and order summary",
+      "attribution": "personal"
+    },
+    {
+      "area": "User profile & attachment infrastructure",
+      "before": "No profile photo sync or centralized policy-checked attachment storage in the OMS backend",
+      "after": "Microsoft Graph profile photo upload/fetch/delete APIs and policy-enforced attachment storage with audit logging",
+      "how": "Added Liquibase migrations, storage abstraction, access-policy evaluator, and Graph sync services",
+      "measure": {
+        "metric": "Profile & attachment coverage",
+        "from": "Not supported",
+        "to": "Full CRUD + audit logging",
+        "proof": "designed"
+      },
+      "userBenefit": "Seamless enterprise avatar sync and secure receipt/document handling for fund requests",
+      "attribution": "personal"
+    }
+  ],
+  "myImpact": [
+    {
+      "label": "Cross-Repo Contributions",
+      "value": "136 Commits",
+      "detail": "117 frontend commits, 16 backend microservice commits, and 3 configuration commits across the 3-repository platform.",
+      "attribution": "personal"
+    },
+    {
+      "label": "Domain Coverage",
+      "value": "7 Core Modules",
+      "detail": "Spans Order Management, Real-Time ITCH Market Data, Portfolio & Treasury, Workspace Shell, CAT Security, Notifications, and Spring Cloud Infra.",
+      "attribution": "personal"
+    },
+    {
+      "label": "Multi-Platform Delivery",
+      "value": "Web + iOS + Android",
+      "detail": "Supports desktop web trading desks alongside Capacitor mobile builds with English and Bengali localization.",
+      "attribution": "team"
+    }
+  ],
+  "problem": {
+    "statement": "Brokerage dealers and retail investors need a single, low-latency system to view live exchange order books, place and amend equity orders over FIX, monitor portfolios, and enforce branch and compliance restrictions.",
+    "evidence": "observed",
+    "whoHurts": ["retail-investor", "broker-dealer", "compliance-admin"]
+  },
+  "benefitMatrix": [
+    {
+      "persona": "Broker Dealer",
+      "pain": "Fragmented blotter, market depth, and order-entry tools",
+      "before": "Separate disconnected views with inconsistent empty/error feedback and manual ticket entry",
+      "after": "Prefilled order tickets from workspace panels, unified headers, live ITCH depth, and client-scoped blotter filtering",
+      "measure": {
+        "metric": "Desk workflow cohesion",
+        "from": "Fragmented dialogs",
+        "to": "Unified workspace & prefilled tickets",
+        "proof": "designed"
+      },
+      "attribution": "personal",
+      "feature": ["Workspace", "Order Ticket", "Blotter"]
+    },
+    {
+      "persona": "Retail Investor",
+      "pain": "Unclear fee notices, missing loading states, and English-only edge states",
+      "before": "Missing fee disclaimers, blank loading panels, and unlocalized empty states",
+      "after": "Bilingual (English & Bengali) order review fee labels, skeleton loaders, buying-power usage bar, and clear empty-state prompts",
+      "measure": {
+        "metric": "Localization & feedback coverage",
+        "from": "Partial English-only labels",
+        "to": "Full EN/BN parity on core flows",
+        "proof": "designed"
+      },
+      "attribution": "personal",
+      "feature": ["Order Review", "Watchlist", "News"]
+    }
+  ],
+  "product": {
+    "summary": "Enterprise stock brokerage Order Management System (OMS) connecting retail investors, brokerage dealers, and compliance administrators to a national equities exchange via FIX order routing and ITCH real-time market data."
+  },
+  "stack": [
+    "Vue 3",
+    "Quasar 2",
+    "Java 21",
+    "Spring Boot 3"
+  ],
+  "techStack": {
+    "frontend": ["Vue 3", "Quasar 2", "Pinia", "Vue I18n (EN/BN)", "STOMP / SockJS", "ECharts", "Lightweight Charts", "MSAL"],
+    "backend": ["Java 21", "Spring Boot 3.3", "Spring Cloud", "QuickFIX/J", "Nassau ITCH", "Liquibase", "MapStruct", "MSAL4J"],
+    "database": ["PostgreSQL", "TimescaleDB", "Redis", "RabbitMQ", "Kafka"],
+    "devops": ["Docker Compose", "Spring Cloud Config", "Eureka", "Spring Cloud Gateway"],
+    "mobile_hardware": ["Capacitor 8 (Android & iOS)"]
+  },
+  "keyDecisions": [
+    {
+      "challenge": "Trading widgets across 30+ frontend modules had diverging headers, button densities, and empty/error states, and fullscreen panels covered Quasar dropdowns.",
+      "decision": "Standardized shared dialog headers, unified button styling, skeleton loaders, reusable empty-state components, and documented z-index layering.",
+      "outcome": "Consistent visual hierarchy, localized fallback states, and unobstructed overlays across desktop and mobile views."
+    },
+    {
+      "challenge": "Terminal order execution reports could leave non-zero remaining quantities (leaves) in downstream views.",
+      "decision": "Normalized leaves to zero on terminal order statuses within the backend execution-report processor.",
+      "outcome": "Eliminated stale open-quantity artifacts in blotters and order summaries."
+    },
+    {
+      "challenge": "User profile avatars and fund-request receipts needed centralized storage, access policies, and enterprise directory sync.",
+      "decision": "Implemented Microsoft Graph profile photo sync alongside a policy-checked attachment storage service and audit log.",
+      "outcome": "Secure, auditable document handling and synchronized user avatars across workspace menus."
+    }
+  ],
+  "securityReliability": [
+    "Single active session enforcement and internal service-key validation between the API gateway and core OMS services.",
+    "Role-based access control, investor client-selection restrictions, and branch/ticker/market restrictions.",
+    "Policy-evaluated attachment access control with audit logging and encrypted SSH tunnels for primary/failover exchange feeds."
+  ]
+}

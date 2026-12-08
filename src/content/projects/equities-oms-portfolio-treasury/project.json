@@ -1,0 +1,58 @@
+{
+  "id": "equities-oms-portfolio-treasury",
+  "title": "Portfolio, Positions & Treasury",
+  "lastUpdated": "2026-12-08",
+  "subtitle": "Investor holdings, average-cost positions, BO account onboarding, deposits, withdrawals, and fund/limit requests.",
+  "description": "Built the Beneficial Owner (BO) opening-fee configuration table and admin/public APIs, policy-checked attachment storage for receipts, and polished fund-request deposit dialogs.",
+  "chip": "Equities OMS · Module",
+  "order": 3,
+  "featured": false,
+  "platformType": "desktop",
+  "ownership": "contributed",
+  "contribution": {
+    "mode": "contributor",
+    "startedFrom": "existing",
+    "myShare": "major",
+    "team": "Proficient Information Systems",
+    "label": "Full-Stack Contributor",
+    "headline": "Delivered BO opening-fee configuration end-to-end, fund-request dialog validation/receipts, and backend attachment storage.",
+    "scope": [
+      "Created the BO opening-fee configuration database table (Liquibase), entity/repository/manager, admin & public APIs, and manager unit tests",
+      "Built the frontend BO opening-fee admin configuration UI, applicant notice, and loading-state feedback",
+      "Enhanced fund-request deposit dialogs with receipt handling, validation improvements, and UI polish",
+      "Implemented backend attachment storage, input validation, access-policy evaluation, and audit logging with unit tests"
+    ]
+  },
+  "improvements": [
+    {
+      "area": "BO opening-fee & receipt handling",
+      "before": "No dynamic BO opening-fee config API or policy-checked attachment store",
+      "after": "Database-backed BO fee config APIs and audited attachment storage",
+      "how": "Added Liquibase schema, admin/public endpoints, and access-policy validation",
+      "measure": { "metric": "Config & receipt safety", "from": "Static / unbacked", "to": "DB-backed + audited", "proof": "designed" },
+      "userBenefit": "Streamlined BO fee updates and secure fund-request receipt uploads",
+      "attribution": "personal"
+    }
+  ],
+  "status": "Active Production",
+  "classification": "🔒 Proprietary Client IP (NDA)",
+  "domainContext": {
+    "scopes": ["investor-web", "back-office"],
+    "dataDomains": ["portfolios", "positions", "bo-accounts", "fund-requests"],
+    "invariants": [
+      "Beneficial Owner (BO) account onboarding fees are driven by centralized admin configuration tables.",
+      "Fund deposit receipts and attachments pass input validation, ownership policy checks, and audit logging."
+    ]
+  },
+  "product": {
+    "summary": "Client portfolio, position valuation, BO account application, and treasury request management for brokerage investors and staff."
+  },
+  "stack": ["Vue 3", "Quasar 2", "Java 21", "OpenPDF"],
+  "techStack": {
+    "frontend": ["Vue 3", "Quasar 2", "Pinia"],
+    "backend": ["Java 21", "Spring Boot 3.3", "OpenPDF", "Apache POI"],
+    "database": ["PostgreSQL"],
+    "devops": [],
+    "mobile_hardware": []
+  }
+}

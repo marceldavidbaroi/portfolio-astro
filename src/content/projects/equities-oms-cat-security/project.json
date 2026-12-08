@@ -1,0 +1,59 @@
+{
+  "id": "equities-oms-cat-security",
+  "title": "Compliance, Access & Multi-Tenancy",
+  "lastUpdated": "2026-12-08",
+  "subtitle": "User administration, RBAC, single-active-session enforcement, branch/symbol restrictions, and Microsoft Graph profile sync.",
+  "description": "Implemented Microsoft Graph profile photo upload, fetch, and delete APIs with database migrations, integrated profile identity UI, and enforced retail investor client-selection restrictions.",
+  "chip": "Equities OMS · Module",
+  "order": 5,
+  "featured": false,
+  "platformType": "desktop",
+  "ownership": "contributed",
+  "contribution": {
+    "mode": "contributor",
+    "startedFrom": "existing",
+    "myShare": "major",
+    "team": "Proficient Information Systems",
+    "label": "Full-Stack Contributor",
+    "headline": "Built Microsoft Graph profile photo management across backend services and frontend profile menus, plus investor client-selection guards.",
+    "scope": [
+      "Exposed user profile photo upload, fetch, and delete APIs via Microsoft Graph with Liquibase schema updates across CAT and OMS services",
+      "Added user profile photo sync services, URL management, and unit tests for photo enrichment and manager behavior",
+      "Integrated profile photo handling and identity panels into the frontend profile menu and settings with EN/BN localization",
+      "Restricted client-account selection for retail investor users and improved client dropdown error handling"
+    ]
+  },
+  "improvements": [
+    {
+      "area": "Enterprise profile photo sync",
+      "before": "No Microsoft Graph profile photo upload, fetch, or deletion in OMS/CAT",
+      "after": "Full Graph profile photo CRUD and URL sync across backend and profile menus",
+      "how": "Added Graph photo endpoints, Liquibase migrations, and frontend profile menu integration",
+      "measure": { "metric": "Profile avatar support", "from": "None", "to": "Full Graph CRUD", "proof": "designed" },
+      "userBenefit": "Consistent user avatars across workspace menus and settings",
+      "attribution": "personal"
+    }
+  ],
+  "status": "Active Production",
+  "classification": "🔒 Proprietary Client IP (NDA)",
+  "domainContext": {
+    "scopes": ["admin-portal", "auth-gateway"],
+    "dataDomains": ["users", "roles", "restrictions", "sessions", "audit-logs"],
+    "invariants": [
+      "Single active session validation prevents concurrent unauthorized logins per user.",
+      "Retail investors cannot switch to or view other clients' trading accounts.",
+      "Branch, team, market, and ticker restrictions are enforced prior to order routing."
+    ]
+  },
+  "product": {
+    "summary": "Centralized administration, role-based access control, multi-tenant configuration, and compliance restriction engine."
+  },
+  "stack": ["Java 21", "Spring Boot 3.3", "MSAL", "Vue 3"],
+  "techStack": {
+    "frontend": ["Vue 3", "Quasar 2", "MSAL Browser"],
+    "backend": ["Java 21", "Spring Boot 3.3", "MSAL4J", "Spring Cloud Azure"],
+    "database": ["PostgreSQL", "Redis"],
+    "devops": [],
+    "mobile_hardware": []
+  }
+}

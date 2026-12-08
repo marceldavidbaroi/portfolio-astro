@@ -138,7 +138,7 @@ Between 2020 and early 2025 (Q1), provided dedicated academic tutoring and STEM 
 ----------------------------------------------------------------------------
 
 ============================================================================
-PROJECTS & CASE STUDIES (93 TOTAL)
+PROJECTS & CASE STUDIES (94 TOTAL)
 ============================================================================
 
 [01] TradeFlow BD · Enterprise ERP & SaaS · 2025 — Present · Active Production · Updated 2026-12-07
@@ -739,6 +739,37 @@ Tech Stack: Vue 3, Quasar 2, TypeScript, Laravel, MongoDB
 
 ----------------------------------------------------------------------------
 
+[equities-oms] Equities OMS · FinTech & Trading OMS · Nov 2026 — Present · Active Production · Updated 2026-12-08
+Role: Software Engineer · Proficient Information Systems
+Subtitle: Multi-platform stock brokerage order management and real-time market data suite built on Spring Boot microservices and a Vue 3 / Quasar workspace.
+Overview: Contributed across 136 commits to an enterprise Equities OMS for Proficient Information Systems, spanning order-ticket workflows, live ITCH market widgets, terminal-order execution fixes, Microsoft Graph profile photos, and bilingual EN/BN localization.
+Contribution: Full-Stack Contributor (136 Commits) | contributor | existing | major
+  Delivered full-stack features and UX standardization across 117 frontend commits, 16 backend microservice commits, and 3 configuration commits.
+  - Scope: Order Ticket & Execution Reliability: Prefilled buy/sell tickets from workspace panels, added buying-power usage bars and board chips, enforced investor/dealer client-scoping, and normalized remaining-quantity (leaves) to zero on terminal backend execution reports
+  - Scope: Market Data & Analytics Widgets: Built the market screener widget and filter dialog, fullscreen sector heatmap with empty/error states, market-depth dialog layouts, news feeds, and skeleton loading states
+  - Scope: Workspace Shell & Mobile UX: Redesigned the login screen, fixed F5 reload state and fullscreen overlay z-index stacking, refactored early splash branding, unified dialog headers/buttons, and fixed mobile notification theming
+  - Scope: Onboarding, Treasury & Profile APIs: Built Beneficial Owner (BO) opening-fee configuration tables and admin/public APIs, attachment storage and access policies, Microsoft Graph profile photo sync, and FIX/ITCH protocol version chips
+  - Scope: Bilingual Localization (EN/BN): Authored English and Bengali copy across order-review fee notices, watchlist actions, news, profile identity, and empty states
+Problem: Brokerage dealers and retail investors need a single, low-latency system to view live exchange order books, place and amend equity orders over FIX, monitor portfolios, and enforce branch and compliance restrictions.
+Key Outcomes / Benefit Matrix:
+  - Broker Dealer — Fragmented blotter, market depth, and order-entry tools: Prefilled order tickets from workspace panels, unified headers, live ITCH depth, and client-scoped blotter filtering [Desk workflow cohesion: Fragmented dialogs -> Unified workspace & prefilled tickets (designed)]
+  - Retail Investor — Unclear fee notices, missing loading states, and English-only edge states: Bilingual (English & Bengali) order review fee labels, skeleton loaders, buying-power usage bar, and clear empty-state prompts [Localization & feedback coverage: Partial English-only labels -> Full EN/BN parity on core flows (designed)]
+Engineering Improvements:
+  - Workspace empty states, skeletons & overlay stacking: Unified empty-state/error components, dashboard widget skeletons, and documented z-index layering across all workspace panels (Widget UX consistency: Ad-hoc per widget -> Standardized across core panels)
+  - Terminal order state accuracy: Remaining-quantity (leaves) values are normalized to zero and order status is updated consistently on terminal reports (Terminal order leaves consistency: Potential stale leaves -> Zero-normalized on terminal status)
+  - User profile & attachment infrastructure: Microsoft Graph profile photo upload/fetch/delete APIs and policy-enforced attachment storage with audit logging (Profile & attachment coverage: Not supported -> Full CRUD + audit logging)
+Impact:
+  - Cross-Repo Contributions: 136 Commits — 117 frontend commits, 16 backend microservice commits, and 3 configuration commits across the 3-repository platform.
+  - Domain Coverage: 7 Core Modules — Spans Order Management, Real-Time ITCH Market Data, Portfolio & Treasury, Workspace Shell, CAT Security, Notifications, and Spring Cloud Infra.
+  - Multi-Platform Delivery: Web + iOS + Android — Supports desktop web trading desks alongside Capacitor mobile builds with English and Bengali localization.
+Key Technical Decisions:
+  - Standardized shared dialog headers, unified button styling, skeleton loaders, reusable empty-state components, and documented z-index layering.
+  - Normalized leaves to zero on terminal order statuses within the backend execution-report processor.
+  - Implemented Microsoft Graph profile photo sync alongside a policy-checked attachment storage service and audit log.
+Tech Stack: Vue 3, Quasar 2, Java 21, Spring Boot 3
+
+----------------------------------------------------------------------------
+
 [legacy-supercards] Legacy Supercards · Legacy SaaS Platform · Jan 29, 2025 — Jun 9, 2026 · Archived · Updated 2026-12-08
 Role: Software Engineer · Proficient Information Systems
 Subtitle: Multi-tenant Quasar/Vue SaaS platform spanning microfinance lending, double-entry accounting, documentation, and workspace tools.
@@ -855,32 +886,6 @@ Tech Stack: Vue 3, Quasar 2, Pinia, TypeScript, Axios, Vite
 
 ----------------------------------------------------------------------------
 
-[loan-app] LoanCollect · Mobile Field App · May 2026 — Sep 2026 · Completed · Updated 2026-12-08
-Role: Lead Mobile & Frontend Engineer
-Subtitle: Android-first field loan collection and early settlement suite built as modular Vue 3 / Quasar 2 packages over a Capacitor 8 shell.
-Overview: Delivered an Android field-collection suite (LoanCollect) from scratch across 4 modular packages, enabling branch-scoped daily queues, balance-capped repayments, paired savings, and clamped early settlements.
-Contribution: Lead Architect & Sole Builder | owner | scratch | lead
-  Designed and built the standalone LoanCollect Android/mobile app from scratch, extracting 4 modular packages and integrating shared multi-tenant authentication.
-  - Scope: Mobile Host Shell & Auth Integration: Capacitor 8 Android shell, token-validated route guards, Pinia runtime deduplication, and safe-area status-bar boot
-  - Scope: Tenant & Branch Context: Persistent organization and branch selector with cascading branch reload and fail-safe stale-state clearing
-  - Scope: Field Collections List: Mobile card queue with live branch summary bar, day-by-day date navigation, multi-mode borrower search, and status-gated actions
-  - Scope: Collection Entry & Settlement: Multi-tab borrower workspace covering Loan Repayments, Savings Deposits, Transaction History & Edits, and Final Settlement & Member Search
-Problem: Microfinance field officers working outside the branch needed a dedicated mobile application instead of navigating desktop-oriented web tables on phones, while still enforcing the same tenant isolation, branch scoping, paired savings rules, and settlement math.
-Key Outcomes / Benefit Matrix:
-  - Field Collection Officer — Desktop-sized lending tables, manual branch tracking, and multi-screen navigation slowed down daily doorstep collections.: Dedicated Android mobile app with branch-scoped card queues, one-tap +88 calling, prefilled repayments, and single-dialog final settlement. [Field workflow ergonomics: Desktop web on mobile -> Purpose-built Capacitor Android app (designed)]
-  - Branch Supervisor — Unreliable cellular connectivity or stale cached sessions could risk collections being entered against the wrong branch or expired schedules.: Token-validated route guards, forced post-login branch confirmation, status-gated Collect buttons, and automatic stale-state clearing on API errors. [Branch & schedule guardrails: Manual operator checks -> Client-enforced state & math guards (designed)]
-Impact:
-  - Modular Architecture: 4 Modules · 4 Submodules — Decomposed field lending into independently versioned packages sharing one Capacitor 8 host shell.
-  - Delivery Span: May — Sep 2026 — 23 repository commits from initial Capacitor bootstrap through Android safe-area, Pinia chunking, and search polish.
-  - Field Safety Guards: 4 Financial Invariants — Enforces branch scoping, balance-capped installments, withdrawal limits, and clamped final-settlement deductions.
-Key Technical Decisions:
-  - Packaged Tenant & Branch Context, Field Collections List, and Collection Entry & Settlement as modular TypeScript libraries wired into a thin Capacitor 8 host shell with dual local/registry dependency syncing.
-  - Deduplicated Pinia into a dedicated vendor chunk in the bundler config and added an Android safe-area boot step disabling status-bar WebView overlay.
-  - Enforced token presence in the global router guard and routed every fresh login through Tenant & Branch Context before opening the collections queue.
-Tech Stack: Vue 3, Quasar 2, Pinia, Capacitor
-
-----------------------------------------------------------------------------
-
 [supercards-pennyperfect-reports] Pennyperfect Reports · Supercards · Built / Primary Author · 2026 · Active Production · Updated 2026-12-08
 Role: Software Engineer · Proficient Information Systems
 Subtitle: Multi-tenant financial reporting suite with monthly/daily account summaries, debit/credit voucher previews, and chrome-free print routes.
@@ -911,6 +916,49 @@ Tech Stack: Vue 3, Quasar 2, Pinia, Vue Router, TypeScript, Axios
 
 ----------------------------------------------------------------------------
 
+[supercards-pennyperfect-transactions] Pennyperfect Transactions · Supercards · Built / Primary Author · 2025 — 2026 · Active Production · Updated 2026-12-08
+Role: Software Engineer · Proficient Information Systems
+Subtitle: Multi-tenant accounting transactions and journal-entry workspace with net/gross tax modes, bulk import/export, and printable previews.
+Overview: Led development of PennyPerfect's core Transactions module (61/117 commits, top contributor)—delivering net/gross tax pricing modes, journal entry editing with attachments, Excel/CSV import-export, opening/closing balance summaries, and tenant-safe error recovery.
+Contribution: Top Contributor (61 Commits) | contributor | existing | lead
+  Top contributor on PennyPerfect Transactions (61/117 commits)—driving tax pricing modes, journal editing, bulk import/export, print previews, and tenant-safe state recovery.
+  - Scope: Implemented net and gross amount calculations driven by sales tax pricing modes across transaction creation and ledger views
+  - Scope: Built full journal-entry editing with prefilled data, attachment management, delete confirmation dialogs, and persisted default-branch preferences
+  - Scope: Added Excel and CSV bulk import/export dialogs with downloadable sample templates and opening/closing balance summaries
+  - Scope: Built print-ready transaction preview pages with account-based debit/credit color coding, dynamic tenant/branch headers, and loading skeletons
+  - Scope: Added tenant-ID API interceptors, reactive tenant-switch refetching, and statement/general-ledger clearing on load errors
+Engineering Improvements:
+  - Tax pricing modes, journal editing, bulk import/export, and ledger error recovery: Net/gross tax pricing support, full journal editing with attachments, Excel/CSV import-export, and automatic ledger clearing on errors
+Tech Stack: Vue 3, Quasar 2, Pinia, Vue Router, TypeScript, Axios
+
+----------------------------------------------------------------------------
+
+[loan-app] LoanCollect · Mobile Field App · May 2026 — Sep 2026 · Completed · Updated 2026-12-08
+Role: Lead Mobile & Frontend Engineer
+Subtitle: Android-first field loan collection and early settlement suite built as modular Vue 3 / Quasar 2 packages over a Capacitor 8 shell.
+Overview: Delivered an Android field-collection suite (LoanCollect) from scratch across 4 modular packages, enabling branch-scoped daily queues, balance-capped repayments, paired savings, and clamped early settlements.
+Contribution: Lead Architect & Sole Builder | owner | scratch | lead
+  Designed and built the standalone LoanCollect Android/mobile app from scratch, extracting 4 modular packages and integrating shared multi-tenant authentication.
+  - Scope: Mobile Host Shell & Auth Integration: Capacitor 8 Android shell, token-validated route guards, Pinia runtime deduplication, and safe-area status-bar boot
+  - Scope: Tenant & Branch Context: Persistent organization and branch selector with cascading branch reload and fail-safe stale-state clearing
+  - Scope: Field Collections List: Mobile card queue with live branch summary bar, day-by-day date navigation, multi-mode borrower search, and status-gated actions
+  - Scope: Collection Entry & Settlement: Multi-tab borrower workspace covering Loan Repayments, Savings Deposits, Transaction History & Edits, and Final Settlement & Member Search
+Problem: Microfinance field officers working outside the branch needed a dedicated mobile application instead of navigating desktop-oriented web tables on phones, while still enforcing the same tenant isolation, branch scoping, paired savings rules, and settlement math.
+Key Outcomes / Benefit Matrix:
+  - Field Collection Officer — Desktop-sized lending tables, manual branch tracking, and multi-screen navigation slowed down daily doorstep collections.: Dedicated Android mobile app with branch-scoped card queues, one-tap +88 calling, prefilled repayments, and single-dialog final settlement. [Field workflow ergonomics: Desktop web on mobile -> Purpose-built Capacitor Android app (designed)]
+  - Branch Supervisor — Unreliable cellular connectivity or stale cached sessions could risk collections being entered against the wrong branch or expired schedules.: Token-validated route guards, forced post-login branch confirmation, status-gated Collect buttons, and automatic stale-state clearing on API errors. [Branch & schedule guardrails: Manual operator checks -> Client-enforced state & math guards (designed)]
+Impact:
+  - Modular Architecture: 4 Modules · 4 Submodules — Decomposed field lending into independently versioned packages sharing one Capacitor 8 host shell.
+  - Delivery Span: May — Sep 2026 — 23 repository commits from initial Capacitor bootstrap through Android safe-area, Pinia chunking, and search polish.
+  - Field Safety Guards: 4 Financial Invariants — Enforces branch scoping, balance-capped installments, withdrawal limits, and clamped final-settlement deductions.
+Key Technical Decisions:
+  - Packaged Tenant & Branch Context, Field Collections List, and Collection Entry & Settlement as modular TypeScript libraries wired into a thin Capacitor 8 host shell with dual local/registry dependency syncing.
+  - Deduplicated Pinia into a dedicated vendor chunk in the bundler config and added an Android safe-area boot step disabling status-bar WebView overlay.
+  - Enforced token presence in the global router guard and routed every fresh login through Tenant & Branch Context before opening the collections queue.
+Tech Stack: Vue 3, Quasar 2, Pinia, Capacitor
+
+----------------------------------------------------------------------------
+
 [pennyperfect-app] PennyPerfect Mobile (Flutter) · Mobile Accounting App · Jan 2026 — Mar 2026 · Completed · Updated 2026-12-08
 Role: Lead Mobile Engineer · Proficient Information Systems
 Subtitle: Cross-platform Flutter accounting client for multi-tenant transactions, financial statements, tax codes, branch settings, and PDF voucher reporting.
@@ -932,23 +980,6 @@ Key Technical Decisions:
   - Built client-side PDF document generation and print preview pipelines for reports and debit/credit vouchers instead of waiting on server-rendered PDF endpoints.
   - Added infinite-scrolling pagination for the chart of accounts and suppressed redundant inline error text on 403 permission responses where the API warning dialog already informs the user.
 Tech Stack: Flutter, Dart, GetX, REST API, PDF Generation
-
-----------------------------------------------------------------------------
-
-[supercards-pennyperfect-transactions] Pennyperfect Transactions · Supercards · Built / Primary Author · 2025 — 2026 · Active Production · Updated 2026-12-08
-Role: Software Engineer · Proficient Information Systems
-Subtitle: Multi-tenant accounting transactions and journal-entry workspace with net/gross tax modes, bulk import/export, and printable previews.
-Overview: Led development of PennyPerfect's core Transactions module (61/117 commits, top contributor)—delivering net/gross tax pricing modes, journal entry editing with attachments, Excel/CSV import-export, opening/closing balance summaries, and tenant-safe error recovery.
-Contribution: Top Contributor (61 Commits) | contributor | existing | lead
-  Top contributor on PennyPerfect Transactions (61/117 commits)—driving tax pricing modes, journal editing, bulk import/export, print previews, and tenant-safe state recovery.
-  - Scope: Implemented net and gross amount calculations driven by sales tax pricing modes across transaction creation and ledger views
-  - Scope: Built full journal-entry editing with prefilled data, attachment management, delete confirmation dialogs, and persisted default-branch preferences
-  - Scope: Added Excel and CSV bulk import/export dialogs with downloadable sample templates and opening/closing balance summaries
-  - Scope: Built print-ready transaction preview pages with account-based debit/credit color coding, dynamic tenant/branch headers, and loading skeletons
-  - Scope: Added tenant-ID API interceptors, reactive tenant-switch refetching, and statement/general-ledger clearing on load errors
-Engineering Improvements:
-  - Tax pricing modes, journal editing, bulk import/export, and ledger error recovery: Net/gross tax pricing support, full journal editing with attachments, Excel/CSV import-export, and automatic ledger clearing on errors
-Tech Stack: Vue 3, Quasar 2, Pinia, Vue Router, TypeScript, Axios
 
 ----------------------------------------------------------------------------
 

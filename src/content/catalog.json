@@ -1178,6 +1178,53 @@
       ]
     },
     {
+      "slug": "equities-oms",
+      "featured": false,
+      "showInWorkGrid": true,
+      "children": [
+        {
+          "group": "Modules",
+          "items": [
+            {
+              "slug": "equities-oms-order-management",
+              "showInWorkGrid": false,
+              "children": []
+            },
+            {
+              "slug": "equities-oms-market-data",
+              "showInWorkGrid": false,
+              "children": []
+            },
+            {
+              "slug": "equities-oms-portfolio-treasury",
+              "showInWorkGrid": false,
+              "children": []
+            },
+            {
+              "slug": "equities-oms-workspace-shell",
+              "showInWorkGrid": false,
+              "children": []
+            },
+            {
+              "slug": "equities-oms-cat-security",
+              "showInWorkGrid": false,
+              "children": []
+            },
+            {
+              "slug": "equities-oms-notifications-support",
+              "showInWorkGrid": false,
+              "children": []
+            },
+            {
+              "slug": "equities-oms-platform-infra",
+              "showInWorkGrid": false,
+              "children": []
+            }
+          ]
+        }
+      ]
+    },
+    {
       "slug": "legacy-supercards",
       "featured": false,
       "showInWorkGrid": true,

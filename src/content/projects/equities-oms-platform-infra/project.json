@@ -1,0 +1,57 @@
+{
+  "id": "equities-oms-platform-infra",
+  "title": "Microservices Gateway & Configuration",
+  "lastUpdated": "2026-12-08",
+  "subtitle": "Eureka service discovery, Spring Cloud Config, API Gateway routing, Docker infrastructure, and exchange SSH tunnel orchestration.",
+  "description": "Added OMS (FIX) and ITCH protocol version configuration in Spring Cloud Config, exposed platform metadata across microservices, and wired protocol version chips in the client header.",
+  "chip": "Equities OMS · Module",
+  "order": 7,
+  "featured": false,
+  "platformType": "desktop",
+  "ownership": "contributed",
+  "contribution": {
+    "mode": "contributor",
+    "startedFrom": "existing",
+    "myShare": "minor",
+    "team": "Proficient Information Systems",
+    "label": "Full-Stack & Config Contributor",
+    "headline": "Connected Spring Cloud Config protocol-version metadata across OMS, Exchange, and Market services to the client workspace header.",
+    "scope": [
+      "Added OMS and ITCH protocol display versions in the externalized Spring Cloud configuration repository",
+      "Updated ApplicationProperties, platform controllers, and Feign clients across OMS, Exchange, and Market services to aggregate protocol versions",
+      "Displayed live protocol version chips in the frontend workspace account header"
+    ]
+  },
+  "improvements": [
+    {
+      "area": "Protocol version visibility",
+      "before": "FIX and ITCH protocol versions were not surfaced to the client workspace",
+      "after": "Centralized protocol version config exposed via platform APIs and header chips",
+      "how": "Added YAML config keys and aggregated them through OMS, Exchange, and Market controllers",
+      "measure": { "metric": "Protocol visibility", "from": "Hidden in backend", "to": "Visible in client header", "proof": "designed" },
+      "userBenefit": "Dealers and support staff can verify active exchange protocol versions at a glance",
+      "attribution": "personal"
+    }
+  ],
+  "status": "Active Production",
+  "classification": "🔒 Proprietary Client IP (NDA)",
+  "domainContext": {
+    "scopes": ["platform-infra", "local-dev"],
+    "dataDomains": ["service-registry", "yaml-config", "routes", "telemetry"],
+    "invariants": [
+      "All frontend traffic enters through a single API gateway enforcing session validation and internal service keys.",
+      "Environment-specific host, port, and protocol settings live in an externalized configuration repository."
+    ]
+  },
+  "product": {
+    "summary": "Platform backbone providing service discovery, centralized YAML configuration, API gateway routing, Zipkin/Micrometer tracing, and Dockerized local infrastructure."
+  },
+  "stack": ["Spring Cloud", "Docker", "PostgreSQL", "Kafka"],
+  "techStack": {
+    "frontend": [],
+    "backend": ["Java 21", "Spring Boot 3.3", "Spring Cloud Gateway", "Eureka", "Config Server"],
+    "database": ["PostgreSQL", "TimescaleDB", "Redis", "RabbitMQ", "Kafka"],
+    "devops": ["Docker Compose", "Micrometer", "Zipkin"],
+    "mobile_hardware": []
+  }
+}
