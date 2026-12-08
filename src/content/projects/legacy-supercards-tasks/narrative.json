@@ -1,0 +1,49 @@
+{
+  "problem": {
+    "statement": "Users needed direct star/unstar and follow/unfollow controls inside task lists to feed their Dashboard shortcuts, alongside a cleaner user-view filter interface and consistent task-detail actions.",
+    "evidence": "internal-use",
+    "whoHurts": ["Team members", "Project leads"]
+  },
+  "benefitMatrix": [
+    {
+      "persona": "Team Member",
+      "pain": "Bookmarking priority tasks or tracking updates required navigating without quick star/follow toggles, and user-view filters were cluttered.",
+      "before": "No inline star/follow task actions and a crowded user-view filter layout.",
+      "after": "One-click star/unstar and follow/unfollow controls synced with Dashboard widgets, plus a cleaner user-view filter layout.",
+      "measure": {
+        "metric": "Personal task bookmarking",
+        "from": "Manual search each visit",
+        "to": "Star & follow synced to Dashboard",
+        "proof": "designed"
+      },
+      "attribution": "personal",
+      "feature": ["Star & Follow Actions", "User View Filters"]
+    }
+  ],
+  "improvements": [
+    {
+      "area": "Starred & followed task actions",
+      "before": "Task list items lacked inline star/unstar and follow/unfollow actions.",
+      "after": "Full star and follow state controls on task items synced with Dashboard lists.",
+      "how": "Added star/unstar and follow/unfollow triggers and conditional action visibility on task list items.",
+      "attribution": "personal"
+    },
+    {
+      "area": "User-view filter UI & task details",
+      "before": "Crowded user-view filter layout, misaligned edit buttons, and unpublished-tag app hooks.",
+      "after": "Reorganized user-view filter controls, left-aligned edit buttons, and published-tag app rating/creation support.",
+      "how": "Restructured the user-view filter template, aligned editor controls, and updated task detail app hooks.",
+      "attribution": "personal"
+    }
+  ],
+  "keyDecisions": [
+    {
+      "challenge": "Users needed their starred and followed tasks to stay consistent between the Tasks list and the main Dashboard.",
+      "decision": "Exposed unified star/unstar and follow/unfollow actions directly on task list items backed by the same paginated endpoints.",
+      "outcome": "Toggling star or follow in either module updates both views consistently."
+    }
+  ],
+  "securityReliability": [
+    "Requires authenticated tenant session across all task views and gates published-tag app actions to valid user filters."
+  ]
+}

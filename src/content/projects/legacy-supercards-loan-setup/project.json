@@ -1,0 +1,26 @@
+{
+  "id": "legacy-supercards-loan-setup",
+  "title": "Members, Branches & Settings",
+  "lastUpdated": "2026-12-08",
+  "subtitle": "Borrower onboarding with NID search, branch/cooperative/agent hierarchy, holiday calendars, sales tax, and payment-day configuration.",
+  "description": "Manages borrower registration and profile validation, cooperative and agent assignments, All Branch filtering, non-collection holiday calendars, delete-protected sales tax codes, and payment-day change requests.",
+  "chip": "Loan · Submodule",
+  "order": 1,
+  "featured": false,
+  "platformType": "desktop",
+  "ownership": "contributed",
+  "domainContext": {
+    "kernels": ["lending"],
+    "scopes": ["app"],
+    "dataDomains": ["members", "branches", "cooperatives", "agents", "holidays", "sales_tax", "payment_day_requests"],
+    "invariants": [
+      "Every borrower is scoped to a branch and cooperative/agent hierarchy, defaulting to the operator's tenant-preferred branch with All Branch access for authorized roles.",
+      "Sales tax codes referenced in existing transactions are blocked from deletion to preserve historical billing integrity.",
+      "Holiday calendars (renamed from Off Days) and payment-day rules determine which dates generate scheduled collections."
+    ]
+  },
+  "product": {
+    "summary": "Core directory and configuration layer for the Loan module, where branch staff onboard and search borrowers, organize cooperatives and field agents, and maintain holiday calendars, sales tax codes, and payment-day schedules."
+  },
+  "stack": ["Vue 3", "Quasar 2", "Pinia", "Axios"]
+}

@@ -1,0 +1,41 @@
+{
+  "id": "supercards",
+  "title": "Supercards",
+  "subtitle": "Multi-tenant SaaS application suite built with a Quasar/Vue SPA frontend and modular Laravel backend packages.",
+  "description": "Modular multi-tenant SaaS platform spanning workspace collaboration, accounting & Canadian payroll, e-commerce, scheduling, school billing, and operational tooling.",
+  "chip": "Multi-Tenant SaaS Suite",
+  "order": 3,
+  "featured": false,
+  "lastUpdated": "2026-12-08",
+  "status": "Active Production",
+  "classification": "🔒 Proprietary Enterprise IP",
+  "platformType": "desktop",
+  "ownership": "contributed",
+  "contribution": {
+    "mode": "contributor",
+    "label": "Contributor",
+    "headline": "Contributed to selected modules across the Supercards suite (specific module case studies to be added).",
+    "scope": []
+  },
+  "improvements": [
+    {
+      "area": "Module contributions (pending details)",
+      "before": "Baseline platform modules",
+      "after": "Specific module contributions to be documented",
+      "how": "To be detailed once contributed modules are selected",
+      "attribution": "personal"
+    }
+  ],
+  "myImpact": [],
+  "product": {
+    "summary": "Supercards is a multi-tenant SaaS suite organized as modular Quasar/Vue frontend (@itc/*) and Laravel backend (itc/*) packages."
+  },
+  "stack": ["Vue", "Quasar", "Laravel", "MySQL", "MongoDB"],
+  "techStack": {
+    "frontend": ["Quasar", "Vue"],
+    "backend": ["Laravel"],
+    "database": ["MySQL", "MongoDB"],
+    "devops": ["Docker"],
+    "mobile_hardware": []
+  }
+}

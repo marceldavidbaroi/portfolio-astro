@@ -1,0 +1,82 @@
+{
+  "problem": {
+    "statement": "The initial intern-built Quiz module suffered from a monolithic question form, broken wide-screen layouts, raw HTML rendering issues, missing image-question and multi-answer fill-in-the-blank support, and unreliable quiz preview and scoring flows.",
+    "evidence": "internal-use",
+    "whoHurts": ["Quiz authors", "Team members taking assessments", "Training leads"]
+  },
+  "benefitMatrix": [
+    {
+      "persona": "Quiz Author",
+      "pain": "Authoring multi-question quizzes in a single monolithic form was slow, lacked image questions and cover uploads, and forced re-selecting question types every time.",
+      "before": "Monolithic form with raw HTML question rendering, no image questions, and no per-question save.",
+      "after": "Modular authoring vs. existing-question list, per-question Save buttons, cover & question image uploads, and auto-selected question types.",
+      "measure": {
+        "metric": "Question formats supported",
+        "from": "Text-only single answers",
+        "to": "Image questions + multi-answer blanks",
+        "proof": "designed"
+      },
+      "attribution": "personal",
+      "feature": ["Quiz Studio", "Question Authoring"]
+    },
+    {
+      "persona": "Team Member / Participant",
+      "pain": "Quiz previews failed to open other quizzes, score badges were inconsistent, and fill-in-the-blank questions could not accept multiple answers.",
+      "before": "Broken preview modal switching, raw HTML artifacts, and single-blank limits.",
+      "after": "Reliable quiz previews, multi-answer fill-in-the-blank entry, plain-text question rendering, and image-enabled answer review.",
+      "measure": {
+        "metric": "Quiz-taking reliability",
+        "from": "Broken preview & state bugs",
+        "to": "End-to-end scored review",
+        "proof": "designed"
+      },
+      "attribution": "personal",
+      "feature": ["Attend Quiz", "Review Answers"]
+    }
+  ],
+  "improvements": [
+    {
+      "area": "Authoring architecture & responsive layout",
+      "before": "Single ~944-line monolithic question form with broken layouts on 1900–2500px displays.",
+      "after": "Separated question creation from the existing-questions list and fixed wide-screen responsive grids.",
+      "how": "Extracted existing-question management into its own component and reworked card/studio breakpoints.",
+      "attribution": "personal"
+    },
+    {
+      "area": "Image questions, cover uploads & multi-answer blanks",
+      "before": "Text-only questions without cover image uploads or multi-answer fill-in-the-blanks.",
+      "after": "Full image-based question support (creation, quiz taking, and answer review), cover image uploads, and multi-answer blanks.",
+      "how": "Extended question payloads, preview cards, and answer review renderers to handle question/option images and multi-blank inputs.",
+      "attribution": "personal"
+    },
+    {
+      "area": "Quiz preview, scoring & plain-text safety",
+      "before": "Preview button failed on other quizzes, question text rendered raw HTML, and score/participant cards had UI bugs.",
+      "after": "Reliable quiz preview switching, plain-text question rendering, per-question save controls, and accurate score badges.",
+      "how": "Fixed preview query/state handling, replaced HTML interpolation with plain text, and cleaned up result/participant displays.",
+      "attribution": "personal"
+    }
+  ],
+  "keyDecisions": [
+    {
+      "challenge": "A single 944-line authoring form mixed new question creation with editing existing questions, making maintenance and responsive fixes brittle.",
+      "decision": "Split existing-question listing and inline editing into a dedicated component separate from the new-question form.",
+      "outcome": "Cleaner state boundaries and predictable responsive behavior from laptops up to 2500px monitors."
+    },
+    {
+      "challenge": "Authors creating 10–20 questions of the same format had to repeatedly pick the question type and wait until the end to save.",
+      "decision": "Added per-question Save controls, defaulted new questions to two options, and carried over the previously selected question type.",
+      "outcome": "Faster, less repetitive quiz creation in Quiz Studio."
+    },
+    {
+      "challenge": "Rendering question bodies as raw HTML caused formatting artifacts and unsafe markup in studio and review screens.",
+      "decision": "Switched question content rendering to plain text while supporting structured image attachments separately.",
+      "outcome": "Consistent, clean typography across authoring, quiz taking, and answer review."
+    }
+  ],
+  "securityReliability": [
+    "Renders question content as plain text rather than raw HTML, preventing markup injection and display artifacts.",
+    "Validates image uploads and normalized question payloads before saving individual questions.",
+    "Fixes stale preview state when switching between different quizzes in Quiz Studio and Challenge Yourself."
+  ]
+}

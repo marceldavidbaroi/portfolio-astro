@@ -138,10 +138,10 @@ Between 2020 and early 2025 (Q1), provided dedicated academic tutoring and STEM 
 ----------------------------------------------------------------------------
 
 ============================================================================
-PROJECTS & CASE STUDIES (52 TOTAL)
+PROJECTS & CASE STUDIES (58 TOTAL)
 ============================================================================
 
-[01] TradeFlow BD · Enterprise ERP & SaaS · 2025 — Present · Active Production · Updated 2026-12-06
+[01] TradeFlow BD · Enterprise ERP & SaaS · 2025 — Present · Active Production · Updated 2026-12-07
 Role: Product Owner & Lead Architect
 Subtitle: Multi-tenant wholesale, import, and multi-channel commerce ERP built on four shared kernels and scoped login surfaces.
 Overview: Architected a multi-tenant enterprise ERP enabling wholesale, dropship, pre-order, and specialized retail verticals to share one set of books and zero-oversell inventory across 11 domain modules and 5 scoped login surfaces, backed by 527 SQL migrations and database-enforced tenant isolation.
@@ -171,315 +171,343 @@ Tech Stack: Vue 3.5, Quasar 2, TypeScript, Pinia, TanStack Query, Supabase, Post
 
 ----------------------------------------------------------------------------
 
-[auth-scopes] Auth & Scopes · Workspace & Collaboration · Updated 2026-12-06
+[auth-scopes] Auth & Scopes · Workspace & Collaboration · Updated 2026-12-07
 Subtitle: Routes superadmins, tenant staff, B2B buyers, investors, and proxy members through five isolated login surfaces with pre-load tenant, group, and permission guards.
 Overview: Manages scoped OAuth sign-in, three distinct member identity models, last-workspace restoration, multi-group buyer selection, native mobile app deep-link handoff, and route-level access guards across five login surfaces.
 Tech Stack: Vue 3.5, Quasar 2, TypeScript, Pinia, Supabase, PostgreSQL
 
 ----------------------------------------------------------------------------
 
-[elf-uploader] ELF Uploader · Catalog Scrapers & Uploaders · Updated 2026-12-06
+[elf-uploader] ELF Uploader · Catalog Scrapers & Uploaders · Updated 2026-12-07
 Subtitle: Validates UK supplier stock spreadsheets and runs update-only price, availability, and pack-size syncs without altering core catalog identities.
 Overview: Lets operations staff drop a UK supplier stock spreadsheet, verify required column headers before execution, and sync GBP prices, stock availability, and minimum order quantities into the UK catalog. Uses update-only matching by normalized barcode or prefix-stripped model code so core product records stay intact and missing items are automatically marked unavailable.
 Tech Stack: Python, Streamlit, OpenPyXL, Supabase, PostgreSQL
 
 ----------------------------------------------------------------------------
 
-[koba-catalog-sync] Koba Catalog & Scraper Sync · K-Beauty (Koba) · Updated 2026-12-06
+[koba-catalog-sync] Koba Catalog & Scraper Sync · K-Beauty (Koba) · Updated 2026-12-07
 Subtitle: Automated K-Beauty supplier catalog ingestion, brand and category normalization, and dual-scope product browsing.
 Overview: Synchronizes K-Beauty retail and wholesale supplier catalogs into tenant-scoped catalog tables with automated brand/category extraction, batch upserts, refresh logging, and paginated product browsing.
 Tech Stack: Vue 3.5, Quasar 2, TypeScript, Pinia, Python, Supabase, PostgreSQL
 
 ----------------------------------------------------------------------------
 
-[proxy-people-access] Proxy Profiles & Portal Access · Proxy Purchase · Updated 2026-12-06
+[legacy-supercards-loan-setup] Members, Branches & Settings · Loan · Submodule · Updated 2026-12-08
+Subtitle: Borrower onboarding with NID search, branch/cooperative/agent hierarchy, holiday calendars, sales tax, and payment-day configuration.
+Overview: Manages borrower registration and profile validation, cooperative and agent assignments, All Branch filtering, non-collection holiday calendars, delete-protected sales tax codes, and payment-day change requests.
+Tech Stack: Vue 3, Quasar 2, Pinia, Axios
+
+----------------------------------------------------------------------------
+
+[proxy-people-access] Proxy Profiles & Portal Access · Proxy Purchase · Updated 2026-12-07
 Subtitle: Manages proxy-purchase customer, supplier, and cargo profiles alongside email-based external portal access.
 Overview: Separates external proxy-purchase counterparties into Customer, Supplier, and Cargo groups with distinct billing, margin, and login rules. Issues scoped portal access to invited customer and supplier members while keeping cargo partners as bills-only freight parties without portal logins.
 Tech Stack: Vue 3.5, Quasar 2, TypeScript, Pinia, TanStack Query, Supabase, PostgreSQL
 
 ----------------------------------------------------------------------------
 
-[tenant-members] Tenant Members · People · Updated 2026-12-06
+[tenant-members] Tenant Members · People · Updated 2026-12-07
 Subtitle: Manages each company's internal team roster, role assignments, investor-profile links, and active workspace access.
 Overview: Governs company-level user memberships and role-tier guardrails across internal operators and linked capital partners. Maps every member to a base membership tier or custom workspace role, links investor accounts to capital profiles, and protects owner and manager memberships from unauthorized removal.
 Tech Stack: Vue 3.5, Quasar 2, TypeScript, Pinia, TanStack Query, Supabase, PostgreSQL
 
 ----------------------------------------------------------------------------
 
-[thrift-shipments] Thrift Shipments & Costing · Thrift Vertical · Updated 2026-12-06
+[thrift-shipments] Thrift Shipments & Costing · Thrift Vertical · Updated 2026-12-07
 Subtitle: Weight-apportioned landed unit costing, multi-currency conversion, and retail ceiling pricing for inbound thrift shipments.
 Overview: Manages inbound thrift shipments independently from wholesale procurement, converting origin and cargo costs into local cost currency, apportioning freight by garment weight and operations by unit count, and computing retail prices rounded to psychological 50/90 endings.
 Tech Stack: Vue 3.5, Quasar 2, TypeScript, TanStack Query, Supabase, PostgreSQL
 
 ----------------------------------------------------------------------------
 
-[customers] Customers · People · Updated 2026-12-06
+[customers] Customers · People · Updated 2026-12-07
 Subtitle: Manages B2B customer groups, storefront member logins, financial billing profiles, and customer cashbook wallets.
 Overview: Unifies wholesale buyer identity, multi-user storefront access, and accounts-receivable tracking under customer group profiles. Links each buyer organization to its own storefront member roster, cashbook wallet, open invoices, and cash locations while keeping group definitions governed at the parent-tenant level.
 Tech Stack: Vue 3.5, Quasar 2, TypeScript, Pinia, TanStack Query, Supabase, PostgreSQL
 
 ----------------------------------------------------------------------------
 
-[dashboard-navigation] Dashboard & Navigation · Workspace & Collaboration · Updated 2026-12-06
+[dashboard-navigation] Dashboard & Navigation · Workspace & Collaboration · Updated 2026-12-07
 Subtitle: Powers the Today's Plan shift board, role-specific home dashboards, and permission-filtered hub navigation across platform, app, and shop scopes.
 Overview: Delivers prioritized daily work queues and parent/child operational runways on the staff home screen alongside a weighted, grant-filtered hub navigation system that enforces tenant hierarchy and module activation rules.
 Tech Stack: Vue 3.5, Quasar 2, TypeScript, Pinia, TanStack Query, Supabase, PostgreSQL
 
 ----------------------------------------------------------------------------
 
-[koba-retail-cart-orders] Koba Retail Cart & Orders · K-Beauty (Koba) · Updated 2026-12-06
+[koba-retail-cart-orders] Koba Retail Cart & Orders · K-Beauty (Koba) · Updated 2026-12-07
 Subtitle: Dual-scope K-Beauty cart, custom-price commission checkout, atomic order placement, and fulfillment quantity tracking.
 Overview: Manages tenant- and customer-group-scoped K-Beauty carts, computes delivery, COD, packing, and profit-split charges at checkout, places orders atomically via PostgreSQL RPC, and tracks line-level confirmed and delivered quantities.
 Tech Stack: Vue 3.5, Quasar 2, TypeScript, Pinia, Supabase, PostgreSQL
 
 ----------------------------------------------------------------------------
 
-[pc-uploader] PC Uploader · Catalog Scrapers & Uploaders · Updated 2026-12-06
+[legacy-supercards-loan-origination] Loans & Final Settlement · Loan · Submodule · Updated 2026-12-08
+Subtitle: Loan origination with pending-loan guards, status-filtered portfolios, printable agreements, and savings-offset final settlement.
+Overview: Manages loan creation with active/pending-loan eligibility checks, completed-loan status filtering, printable external loan forms, and early/final settlement calculating net cash payoff after rebates and applied savings.
+Tech Stack: Vue 3, Quasar 2, Pinia, Axios
+
+----------------------------------------------------------------------------
+
+[pc-uploader] PC Uploader · Catalog Scrapers & Uploaders · Updated 2026-12-07
 Subtitle: Validates UK supplier Excel catalogs, extracts embedded product images, normalizes naming and pack rules, and upserts full product records into the catalog.
 Overview: Lets operations staff drop a UK wholesale supplier's Excel catalog, verify all 14 required column headers before execution, and run a full catalog upsert. Extracts embedded spreadsheet images to cloud storage, normalizes product names and pack quantities, flags hazardous items, and logs every upload.
 Tech Stack: Python, Streamlit, OpenPyXL, Supabase, PostgreSQL
 
 ----------------------------------------------------------------------------
 
-[proxy-customer-portal] Customer Requests & Portal · Proxy Purchase · Updated 2026-12-06
+[proxy-customer-portal] Customer Requests & Portal · Proxy Purchase · Updated 2026-12-07
 Subtitle: Self-service portal where proxy-purchase clients submit product link requests, track fulfillment lines, and view packed bundles and bills.
 Overview: Gives external buying clients a dedicated portal to draft product-link purchase requests with store-specific instructions, lock and submit them for operator review, and track every item through fulfillment, packed bundles, and AR invoices.
 Tech Stack: Vue 3.5, Quasar 2, TypeScript, Pinia, TanStack Query, Supabase, PostgreSQL
 
 ----------------------------------------------------------------------------
 
-[tenant] Tenants · Multi-Tenancy & Access · Updated 2026-12-06
+[tenant] Tenants · Multi-Tenancy & Access · Updated 2026-12-07
 Subtitle: Gives every company its own isolated workspace, custom web address, and feature switches on one shared platform.
 Overview: Manages company workspaces across the platform—including parent holding companies and their sister businesses. Each company gets its own isolated inventory and accounting, its own storefront web link or custom domain, and controls to turn on only the features it uses.
 Tech Stack: Vue 3.5, Quasar 2, TypeScript, Pinia, TanStack Query, Supabase, PostgreSQL
 
 ----------------------------------------------------------------------------
 
-[thrift-intake] Intake, Boxes & Shelves · Thrift Vertical · Updated 2026-12-06
+[thrift-intake] Intake, Boxes & Shelves · Thrift Vertical · Updated 2026-12-07
 Subtitle: Shipment-linked intake boxes, physical shelf locations, and hybrid global/tenant garment taxonomy.
 Overview: Structures inbound thrift intake before garment tagging by linking physical boxes with expected and received weights to shipments, organizing storage shelves by shelf code, and providing a read-only global catalog of garment categories and dress types alongside tenant-customizable entries.
 Tech Stack: Vue 3.5, Quasar 2, TypeScript, TanStack Query, Supabase, PostgreSQL
 
 ----------------------------------------------------------------------------
 
-[curia-couriers] Curia / Couriers · People · Updated 2026-12-06
+[curia-couriers] Curia / Couriers · People · Updated 2026-12-07
 Subtitle: Manages last-mile courier partners, their operating cashbook accounts, COD remittance balances, and cash locations.
 Overview: Tracks last-mile courier partners (Curia) as financial counterparties inside the People hub. Surfaces each courier's net cashbook balance, open settlement activity, deposit/withdrawal actions, and cash locations so COD remittances and courier fee deductions reconcile cleanly.
 Tech Stack: Vue 3.5, Quasar 2, TypeScript, Pinia, TanStack Query, Supabase, PostgreSQL
 
 ----------------------------------------------------------------------------
 
-[feature-catalog] Feature Catalog · Multi-Tenancy & Access · Updated 2026-12-06
+[feature-catalog] Feature Catalog · Multi-Tenancy & Access · Updated 2026-12-07
 Subtitle: Defines the master list of modules and sub-features available across the platform.
 Overview: Manages the central directory of features—such as Thrift, Wholesale, or Procurement—and the smaller tools nested inside each one. Platform admins can add custom modules or turn features on and off, while built-in core features stay protected from accidental deletion.
 Tech Stack: Vue 3.5, Quasar 2, TypeScript, Pinia, Supabase, PostgreSQL
 
 ----------------------------------------------------------------------------
 
-[koba-retail-customers] Koba Customer Analytics · K-Beauty (Koba) · Updated 2026-12-06
+[koba-retail-customers] Koba Customer Analytics · K-Beauty (Koba) · Updated 2026-12-07
 Subtitle: Phone-keyed customer directory, repeat-order frequency classification, and brand/product demand analytics.
 Overview: Aggregates K-Beauty retail order history by customer phone number via PostgreSQL RPCs to surface total spend, repeat-purchase cadence, brand affinity, and top-purchased SKUs for internal staff.
 Tech Stack: Vue 3.5, Quasar 2, TypeScript, Supabase, PostgreSQL
 
 ----------------------------------------------------------------------------
 
-[notifications] Notifications · Workspace & Collaboration · Updated 2026-12-06
+[legacy-supercards-loan-collections] Daily Collections & Entry · Loan · Submodule · Updated 2026-12-08
+Subtitle: Daily collection sheets, live summary totals, combined loan + savings entry, and remaining-balance-capped installment prefill.
+Overview: Powers daily field collection sheets with live due/collected/remaining summary bars, debounced member search, status-gated Collect actions, unified loan/savings/transaction tabs, and overdue-aware installment prefill math.
+Tech Stack: Vue 3, Quasar 2, Pinia, Axios
+
+----------------------------------------------------------------------------
+
+[notifications] Notifications · Workspace & Collaboration · Updated 2026-12-07
 Subtitle: Delivers tenant-scoped in-app inbox alerts, real-time unread badges, tenant-prefixed deep links, and per-user browser push preferences across app and shop scopes.
 Overview: Provides a feature-gated notification pipeline with an 8-item header bell preview, paginated inbox, debounced real-time and focus-stale refreshes, atomic mark-read RPCs, and Firebase web push opt-in preferences.
 Tech Stack: Vue 3.5, Quasar 2, TypeScript, Pinia, Supabase, Firebase Cloud Messaging, PostgreSQL
 
 ----------------------------------------------------------------------------
 
-[proxy-order-placement] Cart Prep & Supplier Placement · Proxy Purchase · Updated 2026-12-06
+[proxy-order-placement] Cart Prep & Supplier Placement · Proxy Purchase · Updated 2026-12-07
 Subtitle: Routes submitted customer product links through cart preparation, supplier assignment, and split-batch order placement.
 Overview: Coordinates internal operators and external UK suppliers from request intake through checkout. Supports Excel line import, cart-ready staging, same-store bulk order placement, split purchase batches with quantity conservation, and per-batch tracking numbers.
 Tech Stack: Vue 3.5, Quasar 2, TypeScript, Pinia, TanStack Query, Supabase, PostgreSQL
 
 ----------------------------------------------------------------------------
 
-[thrift-stock-barcodes] Thrift Stock, Barcodes & Hang-Tags · Thrift Vertical · Updated 2026-12-06
+[thrift-stock-barcodes] Thrift Stock, Barcodes & Hang-Tags · Thrift Vertical · Updated 2026-12-07
 Subtitle: Sequential barcode pool generation, one-off garment catalog with measurements and holds, and configurable hang-tag printing.
 Overview: Manages the full lifecycle of individual thrift garments from sequential bulk barcode generation and garment registration with inch measurements and fabric stretch, through inline pricing, hold/release reservations, CSV export, and per-shipment marketing hang-tag printing.
 Tech Stack: Vue 3.5, Quasar 2, TypeScript, TanStack Query, JsBarcode, Supabase, PostgreSQL
 
 ----------------------------------------------------------------------------
 
-[wts-uploader] WTS Uploader · Catalog Scrapers & Uploaders · Updated 2026-12-06
+[wts-uploader] WTS Uploader · Catalog Scrapers & Uploaders · Updated 2026-12-07
 Subtitle: Validates UK supplier stock spreadsheets, converts pack counts into sellable units, filters out zero-stock rows, and syncs availability and GBP pricing.
 Overview: Lets operations staff drop a UK wholesale supplier's Excel stock list, verify all six required headers before execution, and sync GBP unit prices, case-based minimum order quantities, and available unit counts into the catalog. Automatically filters out zero-stock rows, cleans product titles, and marks missing items unavailable.
 Tech Stack: Python, Streamlit, OpenPyXL, Supabase, PostgreSQL
 
 ----------------------------------------------------------------------------
 
-[cargo-companies] Cargo Companies · People · Updated 2026-12-06
+[cargo-companies] Cargo Companies · People · Updated 2026-12-07
 Subtitle: Manages international freight and cargo partners, freight accounts payable, and landed-cost payment settlements.
 Overview: Tracks freight forwarders and cargo companies as accounts-payable counterparties inside the People hub. Connects each cargo partner to its freight bills and multi-currency AP payouts from the company's cashbook so landed-cost freight charges reconcile cleanly without creating cargo wallets.
 Tech Stack: Vue 3.5, Quasar 2, TypeScript, Pinia, TanStack Query, Supabase, PostgreSQL
 
 ----------------------------------------------------------------------------
 
-[comments] Comments · Workspace & Collaboration · Updated 2026-12-06
+[comments] Comments · Workspace & Collaboration · Updated 2026-12-07
 Subtitle: Embeds plain-text, tenant-isolated team notes onto any operational record without foreign-key coupling to host domain tables.
 Overview: Provides a reusable polymorphic commenting kernel keyed by tenant, entity type, and text entity ID, with RPC-only writes, chronological partial-indexed reads, and author-only soft deletion.
 Tech Stack: Vue 3.5, Quasar 2, TypeScript, TanStack Query, Supabase, PostgreSQL
 
 ----------------------------------------------------------------------------
 
-[freshness-check] Freshness Check · Catalog Scrapers & Uploaders · Updated 2026-12-06
+[freshness-check] Freshness Check · Catalog Scrapers & Uploaders · Updated 2026-12-07
 Subtitle: Tracks every supplier spreadsheet upload and web scrape in an append-only refresh log and surfaces per-vendor currency directly on admin shop cards.
 Overview: Gives operations teams instant visibility into how current each supplier catalog is before orders are taken. Records every spreadsheet upload and web scrape with its filename or source, updated product count, and run duration, then resolves the latest refresh date per vendor onto the storefront management screen.
 Tech Stack: Vue 3.5, Quasar 2, TypeScript, TanStack Query, Python, Supabase, PostgreSQL
 
 ----------------------------------------------------------------------------
 
-[koba-commission-settings] Koba Commission & Charge Settings · K-Beauty (Koba) · Updated 2026-12-06
+[koba-commission-settings] Koba Commission & Charge Settings · K-Beauty (Koba) · Updated 2026-12-07
 Subtitle: Per-tenant commission rules, operational fee deductions, extra-profit split ratios, and district delivery rate tables.
 Overview: Configures per-tenant K-Beauty retail economics—COD percentage, flat gateway, packing, and invoice deductions, user/company extra-profit split percentages, and district-mapped delivery charges—used at checkout.
 Tech Stack: Vue 3.5, Quasar 2, TypeScript, Pinia, Supabase, PostgreSQL
 
 ----------------------------------------------------------------------------
 
-[membership-rbac] Membership & Access Control (RBAC) · Multi-Tenancy & Access · Updated 2026-12-06
+[legacy-supercards-loan-reporting] Bulk Imports & Financial Reporting · Loan · Submodule · Updated 2026-12-08
+Subtitle: Validated spreadsheet imports with audit logs plus Monthly Summary, Collection Sheet, Account Statement, and LLP reports.
+Overview: Handles bulk CSV/Excel imports for members, transactions, collections, savings, and holidays alongside Monthly Summary, Collection Sheet, Member Account Statement, and Loan Loss Provisioning (LLP) reports with print previews.
+Tech Stack: Vue 3, Quasar 2, Pinia, Axios
+
+----------------------------------------------------------------------------
+
+[membership-rbac] Membership & Access Control (RBAC) · Multi-Tenancy & Access · Updated 2026-12-07
 Subtitle: Controls who can sign into each company workspace, what role they hold, and which exact actions they can perform.
 Overview: Manages staff memberships, custom role templates, and per-user permission overrides across both internal operations and B2B customer portals. Company admins can allow a sales clerk to create orders while hiding landed costs or blocking payment voids—without creating separate accounts.
 Tech Stack: Vue 3.5, Quasar 2, TypeScript, Pinia, TanStack Query, Supabase, PostgreSQL
 
 ----------------------------------------------------------------------------
 
-[money-profiles] Money Profiles · Money & Treasury · Updated 2026-12-06
+[money-profiles] Money Profiles · Money & Treasury · Updated 2026-12-07
 Subtitle: Maps every People role to a unified money profile and governs which counterparties receive a cashbook versus bills-only settlement.
 Overview: Serves as the identity bridge between People and Money & Treasury. Uniquely keys every financial party by tenant, party type, and subject ID, auto-provisioning cashbooks only for cashbook-enabled roles while keeping vendors, cargo partners, and delivery recipients cleanly separated.
 Tech Stack: Vue 3.5, Quasar 2, TypeScript, Pinia, TanStack Query, Supabase, PostgreSQL
 
 ----------------------------------------------------------------------------
 
-[proxy-uk-parcels-complaints] UK Parcels & Complaint Resolution · Proxy Purchase · Updated 2026-12-06
+[proxy-uk-parcels-complaints] UK Parcels & Complaint Resolution · Proxy Purchase · Updated 2026-12-07
 Subtitle: Tracks incoming UK courier parcels from batch tracking IDs, verifies good-condition quantities, and resolves missing, damaged, or wrong-item claims.
 Overview: Bridges supplier checkout and international freight by turning batch tracking numbers into receivable UK origin parcels. Verifies good-condition units per purchase batch, logs five discrepancy types with return tracking, and routes refunds or write-offs to Store AP credit notes.
 Tech Stack: Vue 3.5, Quasar 2, TypeScript, Pinia, TanStack Query, Supabase, PostgreSQL
 
 ----------------------------------------------------------------------------
 
-[thrift-mobile-warehouse] Mobile Warehouse & Audit App · Thrift Vertical · Updated 2026-12-06
+[thrift-mobile-warehouse] Mobile Warehouse & Audit App · Thrift Vertical · Updated 2026-12-07
 Subtitle: Capacitor 8 Android warehouse app for ML Kit barcode scanning, camera garment intake, and shelf/box physical stock audits.
 Overview: Extends the Thrift vertical to warehouse floor operators via a Quasar + Capacitor 8 Android app sharing the live Supabase backend. Supports continuous shipment-and-box garment registration with ML Kit barcode scanning and Cloudinary camera uploads, single/continuous barcode lookup, shelf-level physical stock auditing, native Google Sign-In, and English/Bengali localization.
 Tech Stack: Vue 3.5, Quasar 2, Capacitor 8, TypeScript, Pinia, TanStack Query, ML Kit, Cloudinary, Supabase
 
 ----------------------------------------------------------------------------
 
-[bills-pays] Bills & Pays · Money & Treasury · Updated 2026-12-06
+[bills-pays] Bills & Pays · Money & Treasury · Updated 2026-12-07
 Subtitle: Unifies accounts receivable, accounts payable, and multi-bill cash settlements on one auditable money-bill bridge.
 Overview: Manages the full obligation-to-settlement lifecycle across customer invoices, vendor bills, and multi-bill payments. Links every cash receipt or payout to exact bill allocations with frozen issued line items, same-currency payment enforcement, and atomic payment reversals.
 Tech Stack: Vue 3.5, Quasar 2, TypeScript, Pinia, TanStack Query, Supabase, PostgreSQL
 
 ----------------------------------------------------------------------------
 
-[docs-operating-manual] Docs & Operating Manual · Workspace & Collaboration · Updated 2026-12-06
+[docs-operating-manual] Docs & Operating Manual · Workspace & Collaboration · Updated 2026-12-07
 Subtitle: Powers a multi-site markdown knowledge base—uniting the Platform Guide, Operating Manual SOPs, and public/in-app Help—with Mermaid diagrams and interactive VPC charts.
 Overview: Delivers a shared multi-site documentation engine with static markdown registries, auto-generated tables of contents, previous/next pagers, Mermaid flowcharts, Value Proposition Canvas charts, and both public and authenticated help routes.
 Tech Stack: Vue 3.5, Quasar 2, TypeScript, Markdown, Mermaid
 
 ----------------------------------------------------------------------------
 
-[global-reference-settings] Global Reference & Settings · Multi-Tenancy & Access · Updated 2026-12-06
+[global-reference-settings] Global Reference & Settings · Multi-Tenancy & Access · Updated 2026-12-07
 Subtitle: Maintains shared currencies, country markets, payment methods, and units of measure across all companies.
 Overview: Provides one platform-wide set of reference lists—such as currencies (BDT, USD, KRW), sourcing markets, Bangladesh and international payment methods, and measurement units—managed by platform admins and shared read-only with every company workspace.
 Tech Stack: Vue 3.5, Quasar 2, TypeScript, Pinia, TanStack Query, Supabase, PostgreSQL
 
 ----------------------------------------------------------------------------
 
-[proxy-cargo-fulfillment] Cargo Flights & Bundle Packing · Proxy Purchase · Updated 2026-12-06
+[proxy-cargo-fulfillment] Cargo Flights & Bundle Packing · Proxy Purchase · Updated 2026-12-07
 Subtitle: Groups UK-received items into air-cargo shipments, reconciles BD warehouse arrival, and packs weighed customer delivery bundles.
 Overview: Manages the international freight and Bangladesh warehouse leg of Proxy Purchase. Allocates verified UK units onto cargo flights, records BD arrival and transit losses, and packs arrived stock into weighed customer bundles with strict quantity-conservation and AR-billing guards.
 Tech Stack: Vue 3.5, Quasar 2, TypeScript, Pinia, TanStack Query, Supabase, PostgreSQL
 
 ----------------------------------------------------------------------------
 
-[thrift-pos-sales] POS & Sales · Thrift Vertical · Updated 2026-12-06
+[thrift-pos-sales] POS & Sales · Thrift Vertical · Updated 2026-12-07
 Subtitle: Barcode-scan POS checkout, courier COD risk screening, invoice lifecycle tracking, and post-pay returns.
 Overview: Powers in-store POS and online courier COD sales for unique thrift garments. Features atomic barcode-scan invoice creation, unsaved online draft recovery, phone-based customer delivery risk checks, dual payment/delivery status tracking, customer profile auto-upserts, and post-pay returns.
 Tech Stack: Vue 3.5, Quasar 2, TypeScript, TanStack Query, Supabase, PostgreSQL
 
 ----------------------------------------------------------------------------
 
-[vendors] Vendors · People · Updated 2026-12-06
+[vendors] Vendors · People · Updated 2026-12-07
 Subtitle: Manages upstream suppliers, sourcing contacts, accounts-payable bills, and multi-currency supplier settlements.
 Overview: Centralizes supplier profiles, sourcing details, and accounts-payable money profiles for procurement operations. Connects vendor records to inbound shipment purchase bills, settlement exchange-rate locking, and company-funded AP payouts without creating unbacked vendor cashbooks.
 Tech Stack: Vue 3.5, Quasar 2, TypeScript, Pinia, TanStack Query, Supabase, PostgreSQL
 
 ----------------------------------------------------------------------------
 
-[cashbook] Cashbook · Money & Treasury · Updated 2026-12-06
+[cashbook] Cashbook · Money & Treasury · Updated 2026-12-07
 Subtitle: Tracks real-money balances across company tills, bank locations, and party accounts with multi-currency FX lots.
 Overview: Manages cashbooks, physical or logical cash locations, and currency bundles for the company, customers, couriers, suppliers, and investors. Records deposits, withdrawals, and point-to-point or cross-currency transfers with server-resolved books exchange rates and an immutable movement ledger.
 Tech Stack: Vue 3.5, Quasar 2, TypeScript, Pinia, TanStack Query, Supabase, PostgreSQL
 
 ----------------------------------------------------------------------------
 
-[investor-capital-portal] Investor Capital & Portal · People · Updated 2026-12-06
+[investor-capital-portal] Investor Capital & Portal · People · Updated 2026-12-07
 Subtitle: Tracks capital partners, deposits and withdrawals, shipment cost-share allocations, and a scoped external investor portal.
 Overview: Pairs internal capital-partner administration with a read-only external Investor Portal. Records investor capital ledger transactions, assigns per-shipment cost-share percentages, calculates realized shipment profit shares, and lets linked investor logins view their portfolio, allocations, and activity without accessing internal operations.
 Tech Stack: Vue 3.5, Quasar 2, TypeScript, Pinia, TanStack Query, Supabase, PostgreSQL
 
 ----------------------------------------------------------------------------
 
-[proxy-billing-settlement] Proxy Billing & Profit-Share · Proxy Purchase · Updated 2026-12-06
+[proxy-billing-settlement] Proxy Billing & Profit-Share · Proxy Purchase · Updated 2026-12-07
 Subtitle: Reconciles multi-currency Store AP, Cargo AP, customer AR invoices in BDT with profit-rate markup, and profit-share reporting.
 Overview: Closes the financial loop across Proxy Purchase on the shared money kernel. Tracks Store AP bills and store extras in origin currency, Cargo AP bills per flight, BDT customer AR and cargo bills with profit-rate markup and remainder tracking, AR credit notes, and stale-aware billing/profit snapshots.
 Tech Stack: Vue 3.5, Quasar 2, TypeScript, Pinia, TanStack Query, Supabase, PostgreSQL
 
 ----------------------------------------------------------------------------
 
-[thrift-courier-ledger] Courier & Ledger · Thrift Vertical · Updated 2026-12-06
+[thrift-courier-ledger] Courier & Ledger · Thrift Vertical · Updated 2026-12-07
 Subtitle: System and tenant-custom courier providers for online COD orders alongside a read-only thrift accounting ledger.
 Overview: Manages thrift-specific courier providers (read-only system defaults plus custom tenant couriers) for online COD fulfillment, paired with a read-only, date- and type-filterable thrift financial ledger isolated from the wholesale cashbook.
 Tech Stack: Vue 3.5, Quasar 2, TypeScript, TanStack Query, Supabase, PostgreSQL
 
 ----------------------------------------------------------------------------
 
-[end-customers] End Customers · People · Updated 2026-12-06
+[end-customers] End Customers · People · Updated 2026-12-07
 Subtitle: Manages saved delivery recipient profiles—names, primary and secondary phones, districts, and street addresses—for retail and dropship orders.
 Overview: Maintains reusable end-customer delivery profiles separate from B2B accounts-receivable customer groups. Supports fast search by name, phone, district, or address, parent-tenant filtering across child brands, and one-click phone copy in a read-only detail drawer.
 Tech Stack: Vue 3.5, Quasar 2, TypeScript, Pinia, TanStack Query, Supabase, PostgreSQL
 
 ----------------------------------------------------------------------------
 
-[reporting-treasury] Reports & Treasury · Money & Treasury · Updated 2026-12-06
+[reporting-treasury] Reports & Treasury · Money & Treasury · Updated 2026-12-07
 Subtitle: Reconciles shipment profitability, sales invoices, customer dues, and cash-in across the entire company.
 Overview: Provides executive and finance reporting desks covering shipment-level revenue and profit, the issued invoice book, customer dues and payment history, actual cash-in by method, and monthly owner snapshots.
 Tech Stack: Vue 3.5, Quasar 2, TypeScript, Pinia, TanStack Query, Supabase, PostgreSQL
 
 ----------------------------------------------------------------------------
 
-[thrift-reports-settings] Thrift Reports & Settings · Thrift Vertical · Updated 2026-12-06
+[thrift-reports-settings] Thrift Reports & Settings · Thrift Vertical · Updated 2026-12-07
 Subtitle: Question-driven earnings, COD receivable, and per-shipment P&L reports paired with thrift costing and return defaults.
 Overview: Provides thrift-specific financial visibility and configuration outside the wholesale P&L kernel. Includes a question-driven reports hub (period earnings, open COD receivables, and per-shipment profitability), a live shop-glance strip, tenant-level registration/return defaults, per-unit hand-tag and sticker cost settings, and reference currencies.
 Tech Stack: Vue 3.5, Quasar 2, TypeScript, TanStack Query, Supabase, PostgreSQL
 
 ----------------------------------------------------------------------------
 
-[inbound-shipments] Inbound Shipments · Procurement & Stock · Updated 2026-12-06
+[inbound-shipments] Inbound Shipments · Procurement & Stock · Updated 2026-12-07
 Subtitle: Manages import shipments from vendor order manifest and transit tracking to warehouse receiving, outcome splits, and vendor returns.
 Overview: Runs the full inbound procurement lifecycle from ordered manifests and multi-stage transit tracking to warehouse put-away. Enforces exact quantity reconciliation on arrival by splitting ordered lines into sellable stock, damaged goods, missing units, or vendor discounts before posting lots into warehouse bins.
 Tech Stack: Vue 3.5, Quasar 2, TypeScript, Pinia, TanStack Query, Supabase, PostgreSQL
 
 ----------------------------------------------------------------------------
 
-[landed-cost-fx] Landed Cost & FX · Procurement & Stock · Updated 2026-12-06
+[landed-cost-fx] Landed Cost & FX · Procurement & Stock · Updated 2026-12-07
 Subtitle: Derives weighted foreign exchange rates from settled payables and stamps true BDT unit costs across six cost buckets.
 Overview: Calculates defensible BDT unit costs on every imported SKU by pooling capitalizable costs across material, freight, customs, handling, finance, and other buckets. Derives weighted FX rates directly from settled accounts-payable payments, locks cost inputs on issue, and restamps warehouse lots whenever payments or credit notes settle.
 Tech Stack: Vue 3.5, Quasar 2, TypeScript, Pinia, TanStack Query, Supabase, PostgreSQL
 
 ----------------------------------------------------------------------------
 
-[global-stock-atp] Global Stock & ATP · Procurement & Stock · Updated 2026-12-06
+[global-stock-atp] Global Stock & ATP · Procurement & Stock · Updated 2026-12-07
 Subtitle: Maintains a single parent-owned warehouse inventory pool across hierarchical bins with audited stock movements and zero-overselling availability checks.
 Overview: Unifies warehouse inventory, bin locations, and Available-to-Promise (ATP) stock checks across wholesale and dropship sales channels. Tracks every lot from inbound put-away through bin transfers, grade changes, physical cycle counts, and FIFO bill deductions on one append-only movement ledger.
 Tech Stack: Vue 3.5, Quasar 2, TypeScript, Pinia, TanStack Query, Supabase, PostgreSQL
 
 ----------------------------------------------------------------------------
 
-[tags] Tags · Procurement & Stock · Updated 2026-12-06
+[tags] Tags · Procurement & Stock · Updated 2026-12-07
 Subtitle: Provides a category-scoped taxonomy for warehouse stock grades, lot condition labels, and operational classifications.
 Overview: Manages structured tag categories and reusable labels scoped by module and domain code. Powers warehouse stock grading, grade-change stock movements, and return disposition workflows from a single database-backed taxonomy with deduplicated client caching.
 Tech Stack: Vue 3.5, Quasar 2, TypeScript, Pinia, Supabase, PostgreSQL
@@ -488,62 +516,81 @@ Tech Stack: Vue 3.5, Quasar 2, TypeScript, Pinia, Supabase, PostgreSQL
 
 [portfolio-astro] Portfolio Astro · Web Architecture & UI · 2026 — Present · Active Production · Updated 2026-12-07
 Role: Sole Author & Architect
-Subtitle: Editorial stationery portfolio and multi-perspective case-study engine with hierarchical project topology and automated CV sync.
-Overview: Architected a static editorial portfolio and hierarchical case-study platform delivering 64+ project pages and 4 audience-tailored homepage modes with minimal client JavaScript, using Astro 7, Zod-validated content collections, and automated CV-export pipelines.
+Subtitle: Multi-perspective personal portfolio and structured case-study platform built with static Astro and build-time schema validation.
+Overview: Designed and built a fast static portfolio serving four distinct audience modes (Developer, Educator, Researcher, Stories) and 64+ project case studies from one codebase, using Astro 7, Zod content validation, and automated master-CV export scripts.
 Contribution: Sole Author & Architect | owner | scratch | lead
-  Designed and built the entire portfolio platform from scratch—spanning the editorial stationery design system, 4-mode homepage, Zod-validated project hierarchy, and automated master CV generator.
-  - Scope: Editorial stationery design system with Light/Dark themes and four audience-specific homepage perspective modes
-  - Scope: Schema-validated project topology supporting standalone apps as well as multi-tier suite, module, and submodule trees
-  - Scope: Interactive command palette, client-side view transitions, and progressive Mermaid architecture diagram rendering
-  - Scope: Automated build-time scripts for master CV text generation and media orientation/aspect-ratio syncing
-Problem: Most developer portfolios suffer from two flaws: they present a single generic pitch regardless of whether the visitor is an engineering recruiter, an academic lab, or a teaching coordinator, and their resume/CV documents quickly drift out of sync with the actual projects on the site.
-Key Outcomes / Benefit Matrix:
-  - Engineering Recruiter / Hiring Manager — Unclear personal ownership and buried impact metrics in long project writeups: Every case study leads with role, ownership badge, Google XYZ summary, personal vs. product KPI pills, and structured decision trade-offs. [Recruiter triage clarity: Unstructured prose cards -> Standardized XYZ + ownership schema (designed)]
-  - Multi-Disciplinary Reviewer — One homepage pitch mixes software engineering, STEM teaching, and ML research together: A 4-tab homepage switcher (Developer, Educator, Researcher, Stories & Gallery) tailors the hero, color palette, and sections via shareable URL query modes. [Audience-tailored entry: Single static landing view -> 4 URL-synced perspective modes (designed)]
-  - Portfolio Maintainer — Master CV text and media metadata falling behind whenever a new project or role is added: Automated export and media-sync scripts compile all typed content collections into the master CV and validate image dimensions before build. [CV-to-site parity: Manual duplicate edits -> 1-command automated sync (measured)]
+  Designed and built the entire site from scratch—from the design tokens and four-mode homepage to the case-study engine and automated CV export.
+  - Scope: Warm paper-and-ink design system with Light/Dark themes and four URL-synced homepage modes
+  - Scope: Unified case-study layout supporting both standalone apps and multi-tier module trees
+  - Scope: Keyboard-first command palette, work category filters, and lazy-loaded Mermaid diagrams
+  - Scope: Automated build scripts to export the plain-text master CV and sync image aspect ratios
+Problem: One static homepage cannot speak clearly to an engineering hiring manager, a graduate research lab, and a STEM teaching coordinator at the same time—and maintaining separate resume text alongside web pages inevitably causes dates, counts, and descriptions to drift.
 Impact:
-  - Platform Scale: 20 Routes · 68 Components — Static multi-page site covering work case studies, career timeline, academic transcripts, ML thesis benchmarks, galleries, and civic archive.
-  - Audience Adaptation: 4 Shareable Perspective Modes — URL-synced Developer, Educator, Researcher, and Stories modes adapt hero copy, backdrop tokens, color washes, and page sections.
-  - Structured Content: 7 Typed Content Collections — Build-time Zod schemas validate every project, narrative, architecture spec, value canvas, and catalog link before deployment.
-  - Single Source of Truth: Automated Master CV Export — One command compiles all career, project, education, and research records into an AI-ready plain-text master CV.
+  - Site Footprint: 20 Routes · 68 Components — Covers work case studies, career timeline, academic transcripts, ML thesis benchmarks, photo galleries, and civic archive.
+  - Audience Framing: 4 Shareable Modes — URL query modes (?mode=developer, educator, researcher, stories) tailor the hero, palette wash, and visible sections on load.
+  - Content Integrity: 7 Typed Collections — Build-time Zod schemas catch missing fields, broken catalog links, or invalid dates before deployment.
+  - CV Parity: 1-Command Export — Compiles all verified projects, roles, degrees, and research entries into a plain-text master CV automatically.
 Key Technical Decisions:
-  - Built on static Astro 7 with scoped CSS custom properties and lightweight progressive-enhancement scripts, lazy-loading Mermaid only on pages with diagrams.
-  - Separated project topology into a central catalog registry and split case-study data into typed sidecars (metadata, narrative, architecture, value canvas, and markdown body) validated by Zod at build time.
-  - Created a build-time Node export script that reads the exact same content collections and catalog hierarchy to generate the master CV text file.
+  - Built on static Astro 7 with scoped CSS custom properties and small progressive-enhancement scripts, lazy-loading Mermaid only on pages that actually contain diagrams.
+  - Separated project hierarchy into a central catalog file and made sidecar files modular—so standalone builds use only metadata, lean decisions, and markdown prose, while multi-module suites opt into architecture and value-canvas layers.
+  - Wrote build-time Node and Python scripts that compile the master CV directly from the content collections and update image dimensions before build.
 Tech Stack: Astro 7, TypeScript, Zod, CSS Custom Properties, Cloudflare Pages, Wrangler
 Links: liveDemo: https://marceldavidbaroi.pages.dev · github: https://github.com/marceldavidbaroi/portfolio-astro
 
 ----------------------------------------------------------------------------
 
-[wholesale] Wholesale · Shop & Order · Updated 2026-12-06
+[wholesale] Wholesale · Shop & Order · Updated 2026-12-07
 Subtitle: Composes and issues B2B and walk-in wholesale bills from parent warehouse stock with take, condition, and FIFO fulfillment.
 Overview: Powers in-hand B2B trade and counter sales on top of the shared warehouse and money engines. Supports take (credit), condition (consignment), and walk-in billing, converts storefront catalog orders into issued bills with FIFO lot deduction, and keeps unpaid condition stock separate from recognized sales.
 Tech Stack: Vue 3.5, Quasar 2, TypeScript, Pinia, TanStack Query, Supabase, PostgreSQL
 
 ----------------------------------------------------------------------------
 
-[dropship-settlement] Dropship & Settlement · Shop & Order · Updated 2026-12-06
+[dropship-settlement] Dropship & Settlement · Shop & Order · Updated 2026-12-07
 Subtitle: Coordinates dropshipper ordering, supplier fulfillment, end-customer COD delivery, and courier remittance settlement without mixing COD face into B2B sales.
 Overview: Connects four distinct parties—dropshipper, supplier, end customer, and courier—across one fulfillment and settlement pipeline. Enforces recipient phone verification before stock picking, separates the dropshipper's wholesale bill from the end customer's COD face, and routes net courier remittances into B2B bill settlement and dropshipper profit payouts.
 Tech Stack: Vue 3.5, Quasar 2, TypeScript, Pinia, TanStack Query, Supabase, PostgreSQL
 
 ----------------------------------------------------------------------------
 
-[product-catalog] Product Catalog · Shop & Order · Updated 2026-12-06
+[supercards] Supercards · Multi-Tenant SaaS Suite · Active Production · Updated 2026-12-08
+Subtitle: Multi-tenant SaaS application suite built with a Quasar/Vue SPA frontend and modular Laravel backend packages.
+Overview: Modular multi-tenant SaaS platform spanning workspace collaboration, accounting & Canadian payroll, e-commerce, scheduling, school billing, and operational tooling.
+Contribution: Contributor | contributor
+  Contributed to selected modules across the Supercards suite (specific module case studies to be added).
+Engineering Improvements:
+  - Module contributions (pending details): Specific module contributions to be documented
+Tech Stack: Vue, Quasar, Laravel, MySQL, MongoDB
+
+----------------------------------------------------------------------------
+
+[legacy-supercards] Legacy Supercards · Legacy SaaS Platform · Archived · Updated 2026-12-08
+Role: Software Engineer · Proficient Information Systems
+Subtitle: Legacy multi-module Quasar/Vue SaaS platform at Proficient Information Systems.
+Overview: Legacy multi-tenant SaaS platform built at Proficient Information Systems with Quasar/Vue modules spanning finance, workspace operations, and internal tooling.
+Contribution: Contributor | contributor
+  Built, refactored, and contributed to selected modules in the legacy Supercards platform at Proficient Information Systems (details to be added).
+Engineering Improvements:
+  - Module contributions (pending details): Specific built, refactored, and fixed modules to be documented
+Tech Stack: Vue, Quasar
+
+----------------------------------------------------------------------------
+
+[product-catalog] Product Catalog · Shop & Order · Updated 2026-12-07
 Subtitle: Maintains a parent-scoped master SKU, brand, and category catalog shared across wholesale, procurement, and storefront channels.
 Overview: Centralizes master product records, barcodes, brand and category taxonomies, package weights, and currency-paired reference pricing at the parent company level. Supports cursor-paginated catalog search, bulk CSV/Excel sheet imports, and shared visibility across child brands and sales desks without duplicating SKUs or mixing catalog metadata with live warehouse stock.
 Tech Stack: Vue 3.5, Quasar 2, TypeScript, Pinia, TanStack Query, Supabase, PostgreSQL
 
 ----------------------------------------------------------------------------
 
-[product-based-costing] Product-Based Costing (PBC) · Shop & Order · Updated 2026-12-06
+[product-based-costing] Product-Based Costing (PBC) · Shop & Order · Updated 2026-12-07
 Subtitle: Quotes and costs pre-order catalog SKUs before inventory arrives, handing confirmed demand to procurement and tracking shortfalls in a backlog.
 Overview: Builds pre-order costing files linked directly to master catalog SKUs with multi-currency FX rates, package-weight cargo math, and configurable offer formulas. Locks confirmed demand onto the procurement desk without creating sellable warehouse stock until inbound shipments arrive, and captures unfulfilled shortfalls into a reusable backlog.
 Tech Stack: Vue 3.5, Quasar 2, TypeScript, Pinia, TanStack Query, Supabase, PostgreSQL
 
 ----------------------------------------------------------------------------
 
-[preorder-costing] Pre-Order Costing File · Shop & Order · Updated 2026-12-06
+[preorder-costing] Pre-Order Costing File · Shop & Order · Updated 2026-12-07
 Subtitle: Prepares URL-sourced pre-order costing sheets across Admin, Staff, Viewer, and Customer roles with tiered cargo rates and customer-facing offer views.
 Overview: Manages standalone pre-order costing files for custom or website-sourced items outside the master SKU catalog. Supports 1kg/2kg tiered cargo rates, FX conversion, admin and customer profit margins, per-file viewer access grants, and dedicated storefront offer previews for customers.
 Tech Stack: Vue 3.5, Quasar 2, TypeScript, Pinia, TanStack Query, Supabase, PostgreSQL

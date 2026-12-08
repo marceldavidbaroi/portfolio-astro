@@ -1,0 +1,97 @@
+{
+  "problem": {
+    "statement": "Teams could only award bounties one person at a time and view a static leaderboard, making batch recognition slow and preventing managers from analyzing performance across custom date ranges, stars, or exported spreadsheets.",
+    "evidence": "internal-use",
+    "whoHurts": ["Team leads", "Tenant admins", "Team members"]
+  },
+  "benefitMatrix": [
+    {
+      "persona": "Team Lead / Manager",
+      "pain": "Awarding the same recognition to multiple collaborators required repeating the form for every person.",
+      "before": "Single-recipient bounty form with manual re-entry per teammate.",
+      "after": "Multi-user selector with project-scoped teammate filtering, confirmation summary, and per-recipient failure feedback.",
+      "measure": {
+        "metric": "Recipients per submission",
+        "from": "1 user",
+        "to": "Multi-user batch",
+        "proof": "designed"
+      },
+      "attribution": "personal",
+      "feature": ["Award Bounty"]
+    },
+    {
+      "persona": "Tenant Owner / Admin",
+      "pain": "Leaderboard views lacked flexible date windows, star breakdowns, and spreadsheet exports for reviews.",
+      "before": "Fixed monthly view with no CSV export or multi-month position tracking.",
+      "after": "Preset and day-level custom date filters, Points/Stars/Position modes, full-list pagination, and one-click CSV export.",
+      "measure": {
+        "metric": "Leaderboard reporting modes",
+        "from": "Single points view",
+        "to": "3 modes + CSV export",
+        "proof": "designed"
+      },
+      "attribution": "personal",
+      "feature": ["Leaderboard Analytics"]
+    },
+    {
+      "persona": "Team Member",
+      "pain": "Personal standing and recent bounty changes were not immediately visible without navigating into the full module.",
+      "before": "Dashboard omitted the logged-in user's rank and stale leaderboard rows lingered after 10-minute edits.",
+      "after": "Dashboard leaderboard shows the user's rank and top-3 medals, while edits and deletes refresh rankings immediately.",
+      "measure": {
+        "metric": "Leaderboard freshness",
+        "from": "Manual reload after edit",
+        "to": "Immediate post-mutation sync",
+        "proof": "designed"
+      },
+      "attribution": "personal",
+      "feature": ["Dashboard Integration", "Reactivity"]
+    }
+  ],
+  "improvements": [
+    {
+      "area": "Leaderboard filtering & reporting",
+      "before": "Single static leaderboard view without custom day ranges, star mode, or export.",
+      "after": "Preset + day-level From/To date filters, Points/Stars/Position modes, and CSV export.",
+      "how": "Built a unified period filter with date-range validation, dynamic day-count calculation, and full-dataset CSV generation.",
+      "attribution": "personal"
+    },
+    {
+      "area": "Multi-user bounty awarding",
+      "before": "One recipient per submission and no guard against zero-point awards.",
+      "after": "Batch multi-user selection with positive-point validation and partial-failure reporting.",
+      "how": "Added project-filtered multi-select, confirmation dialog listing recipients, and per-item balance reconciliation.",
+      "attribution": "personal"
+    },
+    {
+      "area": "Leaderboard visibility & reactivity",
+      "before": "Tenant admins lacked full pagination, tied ranks rendered inconsistently, and edits left stale ranks.",
+      "after": "Role-gated full leaderboard pagination, accurate tie-rank display, and immediate refresh on create/update/delete.",
+      "how": "Added tenant owner/admin access checks and triggered leaderboard and balance sync after mutations.",
+      "attribution": "personal"
+    }
+  ],
+  "keyDecisions": [
+    {
+      "challenge": "Month-only filters could not isolate mid-month sprints or specific review windows, and invalid ranges caused bad queries.",
+      "decision": "Added day-level From/To selectors with leap-year-aware day options and client-side validation blocking queries when To precedes From.",
+      "outcome": "Managers can slice any exact date window without triggering invalid backend requests."
+    },
+    {
+      "challenge": "CSV export needed all matching leaderboard entries, not just the 10 rows currently visible on screen.",
+      "decision": "Triggered a dedicated full-dataset leaderboard fetch using the active date range, mode, and total count, then escaped and streamed CSV client-side.",
+      "outcome": "Admins export complete, mode-accurate spreadsheets with one click without changing their current page."
+    },
+    {
+      "challenge": "Position-over-time mode is meaningless within a single month, while Stars mode needed clear zero-state handling.",
+      "decision": "Hid the Position toggle automatically when From and To fall in the same month, and standardized star rendering across leaderboard rows.",
+      "outcome": "Users only see valid analytical modes for their selected date range."
+    }
+  ],
+  "securityReliability": [
+    "Enforces positive bounty point validation (> 0) and project-permitted tag scoping before submission.",
+    "Restricts edit and delete actions on given bounties to a 10-minute window after creation.",
+    "Gates full leaderboard pagination to tenant owners, tenant admins, and authorized reviewers.",
+    "Prevents duplicate drill-down requests with an in-flight click lock during user bounty detail loading."
+  ]
+}

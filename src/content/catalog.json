@@ -331,6 +331,474 @@
       "featured": false,
       "showInWorkGrid": true,
       "children": []
+    },
+    {
+      "slug": "supercards",
+      "featured": false,
+      "showInWorkGrid": true,
+      "children": [
+        {
+          "group": "Core Platform & Auth",
+          "items": [
+            {
+              "inline": true,
+              "id": "auth-accounts",
+              "title": "Core Auth, OAuth & Permissions",
+              "summary": "Multi-tenant accounts, REST auth API, OAuth server, access tokens, and tenant RBAC."
+            },
+            {
+              "inline": true,
+              "id": "tenant-management",
+              "title": "Tenant Management & Custom Domains",
+              "summary": "Tenants, branches, custom domain routing, and tenant-scoped OAuth credentials."
+            },
+            {
+              "inline": true,
+              "id": "ui-kit-design-system",
+              "title": "UI Kit & Shared Components",
+              "summary": "Reusable Quasar/Vue UI kit, menu system, editors, form builder, and attachment previewer."
+            },
+            {
+              "inline": true,
+              "id": "view-manager-tags",
+              "title": "View Manager, Tags & Custom Fields",
+              "summary": "Saved board views, tag categories, permissioned tag assignments, and dynamic fields."
+            },
+            {
+              "inline": true,
+              "id": "global-search-webhooks",
+              "title": "Global Search, Webhooks & Event Broker",
+              "summary": "Cross-module search, webhook ingress/settings, outbound mail, and RabbitMQ event broker."
+            }
+          ]
+        },
+        {
+          "group": "Workspace & Collaboration",
+          "items": [
+            {
+              "inline": true,
+              "id": "task-manager",
+              "title": "Task Management",
+              "summary": "Cards, task lists, tree views, comments, attachments, and card duplication workflows."
+            },
+            {
+              "inline": true,
+              "id": "notes",
+              "title": "Notes",
+              "summary": "Hierarchical notes workspace backed by cards."
+            },
+            {
+              "inline": true,
+              "id": "chat",
+              "title": "Chat & Rocket.Chat Integration",
+              "summary": "Channels and direct messages over chat cards plus Rocket.Chat integration."
+            },
+            {
+              "inline": true,
+              "id": "inbox",
+              "title": "Inbox",
+              "summary": "Per-user inbox with real-time broadcast notifications."
+            },
+            {
+              "inline": true,
+              "id": "file-management",
+              "title": "Files & Merged Drives",
+              "summary": "Folder/file browser and Google Drive / OneDrive connected files."
+            },
+            {
+              "inline": true,
+              "id": "myoffice",
+              "title": "Office Assistant (MyOffice)",
+              "summary": "Leave balances, applications, holidays, team directory, and announcements."
+            },
+            {
+              "inline": true,
+              "id": "klock-in",
+              "title": "Klock-in (Time Tracking)",
+              "summary": "Work attendance, activity timers, and time entries."
+            },
+            {
+              "inline": true,
+              "id": "office-bounty",
+              "title": "Office Bounty",
+              "summary": "Awards, allocations, and team leaderboards."
+            }
+          ]
+        },
+        {
+          "group": "Scheduling & Services",
+          "items": [
+            {
+              "inline": true,
+              "id": "meetnsync",
+              "title": "Meet N Sync",
+              "summary": "Meetings, standups, workshops, invitations, and public booking pages."
+            },
+            {
+              "inline": true,
+              "id": "services",
+              "title": "Services & Professional Directory",
+              "summary": "Professionals, assistants, appointment administration, and public directory."
+            },
+            {
+              "inline": true,
+              "id": "service-desk",
+              "title": "Service Desk & AI Agent",
+              "summary": "Support tickets, help widget, and scoped read-only context API for AI agents."
+            },
+            {
+              "inline": true,
+              "id": "job-hunt",
+              "title": "Job Hunt ATS",
+              "summary": "Applicant tracking with jobs as cards and profile snapshots."
+            }
+          ]
+        },
+        {
+          "group": "Finance & Operations",
+          "items": [
+            {
+              "inline": true,
+              "id": "pennyperfect",
+              "title": "PennyPerfect Accounting & GL",
+              "summary": "Chart of accounts, transactions, general ledger, balance sheet, income statement, and reports."
+            },
+            {
+              "inline": true,
+              "id": "pennyperfect-payroll",
+              "title": "PennyPerfect Canadian & Ontario Payroll",
+              "summary": "Employees, pay runs, stubs, federal CPP/EI/tax, and Ontario provincial compliance."
+            },
+            {
+              "inline": true,
+              "id": "inventory",
+              "title": "Warehouse Inventory",
+              "summary": "Vendors, products, lots, bins, orders, invoices, and returns."
+            },
+            {
+              "inline": true,
+              "id": "quickbooks-web-connector",
+              "title": "QuickBooks Web Connector",
+              "summary": "QuickBooks desktop synchronization bridge."
+            }
+          ]
+        },
+        {
+          "group": "Commerce, Sites & Education",
+          "items": [
+            {
+              "inline": true,
+              "id": "ecommerce",
+              "title": "E-Commerce, Storefront & Live Auctions",
+              "summary": "Products, stores, cart, checkout/orders, shipping, promotions, reviews, and live auctions."
+            },
+            {
+              "inline": true,
+              "id": "sites-cms",
+              "title": "Sites, Website CMS & DocStash",
+              "summary": "Sites shell, hybrid section website CMS, and DocStash document site management."
+            },
+            {
+              "inline": true,
+              "id": "scholaris",
+              "title": "Scholaris",
+              "summary": "School fee management, student billing, backoffice, and cross-school parent portal."
+            },
+            {
+              "inline": true,
+              "id": "marketing",
+              "title": "Campaign Planner (Marketing)",
+              "summary": "Marketing campaign planning with Meta and Google Ads imports."
+            },
+            {
+              "inline": true,
+              "id": "tools",
+              "title": "Operational Tools",
+              "summary": "Database stats, Laravel error logs, and Docker stack diagnostics."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "legacy-supercards",
+      "featured": false,
+      "showInWorkGrid": true,
+      "children": [
+        {
+          "group": "Built / Major Ownership",
+          "items": [
+            {
+              "slug": "legacy-supercards-bounty",
+              "showInWorkGrid": false,
+              "children": []
+            },
+            {
+              "slug": "legacy-supercards-doc-stash",
+              "showInWorkGrid": false,
+              "children": []
+            },
+            {
+              "slug": "legacy-supercards-loan",
+              "showInWorkGrid": false,
+              "children": [
+                {
+                  "group": "Submodules",
+                  "items": [
+                    {
+                      "slug": "legacy-supercards-loan-setup",
+                      "showInWorkGrid": false,
+                      "children": []
+                    },
+                    {
+                      "slug": "legacy-supercards-loan-origination",
+                      "showInWorkGrid": false,
+                      "children": []
+                    },
+                    {
+                      "slug": "legacy-supercards-loan-collections",
+                      "showInWorkGrid": false,
+                      "children": []
+                    },
+                    {
+                      "slug": "legacy-supercards-loan-reporting",
+                      "showInWorkGrid": false,
+                      "children": []
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "slug": "legacy-supercards-penny-perfect",
+              "showInWorkGrid": false,
+              "children": []
+            },
+            {
+              "slug": "legacy-supercards-quiz",
+              "showInWorkGrid": false,
+              "children": []
+            }
+          ]
+        },
+        {
+          "group": "Contributed / Fixes",
+          "items": [
+            {
+              "slug": "legacy-supercards-dashboard",
+              "showInWorkGrid": false,
+              "children": []
+            },
+            {
+              "slug": "legacy-supercards-meetings",
+              "showInWorkGrid": false,
+              "children": []
+            },
+            {
+              "slug": "legacy-supercards-tasks",
+              "showInWorkGrid": false,
+              "children": []
+            }
+          ]
+        },
+        {
+          "group": "Other Platform Modules",
+          "items": [
+            {
+              "inline": true,
+              "id": "auth",
+              "title": "Auth",
+              "summary": "Authentication module (`auth`)."
+            },
+            {
+              "inline": true,
+              "id": "register",
+              "title": "Register",
+              "summary": "User and workspace registration module (`register`)."
+            },
+            {
+              "inline": true,
+              "id": "tenants",
+              "title": "Tenants",
+              "summary": "Multi-tenant workspace management module (`tenants`)."
+            },
+            {
+              "inline": true,
+              "id": "roles-and-permissions",
+              "title": "Roles & Permissions",
+              "summary": "Role-based permission definitions (`rolesAndPermissions`)."
+            },
+            {
+              "inline": true,
+              "id": "user-access",
+              "title": "User Access",
+              "summary": "User access control module (`userAccess`)."
+            },
+            {
+              "inline": true,
+              "id": "user-permissions",
+              "title": "User Permissions",
+              "summary": "Per-user permission management (`userPermissions`)."
+            },
+            {
+              "inline": true,
+              "id": "account-connections",
+              "title": "Account Connections",
+              "summary": "External account connections module (`accountConnections`)."
+            },
+            {
+              "inline": true,
+              "id": "settings",
+              "title": "Settings",
+              "summary": "Application and tenant settings module (`settings`)."
+            },
+            {
+              "inline": true,
+              "id": "crud-builder",
+              "title": "CRUD Builder",
+              "summary": "Dynamic CRUD scaffolding module (`crudBuilder`)."
+            },
+            {
+              "inline": true,
+              "id": "webhook",
+              "title": "Webhook",
+              "summary": "Webhook configuration and delivery module (`webhook`)."
+            },
+            {
+              "inline": true,
+              "id": "projects",
+              "title": "Projects",
+              "summary": "Project management module (`projects`)."
+            },
+            {
+              "inline": true,
+              "id": "chats",
+              "title": "Chats",
+              "summary": "Messaging and chat module (`chats`)."
+            },
+            {
+              "inline": true,
+              "id": "inboxs",
+              "title": "Inbox",
+              "summary": "User inbox module (`inboxs`)."
+            },
+            {
+              "inline": true,
+              "id": "notepad-widget",
+              "title": "Notepad Widget",
+              "summary": "Workspace notepad widget module (`notepadWidget`)."
+            },
+            {
+              "inline": true,
+              "id": "activity",
+              "title": "Activity",
+              "summary": "Activity feed and audit tracking module (`activity`)."
+            },
+            {
+              "inline": true,
+              "id": "events",
+              "title": "Events",
+              "summary": "Events and scheduling module (`events`)."
+            },
+            {
+              "inline": true,
+              "id": "notification-event",
+              "title": "Notification Event",
+              "summary": "Notification event handling module (`NotiicationEvent`)."
+            },
+            {
+              "inline": true,
+              "id": "tags",
+              "title": "Tags",
+              "summary": "Tagging and categorization module (`tags`)."
+            },
+            {
+              "inline": true,
+              "id": "team-app",
+              "title": "Team App",
+              "summary": "Team directory and collaboration module (`teamApp`)."
+            },
+            {
+              "inline": true,
+              "id": "klockins",
+              "title": "Klock-ins",
+              "summary": "Attendance and time-tracking module (`klockins`)."
+            },
+            {
+              "inline": true,
+              "id": "leave-records",
+              "title": "Leave Records",
+              "summary": "Employee leave tracking module (`leaveRecords`)."
+            },
+            {
+              "inline": true,
+              "id": "tracking-locations",
+              "title": "Tracking Locations",
+              "summary": "Location tracking module (`trackingLocations`)."
+            },
+            {
+              "inline": true,
+              "id": "subscriptions",
+              "title": "Subscriptions",
+              "summary": "Subscription and billing plans module (`subscriptions`)."
+            },
+            {
+              "inline": true,
+              "id": "reports",
+              "title": "Reports",
+              "summary": "Reporting and analytics module (`reports`)."
+            },
+            {
+              "inline": true,
+              "id": "products",
+              "title": "Products",
+              "summary": "Product catalog module (`products`)."
+            },
+            {
+              "inline": true,
+              "id": "product-categories",
+              "title": "Product Categories",
+              "summary": "Product category management module (`productCategories`)."
+            },
+            {
+              "inline": true,
+              "id": "product-site-seo",
+              "title": "Product Site SEO",
+              "summary": "Product and storefront SEO module (`productSiteSeo`)."
+            },
+            {
+              "inline": true,
+              "id": "customer",
+              "title": "Customer",
+              "summary": "Customer management module (`customer`)."
+            },
+            {
+              "inline": true,
+              "id": "contacts",
+              "title": "Contacts",
+              "summary": "Contacts directory module (`contacts`)."
+            },
+            {
+              "inline": true,
+              "id": "help-doc",
+              "title": "HelpDoc",
+              "summary": "Help documentation module (`HelpDoc`)."
+            },
+            {
+              "inline": true,
+              "id": "support",
+              "title": "Support",
+              "summary": "Customer support module (`support`)."
+            },
+            {
+              "inline": true,
+              "id": "release-planning",
+              "title": "Release Planning",
+              "summary": "Release planning module (`releasePlanning`, also under `packages/release-planning`)."
+            }
+          ]
+        }
+      ]
     }
   ]
 }

@@ -1,0 +1,69 @@
+{
+  "problem": {
+    "statement": "Team members lacked quick access to their starred and followed tasks, personal bounty leaderboard standing, and daily team availability on the main landing screen, while repeated navigation triggered duplicate API requests.",
+    "evidence": "internal-use",
+    "whoHurts": ["Team members", "Team leads", "Managers"]
+  },
+  "benefitMatrix": [
+    {
+      "persona": "Team Member",
+      "pain": "Finding starred or followed tasks and checking personal bounty rank required navigating into separate modules.",
+      "before": "No starred/followed task lists or personal bounty position on the home dashboard.",
+      "after": "Paginated Starred and Followed task panels with quick unstar/unfollow actions plus a pinned personal rank row with medals and rank deltas.",
+      "measure": {
+        "metric": "Home-screen visibility",
+        "from": "Separate module lookups",
+        "to": "Single-screen summary",
+        "proof": "designed"
+      },
+      "attribution": "personal",
+      "feature": ["Starred & Followed Tasks", "Bounty Leaderboard"]
+    },
+    {
+      "persona": "Team Lead / Manager",
+      "pain": "Checking who was active and how many hours teammates logged today vs. yesterday required opening time-tracking views.",
+      "before": "Static team list without today/yesterday availability hours or backend-synced active status.",
+      "after": "Per-user today and yesterday availability hours and live backend active status directly on the dashboard.",
+      "measure": {
+        "metric": "Availability visibility",
+        "from": "No daily hour breakdown",
+        "to": "Today & yesterday hours + live status",
+        "proof": "designed"
+      },
+      "attribution": "personal",
+      "feature": ["Team Availability"]
+    }
+  ],
+  "improvements": [
+    {
+      "area": "Personal task & bounty widgets",
+      "before": "Dashboard lacked starred/followed task lists and personal office bounty standing.",
+      "after": "Paginated Starred and Followed task lists with unstar/unfollow actions, plus top-3 medals, rank-change deltas, and pinned user rank.",
+      "how": "Added dedicated paginated lists and integrated the updated bounty leaderboard response with medal assets and rank-change badges.",
+      "attribution": "personal"
+    },
+    {
+      "area": "Team availability & request efficiency",
+      "before": "Repeated dashboard navigation fired duplicate API calls, active status drifted, and scroll areas had fixed heights.",
+      "after": "Deduplicated dashboard fetches on navigation, synced active status from the backend on login, added today/yesterday hours, and dynamic scroll heights.",
+      "how": "Guarded mount/navigation data fetches, wired backend active-status sync, and fixed announcement countdown unit suffixes.",
+      "attribution": "personal"
+    }
+  ],
+  "keyDecisions": [
+    {
+      "challenge": "Navigating back and forth to the dashboard triggered redundant API calls while login status could go stale.",
+      "decision": "Consolidated dashboard fetch triggers on navigation and synced active user status directly from the backend on login.",
+      "outcome": "Eliminates duplicate network requests and keeps user availability accurate."
+    },
+    {
+      "challenge": "Showing only the top leaderboard rows hid the logged-in user's own standing when they ranked outside the top spots.",
+      "decision": "Added a dedicated pinned row for the current user alongside top-3 medal icons and rank-change indicators.",
+      "outcome": "Every team member sees both top performers and their own movement at a glance."
+    }
+  ],
+  "securityReliability": [
+    "Requires authenticated session before loading workspace widgets.",
+    "Prevents duplicate API calls on repeated dashboard navigation and fixes broken image fallbacks on leaderboard avatars."
+  ]
+}

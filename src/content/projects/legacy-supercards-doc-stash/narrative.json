@@ -1,0 +1,82 @@
+{
+  "problem": {
+    "statement": "Published documentation sites lacked shareable section and document URLs, nested parent–child navigation, scrollable tab/sidebar layouts, reliable On-This-Page outlines, and embedded Markdown media support.",
+    "evidence": "internal-use",
+    "whoHurts": ["Documentation authors", "External readers", "Support teams"]
+  },
+  "benefitMatrix": [
+    {
+      "persona": "External Reader",
+      "pain": "Long documentation sites could not be bookmarked by section or heading, and nested sub-documents were flat or unreachable.",
+      "before": "Unstructured site preview without section slugs, heading hash links, or recursive child trees.",
+      "after": "Readable section/document URLs, copyable heading anchors with smooth scroll, and an expandable parent–child tree.",
+      "measure": {
+        "metric": "URL addressability",
+        "from": "Site root only",
+        "to": "Section, document & heading hash",
+        "proof": "designed"
+      },
+      "attribution": "personal",
+      "feature": ["Slug Routing", "Document Tree"]
+    },
+    {
+      "persona": "Documentation Author",
+      "pain": "Embedded images and videos in Markdown did not render properly in public previews, and new sites briefly showed unrelated items.",
+      "before": "Broken Markdown media links and non-relational records leaking into newly created sites.",
+      "after": "Resolved Markdown image/video previews and strict tag/site isolation immediately after site creation.",
+      "measure": {
+        "metric": "New-site data isolation",
+        "from": "Unrelated items shown",
+        "to": "Scoped to site tags only",
+        "proof": "designed"
+      },
+      "attribution": "personal",
+      "feature": ["Markdown Media", "Site Creation"]
+    }
+  ],
+  "improvements": [
+    {
+      "area": "Site preview layout & navigation",
+      "before": "Non-scrollable section tabs and left menu with overlapping responsive drawers.",
+      "after": "Scrollable top section tabs with arrow controls, scrollable left tree, and responsive drawer breakpoints.",
+      "how": "Rebuilt the preview shell with resize-aware tab scroll indicators, recursive tree nodes, and clean drawer overlays.",
+      "attribution": "personal"
+    },
+    {
+      "area": "Deep-linking & On-This-Page outline",
+      "before": "No section/document slug routes, broken heading clicks, and empty outline boxes.",
+      "after": "Slug-routed sections and documents, copyable heading hash URLs, and auto-hidden On-This-Page panel when empty.",
+      "how": "Added slug-aware route resolution, normalized heading IDs for hash scrolling, and conditional outline rendering.",
+      "attribution": "personal"
+    },
+    {
+      "area": "Markdown media & parent–child rendering",
+      "before": "Parent–child tickets rendered inconsistently and Markdown media links failed to display.",
+      "after": "Full recursive parent–child hierarchy with parent-card querying and inline Markdown image/video rendering.",
+      "how": "Created a dedicated recursive tree node component and integrated Markdown media link resolution in the previewer.",
+      "attribution": "personal"
+    }
+  ],
+  "keyDecisions": [
+    {
+      "challenge": "Deeply nested documentation hierarchies and synthetic section groups needed uniform keyboard/click behavior without making group headers clickable documents.",
+      "decision": "Built a recursive tree node component that renders expandable branches for parents, skips selection on synthetic group headers, and highlights only the active document.",
+      "outcome": "Arbitrary nesting depth renders cleanly in the sidebar with clear active-page indicators."
+    },
+    {
+      "challenge": "Section tabs overflowed on smaller viewports and long left menus pushed the layout out of alignment.",
+      "decision": "Added horizontal scroll controls that appear only when tabs overflow, paired with independent scrolling for the left tree and right On-This-Page panel.",
+      "outcome": "Readers navigate large multi-section sites on desktop and mobile without layout overlap."
+    },
+    {
+      "challenge": "Creating a new site without assigned tags or children fell back to fetching unrelated workspace cards.",
+      "decision": "Guarded tab loading so empty tag and related-card lists return an empty preview state and collapse the drawer instead of querying all cards.",
+      "outcome": "Newly created documentation sites start clean with zero leaked workspace items."
+    }
+  ],
+  "securityReliability": [
+    "Separates authenticated site/section authoring routes from unauthenticated public preview routes.",
+    "Prevents unrelated workspace cards from leaking into newly created sites that have no assigned tags.",
+    "Normalizes heading slugs and guards empty On-This-Page sections so anchor navigation never breaks."
+  ]
+}

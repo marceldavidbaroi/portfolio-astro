@@ -1,0 +1,40 @@
+{
+  "id": "legacy-supercards-meetings",
+  "title": "Meetings",
+  "subtitle": "Meet N Sync meeting management, topic retrospectives, and external meeting preview in Legacy Supercards.",
+  "description": "Contributed targeted reliability and preview fixes to Legacy Supercards' Meetings (Meet N Sync) module—enabling unauthenticated external meeting links, fixing filter pagination resets, and resolving print preview layout issues.",
+  "chip": "Legacy Supercards · Module",
+  "order": 8,
+  "featured": false,
+  "lastUpdated": "2026-12-08",
+  "role": "Software Engineer · Proficient Information Systems",
+  "timeline": "2025",
+  "status": "Archived",
+  "classification": "🔒 Proprietary Enterprise IP",
+  "platformType": "desktop",
+  "ownership": "contributed",
+  "contribution": {
+    "mode": "contributor",
+    "startedFrom": "existing",
+    "myShare": "minor",
+    "label": "Contributor (6 Commits)",
+    "team": "Proficient Information Systems",
+    "headline": "Contributed targeted bugfixes to Legacy Supercards' Meetings (Meet N Sync) module across external preview access, filter pagination, and print preview layout.",
+    "scope": [
+      "Enabled unauthenticated access for shared external meeting detail preview links",
+      "Fixed empty-page bug when applying meeting filters from deeper pagination pages by resetting page state to 1",
+      "Resolved print preview layout and styling issues on the Meet N Sync external preview page"
+    ]
+  },
+  "product": {
+    "summary": "Meeting coordination and retrospective module (Meet N Sync) in Legacy Supercards, managing meeting agendas, topics, action tasks, participant lists, and shareable external meeting summaries."
+  },
+  "stack": ["Vue 3", "Quasar 2", "Pinia", "Axios"],
+  "techStack": {
+    "frontend": ["Vue 3", "Quasar 2", "Pinia", "Axios"],
+    "backend": [],
+    "database": [],
+    "devops": [],
+    "mobile_hardware": []
+  }
+}

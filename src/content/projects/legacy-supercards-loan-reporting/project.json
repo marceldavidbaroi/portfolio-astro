@@ -1,0 +1,25 @@
+{
+  "id": "legacy-supercards-loan-reporting",
+  "title": "Bulk Imports & Financial Reporting",
+  "lastUpdated": "2026-12-08",
+  "subtitle": "Validated spreadsheet imports with audit logs plus Monthly Summary, Collection Sheet, Account Statement, and LLP reports.",
+  "description": "Handles bulk CSV/Excel imports for members, transactions, collections, savings, and holidays alongside Monthly Summary, Collection Sheet, Member Account Statement, and Loan Loss Provisioning (LLP) reports with print previews.",
+  "chip": "Loan · Submodule",
+  "order": 4,
+  "featured": false,
+  "platformType": "desktop",
+  "ownership": "contributed",
+  "domainContext": {
+    "kernels": ["reporting", "lending"],
+    "scopes": ["app", "external-print"],
+    "dataDomains": ["imports", "monthly_summary_reports", "collection_sheet_reports", "account_statements", "llp_reports"],
+    "invariants": [
+      "Bulk import dialogs require branch selection, provide backend sample CSVs and inline validation rules, and surface post-import response logs.",
+      "Print-ready external preview routes render formatted monthly summaries, collection sheets, and account statements from live data."
+    ]
+  },
+  "product": {
+    "summary": "Data ingestion and financial reporting layer combining validated bulk spreadsheet imports with samity-level Monthly Summary, Collection Sheet, Account Statement, and Loan Loss Provisioning (LLP) reports."
+  },
+  "stack": ["Vue 3", "Quasar 2", "Pinia", "Axios"]
+}

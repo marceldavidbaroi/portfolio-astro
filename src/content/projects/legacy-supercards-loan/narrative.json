@@ -1,0 +1,45 @@
+{
+  "problem": {
+    "statement": "Microfinance and cooperative branches needed a unified web workspace to onboard members, originate loans, run daily field collections alongside compulsory savings, import legacy spreadsheets, and generate printable branch and provisioning reports.",
+    "evidence": "internal-use",
+    "whoHurts": ["Branch managers", "Field collection agents", "Cooperative accountants"]
+  },
+  "improvements": [
+    {
+      "area": "Daily collection math & status controls",
+      "before": "Scattered collection calculations without unified overdue/overpaid prefill or row-level action gating.",
+      "after": "Shared installment prefill and collection-row rules capping amounts at remaining principal and gating Collect actions by status.",
+      "how": "Extracted pure calculation helpers for installment prefill, period resolution, and Pending/Upcoming/Overdue/Paid row behavior.",
+      "attribution": "personal"
+    },
+    {
+      "area": "Branch reporting, settlement & bulk imports",
+      "before": "Initial loan pages lacked branch monthly summary previews, savings-offset final settlement, and import validation logs.",
+      "after": "Full Monthly Summary Report with print preview, savings-offset final settlement, LLP & Account Statement views, and validated CSV/Excel imports.",
+      "how": "Built dedicated report preview routes, integrated savings offset into settlement dialogs, and added import rule instructions with response logs.",
+      "attribution": "personal"
+    }
+  ],
+  "keyDecisions": [
+    {
+      "challenge": "Field officers collecting payments needed accurate prefill amounts whether or not overdue balances were included, without ever over-collecting past the remaining loan balance.",
+      "decision": "Centralized installment prefill and period resolution into shared calculation helpers that cap prefill at remaining principal and distinguish full overdue-inclusive dues from base weekly installments.",
+      "outcome": "Consistent, error-free collection entry across both regular and overdue/overpaid scenarios."
+    },
+    {
+      "challenge": "Daily collection sheets mix regular loans, savings-only members, upcoming schedules, overdue accounts, and already-paid rows.",
+      "decision": "Modeled explicit row status rules (Pending, Upcoming, Overdue, Paid) controlling action button availability and period-aware due vs. collected amount totals.",
+      "outcome": "Agents see clear Collect actions only on actionable rows while managers see accurate daily due, collected, and remaining totals."
+    },
+    {
+      "challenge": "Branch managers needed print-ready monthly summaries, collection sheets, and member account statements without cluttering the operational tables.",
+      "decision": "Separated interactive operational views from dedicated external print/preview routes tailored for clean pagination and printing.",
+      "outcome": "Branches generate audit-ready printed statements and monthly summaries directly from live collection data."
+    }
+  ],
+  "securityReliability": [
+    "All operational loan routes require authenticated tenant sessions with branch-scoped filtering (including All Branch views for authorized roles).",
+    "Collection status rules disable or hide Collect actions for Upcoming, Overdue, and Paid rows to prevent duplicate or premature entries.",
+    "Bulk import dialogs surface row-level validation rules and response logs before and after spreadsheet ingestion."
+  ]
+}

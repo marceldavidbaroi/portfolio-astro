@@ -1,0 +1,42 @@
+{
+  "id": "legacy-supercards-quiz",
+  "title": "Quiz",
+  "subtitle": "Quiz Studio authoring, image-based questions, multi-answer fill-in-the-blanks, and scored answer review in Legacy Supercards.",
+  "description": "Refactored an intern-built quiz module across 43 commits—splitting monolithic authoring forms, adding image-based questions, cover images, per-question saving, and multi-answer fill-in-the-blanks, and fixing critical preview and scoring flows.",
+  "chip": "Legacy Supercards · Module",
+  "order": 6,
+  "featured": false,
+  "lastUpdated": "2026-12-08",
+  "role": "Software Engineer · Proficient Information Systems",
+  "timeline": "2025",
+  "status": "Archived",
+  "classification": "🔒 Proprietary Enterprise IP",
+  "platformType": "desktop",
+  "ownership": "contributed",
+  "contribution": {
+    "mode": "contributor",
+    "startedFrom": "existing",
+    "myShare": "lead",
+    "label": "Lead Refactor Contributor (43 Commits)",
+    "team": "Proficient Information Systems",
+    "headline": "Led the full refactor and feature expansion of the intern-written Quiz module across 43 commits—decomposing monolithic authoring UI, adding image-based questions and multi-answer fill-in-the-blanks, and stabilizing quiz previews and scoring.",
+    "scope": [
+      "Extracted existing-question management out of a monolithic question-creation form and fixed wide-screen responsive layouts (1900–2500px)",
+      "Added cover image uploads in Quiz Studio previews and end-to-end image-based question support across authoring, quiz taking, and answer review",
+      "Added individual per-question Save controls, auto-selected question types from prior entries, default two-option scaffolding, and plain-text question rendering",
+      "Implemented multi-answer fill-in-the-blank support during quiz attendance",
+      "Fixed preview dialogs failing to load other quizzes, score badges, participant lists, and critical quiz-taking state bugs"
+    ]
+  },
+  "product": {
+    "summary": "Internal assessment and training module in Legacy Supercards where authors build quizzes with text or image questions in Quiz Studio and team members take timed/scored quizzes in Challenge Yourself with full answer review."
+  },
+  "stack": ["Vue 3", "Quasar 2", "Pinia", "Axios"],
+  "techStack": {
+    "frontend": ["Vue 3", "Quasar 2", "Pinia", "Axios"],
+    "backend": [],
+    "database": [],
+    "devops": [],
+    "mobile_hardware": []
+  }
+}

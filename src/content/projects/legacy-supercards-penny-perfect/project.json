@@ -1,0 +1,44 @@
+{
+  "id": "legacy-supercards-penny-perfect",
+  "title": "PennyPerfect",
+  "subtitle": "Double-entry accounting, journal vouchers, sales tax, and branch financial statements in Legacy Supercards.",
+  "description": "Primary contributor (241 commits) on Legacy Supercards' accounting module, delivering double-entry journal workflows, inclusive/exclusive sales tax, semantic debit/credit ledger styling, cross-module ledger guards, and printable Balance Sheet, Income Statement, and voucher views.",
+  "chip": "Legacy Supercards · Module",
+  "order": 5,
+  "featured": false,
+  "lastUpdated": "2026-12-08",
+  "role": "Software Engineer · Proficient Information Systems",
+  "timeline": "2025 — 2026",
+  "status": "Archived",
+  "classification": "🔒 Proprietary Enterprise IP",
+  "platformType": "desktop",
+  "ownership": "contributed",
+  "contribution": {
+    "mode": "contributor",
+    "startedFrom": "existing",
+    "myShare": "lead",
+    "label": "Lead Module Contributor (241 Commits)",
+    "team": "Proficient Information Systems",
+    "headline": "Primary contributor (241 of 325 commits) across Legacy Supercards' PennyPerfect accounting module, owning journal workflows, sales tax calculation, semantic debit/credit styling, cross-module ledger guards, and branch financial reporting.",
+    "scope": [
+      "Double-entry transaction and multi-line journal creation, editing, prefill, decimal precision, and supporting media attachments",
+      "Taxable transaction support with tax codes and inclusive/exclusive net, tax, and gross amount calculation",
+      "Accounting-semantic color coding (Asset, Liability, Equity, Income, Expense across Debit/Credit) in transaction tables and journal previews",
+      "Cross-module integrity guard blocking edits or deletes on loan- and member-originated transactions from the general ledger",
+      "Chart of Accounts management with multi-account filtering and system-account deletion warnings",
+      "Branch-scoped Balance Sheet (year/date selectors), Income Statement, Summary Reports, and external print previews for statements, reports, and vouchers",
+      "Spreadsheet transaction import validation rules and CSV/report exports"
+    ]
+  },
+  "product": {
+    "summary": "Double-entry accounting and financial reporting module inside Legacy Supercards, managing Chart of Accounts, daily transactions, multi-line journals with sales tax, vouchers, and branch-scoped Balance Sheet and Income Statement reports."
+  },
+  "stack": ["Vue 3", "Quasar 2", "Pinia", "Axios"],
+  "techStack": {
+    "frontend": ["Vue 3", "Quasar 2", "Pinia", "Axios"],
+    "backend": [],
+    "database": [],
+    "devops": [],
+    "mobile_hardware": []
+  }
+}

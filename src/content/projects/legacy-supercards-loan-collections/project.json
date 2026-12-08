@@ -1,0 +1,26 @@
+{
+  "id": "legacy-supercards-loan-collections",
+  "title": "Daily Collections & Entry",
+  "lastUpdated": "2026-12-08",
+  "subtitle": "Daily collection sheets, live summary totals, combined loan + savings entry, and remaining-balance-capped installment prefill.",
+  "description": "Powers daily field collection sheets with live due/collected/remaining summary bars, debounced member search, status-gated Collect actions, unified loan/savings/transaction tabs, and overdue-aware installment prefill math.",
+  "chip": "Loan · Submodule",
+  "order": 3,
+  "featured": false,
+  "platformType": "desktop",
+  "ownership": "contributed",
+  "domainContext": {
+    "kernels": ["collections", "savings"],
+    "scopes": ["app"],
+    "dataDomains": ["collections", "installments", "savings", "transactions"],
+    "invariants": [
+      "Collect buttons are enabled only for Pending rows, disabled for Upcoming future schedules, and hidden for Overdue and Paid rows.",
+      "Installment prefill never exceeds the remaining loan balance and switches cleanly between overdue-inclusive dues and base weekly installments.",
+      "Regular and term savings entries share installment-week date alignment and enforce withdrawal balance validation."
+    ]
+  },
+  "product": {
+    "summary": "Daily operational workspace where field officers and branch cashiers track due, collected, and remaining totals, search borrowers, and record loan installments, compulsory or term savings, and transaction edits."
+  },
+  "stack": ["Vue 3", "Quasar 2", "Pinia", "Axios"]
+}

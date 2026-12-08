@@ -1,0 +1,40 @@
+{
+  "id": "legacy-supercards-tasks",
+  "title": "Tasks",
+  "subtitle": "Multi-view task management (list, tree, board, map, states) with star/follow actions and user-view filtering in Legacy Supercards.",
+  "description": "Contributed 16 commits to Legacy Supercards' Tasks module—adding star/unstar and follow/unfollow task actions, reworking the user-view filter UI, aligning task-edit controls, and wiring published-tag app rating hooks.",
+  "chip": "Legacy Supercards · Module",
+  "order": 9,
+  "featured": false,
+  "lastUpdated": "2026-12-08",
+  "role": "Software Engineer · Proficient Information Systems",
+  "timeline": "2025 — 2026",
+  "status": "Archived",
+  "classification": "🔒 Proprietary Enterprise IP",
+  "platformType": "desktop",
+  "ownership": "contributed",
+  "contribution": {
+    "mode": "contributor",
+    "startedFrom": "existing",
+    "myShare": "minor",
+    "label": "Contributor (16 Commits)",
+    "team": "Proficient Information Systems",
+    "headline": "Contributed 16 commits to Legacy Supercards' Tasks module across starred/followed task controls, user-view filter UI rework, task-edit layout alignment, and published-tag app hooks.",
+    "scope": [
+      "Added star/unstar and follow/unfollow task actions and list integration backing the Dashboard's personal task widgets",
+      "Reworked the user-view filter interface for clearer multi-criteria task filtering",
+      "Aligned task-edit action buttons and wired published-tag app rating/creation hooks in task details"
+    ]
+  },
+  "product": {
+    "summary": "Multi-view task and workflow management module in Legacy Supercards supporting list, hierarchy tree, table/board, map, and state management views."
+  },
+  "stack": ["Vue 3", "Quasar 2", "Pinia", "Axios"],
+  "techStack": {
+    "frontend": ["Vue 3", "Quasar 2", "Pinia", "Axios"],
+    "backend": [],
+    "database": [],
+    "devops": [],
+    "mobile_hardware": []
+  }
+}

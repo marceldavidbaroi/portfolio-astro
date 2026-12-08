@@ -1,0 +1,83 @@
+{
+  "problem": {
+    "statement": "Multi-branch operations needed a reliable double-entry accounting workspace with accurate sales tax handling, clear debit/credit visual cues, protection against altering loan-synced entries, and print-ready Balance Sheet, Income Statement, and voucher outputs.",
+    "evidence": "internal-use",
+    "whoHurts": ["Branch accountants", "Finance managers", "Auditors"]
+  },
+  "benefitMatrix": [
+    {
+      "persona": "Branch Accountant",
+      "pain": "Editing multi-line journals, handling inclusive vs. exclusive sales tax, and reading dense debit/credit columns was error-prone.",
+      "before": "Plain debit/credit numbers without tax mode prefill, journal media attachments, or account-type color cues.",
+      "after": "Semantic Asset/Liability/Equity/Income/Expense debit-credit color coding, inclusive/exclusive tax calculation, and prefilled multi-line journal editing.",
+      "measure": {
+        "metric": "Tax & ledger clarity",
+        "from": "Unstyled manual entry",
+        "to": "Semantic colors + auto tax split",
+        "proof": "designed"
+      },
+      "attribution": "personal",
+      "feature": ["Transactions & Journals", "Sales Tax"]
+    },
+    {
+      "persona": "Finance Manager / Auditor",
+      "pain": "Loan-originated entries could be accidentally edited in accounting, and branch reports lacked clean print views and role-scoped branch filters.",
+      "before": "Unprotected ledger rows, loading flicker across statements, and inconsistent All Branch access.",
+      "after": "Strict guard blocking edits/deletes on loan/member rows, admin-only All Branch filtering, flicker-free reports, and printable Balance Sheet, Income Statement, and vouchers.",
+      "measure": {
+        "metric": "Cross-ledger integrity",
+        "from": "Editable synced rows",
+        "to": "Read-only loan/member entries",
+        "proof": "designed"
+      },
+      "attribution": "personal",
+      "feature": ["Ledger Guards", "Financial Statements"]
+    }
+  ],
+  "improvements": [
+    {
+      "area": "Journal workflows, sales tax & semantic styling",
+      "before": "Basic transaction forms without sales tax pricing modes, journal prefill, or account-type debit/credit color coding.",
+      "after": "Inclusive/exclusive sales tax splitting, streamlined journal prefill with media attachments, decimal precision fixes, and semantic debit/credit colors.",
+      "how": "Added tax calculation and edit prefill logic, refactored journal editing flows, and built a pure account-type color resolver.",
+      "attribution": "personal"
+    },
+    {
+      "area": "Cross-module integrity & branch scoping",
+      "before": "Loan/member transactions were editable in accounting, agents could see unintended branches, and report views flickered on load.",
+      "after": "Locked loan/member-originated ledger rows from edits/deletes, scoped All Branch access to admins, and eliminated report loading flicker.",
+      "how": "Enforced reference-type and loan-status action checks, aligned branch selectors with user preferences, and stabilized loading states.",
+      "attribution": "personal"
+    },
+    {
+      "area": "Financial statements & print previews",
+      "before": "Balance Sheet lacked year/date selectors and account statement print previews needed layout refinement.",
+      "after": "Year/date selectors on Balance Sheet, polished account statement previews, and clean external print routes for statements, reports, and vouchers.",
+      "how": "Extended Balance Sheet period controls and updated external preview layouts for wide balances and semantic styling.",
+      "attribution": "personal"
+    }
+  ],
+  "keyDecisions": [
+    {
+      "challenge": "Accountants scanning hundreds of ledger and journal lines needed instant visual distinction between favorable and unfavorable movements across Asset, Liability, Equity, Income, and Expense accounts.",
+      "decision": "Built a centralized account-type color resolver mapping each normalized account type and Debit/Credit side to green, red, or neutral styling across tables, journal dialogs, and print previews.",
+      "outcome": "Consistent, accounting-accurate visual cues across both live ledgers and printed statements."
+    },
+    {
+      "challenge": "Transactions posted automatically from the Loan and Member modules appeared in PennyPerfect, risking ledger drift if edited or deleted independently.",
+      "decision": "Disabled edit and delete actions on rows linked to loan or member references, installment/savings descriptions, or active/completed loan statuses.",
+      "outcome": "Preserves strict single-source-of-truth reconciliation between lending and general accounting."
+    },
+    {
+      "challenge": "Taxable transactions needed to support both tax-inclusive and tax-exclusive pricing without corrupting amounts on edit.",
+      "decision": "Stored pricing mode alongside net, tax, and gross amounts and prefilled either the gross or net input based on the saved pricing mode.",
+      "outcome": "Accurate tax breakdowns and round-trip editing for both pricing conventions."
+    }
+  ],
+  "securityReliability": [
+    "Restricts All Branch filtering to tenant admins while scoping field agents to their assigned branches.",
+    "Blocks edits and deletes on loan- and member-originated transactions from the accounting ledger.",
+    "Displays explicit warning dialogs before modifying or deleting protected system accounts in the Chart of Accounts.",
+    "Validates positive amounts, decimal precision, and spreadsheet import rules before posting entries."
+  ]
+}

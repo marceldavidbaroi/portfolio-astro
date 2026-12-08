@@ -1,0 +1,43 @@
+{
+  "id": "legacy-supercards-doc-stash",
+  "title": "DocStash",
+  "subtitle": "Multi-tenant documentation site builder and public knowledge-base reader with nested trees, slug routing, and Markdown media.",
+  "description": "Redesigned the public site preview, slug-based routing, recursive parent–child navigation tree, On-This-Page table of contents, and Markdown media rendering for Legacy Supercards' documentation module.",
+  "chip": "Legacy Supercards · Module",
+  "order": 2,
+  "featured": false,
+  "lastUpdated": "2026-12-08",
+  "role": "Software Engineer · Proficient Information Systems",
+  "timeline": "2025",
+  "status": "Archived",
+  "classification": "🔒 Proprietary Enterprise IP",
+  "platformType": "desktop",
+  "ownership": "contributed",
+  "contribution": {
+    "mode": "contributor",
+    "startedFrom": "existing",
+    "myShare": "major",
+    "label": "Site Preview & Navigation Redesign",
+    "team": "Proficient Information Systems",
+    "headline": "Led the redesign of DocStash's public site preview, slug-based deep linking, recursive parent–child document tree, On-This-Page outline, and Markdown media rendering.",
+    "scope": [
+      "Slug-based section and document URLs with automatic initial-item selection and copyable heading hash links",
+      "Scrollable top section tabs with responsive overflow arrows and scrollable left sidebar navigation",
+      "Recursive parent–child document tree supporting nested hierarchies and synthetic section groups",
+      "Transparent On-This-Page right-hand outline with heading extraction, scroll-to-top, click-to-scroll, and empty-state hiding",
+      "Markdown image and video link resolution inside published document previews",
+      "Site creation isolation fix preventing unrelated records from appearing after creating a new documentation site"
+    ]
+  },
+  "product": {
+    "summary": "Documentation management and publishing module where teams organize sites, sections, and nested documents internally and publish clean, shareable knowledge-base portals for external readers."
+  },
+  "stack": ["Vue 3", "Quasar 2", "Pinia", "Markdown Preview"],
+  "techStack": {
+    "frontend": ["Vue 3", "Quasar 2", "Pinia", "Markdown Preview"],
+    "backend": [],
+    "database": [],
+    "devops": [],
+    "mobile_hardware": []
+  }
+}

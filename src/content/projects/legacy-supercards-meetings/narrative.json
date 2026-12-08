@@ -1,0 +1,49 @@
+{
+  "problem": {
+    "statement": "Shared meeting preview links failed for unauthenticated viewers, filtering meetings from deeper pages produced empty results, and the Meet N Sync print preview had layout defects.",
+    "evidence": "internal-use",
+    "whoHurts": ["Meeting organizers", "External participants"]
+  },
+  "benefitMatrix": [
+    {
+      "persona": "Meeting Organizer / Participant",
+      "pain": "Shared meeting links blocked external readers, filter changes on page 5+ returned empty lists, and print previews rendered misaligned.",
+      "before": "Login-gated external preview, stale pagination index on filter, and broken print preview layout.",
+      "after": "Unauthenticated external meeting previews, automatic page-1 reset on filter changes, and clean print preview formatting.",
+      "measure": {
+        "metric": "Filter & preview reliability",
+        "from": "Empty filtered pages & blocked links",
+        "to": "Page-1 reset & public preview",
+        "proof": "designed"
+      },
+      "attribution": "personal",
+      "feature": ["External Preview", "Meeting Filters"]
+    }
+  ],
+  "improvements": [
+    {
+      "area": "External meeting preview & print layout",
+      "before": "Shared meeting preview required authentication and had print preview UI layout issues.",
+      "after": "Publicly accessible external meeting preview with clean print formatting.",
+      "how": "Removed the auth gate on the external preview flow and fixed print preview layout styling.",
+      "attribution": "personal"
+    },
+    {
+      "area": "Meeting list filter pagination",
+      "before": "Applying a filter while on page 5 or deeper left the page index unchanged, showing an empty list.",
+      "after": "Filtering resets pagination to page 1 so matching meetings always display.",
+      "how": "Reset the active page number to 1 whenever meeting filter criteria change.",
+      "attribution": "personal"
+    }
+  ],
+  "keyDecisions": [
+    {
+      "challenge": "Applying search or category filters while viewing deeper pagination pages resulted in out-of-range page queries and blank lists.",
+      "decision": "Reset the pagination index to page 1 on filter changes before re-querying meetings.",
+      "outcome": "Filtered meeting lists always start cleanly from the first page of matching results."
+    }
+  ],
+  "securityReliability": [
+    "Keeps internal meeting management and retrospective views authenticated while exposing only read-only external meeting detail previews."
+  ]
+}

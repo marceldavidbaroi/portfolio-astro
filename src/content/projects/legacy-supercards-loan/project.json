@@ -1,0 +1,51 @@
+{
+  "id": "legacy-supercards-loan",
+  "title": "Loan",
+  "subtitle": "End-to-end microfinance and cooperative lending platform covering member onboarding, loan origination, daily collections, bulk imports, and branch reporting.",
+  "description": "Led development across 474 commits on Legacy Supercards' 20-route microfinance lending module, spanning member/branch setup, loan origination and savings-offset settlement, daily field collection entry, CSV/Excel imports, and branch financial reports.",
+  "chip": "Legacy Supercards · Module",
+  "order": 4,
+  "featured": false,
+  "lastUpdated": "2026-12-08",
+  "role": "Software Engineer · Proficient Information Systems",
+  "timeline": "2025 — 2026",
+  "status": "Archived",
+  "classification": "🔒 Proprietary Enterprise IP",
+  "platformType": "desktop",
+  "ownership": "contributed",
+  "contribution": {
+    "mode": "contributor",
+    "startedFrom": "existing",
+    "myShare": "lead",
+    "label": "Lead Module Contributor (474 Commits)",
+    "team": "Proficient Information Systems",
+    "headline": "Primary contributor (474 commits) across Legacy Supercards' microfinance Loan module, owning member/branch setup, loan lifecycle & settlement, daily collection math, bulk imports, and branch financial reports.",
+    "scope": [
+      "Members, branches, cooperatives, agents, holiday calendars, sales tax, and payment-day settings",
+      "Loan origination, pending-loan guards, printable loan forms, and savings-offset final settlement",
+      "Daily collection sheets, summary totals, combined loan + savings entry, and overdue/overpaid installment prefill",
+      "Bulk CSV/Excel imports with validation rules and audit logs, plus Monthly Summary, Collection Sheet, Account Statement, and LLP reports"
+    ]
+  },
+  "domainContext": {
+    "kernels": ["lending", "collections", "savings", "reporting"],
+    "scopes": ["app", "external-print"],
+    "dataDomains": ["members", "branches", "cooperatives", "agents", "loans", "collections", "savings", "transactions", "reports"],
+    "invariants": [
+      "Pending-loan guards prevent issuing overlapping active loans to a member when disallowed by branch policy.",
+      "Installment prefill amounts are capped at the remaining loan balance and adjust cleanly when overdue balances are toggled.",
+      "Daily collection rows separate regular loan installments, savings-only rows, and combined loan + savings payments."
+    ]
+  },
+  "product": {
+    "summary": "Multi-branch microfinance and cooperative lending module inside Legacy Supercards, managing the full lifecycle from member registration and loan disbursement to daily field collections, savings tracking, bulk imports, and statutory branch reports."
+  },
+  "stack": ["Vue 3", "Quasar 2", "Pinia", "Axios"],
+  "techStack": {
+    "frontend": ["Vue 3", "Quasar 2", "Pinia", "Axios"],
+    "backend": [],
+    "database": [],
+    "devops": [],
+    "mobile_hardware": []
+  }
+}

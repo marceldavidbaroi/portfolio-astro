@@ -1,0 +1,25 @@
+{
+  "id": "legacy-supercards-loan-origination",
+  "title": "Loans & Final Settlement",
+  "lastUpdated": "2026-12-08",
+  "subtitle": "Loan origination with pending-loan guards, status-filtered portfolios, printable agreements, and savings-offset final settlement.",
+  "description": "Manages loan creation with active/pending-loan eligibility checks, completed-loan status filtering, printable external loan forms, and early/final settlement calculating net cash payoff after rebates and applied savings.",
+  "chip": "Loan · Submodule",
+  "order": 2,
+  "featured": false,
+  "platformType": "desktop",
+  "ownership": "contributed",
+  "domainContext": {
+    "kernels": ["lending", "savings"],
+    "scopes": ["app", "external-print"],
+    "dataDomains": ["loans", "loan_applications", "settlements", "savings"],
+    "invariants": [
+      "Pending-loan eligibility checks prevent issuing overlapping loans when a member already has an active pending loan.",
+      "Final settlement computes net cash payment as max(0, loan outstanding - rebate - applied savings) and supports closing the loan in one step."
+    ]
+  },
+  "product": {
+    "summary": "Handles the full loan lifecycle from guarded loan origination and printable agreement forms to portfolio status tracking and early or final settlement with savings offset."
+  },
+  "stack": ["Vue 3", "Quasar 2", "Pinia", "Axios"]
+}

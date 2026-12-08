@@ -1,0 +1,43 @@
+{
+  "id": "legacy-supercards-bounty",
+  "title": "Bounty",
+  "subtitle": "Peer-to-peer recognition, project-tagged point awards, and multi-mode leaderboard analytics in Legacy Supercards.",
+  "description": "Expanded an existing team recognition module with multi-user awarding, day-level date-range filtering, Points/Stars/Position leaderboard modes, CSV export, and dashboard integration across multi-tenant teams.",
+  "chip": "Legacy Supercards · Module",
+  "order": 1,
+  "featured": false,
+  "lastUpdated": "2026-12-08",
+  "role": "Software Engineer · Proficient Information Systems",
+  "timeline": "2025 — 2026",
+  "status": "Archived",
+  "classification": "🔒 Proprietary Enterprise IP",
+  "platformType": "desktop",
+  "ownership": "contributed",
+  "contribution": {
+    "mode": "contributor",
+    "startedFrom": "existing",
+    "myShare": "major",
+    "label": "Major Feature Contributor",
+    "team": "Proficient Information Systems",
+    "headline": "Extended the existing Bounty module with multi-user awarding, flexible date-range and mode-based leaderboard filtering, CSV export, role-gated pagination, and dashboard leaderboard integration.",
+    "scope": [
+      "Multi-user bounty awarding with per-recipient confirmation, point validation (> 0), and partial-failure reporting",
+      "Leaderboard period filter supporting preset windows (This Month, Last Month, Last 6 Months, This Year, Last Year) plus custom day/month/year From–To ranges",
+      "Points, Stars, and Position display modes on the leaderboard with paginated drill-down into each user's awarded bounty history",
+      "Full-dataset CSV leaderboard export respecting active date range and display mode",
+      "Tenant owner/admin pagination access controls, tie-rank display fixes, and immediate leaderboard/balance reactivity after edits or deletes",
+      "Logged-in user position and top-3 medal highlights on the main workspace dashboard"
+    ]
+  },
+  "product": {
+    "summary": "Team recognition and bounty tracking module where members award allocated points to teammates by project and category, review received and given history, and track rankings across Points, Stars, and Position leaderboards."
+  },
+  "stack": ["Vue 3", "Quasar 2", "Pinia", "Axios"],
+  "techStack": {
+    "frontend": ["Vue 3", "Quasar 2", "Pinia", "Axios"],
+    "backend": [],
+    "database": [],
+    "devops": [],
+    "mobile_hardware": []
+  }
+}

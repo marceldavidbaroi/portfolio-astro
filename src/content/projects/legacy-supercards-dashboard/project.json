@@ -1,0 +1,41 @@
+{
+  "id": "legacy-supercards-dashboard",
+  "title": "Dashboard",
+  "subtitle": "Workspace command center surfacing starred and followed tasks, team availability hours, announcements, and office bounty standings.",
+  "description": "Contributed 35 commits to Legacy Supercards' workspace Dashboard—adding paginated Starred and Followed task widgets with inline unstar/unfollow actions, logged-in bounty leaderboard position with top-3 medals and rank deltas, per-user availability hours, and deduplicated navigation data loading.",
+  "chip": "Legacy Supercards · Module",
+  "order": 7,
+  "featured": false,
+  "lastUpdated": "2026-12-08",
+  "role": "Software Engineer · Proficient Information Systems",
+  "timeline": "2025",
+  "status": "Archived",
+  "classification": "🔒 Proprietary Enterprise IP",
+  "platformType": "desktop",
+  "ownership": "contributed",
+  "contribution": {
+    "mode": "contributor",
+    "startedFrom": "existing",
+    "myShare": "minor",
+    "label": "Feature Contributor (35 Commits)",
+    "team": "Proficient Information Systems",
+    "headline": "Contributed 35 commits to Legacy Supercards' Dashboard, building Starred/Followed task widgets, office bounty leaderboard standings, per-user availability hours, and deduplicated data fetching.",
+    "scope": [
+      "Paginated Starred Tasks and Followed Tasks widgets with inline unstar and unfollow controls",
+      "Office bounty leaderboard widget with top-3 medal icons, rank-change indicators, and pinned logged-in user position",
+      "Today's and yesterday's availability hours per user with backend-synced active status",
+      "Dynamic scroll-area sizing, announcement countdown unit fixes, and deduplicated API fetching on login and navigation"
+    ]
+  },
+  "product": {
+    "summary": "Central landing workspace in Legacy Supercards that brings together personal task shortcuts, team availability, announcements, and office bounty standings on one screen."
+  },
+  "stack": ["Vue 3", "Quasar 2", "Pinia", "Axios"],
+  "techStack": {
+    "frontend": ["Vue 3", "Quasar 2", "Pinia", "Axios"],
+    "backend": [],
+    "database": [],
+    "devops": [],
+    "mobile_hardware": []
+  }
+}
