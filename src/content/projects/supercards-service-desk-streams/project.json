@@ -1,0 +1,48 @@
+{
+  "id": "supercards-service-desk-streams",
+  "title": "Streams, Setup Wizard & Configuration Shell",
+  "subtitle": "Full-width configuration shell with guided multi-step stream wizard, tags, categories, sender policies, and RBAC sync.",
+  "description": "Created the Service Desk configuration shell and guided stream setup wizard—allowing tenant admins to provision support streams, configure ticket categories and stream tags, enforce sender policies, and synchronize role-based permissions.",
+  "chip": "Service Desk · Submodule",
+  "order": 117,
+  "featured": false,
+  "lastUpdated": "2026-12-08",
+  "role": "Software Engineer · Proficient Information Systems",
+  "timeline": "2026",
+  "status": "Active Production",
+  "classification": "🔒 Proprietary Enterprise IP",
+  "platformType": "desktop",
+  "ownership": "contributed",
+  "contribution": {
+    "mode": "owner",
+    "startedFrom": "scratch",
+    "myShare": "lead",
+    "label": "Creator & Primary Author",
+    "team": "Proficient Information Systems",
+    "headline": "Built the full-width Service Desk configuration shell, multi-step stream creation wizard, and RBAC permission synchronization.",
+    "scope": [
+      "Built the full-width configuration shell organizing streams, categories, tags, sender policies, and response settings in one workspace",
+      "Created the guided multi-step stream creation wizard to onboard new support channels without misconfigured defaults",
+      "Connected stream configuration with tenant RBAC permission synchronization so only authorized agents access restricted streams"
+    ]
+  },
+  "domainContext": {
+    "scopes": ["service-desk", "tenant-support"],
+    "dataDomains": ["streams", "ticket-categories", "stream-tags", "sender-policies", "rbac"],
+    "invariants": [
+      "Every support stream binds to tenant-scoped ticket categories, sender policies, and synchronized RBAC permission grants.",
+      "Stream setup validates required intake and routing rules before activating ticket ingestion."
+    ]
+  },
+  "product": {
+    "summary": "Administration and onboarding surface for Service Desk providing a full-width configuration shell, guided stream setup wizard, categories, tags, sender policies, and RBAC synchronization."
+  },
+  "stack": ["Vue 3", "Quasar 2", "TypeScript", "Laravel", "MySQL"],
+  "techStack": {
+    "frontend": ["Vue 3", "Quasar 2", "TypeScript", "Axios"],
+    "backend": ["Laravel", "PHP"],
+    "database": ["MySQL"],
+    "devops": [],
+    "mobile_hardware": []
+  }
+}

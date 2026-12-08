@@ -1,0 +1,58 @@
+{
+  "problem": {
+    "statement": "Organizations running peer recognition and accountability programs struggle when bounty allocations, multi-tier awards, Slack-style penalties, and monthly leaderboards live in manual spreadsheets—causing balance drift, unpaginated performance bottlenecks, and missing period audit exports.",
+    "evidence": "internal-use",
+    "whoHurts": [
+      "Managers and peers awarding multi-tier bounties or tag-backed penalties",
+      "HR and operations leads auditing period awards and monthly stars",
+      "Team members tracking running allocation balances and leaderboard rankings"
+    ]
+  },
+  "benefitMatrix": [
+    {
+      "persona": "Manager & Team Lead",
+      "pain": "Tracking per-user bounty allocation pools and exporting period reports manually",
+      "before": "Unpaginated leaderboards, inconsistent given-bounty dialogs, and no period export controls.",
+      "after": "Paginated leaderboards with loading states, unified given-bounty dialogs, and period-filtered data exports.",
+      "measure": {
+        "metric": "Leaderboard & export usability",
+        "from": "Unpaginated lists, no period export",
+        "to": "Paginated boards + period exports",
+        "proof": "designed"
+      },
+      "attribution": "personal",
+      "feature": ["Leaderboards", "Period Exports"]
+    },
+    {
+      "persona": "Workspace Member",
+      "pain": "Slow recognition feedback and manual rule tracking",
+      "before": "Manual reward tallying without automated activity triggers.",
+      "after": "Multi-tier awards (points, silver, platinum, gold) and automated rule triggers backed by event-broker listeners.",
+      "measure": {
+        "metric": "Award & penalty automation",
+        "from": "Manual tallying",
+        "to": "Event-driven rule triggers",
+        "proof": "designed"
+      },
+      "attribution": "personal",
+      "feature": ["Automated Rules", "Allocations"]
+    }
+  ],
+  "keyDecisions": [
+    {
+      "challenge": "Tracking multi-tier recognition awards and Slack-style penalties without drifting user allocation balances.",
+      "decision": "Modeled per-user allocation pools and running balances in MySQL alongside event-broker listeners for automated bounty rules and time-entry triggers.",
+      "outcome": "Awards, penalties, and monthly stars reconcile automatically against each giver's allocation balance."
+    },
+    {
+      "challenge": "Keeping large team leaderboards and bounty management dialogs responsive as award history grows.",
+      "decision": "Added paginated leaderboard queries, consistent avatar handling, loading states, and unified given-bounty validation dialogs with period-filtered exports.",
+      "outcome": "Teams browse rankings smoothly and export clean period reports without UI freezes."
+    }
+  ],
+  "securityReliability": [
+    "All bounty and Slack-penalty endpoints enforce tenant membership and giver/manager authorization rules.",
+    "MySQL allocation pools and running balances prevent unauthorized or over-allocated award issuance.",
+    "Event-broker listeners process automated bounty rules reliably without manual intervention."
+  ]
+}

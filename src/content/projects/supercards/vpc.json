@@ -1,0 +1,91 @@
+{
+  "labels": {
+    "title": "Supercards — Platform & Flagship Suite Value Proposition",
+    "valueProposition": "Modular 180-Package SaaS Architecture + End-to-End Flagship Domains",
+    "customerSegment": "Multi-Tenant SaaS Teams & Platform Engineers"
+  },
+  "customerJobs": [
+    {
+      "title": "Eliminate MR bottlenecks & ship features fast",
+      "note": "Let multiple developers work on independent features in parallel without blocking each other on monolithic merge requests."
+    },
+    {
+      "title": "Maximize cross-module reusability",
+      "note": "Package UI primitives, tagging, forms, and support widgets once so any domain app can consume them via versioned releases."
+    },
+    {
+      "title": "Run support, tasks, and accounting in one tenant",
+      "note": "Keep customer tickets, project card trees, and financial ledgers under one login and permission model."
+    }
+  ],
+  "pains": [
+    {
+      "title": "Local dev crashes and split UI runtimes",
+      "note": "Watching 120 nested packages exhausted macOS open-file limits and prebuilt bundles duplicated dialog plugins."
+    },
+    {
+      "title": "Disconnected support and task workflows",
+      "note": "Teams needed guided stream setup, IMAP email sync, SLA tracking, and floating task details without losing context."
+    },
+    {
+      "title": "Cross-tenant state leaks and picker clutter",
+      "note": "Blocked members appeared in assignment pickers and accounting views retained stale errors after tenant switches."
+    }
+  ],
+  "gains": [
+    {
+      "title": "Fast, crash-free multi-package HMR",
+      "note": "Selective source aliasing and watch-ignored prebuilt sets keep local development responsive on macOS."
+    },
+    {
+      "title": "Cohesive flagship user experiences",
+      "note": "Shared UI Kit tabs, unified modal footers, and floating card windows make distinct modules feel like one product."
+    },
+    {
+      "title": "Verified backend reliability",
+      "note": "35+ Laravel feature and unit test suites guard RBAC, IMAP sync, SLAs, and cross-environment routing."
+    }
+  ],
+  "productsAndServices": [
+    {
+      "title": "Host Shell & Dual-Mode Package Tooling",
+      "note": "Unified SPA/API host with workspace/registry switching, macOS watcher-safe HMR, and Capacitor Android builds."
+    },
+    {
+      "title": "Service Desk & Embeddable Widget",
+      "note": "Agent inbox, stream setup wizard, IMAP sync, SLA tracking, public forms, and cross-env support widget."
+    },
+    {
+      "title": "Tasks, Cards & PennyPerfect Accounting",
+      "note": "Floating card details, tag-filtered tree views, reusable task/ticket lists, and net/gross tax accounting."
+    }
+  ],
+  "painRelievers": [
+    {
+      "title": "Selective source aliasing + runtime shims",
+      "note": "Prevents macOS watcher limits and unifies Quasar dialog/notification instances across prebuilt and source packages."
+    },
+    {
+      "title": "Server-side RBAC & tenant-switch guards",
+      "note": "Filters blocked members at the API layer and clears stale accounting errors whenever the active tenant changes."
+    },
+    {
+      "title": "Cross-environment ticket proxy",
+      "note": "Routes external widget submissions and host diagnostics securely into the central Service Desk pipeline."
+    }
+  ],
+  "gainCreators": [
+    {
+      "title": "Reusable UI & View infrastructure",
+      "note": "Shared UI Kit, Tag Chooser, View Manager, and Task List composites accelerate new module delivery."
+    },
+    {
+      "title": "35+ automated Laravel test suites",
+      "note": "Protects critical intake, SLA, IMAP, RBAC, and card-tree behaviors against regressions across package releases."
+    },
+    {
+      "title": "Single-command package publishing",
+      "note": "Cleanly transitions completed module work from local workspace mode to pinned registry versions."
+    }
+  ]
+}

@@ -1,0 +1,57 @@
+{
+  "problem": {
+    "statement": "Multi-domain modules needing custom metadata and dynamic intake forms struggle when each module hardcodes its own field editors—causing duplicated validation, accidental mutation of system-locked fields, and inconsistent auto-save behavior.",
+    "evidence": "internal-use",
+    "whoHurts": [
+      "Service Desk and Web Form teams configuring custom ticket and intake fields",
+      "Tenant admins reordering, duplicating, and editing custom field schemas",
+      "End users filling out dynamic forms across workspace and public intake flows"
+    ]
+  },
+  "benefitMatrix": [
+    {
+      "persona": "Service Desk & Form Admin",
+      "pain": "Duplicated field-builder UIs and risk of mutating locked system fields",
+      "before": "No shared schema-driven custom field builder or locked-field protection.",
+      "after": "Reusable field builder supporting add, reorder, duplicate, delete, locked-field guards, and auto-save.",
+      "measure": {
+        "metric": "Schema builder reuse",
+        "from": "Per-module hardcoded fields",
+        "to": "Single schema-driven builder",
+        "proof": "designed"
+      },
+      "attribution": "personal",
+      "feature": ["Field Builder", "Locked-Field Guards"]
+    },
+    {
+      "persona": "Intake Requester",
+      "pain": "Slow submission flows requiring unnecessary confirmation emails",
+      "before": "Rigid submission flows without streamlined ticket creation.",
+      "after": "Schema-driven form renderer supporting optional confirmation-free automatic ticket creation.",
+      "measure": {
+        "metric": "Intake submission friction",
+        "from": "Mandatory email confirmation step",
+        "to": "Optional direct ticket creation",
+        "proof": "designed"
+      },
+      "attribution": "personal",
+      "feature": ["Form Renderer", "Direct Ticket Creation"]
+    }
+  ],
+  "keyDecisions": [
+    {
+      "challenge": "Sharing one custom field builder across Web Form, Service Desk, and entity metadata without coupling it to a single backend API.",
+      "decision": "Kept the package purely schema-driven—operating on field definitions and form values while delegating persistence and auto-save hooks to the host.",
+      "outcome": "Multiple Supercards modules reuse the exact same builder and renderer with their own storage backends."
+    },
+    {
+      "challenge": "Allowing admins to reorder and customize fields freely without breaking system-required keys.",
+      "decision": "Implemented locked-field guards that disable deletion and key mutation on protected fields while rendering them alongside user-defined fields.",
+      "outcome": "Admins customize layouts safely without breaking downstream ticket or entity contracts."
+    }
+  ],
+  "securityReliability": [
+    "Locked system fields remain protected from accidental deletion or key mutation.",
+    "Schema-driven rendering validates field definitions and form values consistently across hosts."
+  ]
+}

@@ -1,7 +1,7 @@
 {
   "id": "supercards-core-cards",
-  "title": "Core Cards",
-  "subtitle": "Multi-view task, board, table, and tree workspace backed by MongoDB card documents and REST APIs.",
+  "title": "Tasks & Cards",
+  "subtitle": "Multi-view task, board, table, and tree workspace hub with floating card details, subtree hydration, and reusable list composites.",
   "description": "Top contributor on Supercards' flagship Core Cards module across 64 frontend and 14 backend commits—delivering split-pane card editing, persisted user view preferences, grouped table pagination, bulk tag replacement, star-task and watcher filters, and subtree-hydrated tree queries.",
   "chip": "Supercards · Contributor",
   "order": 33,

@@ -183,6 +183,7 @@ function mergeProject(
 		nodeKind: 'standalone',
 		featured: entry.data.featured ?? false,
 		showInWorkGrid: true,
+		pinned: false,
 		moduleCount: 0,
 	};
 

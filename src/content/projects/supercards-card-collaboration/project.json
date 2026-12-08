@@ -1,0 +1,48 @@
+{
+  "id": "supercards-card-collaboration",
+  "title": "Card Collaboration (Comments, Editor & Preview)",
+  "subtitle": "Polymorphic comment threads with attachments and customer notifications, paired with split-pane card editor and preview shells.",
+  "description": "Consolidated card collaboration across polymorphic comments (9 frontend and 2 backend commits), split-pane card editor (4 commits), and reusable card preview shell (5 commits)—supporting comment attachments, Service Desk customer notification controls, and pop-out floating windows.",
+  "chip": "Tasks & Cards · Submodule",
+  "order": 35,
+  "featured": false,
+  "lastUpdated": "2026-12-08",
+  "role": "Software Engineer · Proficient Information Systems",
+  "timeline": "2026",
+  "status": "Active Production",
+  "classification": "🔒 Proprietary Enterprise IP",
+  "platformType": "desktop",
+  "ownership": "contributed",
+  "contribution": {
+    "mode": "owner",
+    "startedFrom": "scratch",
+    "myShare": "lead",
+    "label": "Creator & Primary Author",
+    "team": "Proficient Information Systems",
+    "headline": "Created the split-pane Card Editor and Card Preview shells from scratch and extended polymorphic Card Comments with attachments, customer notification controls, and chronological sorting.",
+    "scope": [
+      "Added comment attachment uploads, media previews, chronological sort ordering, author avatar resolution, and public/private customer notification controls for email-origin tickets",
+      "Created the split-pane card editor shell with configurable detail sections, host lifecycle event forwarding, and pop-out floating-window handoff",
+      "Built the domain-agnostic side-pane preview shell with a sticky action toolbar, optional header toggle, and flex-safe scrollable body"
+    ]
+  },
+  "domainContext": {
+    "scopes": ["tenant-workspace", "workspace-ui"],
+    "dataDomains": ["comments", "attachments", "cards", "service-desk"],
+    "invariants": [
+      "Comments are polymorphic and tenant-scoped in MongoDB, with edit/delete gated by authorship and customer notifications isolated from internal notes.",
+      "Editor and preview shells remain presentational, forwarding card CRUD and lifecycle events to embedded detail and core-card layers."
+    ]
+  },
+  "product": {
+    "summary": "Unified card collaboration surface combining polymorphic comment threads with attachments, split-pane card editing, and a reusable sticky-header preview shell."
+  },
+  "stack": ["Vue 3", "Quasar 2", "TypeScript", "Laravel", "MongoDB"],
+  "techStack": {
+    "frontend": ["Vue 3", "Quasar 2", "TypeScript", "Vite"],
+    "backend": ["Laravel"],
+    "database": ["MongoDB"],
+    "devops": [],
+    "mobile_hardware": []
+  }
+}

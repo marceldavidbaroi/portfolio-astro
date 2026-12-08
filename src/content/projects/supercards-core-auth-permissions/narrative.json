@@ -1,0 +1,58 @@
+{
+  "problem": {
+    "statement": "Multi-tenant workspaces face security and usability gaps when blocked tenant members still appear in assignment pickers, Service Desk role permissions evaluate inconsistently, and team endpoints omit member avatars.",
+    "evidence": "internal-use",
+    "whoHurts": [
+      "Tenant admins managing active vs. blocked team members",
+      "Support agents and leads relying on accurate Service Desk RBAC permissions",
+      "Workspace UI pickers needing clean member lists and profile photos"
+    ]
+  },
+  "benefitMatrix": [
+    {
+      "persona": "Tenant Administrator",
+      "pain": "Blocked members remaining selectable in task and ticket assignment pickers",
+      "before": "No member-blocking support; inactive or removed members cluttered pickers or retained access.",
+      "after": "Full member block/unblock API with guard enforcement excluding blocked users from pickers while keeping them manageable in Team Settings.",
+      "measure": {
+        "metric": "Blocked-member picker exclusion",
+        "from": "No block enforcement",
+        "to": "API-level guard & list filtering",
+        "proof": "measured"
+      },
+      "attribution": "personal",
+      "feature": ["Member Blocking", "Guard Enforcement"]
+    },
+    {
+      "persona": "Service Desk Agent & Lead",
+      "pain": "Edge-case RBAC failures across user and member permission checks",
+      "before": "Inconsistent Service Desk RBAC evaluation and missing profile photos in team responses.",
+      "after": "Deterministic Service Desk RBAC resolution and serialized team member profile photos.",
+      "measure": {
+        "metric": "RBAC permission accuracy",
+        "from": "Edge-case check mismatches",
+        "to": "Feature-tested RBAC evaluation",
+        "proof": "measured"
+      },
+      "attribution": "personal",
+      "feature": ["Service Desk RBAC", "Team Avatars"]
+    }
+  ],
+  "keyDecisions": [
+    {
+      "challenge": "Excluding blocked tenant members from every task, ticket, and mention picker without hiding them from administrators who need to unblock or audit them.",
+      "decision": "Implemented block/unblock persistence and API-level guard exceptions that filter blocked users out of standard pickers while keeping them visible in Team Settings.",
+      "outcome": "Blocked members cannot be assigned work, and admins retain full lifecycle control."
+    },
+    {
+      "challenge": "Aligning Service Desk permission checks across both user-level and member-level RBAC endpoints.",
+      "decision": "Fixed permission resolution in the shared RBAC service and backed it with automated Laravel tenant/member feature test suites.",
+      "outcome": "Service Desk inbox, stream configuration, and ticket actions evaluate permissions deterministically."
+    }
+  ],
+  "securityReliability": [
+    "Blocked tenant members are enforced at the Laravel API and guard layer, never relying solely on frontend hiding.",
+    "Role and per-member permissions evaluate deterministically for Service Desk and workspace actions.",
+    "5 automated Laravel feature test suites cover tenant, member, and user RBAC boundaries."
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "problem": {
+    "statement": "Teams building public intake and feedback forms struggle when form builders lack multi-page sections, custom themes, banner cropping, and required-field protection—leading to broken intake contracts and inconsistent visitor experiences.",
+    "evidence": "internal-use",
+    "whoHurts": [
+      "Support and operations admins designing public intake and survey forms",
+      "External visitors completing multi-page forms with file uploads",
+      "Service Desk teams relying on guaranteed requester email and contract fields"
+    ]
+  },
+  "benefitMatrix": [
+    {
+      "persona": "Form Builder & Support Admin",
+      "pain": "Accidental deletion of required requester fields and unstyled public intake pages",
+      "before": "No visual Google Forms-style builder with theme/banner cropping or protected contract fields.",
+      "after": "Visual multi-page canvas with theme selection, interactive banner cropping, auto-save, and protected contract fields.",
+      "measure": {
+        "metric": "Form contract reliability",
+        "from": "Unprotected manual fields",
+        "to": "Unit-tested contract guards",
+        "proof": "measured"
+      },
+      "attribution": "personal",
+      "feature": ["Visual Canvas", "Contract Guards"]
+    },
+    {
+      "persona": "External Visitor",
+      "pain": "Long, cluttered single-page forms without file upload validation",
+      "before": "Flat field lists without page breaks or rich question controls.",
+      "after": "Multi-page section navigation with grids, linear scales, ratings, and validated file uploads.",
+      "measure": {
+        "metric": "Visitor form completion UX",
+        "from": "Flat single-page list",
+        "to": "Multi-page sectioned preview",
+        "proof": "designed"
+      },
+      "attribution": "personal",
+      "feature": ["Multi-Page Sections", "File Uploads"]
+    }
+  ],
+  "keyDecisions": [
+    {
+      "challenge": "Splitting flat field arrays into multi-page visitor experiences without complicating host storage schemas.",
+      "decision": "Represented page breaks as section dividers inside the flat field array and computed multi-page navigation dynamically in the visitor renderer.",
+      "outcome": "Hosts persist a simple flat field schema while visitors experience clean multi-page forms."
+    },
+    {
+      "challenge": "Preventing form editors from accidentally deleting or breaking required Service Desk requester fields (such as email).",
+      "decision": "Built unit-tested contract-field helpers and file-upload validation utilities that lock required requester fields in place.",
+      "outcome": "Public forms always produce valid Service Desk tickets without broken requester metadata."
+    }
+  ],
+  "securityReliability": [
+    "Unit-tested contract-field helpers enforce required requester fields and protect them from accidental removal.",
+    "File-upload validation guards attachment types and sizes before submission.",
+    "Service Desk auto-save and delete-undo workflows prevent accidental loss of form edits."
+  ]
+}

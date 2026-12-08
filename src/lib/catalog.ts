@@ -26,6 +26,7 @@ export type CatalogNodeMeta = {
 	nodeKind: NodeKind;
 	featured: boolean;
 	showInWorkGrid: boolean;
+	pinned?: boolean;
 	parentSlug?: string;
 	ancestorSlugs?: string[];
 	group?: string;
@@ -91,6 +92,7 @@ export function getCatalogIndex(): Map<string, CatalogNodeMeta> {
 						nodeKind: depth === 1 ? 'module' : 'submodule',
 						featured: false,
 						showInWorkGrid: item.showInWorkGrid,
+						pinned: item.pinned ?? false,
 						parentSlug,
 						ancestorSlugs: ancestors,
 						group: group.group,
@@ -115,6 +117,7 @@ export function getCatalogIndex(): Map<string, CatalogNodeMeta> {
 			nodeKind: totalChildren > 0 ? 'suite' : 'standalone',
 			featured: top.featured,
 			showInWorkGrid: top.showInWorkGrid,
+			pinned: false,
 			ancestorSlugs: [],
 			moduleCount: totalChildren,
 			cv: top.cv,

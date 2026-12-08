@@ -1,0 +1,43 @@
+{
+  "problem": {
+    "statement": "Scaling a 120-package frontend ecosystem leads to visual drift when modules build custom tab bars, modal footer buttons, and load-more controls with hardcoded per-component colors.",
+    "evidence": "internal-use",
+    "whoHurts": [
+      "Frontend engineers building new modules and configuration shells",
+      "Service Desk and workspace users navigating inconsistent tab bars and dialogs",
+      "Design-system maintainers keeping brand tokens uniform across packages"
+    ]
+  },
+  "benefitMatrix": [
+    {
+      "persona": "Frontend & Product Engineer",
+      "pain": "Duplicate tab bars, inconsistent modal footers, and hardcoded hex colors",
+      "before": "Custom per-app tab bars and inconsistent modal/load-more styling across Service Desk views.",
+      "after": "Reusable folder-tab and navigation-tab components with unified dialogue chrome and load-more styling driven by CSS design tokens.",
+      "measure": {
+        "metric": "UI chrome standardization",
+        "from": "Per-module custom tabs & modals",
+        "to": "Canonical UI Kit primitives",
+        "proof": "designed"
+      },
+      "attribution": "personal",
+      "feature": ["Folder & Nav Tabs", "Design Tokens"]
+    }
+  ],
+  "keyDecisions": [
+    {
+      "challenge": "Standardizing folder tabs, navigation tabs, and modal action chrome without breaking legacy standalone widget packages.",
+      "decision": "Consolidated canonical presentational components and CSS design tokens inside UI Kit while keeping legacy packages as compatibility shims.",
+      "outcome": "Service Desk, widgets, and host shell workspaces adopt uniform tab and modal chrome with zero breaking imports."
+    },
+    {
+      "challenge": "Supporting multi-brand and dark/light theming across shared primitives.",
+      "decision": "Drove brand colors and surface styling through shared CSS design tokens rather than hardcoded hex values.",
+      "outcome": "Folder tabs, navigation tabs, and load-more controls adapt automatically to host themes."
+    }
+  ],
+  "securityReliability": [
+    "All UI Kit components are domain-free and presentational, preventing accidental API or tenant-state coupling.",
+    "Dedicated stylesheet rules and subpath exports keep consuming module bundles lean and predictable."
+  ]
+}

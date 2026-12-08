@@ -175,6 +175,7 @@ export type CatalogModuleRef = {
 	inline?: false;
 	slug: string;
 	showInWorkGrid: boolean;
+	pinned?: boolean;
 	cv?: z.infer<typeof cvRuleSchema>;
 	children: CatalogChildGroup[];
 };
@@ -207,6 +208,7 @@ export const catalogModuleRefSchema: z.ZodType<CatalogModuleRef> = z.lazy(() =>
 		inline: z.literal(false).optional(),
 		slug: z.string(),
 		showInWorkGrid: z.boolean().default(true),
+		pinned: z.boolean().default(false),
 		cv: cvRuleSchema.optional(),
 		children: z.array(catalogChildGroupSchema).default([]),
 	})

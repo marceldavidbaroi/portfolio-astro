@@ -19,21 +19,27 @@ for (const project of projects) {
 }
 
 const rootNodes: ProjectTreeNode[] = [];
+let pinnedCount = 0;
 for (const project of projects) {
 	const node = nodeBySlug.get(project.slug)!;
 	if (project.parentSlug && nodeBySlug.has(project.parentSlug)) {
 		nodeBySlug.get(project.parentSlug)!.children.push(node);
+		if (project.pinned || project.showInWorkGrid) {
+			rootNodes.push(node);
+			pinnedCount += 1;
+		}
 	} else {
 		rootNodes.push(node);
 	}
 }
+const rootSuiteCount = rootNodes.length - pinnedCount;
 ---
 
 <section class="focus-section" aria-label="Project hierarchy">
 	{projects.length > 0 && (
 		<div class="tree-toolbar font-mono">
 			<span class="tree-toolbar-meta">
-				{rootNodes.length} {rootNodes.length === 1 ? 'root project' : 'root projects'} · {projects.length} total nodes
+				{rootSuiteCount} {rootSuiteCount === 1 ? 'root project' : 'root projects'}{pinnedCount > 0 ? ` · ${pinnedCount} pinned` : ''} · {projects.length} total nodes
 			</span>
 			<div class="tree-toolbar-actions">
 				<button type="button" class="tree-action-btn font-mono" id="tree-expand-all">Expand all</button>
@@ -51,20 +57,33 @@ for (const project of projects) {
 			const modules = rootNode.children;
 			const submoduleTotal = modules.reduce((sum, m) => sum + m.children.length, 0);
 			const rootUpdated = formatProjectDate(project.lastUpdated);
+			const isPinnedChild = Boolean(project.parentSlug && (project.pinned || project.showInWorkGrid));
 
 			return (
 				<div
-					class="feature-band-wrap tree-node tree-node--root catalog-item"
+					class:list={['feature-band-wrap', 'tree-node', 'tree-node--root', 'catalog-item', isPinnedChild && 'tree-node--pinned']}
 					data-categories={project.categories.join(' ')}
 					data-search-content={project.searchString}
 				>
 					<a class="feature-band" href={`/work/${project.slug}`}>
 						<div class="feature-copy">
 							<div class="feature-kicker-row">
-								<span class:list={['badge-kind', 'font-mono', modules.length > 0 ? 'badge-kind--suite' : 'badge-kind--module']}>
-									{modules.length > 0
-										? `Root · ${modules.length} ${modules.length === 1 ? 'Module' : 'Modules'}${submoduleTotal > 0 ? ` · ${submoduleTotal} Submodules` : ''}`
-										: 'Root · Standalone'}
+								<span
+									class:list={[
+										'badge-kind',
+										'font-mono',
+										isPinnedChild
+											? 'badge-kind--pinned'
+											: modules.length > 0
+												? 'badge-kind--suite'
+												: 'badge-kind--module'
+									]}
+								>
+									{isPinnedChild
+										? `Pinned · ${project.parentTitle || project.parentSlug}${modules.length > 0 ? ` · ${modules.length} ${modules.length === 1 ? 'Submodule' : 'Submodules'}` : ''}`
+										: modules.length > 0
+											? `Root · ${modules.length} ${modules.length === 1 ? 'Module' : 'Modules'}${submoduleTotal > 0 ? ` · ${submoduleTotal} Submodules` : ''}`
+											: 'Root · Standalone'}
 								</span>
 								{project.chip && <span class="label font-mono card-chip">{project.chip}</span>}
 								{project.timeline && <span class="feature-meta font-mono">{project.timeline}</span>}
@@ -341,6 +360,12 @@ for (const project of projects) {
 	.badge-kind--module {
 		background: color-mix(in srgb, var(--ink-muted) 10%, transparent);
 		color: var(--ink);
+	}
+
+	.badge-kind--pinned {
+		background: color-mix(in srgb, var(--accent) 10%, transparent);
+		border-color: color-mix(in srgb, var(--accent) 40%, transparent);
+		color: var(--accent);
 	}
 
 	/* ── Collapsible Editorial Tree View ── */

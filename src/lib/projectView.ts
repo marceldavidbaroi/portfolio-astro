@@ -31,6 +31,7 @@ export type ProjectListItem = {
 	moduleCount: number;
 	moduleGroups: ResolvedChildGroup[];
 	showInWorkGrid: boolean;
+	pinned: boolean;
 };
 
 export function deriveMyImpact(data: ProjectData): ImpactMetric[] {
@@ -267,5 +268,6 @@ export function toProjectListItem(entry: Project | CollectionEntry<'projects'>):
 		moduleCount: proj.catalogMeta?.moduleCount ?? 0,
 		moduleGroups: proj.moduleGroups ?? [],
 		showInWorkGrid: proj.catalogMeta?.showInWorkGrid ?? true,
+		pinned: proj.catalogMeta?.pinned ?? false,
 	};
 }

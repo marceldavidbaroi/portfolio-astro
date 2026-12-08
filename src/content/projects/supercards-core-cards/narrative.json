@@ -1,0 +1,33 @@
+{
+  "problem": {
+    "statement": "Product and operations teams working across deep task hierarchies struggle when switching between list, board, table, and tree views resets their filters, loses parent-child context on tag queries, or forces full-page navigation just to inspect a card.",
+    "evidence": "internal-use",
+    "whoHurts": [
+      "Project leads switching between list, board, grouped table, and hierarchical tree views",
+      "Team members triaging starred tasks, watcher queues, and subtasks without losing place",
+      "Cross-functional teams bulk-tagging cards across single-select status and priority categories"
+    ]
+  },
+  "keyDecisions": [
+    {
+      "challenge": "Filtering hierarchical card trees by tag without returning orphaned child cards or stripping their parent context.",
+      "decision": "Extended the backend card query pipeline to hydrate matching root subtrees in full whenever tag filters are active on tree views.",
+      "outcome": "Users filter deep task trees by tag while keeping the complete parent-to-child hierarchy intact."
+    },
+    {
+      "challenge": "Letting users inspect and edit rich task details, comments, and subtasks without reloading or losing their spot in list, table, or tree views.",
+      "decision": "Decoupled the floating and split-pane card detail engine from the workspace views while synchronizing active card state, inline edits, and view-chrome visibility.",
+      "outcome": "Opening a card keeps the underlying view live and immediately reflects title, star, tag, and time-estimate updates."
+    },
+    {
+      "challenge": "Supporting multiple card and ticket surfaces without duplicating row layouts, inline pickers, or preference persistence.",
+      "decision": "Extracted domain-free reusable task and ticket list composites and persisted per-user filter and layout preferences without redundant saves.",
+      "outcome": "List, grouped table, and Service Desk ticket queues share consistent inline dropdowns, skeleton states, and saved workspace preferences."
+    }
+  ],
+  "securityReliability": [
+    "All card, task, and preference queries are strictly tenant-scoped in MongoDB and governed by workspace permissions.",
+    "Single-select tag categories replace existing tags atomically during bulk updates instead of accumulating duplicate tags.",
+    "4 automated Laravel feature test suites guard tag-filtered tree subtree hydration, watcher/star filters, and bulk card updates."
+  ]
+}

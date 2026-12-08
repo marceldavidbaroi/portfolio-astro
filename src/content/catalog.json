@@ -356,26 +356,6 @@
               "children": []
             },
             {
-              "slug": "supercards-card-comments",
-              "showInWorkGrid": false,
-              "children": []
-            },
-            {
-              "slug": "supercards-card-editor",
-              "showInWorkGrid": false,
-              "children": []
-            },
-            {
-              "slug": "supercards-card-preview",
-              "showInWorkGrid": false,
-              "children": []
-            },
-            {
-              "slug": "supercards-cards-tree-view",
-              "showInWorkGrid": false,
-              "children": []
-            },
-            {
               "slug": "supercards-carousel",
               "showInWorkGrid": false,
               "children": []
@@ -397,11 +377,6 @@
             },
             {
               "slug": "supercards-core-attachments",
-              "showInWorkGrid": false,
-              "children": []
-            },
-            {
-              "slug": "supercards-core-card-details",
               "showInWorkGrid": false,
               "children": []
             },
@@ -441,97 +416,39 @@
               "children": []
             },
             {
-              "slug": "supercards-pennyperfect-balancesheet",
-              "showInWorkGrid": false,
-              "children": []
-            },
-            {
-              "slug": "supercards-pennyperfect-chartofaccounts",
-              "showInWorkGrid": false,
-              "children": []
-            },
-            {
-              "slug": "supercards-pennyperfect-dashboard",
-              "showInWorkGrid": false,
-              "children": []
-            },
-            {
-              "slug": "supercards-pennyperfect-general-ledger",
-              "showInWorkGrid": false,
-              "children": []
-            },
-            {
-              "slug": "supercards-pennyperfect-generalledger",
-              "showInWorkGrid": false,
-              "children": []
-            },
-            {
-              "slug": "supercards-pennyperfect-incomestatement",
-              "showInWorkGrid": false,
-              "children": []
-            },
-            {
-              "slug": "supercards-pennyperfect-reports",
-              "showInWorkGrid": false,
-              "children": []
-            },
-            {
-              "slug": "supercards-pennyperfect-settings",
-              "showInWorkGrid": false,
-              "children": []
-            },
-            {
-              "slug": "supercards-pennyperfect-transactions",
-              "showInWorkGrid": false,
-              "children": []
-            },
-            {
               "slug": "supercards-service-desk",
-              "showInWorkGrid": false,
-              "children": []
-            },
-            {
-              "slug": "supercards-service-desk-widget",
-              "showInWorkGrid": false,
-              "children": []
+              "showInWorkGrid": true,
+              "pinned": true,
+              "children": [
+                {
+                  "group": "Submodules",
+                  "items": [
+                    {
+                      "slug": "supercards-service-desk-inbox",
+                      "showInWorkGrid": false,
+                      "children": []
+                    },
+                    {
+                      "slug": "supercards-service-desk-streams",
+                      "showInWorkGrid": false,
+                      "children": []
+                    },
+                    {
+                      "slug": "supercards-service-desk-email",
+                      "showInWorkGrid": false,
+                      "children": []
+                    },
+                    {
+                      "slug": "supercards-service-desk-intake",
+                      "showInWorkGrid": false,
+                      "children": []
+                    }
+                  ]
+                }
+              ]
             },
             {
               "slug": "supercards-table-view",
-              "showInWorkGrid": false,
-              "children": []
-            },
-            {
-              "slug": "supercards-tag-assignment",
-              "showInWorkGrid": false,
-              "children": []
-            },
-            {
-              "slug": "supercards-tag-chip",
-              "showInWorkGrid": false,
-              "children": []
-            },
-            {
-              "slug": "supercards-tag-chooser-menu",
-              "showInWorkGrid": false,
-              "children": []
-            },
-            {
-              "slug": "supercards-tag-chooser-popup",
-              "showInWorkGrid": false,
-              "children": []
-            },
-            {
-              "slug": "supercards-tag-chooser-rich-dropdown",
-              "showInWorkGrid": false,
-              "children": []
-            },
-            {
-              "slug": "supercards-task-list",
-              "showInWorkGrid": false,
-              "children": []
-            },
-            {
-              "slug": "supercards-ticket-list",
               "showInWorkGrid": false,
               "children": []
             },
@@ -602,8 +519,40 @@
             },
             {
               "slug": "supercards-core-cards",
-              "showInWorkGrid": false,
-              "children": []
+              "showInWorkGrid": true,
+              "pinned": true,
+              "children": [
+                {
+                  "group": "Submodules",
+                  "items": [
+                    {
+                      "slug": "supercards-core-cards-views",
+                      "showInWorkGrid": false,
+                      "children": []
+                    },
+                    {
+                      "slug": "supercards-core-card-details",
+                      "showInWorkGrid": false,
+                      "children": []
+                    },
+                    {
+                      "slug": "supercards-cards-tree-view",
+                      "showInWorkGrid": false,
+                      "children": []
+                    },
+                    {
+                      "slug": "supercards-task-list",
+                      "showInWorkGrid": false,
+                      "children": []
+                    },
+                    {
+                      "slug": "supercards-card-collaboration",
+                      "showInWorkGrid": false,
+                      "children": []
+                    }
+                  ]
+                }
+              ]
             },
             {
               "slug": "supercards-core-usarable",
@@ -692,8 +641,56 @@
             },
             {
               "slug": "supercards-pennyperfect",
-              "showInWorkGrid": false,
-              "children": []
+              "showInWorkGrid": true,
+              "pinned": true,
+              "children": [
+                {
+                  "group": "Submodules",
+                  "items": [
+                    {
+                      "slug": "supercards-pennyperfect-transactions",
+                      "showInWorkGrid": false,
+                      "pinned": true,
+                      "children": []
+                    },
+                    {
+                      "slug": "supercards-pennyperfect-chartofaccounts",
+                      "showInWorkGrid": false,
+                      "children": []
+                    },
+                    {
+                      "slug": "supercards-pennyperfect-settings",
+                      "showInWorkGrid": false,
+                      "children": []
+                    },
+                    {
+                      "slug": "supercards-pennyperfect-general-ledger",
+                      "showInWorkGrid": false,
+                      "children": []
+                    },
+                    {
+                      "slug": "supercards-pennyperfect-balancesheet",
+                      "showInWorkGrid": false,
+                      "children": []
+                    },
+                    {
+                      "slug": "supercards-pennyperfect-incomestatement",
+                      "showInWorkGrid": false,
+                      "children": []
+                    },
+                    {
+                      "slug": "supercards-pennyperfect-reports",
+                      "showInWorkGrid": false,
+                      "children": []
+                    },
+                    {
+                      "slug": "supercards-pennyperfect-dashboard",
+                      "showInWorkGrid": false,
+                      "children": []
+                    }
+                  ]
+                }
+              ]
             },
             {
               "slug": "supercards-profile-integration",
@@ -733,7 +730,39 @@
             {
               "slug": "supercards-tag-management",
               "showInWorkGrid": false,
-              "children": []
+              "children": [
+                {
+                  "group": "Submodules",
+                  "items": [
+                    {
+                      "slug": "supercards-tag-chooser-popup",
+                      "showInWorkGrid": false,
+                      "pinned": true,
+                      "children": []
+                    },
+                    {
+                      "slug": "supercards-tag-chooser-menu",
+                      "showInWorkGrid": false,
+                      "children": []
+                    },
+                    {
+                      "slug": "supercards-tag-chooser-rich-dropdown",
+                      "showInWorkGrid": false,
+                      "children": []
+                    },
+                    {
+                      "slug": "supercards-tag-chip",
+                      "showInWorkGrid": false,
+                      "children": []
+                    },
+                    {
+                      "slug": "supercards-tag-assignment",
+                      "showInWorkGrid": false,
+                      "children": []
+                    }
+                  ]
+                }
+              ]
             },
             {
               "slug": "supercards-time-entries",

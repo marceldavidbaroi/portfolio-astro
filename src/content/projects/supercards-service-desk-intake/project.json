@@ -1,0 +1,49 @@
+{
+  "id": "supercards-service-desk-intake",
+  "title": "Public Intake Forms & Embeddable Support Widget",
+  "subtitle": "reCAPTCHA-protected public form builder, embeddable in-app lifebuoy widget, host diagnostics, cross-env proxy, and operating manual.",
+  "description": "Created Service Desk's public form builder and embeddable support widget (54/64 widget commits)—delivering themed reCAPTCHA intake forms, an in-app lifebuoy drawer with host diagnostics, server-to-server cross-environment ticket routing, and an in-app operating manual.",
+  "chip": "Service Desk · Submodule",
+  "order": 119,
+  "featured": false,
+  "lastUpdated": "2026-12-08",
+  "role": "Software Engineer · Proficient Information Systems",
+  "timeline": "2026",
+  "status": "Active Production",
+  "classification": "🔒 Proprietary Enterprise IP",
+  "platformType": "desktop",
+  "ownership": "contributed",
+  "contribution": {
+    "mode": "owner",
+    "startedFrom": "scratch",
+    "myShare": "lead",
+    "label": "Creator & Primary Author (54+ Widget Commits)",
+    "team": "Proficient Information Systems",
+    "headline": "Created the embeddable Service Desk support widget, public form builder, cross-environment ticket routing proxy, and in-app operating manual.",
+    "scope": [
+      "Built the public intake form builder supporting custom themes, banners, and reCAPTCHA verification",
+      "Created the embeddable in-app lifebuoy support widget with slide-out ticket composer, draft persistence, annotated screenshots, and host diagnostics snapshot",
+      "Implemented cross-environment server-to-server ticket and attachment proxying for external and sister host applications",
+      "Authored the member self-service Support portal, in-app operating manual, and host integration guides"
+    ]
+  },
+  "domainContext": {
+    "scopes": ["public-intake", "embeddable-widget", "tenant-support"],
+    "dataDomains": ["public-forms", "widget-apps", "diagnostics", "attachments", "tickets"],
+    "invariants": [
+      "Every widget request identifies its registered host application and origin so the backend routes tickets to the permitted support stream.",
+      "Cross-environment ticket filing proxies server-to-server using bearer-authenticated inbound endpoints without exposing destination credentials to browsers."
+    ]
+  },
+  "product": {
+    "summary": "Customer and internal intake surface for Service Desk combining themed public web forms, an embeddable lifebuoy support widget with host diagnostics, cross-environment ticket routing, and an in-app operating manual."
+  },
+  "stack": ["Vue 3", "Quasar 2", "Vue Router", "TypeScript", "Axios", "Laravel"],
+  "techStack": {
+    "frontend": ["Vue 3", "Quasar 2", "Vue Router", "TypeScript", "Axios"],
+    "backend": ["Laravel", "PHP"],
+    "database": ["MySQL", "MongoDB"],
+    "devops": [],
+    "mobile_hardware": []
+  }
+}

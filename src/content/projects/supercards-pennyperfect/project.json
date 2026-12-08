@@ -1,14 +1,14 @@
 {
   "id": "supercards-pennyperfect",
-  "title": "PennyPerfect",
-  "subtitle": "Core accounting shell and shared client utilities for the PennyPerfect financial suite.",
-  "description": "Replaced boilerplate starter documentation in Supercards' core PennyPerfect frontend package with clear consumer integration docs for the accounting suite.",
-  "chip": "Supercards · Contributor",
+  "title": "PennyPerfect Accounting",
+  "subtitle": "Multi-tenant double-entry accounting suite spanning Chart of Accounts, Transactions, General Ledger, Balance Sheet, Income Statement, and Financial Reports.",
+  "description": "Led core frontend delivery across Supercards' PennyPerfect accounting suite—top contributor on Transactions (61/117 commits) with major contributions across Reports (13/44), Settings (13/68), Income Statement (11/35), Chart of Accounts (6/45), Balance Sheet (4/39), and legacy-built Dashboard and General Ledger.",
+  "chip": "Supercards · Accounting Suite",
   "order": 88,
   "featured": false,
   "lastUpdated": "2026-12-08",
   "role": "Software Engineer · Proficient Information Systems",
-  "timeline": "2026",
+  "timeline": "2025 — 2026",
   "status": "Active Production",
   "classification": "🔒 Proprietary Enterprise IP",
   "platformType": "desktop",
@@ -16,29 +16,34 @@
   "contribution": {
     "mode": "contributor",
     "startedFrom": "existing",
-    "myShare": "minor",
-    "label": "Contributor",
+    "myShare": "major",
+    "label": "Major Contributor & Transactions Lead",
     "team": "Proficient Information Systems",
-    "headline": "Contributed 1 commit to the core PennyPerfect frontend package—replacing template boilerplate with clean accounting suite documentation.",
+    "headline": "Top contributor on PennyPerfect Transactions (61/117 commits) and major contributor across Reports, Settings, Income Statement, Chart of Accounts, Balance Sheet, and legacy-built Dashboard and General Ledger.",
     "scope": [
-      "Replaced generic library template documentation with focused PennyPerfect integration and usage guidance"
+      "Led Transactions UI delivery (61/117 commits): net and gross tax pricing modes, journal entry and attachment workflows, Excel/CSV import-export, print previews, and tenant-switch refetch guards",
+      "Delivered accounting Settings, Reports, Income Statement, Chart of Accounts, and Balance Sheet enhancements including error recovery and drill-down consistency",
+      "Built the original Dashboard and General Ledger modules in Legacy Supercards prior to standalone package extraction"
     ]
   },
   "domainContext": {
-    "scopes": ["tenant-workspace"],
-    "dataDomains": ["accounting", "financial-reporting"],
+    "scopes": ["tenant-accounting", "tenant-workspace"],
+    "dataDomains": ["accounting", "chart-of-accounts", "transactions", "general-ledger", "financial-reporting"],
     "invariants": [
-      "Core PennyPerfect accounting modules operate within the active tenant context."
+      "All accounting modules operate strictly within the active tenant context; switching tenants clears stale error states and refetches ledger and statement data.",
+      "Double-entry transactions support explicit net and gross tax pricing modes and reconcile into the General Ledger, Balance Sheet, and Income Statement."
     ]
   },
   "product": {
-    "summary": "Core frontend package for the PennyPerfect multi-tenant accounting suite in Supercards, coordinating shared accounting shell setup and sub-module integration."
+    "summary": "Multi-tenant double-entry accounting suite in Supercards uniting Chart of Accounts, Settings, Transactions, General Ledger, Balance Sheet, Income Statement, Reports, and Dashboard."
   },
   "stack": [
     "Vue 3",
     "Quasar 2",
     "TypeScript",
-    "Vite"
+    "Vite",
+    "Laravel",
+    "MySQL"
   ],
   "techStack": {
     "frontend": [
@@ -47,17 +52,17 @@
       "TypeScript",
       "Vite"
     ],
-    "backend": [],
-    "database": [],
+    "backend": ["Laravel"],
+    "database": ["MySQL"],
     "devops": [],
     "mobile_hardware": []
   },
   "improvements": [
     {
-      "area": "Accounting suite package documentation",
-      "before": "Generic starter-kit README with unrelated template instructions",
-      "after": "Focused consumer documentation for the PennyPerfect frontend package",
-      "how": "Replaced boilerplate template docs with PennyPerfect-specific guidance",
+      "area": "Multi-tenant accounting reliability, tax pricing modes, and financial reporting",
+      "before": "Transactions lacked flexible net/gross tax modes, tenant switches retained stale error states, and financial statements had inconsistent error recovery",
+      "after": "Explicit net/gross tax pricing, automatic tenant-switch refetch with error clearing, Excel/CSV import-export, print previews, and reliable ledger/statement drill-downs",
+      "how": "Delivered 108+ combined commits across Transactions, Reports, Settings, Income Statement, Chart of Accounts, and Balance Sheet",
       "attribution": "personal"
     }
   ]

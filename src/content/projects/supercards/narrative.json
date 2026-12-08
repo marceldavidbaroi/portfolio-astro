@@ -1,0 +1,146 @@
+{
+  "problem": {
+    "statement": "In a fast-moving multi-domain SaaS, monolithic repositories create severe Merge Request (MR) hell—developers block each other waiting on shared code reviews, module reuse stalls, and shipping slows down. Splitting into 180 independent packages solves MR bottlenecks but introduces local dev friction (macOS file-watcher exhaustion, stale local build overrides, and split UI plugin runtimes) that must be hardened for daily engineering velocity.",
+    "evidence": "internal-use",
+    "whoHurts": [
+      "Platform engineers running local multi-package builds on macOS",
+      "Support teams managing multi-channel ticket intake and SLAs",
+      "Project teams navigating deep task hierarchies and floating detail windows",
+      "Accountants reconciling net/gross tax entries and multi-tenant ledgers"
+    ]
+  },
+  "benefitMatrix": [
+    {
+      "persona": "Platform & Package Engineer",
+      "pain": "Dev server crashes from watching 120 nested packages and broken dialogs from split UI runtimes",
+      "before": "Linking all packages from source exhausted macOS file-watcher limits and caused duplicate Quasar plugin instances.",
+      "after": "Dual-mode workspace/registry switching paired with selective hot-reload aliasing and unified UI runtime shims.",
+      "measure": {
+        "metric": "Local dev stability",
+        "from": "Frequent open-file watcher crashes",
+        "to": "Zero watcher crashes across 120 packages",
+        "proof": "qualitative"
+      },
+      "attribution": "personal",
+      "feature": ["Workspace Orchestration", "Dev Shims"]
+    },
+    {
+      "persona": "Customer Support Agent & Admin",
+      "pain": "Scattered support requests across email, web forms, and sister environments without SLA tracking",
+      "before": "Teams lacked a unified inbox, guided stream setup, and cross-environment ticket routing.",
+      "after": "End-to-end Service Desk with stream setup wizard, IMAP sync, saved inbox views, SLA tracking, and an embeddable support widget.",
+      "measure": {
+        "metric": "Support channel unification",
+        "from": "Ad-hoc email & manual routing",
+        "to": "Unified inbox + cross-env proxy",
+        "proof": "designed"
+      },
+      "attribution": "personal",
+      "feature": ["Service Desk", "Support Widget"]
+    },
+    {
+      "persona": "Workspace Team Member",
+      "pain": "Losing context when jumping between parent tasks, subtasks, and ticket queues",
+      "before": "Full-page navigation broke flow and deep task trees loaded sluggishly without tag filtering.",
+      "after": "Floating synchronized card detail windows, tag-filtered subtree hydration, and reusable grouped task/ticket lists.",
+      "measure": {
+        "metric": "Workspace context retention",
+        "from": "Full-page reloads per task",
+        "to": "Floating detail windows + live sync",
+        "proof": "designed"
+      },
+      "attribution": "personal",
+      "feature": ["Tasks & Cards", "Tree View"]
+    },
+    {
+      "persona": "Tenant Accountant",
+      "pain": "Tax calculation mismatches and stale ledger errors when switching between tenant workspaces",
+      "before": "Transactions lacked flexible net/gross tax modes and carried over stale errors across tenant switches.",
+      "after": "Explicit net/gross pricing modes, automatic tenant-switch refetching with error clearing, and drill-down ledger reports.",
+      "measure": {
+        "metric": "Multi-tenant accounting accuracy",
+        "from": "Stale tenant state & rigid tax entry",
+        "to": "Tenant-safe refetch & net/gross modes",
+        "proof": "designed"
+      },
+      "attribution": "personal",
+      "feature": ["PennyPerfect Transactions", "General Ledger"]
+    }
+  ],
+  "improvements": [
+    {
+      "area": "Multi-package local development & hot reload",
+      "before": "Watching 120 frontend packages simultaneously triggered macOS file-watcher exhaustion and split UI plugin instances.",
+      "after": "Selective source-aliased hot-reload sets and watch-ignored prebuilt sets with unified Quasar runtime shims.",
+      "how": "Separated active workspace packages from prebuilt dependencies and aliased deep framework imports to a single runtime instance.",
+      "measure": {
+        "metric": "Active dev package capacity",
+        "from": "Watcher crashes on full checkout",
+        "to": "Stable HMR across 120 packages",
+        "proof": "qualitative"
+      },
+      "userBenefit": "Engineers iterate live on any package without rebuilding the entire dependency graph or crashing macOS.",
+      "attribution": "personal"
+    },
+    {
+      "area": "Cross-package UI consistency",
+      "before": "Modules implemented inconsistent tab bars, modal footer buttons, and dialog chrome independently.",
+      "after": "Shared UI Kit tab components and unified modal footer chip patterns adopted across Service Desk, widgets, and host shell.",
+      "how": "Created a dedicated UI Kit package and rolled out synchronized multi-repo updates to consuming modules.",
+      "measure": {
+        "metric": "Navigation & modal consistency",
+        "from": "Per-module custom tab chrome",
+        "to": "Shared UI Kit primitives",
+        "proof": "designed"
+      },
+      "userBenefit": "Tenants experience uniform navigation and dialog interactions across every Supercards module.",
+      "attribution": "personal"
+    },
+    {
+      "area": "Service Desk & RBAC security",
+      "before": "Blocked tenant members still surfaced in user pickers and support tickets lacked cross-environment server routing.",
+      "after": "Excluded blocked members at the permission/API layer and added server-to-server cross-environment ticket routing with 22+ test suites.",
+      "how": "Updated backend permission queries and authored Laravel feature tests covering RBAC, IMAP sync, SLAs, and cross-env proxying.",
+      "measure": {
+        "metric": "Backend regression coverage",
+        "from": "Untested cross-env & RBAC edge cases",
+        "to": "35+ feature and unit test suites",
+        "proof": "measured"
+      },
+      "userBenefit": "Blocked users cannot be assigned work and support requests route reliably across environments.",
+      "attribution": "personal"
+    }
+  ],
+  "keyDecisions": [
+    {
+      "challenge": "Eliminating merge-request bottlenecks across a growing team while keeping 180 packages easy to develop and fast to build.",
+      "decision": "Adopted the CEO-architected dual-mode packaging system (isolated package repos with CLI checkout/publish and private registry pinning), which I helped stress-test and harden alongside three core developers—fixing stale local dist overrides and unused style alias maps.",
+      "outcome": "Multiple developers build, review, and ship reusable features in parallel without blocking each other on monolithic host-repo MRs."
+    },
+    {
+      "challenge": "Prebuilt frontend library bundles importing deep framework paths caused split dialog and notification instances in dev.",
+      "decision": "Introduced development-time framework import shims in the host bundler configuration so all packages share one UI runtime.",
+      "outcome": "Modals, notifications, and dialogs behave identically whether a package is linked from source or prebuilt."
+    },
+    {
+      "challenge": "Delivering Service Desk across in-app agents, public web forms, and external host apps without duplicating ticket logic.",
+      "decision": "Built a modular Service Desk backend-for-frontend (BFF) and an embeddable support widget that proxies diagnostics and tickets securely.",
+      "outcome": "External and sister environments file tickets with host context directly into the central agent inbox and SLA pipeline."
+    },
+    {
+      "challenge": "Supporting mobile field workflows against local development backends on Android.",
+      "decision": "Configured Capacitor Android builds with local-backend environment routing and fixed dynamic navigation handling.",
+      "outcome": "Engineers test mobile workflows end-to-end against local APIs before publishing releases."
+    }
+  ],
+  "securityReliability": [
+    "Role-Based Access Control (RBAC) synchronization and automatic exclusion of blocked tenant members from user pickers and ticket assignments.",
+    "35+ Laravel feature and unit test suites verifying Service Desk intake, IMAP mailbox sync, SLA rules, cross-environment proxying, and Core Cards subtree hydration.",
+    "Tenant-scoped data isolation across MySQL and MongoDB models with automatic refetching and error-state clearing on tenant switch.",
+    "Public intake form protection with reCAPTCHA verification and server-to-server cross-environment ticket routing."
+  ],
+  "futureRoadmap": [
+    "Expand automated end-to-end browser verification across Service Desk, Tasks & Cards, and PennyPerfect workflows.",
+    "Continue consolidating shared UI primitives and modal patterns across remaining legacy workspace modules."
+  ]
+}

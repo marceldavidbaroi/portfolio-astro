@@ -1,0 +1,43 @@
+{
+  "problem": {
+    "statement": "Workspaces with dozens of saved views, boards, and columns become hard to navigate when pickers lack search inputs, board cloning breaks, and Service Desk views diverge from the shared view API.",
+    "evidence": "internal-use",
+    "whoHurts": [
+      "Workspace users managing saved filters, boards, and column layouts",
+      "Service Desk agents relying on saved inbox views across reloads",
+      "Team leads cloning and organizing shared workspace boards"
+    ]
+  },
+  "benefitMatrix": [
+    {
+      "persona": "Workspace & Service Desk User",
+      "pain": "Scrolling through unsearchable view/column lists and broken board-view cloning",
+      "before": "No column/view search in selectors, broken board-view cloning, and Service Desk view mismatches.",
+      "after": "Searchable view and column selectors, reliable board cloning, and aligned Service Desk view persistence.",
+      "measure": {
+        "metric": "Saved view discovery & reliability",
+        "from": "Unsearchable lists & broken clones",
+        "to": "Searchable pickers + reliable sync",
+        "proof": "designed"
+      },
+      "attribution": "personal",
+      "feature": ["Searchable Selectors", "Service Desk View Sync"]
+    }
+  ],
+  "keyDecisions": [
+    {
+      "challenge": "Keeping the frontend view picker reusable across Tasks & Cards and Service Desk without coupling it to one API endpoint.",
+      "decision": "Kept the view picker stateless regarding API persistence while aligning Service Desk view payloads across both the picker and the Laravel view API.",
+      "outcome": "Both Tasks & Cards and Service Desk share grouped navigation, favorites, and search."
+    },
+    {
+      "challenge": "Helping users find specific views and columns quickly in dense workspaces.",
+      "decision": "Added live search inputs to both saved-view pickers and column selectors, alongside fixes for board cloning and tag-chooser dropdown visibility.",
+      "outcome": "Users locate views and toggle columns in seconds without broken clone states."
+    }
+  ],
+  "securityReliability": [
+    "Saved views, favorites, and column configurations remain strictly tenant-scoped in the Laravel views API.",
+    "Automated backend API tests verify view persistence, cloning, and Service Desk view alignment."
+  ]
+}

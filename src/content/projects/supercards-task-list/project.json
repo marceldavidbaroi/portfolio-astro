@@ -1,8 +1,8 @@
 {
   "id": "supercards-task-list",
-  "title": "Task List",
-  "subtitle": "Reusable task-list composite with collapsible grouped sections, leading avatars, star toggles, inline chip dropdowns, and time-estimate editing.",
-  "description": "Created and led Supercards' reusable Task List component (30/59 commits, top contributor)—refactoring an initial task-list page into a domain-free composite supporting collapsible sections, per-row star toggles, dark/light tag colors, inline time estimates, and skeleton loading.",
+  "title": "Reusable Task & Ticket List Composites",
+  "subtitle": "Domain-free grouped task and Gmail-style ticket rows with collapsible sections, leading avatars, star toggles, inline chip dropdowns, time-estimate editing, and skeleton states.",
+  "description": "Created and led Supercards' reusable Task List (30/59 commits) and Ticket List (10/19 commits) composites—delivering domain-free grouped sections, responsive desktop/mobile rows, bulk selection, per-row star toggles, inline chip dropdowns, time-estimate editing, and skeleton loading.",
   "chip": "Supercards · Built / Primary Author",
   "order": 131,
   "featured": false,

@@ -1,0 +1,43 @@
+{
+  "problem": {
+    "statement": "Dense task and ticket tables degrade user trust when group-by sorting diverges from list views, clicking blank space to dismiss an open dropdown accidentally opens a card detail drawer, and due-date or assignee pickers require extra clicks.",
+    "evidence": "internal-use",
+    "whoHurts": [
+      "Workspace users switching between list view and grouped table view",
+      "Support agents working inside Service Desk table layouts",
+      "Team members updating assignees and due dates inline from table rows"
+    ]
+  },
+  "benefitMatrix": [
+    {
+      "persona": "Workspace & Service Desk User",
+      "pain": "Accidental detail-drawer opens when dismissing popups and inconsistent group-by sorting",
+      "before": "Overlay-dismiss clicks triggered row selection and table group-by diverged from list views.",
+      "after": "Intentional row-click filtering, unified group-by persistence, restored creator avatars, and auto-closing date pickers.",
+      "measure": {
+        "metric": "Table interaction accuracy",
+        "from": "Accidental row opens & desynced groups",
+        "to": "Intentional clicks + unified group-by",
+        "proof": "designed"
+      },
+      "attribution": "personal",
+      "feature": ["Grouped Headers", "Overlay-Dismiss Guard"]
+    }
+  ],
+  "keyDecisions": [
+    {
+      "challenge": "Preventing clicks outside an open menu or popup from triggering underlying table row clicks.",
+      "decision": "Filtered out overlay-dismiss clicks on blank table space so only intentional row clicks open task or ticket detail panels.",
+      "outcome": "Users dismiss inline menus and pickers naturally without accidental navigation."
+    },
+    {
+      "challenge": "Keeping grouped table sorting and headers consistent with list views and saved view preferences.",
+      "decision": "Aligned assignee, creator, and tag group-by sorting with list display menus and persisted group-by state inside saved views.",
+      "outcome": "Switching between list and grouped table views preserves identical grouping and sort order."
+    }
+  ],
+  "securityReliability": [
+    "Overlay-dismiss filtering prevents unintended row mutations or navigation.",
+    "TypeScript 6 build configuration fixes keep downstream table consumers type-safe."
+  ]
+}

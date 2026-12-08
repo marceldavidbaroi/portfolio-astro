@@ -8,7 +8,7 @@
   "website": "https://marceldavidbaroi.pages.dev",
   "linkedin": "https://www.linkedin.com/in/marcel-david-baroi/",
   "github": "https://github.com/marceldavidbaroi",
-  "summary": "Product-minded full stack engineer with a 3.91/4.00 B.Sc. in Computer Science & Engineering and a track record of independently architecting and shipping complex, data-intensive business applications. Fluent in TypeScript (Vue 3, Quasar, NestJS, Next.js) and PHP (Laravel/MVC) with strong relational database fundamentals (PostgreSQL, Row-Level Security, atomic RPCs). Engineered and maintain a multi-tenant wholesale ERP in daily production (6,000+ SKUs), a company-wide Service Desk platform embedded across client apps, and modular npm packaging infrastructure.",
+  "summary": "Product-minded full stack engineer with a 3.91/4.00 B.Sc. in Computer Science & Engineering and a track record of independently architecting and shipping complex, data-intensive business applications. Fluent in TypeScript (Vue 3, Quasar, NestJS, Next.js) and PHP (Laravel/MVC) with strong relational and document database fundamentals (PostgreSQL, Row-Level Security, atomic RPCs, MySQL, MongoDB). Engineered and maintain a multi-tenant wholesale ERP in daily production (6,000+ SKUs), alongside a 180-package multi-tenant SaaS suite spanning Service Desk (embedded across client apps), Tasks & Cards, PennyPerfect accounting, and modular workspace/registry tooling.",
   "technicalSkills": {
     "Frontend": [
       "Vue 3",
@@ -43,6 +43,7 @@
     ],
     "Testing & CI/CD": [
       "PHPUnit / Laravel test cases",
+      "Vitest",
       "Jest / integration tests",
       "GitHub Actions",
       "Vercel",

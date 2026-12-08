@@ -1,0 +1,57 @@
+{
+  "problem": {
+    "statement": "Support and operations teams composing automated emails and canned responses struggle when rich-text editors lack clickable placeholder chips, required-variable validation, and sample-data previews—causing broken template variables to reach customers.",
+    "evidence": "internal-use",
+    "whoHurts": [
+      "Service Desk admins authoring auto-acknowledgement and notification templates",
+      "Support agents building reusable canned responses for ticket replies",
+      "Host applications bundling rich-text composer styles across modules"
+    ]
+  },
+  "benefitMatrix": [
+    {
+      "persona": "Service Desk Admin",
+      "pain": "Typos in template placeholders and missing required variables in automated emails",
+      "before": "Manual placeholder typing without variable validation or sample preview.",
+      "after": "Clickable variable chips, required-variable validation on save, and live sample-data preview.",
+      "measure": {
+        "metric": "Template variable safety",
+        "from": "Unvalidated manual placeholders",
+        "to": "Validated chips + sample preview",
+        "proof": "designed"
+      },
+      "attribution": "personal",
+      "feature": ["Variable Chips", "Sample Preview"]
+    },
+    {
+      "persona": "Support Agent",
+      "pain": "Rewriting common ticket replies from scratch",
+      "before": "No unified canned-response composer integrated with ticket communications.",
+      "after": "Shared rich-text composer powering both email templates and Service Desk canned responses.",
+      "measure": {
+        "metric": "Response authoring reuse",
+        "from": "Separate ad-hoc reply text",
+        "to": "Unified template & canned composer",
+        "proof": "designed"
+      },
+      "attribution": "personal",
+      "feature": ["Canned Responses", "Rich-Text Toolbar"]
+    }
+  ],
+  "keyDecisions": [
+    {
+      "challenge": "Preventing broken or missing dynamic variables in automated customer emails.",
+      "decision": "Added clickable variable placeholder chips paired with required-variable validation before save and a sample-data preview mode.",
+      "outcome": "Admins insert variables accurately and verify rendered output before activating templates."
+    },
+    {
+      "challenge": "Reusing the same rich-text composer for both formal email templates and Service Desk canned responses.",
+      "decision": "Made the subject line optional and kept the composer storage-agnostic, emitting structured subject and body payloads to host apps.",
+      "outcome": "Service Desk and other modules share one composer and production CSS bundle."
+    }
+  ],
+  "securityReliability": [
+    "Required-variable validation blocks saving incomplete templates that would fail during mail rendering.",
+    "Production CSS bundling fixes ensure consistent rich-text rendering across consuming host applications."
+  ]
+}

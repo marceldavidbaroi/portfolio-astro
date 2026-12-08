@@ -1,0 +1,48 @@
+{
+  "id": "supercards-service-desk-inbox",
+  "title": "Ticket Inbox, Triage & Floating Windows",
+  "subtitle": "Agent ticket queue with saved multi-criteria filters, floating detail windows, inline editing, bulk actions, and SLA tracking.",
+  "description": "Built the Service Desk agent inbox and floating ticket detail workspace—enabling support teams to triage queues with saved filter presets, edit ticket references and titles inline, execute bulk assignments or closures, transfer tickets, and monitor SLA deadlines.",
+  "chip": "Service Desk · Submodule",
+  "order": 116,
+  "featured": false,
+  "lastUpdated": "2026-12-08",
+  "role": "Software Engineer · Proficient Information Systems",
+  "timeline": "2026",
+  "status": "Active Production",
+  "classification": "🔒 Proprietary Enterprise IP",
+  "platformType": "desktop",
+  "ownership": "contributed",
+  "contribution": {
+    "mode": "owner",
+    "startedFrom": "scratch",
+    "myShare": "lead",
+    "label": "Creator & Primary Author",
+    "team": "Proficient Information Systems",
+    "headline": "Designed and built the Service Desk agent ticket inbox, saved filter preferences, floating detail windows, and bulk triage workflows.",
+    "scope": [
+      "Built the agent ticket queue with persisted multi-criteria filter preferences across streams, statuses, priorities, and assignees",
+      "Created floating ticket detail windows and inline ticket reference and title editing so agents triage without losing queue context",
+      "Implemented bulk assign, close, and delete actions alongside cross-stream ticket transfers and SLA deadline tracking"
+    ]
+  },
+  "domainContext": {
+    "scopes": ["service-desk", "tenant-support"],
+    "dataDomains": ["tickets", "inbox-filters", "sla"],
+    "invariants": [
+      "Ticket queues and bulk actions respect stream-level RBAC visibility and exclude blocked tenant members from assignee pickers.",
+      "Floating ticket detail windows stay synchronized with the parent inbox queue so inline edits and status changes reflect immediately."
+    ]
+  },
+  "product": {
+    "summary": "Agent ticket triage workspace in Service Desk combining saved multi-criteria inbox filters, floating detail windows, inline editing, bulk actions, ticket transfers, and SLA tracking."
+  },
+  "stack": ["Vue 3", "Quasar 2", "TypeScript", "Laravel", "MongoDB"],
+  "techStack": {
+    "frontend": ["Vue 3", "Quasar 2", "TypeScript", "Axios"],
+    "backend": ["Laravel", "PHP"],
+    "database": ["MongoDB", "MySQL"],
+    "devops": [],
+    "mobile_hardware": []
+  }
+}

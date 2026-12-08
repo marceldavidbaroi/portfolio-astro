@@ -1,0 +1,34 @@
+{
+  "problem": {
+    "statement": "Support teams operating across email, public web forms, and internal sister apps struggle when tickets, mailbox rules, SLA policies, and agent queues live in disconnected tools—causing missed customer replies, duplicate triage, and exposed environment credentials when routing requests across deployments.",
+    "evidence": "internal-use",
+    "whoHurts": [
+      "Customer support agents triaging tickets across email and web intake channels",
+      "Tenant administrators configuring support streams, SLAs, and sender policies",
+      "Internal users filing support requests from embedded app widgets across environments"
+    ]
+  },
+  "keyDecisions": [
+    {
+      "challenge": "Unifying MongoDB support cards with relational MySQL streams, IMAP mailboxes, public forms, and templates without leaking internal storage rules to clients.",
+      "decision": "Placed a dedicated Service Desk backend-for-frontend (BFF) in front of all intake, inbox, and configuration surfaces to enforce tenant isolation, stream policies, and role-based permissions in one place.",
+      "outcome": "Agent inbox, stream setup wizard, IMAP sync, and public intake forms share consistent ticket visibility and authorization rules."
+    },
+    {
+      "challenge": "Allowing embedded widgets and sister deployments to file support tickets and upload attachments without exposing destination URLs or credentials to browsers.",
+      "decision": "Implemented server-to-server cross-environment ticket and attachment proxying authenticated by bearer credentials on the inbound endpoint.",
+      "outcome": "Internal and external users submit diagnostics-rich tickets across environments securely without browser CORS or credential exposure."
+    },
+    {
+      "challenge": "Onboarding non-technical tenant admins onto multi-channel support setup (streams, categories, tags, mailboxes, and SLAs) without configuration errors.",
+      "decision": "Built a guided multi-step stream creation wizard alongside a full-width configuration shell, mailbox sync health monitor, and contextual in-app operating manual.",
+      "outcome": "Admins configure new support streams, email sync, and canned responses in a predictable sequence with built-in health visibility."
+    }
+  ],
+  "securityReliability": [
+    "Strict tenant isolation and Service Desk RBAC action checks enforced at the BFF layer across inbox, configuration, and intake endpoints.",
+    "Server-to-server cross-environment ticket and attachment proxying keeps destination credentials and internal URLs off the client.",
+    "Public intake forms protected by reCAPTCHA verification and sender policy controls.",
+    "22+ automated Laravel feature test suites covering IMAP ingestion, SLA rules, widget apps, inbox filtering, and cross-environment routing."
+  ]
+}

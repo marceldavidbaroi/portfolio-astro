@@ -1,0 +1,57 @@
+{
+  "id": "supercards-core-cards-views",
+  "title": "Multi-View Workspace & Bulk Tagging",
+  "subtitle": "List, board, grouped table, and release views with persisted user filter/layout preferences, table pagination, and single-select bulk tag replacement.",
+  "description": "Built the multi-view workspace and bulk-tagging workflows inside Tasks & Cards—persisting per-user filter and layout preferences across reloads, wiring grouped table pagination and menu-only assignee pickers, and enforcing atomic single-select tag replacement on bulk updates.",
+  "chip": "Tasks & Cards · Submodule",
+  "order": 34,
+  "featured": false,
+  "lastUpdated": "2026-12-08",
+  "role": "Software Engineer · Proficient Information Systems",
+  "timeline": "2026",
+  "status": "Active Production",
+  "classification": "🔒 Proprietary Enterprise IP",
+  "platformType": "desktop",
+  "ownership": "contributed",
+  "contribution": {
+    "mode": "contributor",
+    "startedFrom": "existing",
+    "myShare": "major",
+    "label": "Top Contributor",
+    "team": "Proficient Information Systems",
+    "headline": "Drove multi-view workspace parity, persisted filter and layout preferences, grouped table pagination, star/watcher filters, and bulk single-select tag replacement.",
+    "scope": [
+      "Unified list, board, grouped table, and release views with persisted per-user filter, tree, and layout preferences without redundant saves",
+      "Aligned grouped table UX with list view, wired table pagination page sizes, and added a menu-only assignee picker and skeleton loaders",
+      "Implemented single-select tag replacement on bulk tag updates alongside searchable view filters, column selectors, and star/watcher-me filters"
+    ]
+  },
+  "domainContext": {
+    "scopes": ["tenant-workspace", "workspace-ui"],
+    "dataDomains": ["cards", "views", "tags", "user-preferences"],
+    "invariants": [
+      "Single-select tag categories replace existing tags atomically during bulk updates rather than accumulating duplicates.",
+      "User filter and view layout preferences persist per user across reloads without duplicate API writes."
+    ]
+  },
+  "product": {
+    "summary": "Multi-view workspace surface for Tasks & Cards supporting list, board, grouped table, and release views with persisted preferences, table pagination, star/watcher filters, and bulk tag replacement."
+  },
+  "stack": ["Vue 3", "Quasar 2", "Pinia", "TypeScript", "Laravel", "MongoDB"],
+  "techStack": {
+    "frontend": ["Vue 3", "Quasar 2", "Pinia", "TypeScript"],
+    "backend": ["Laravel"],
+    "database": ["MongoDB"],
+    "devops": [],
+    "mobile_hardware": []
+  },
+  "improvements": [
+    {
+      "area": "Multi-view workspace preferences, grouped table pagination, and bulk tagging",
+      "before": "Views reset filters on reload, grouped tables lacked pagination parity, and bulk tagging accumulated duplicate single-select tags",
+      "after": "Persisted per-user filter and layout preferences, grouped table pagination with menu-only assignee picker, star/watcher filters, and atomic single-select bulk tag replacement",
+      "how": "Implemented preference persistence without redundant saves, aligned grouped table UX with list view, and enforced single-select tag replacement during bulk updates",
+      "attribution": "personal"
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "id": "supercards-service-desk-email",
+  "title": "IMAP Email Sync & Outbound Communications",
+  "subtitle": "Mailbox sync health monitor, scheduled IMAP polling, thread matching, auto-acknowledgements, templates, and canned responses.",
+  "description": "Engineered Service Desk's bidirectional email pipeline—combining a mailbox sync health monitor, scheduled IMAP polling with thread matching, automated customer acknowledgements, outbound reply mailers, and shared email templates and canned responses.",
+  "chip": "Service Desk · Submodule",
+  "order": 118,
+  "featured": false,
+  "lastUpdated": "2026-12-08",
+  "role": "Software Engineer · Proficient Information Systems",
+  "timeline": "2026",
+  "status": "Active Production",
+  "classification": "🔒 Proprietary Enterprise IP",
+  "platformType": "desktop",
+  "ownership": "contributed",
+  "contribution": {
+    "mode": "owner",
+    "startedFrom": "scratch",
+    "myShare": "lead",
+    "label": "Creator & Primary Author",
+    "team": "Proficient Information Systems",
+    "headline": "Delivered the IMAP mailbox ingestion pipeline, sync health monitor, thread-matching logic, and outbound template and canned-response workflows.",
+    "scope": [
+      "Built the mailbox sync health monitor and scheduled IMAP polling pipeline to ingest customer emails into support streams",
+      "Implemented thread matching so customer replies attach to existing tickets instead of creating duplicate requests",
+      "Connected auto-acknowledgement and outbound reply mailers with reusable email templates and a unified canned-responses workspace"
+    ]
+  },
+  "domainContext": {
+    "scopes": ["service-desk", "tenant-support"],
+    "dataDomains": ["imap-mailboxes", "email-threads", "email-templates", "canned-responses"],
+    "invariants": [
+      "Inbound IMAP messages match existing ticket threads by reference headers before falling back to new ticket creation.",
+      "Outbound replies and auto-acknowledgements preserve stream sender identity and thread headers for reliable customer replies."
+    ]
+  },
+  "product": {
+    "summary": "Bidirectional email engine for Service Desk covering scheduled IMAP polling, mailbox sync health monitoring, thread matching, auto-acknowledgements, email templates, and canned responses."
+  },
+  "stack": ["Vue 3", "Quasar 2", "Laravel", "IMAP", "MySQL", "MongoDB"],
+  "techStack": {
+    "frontend": ["Vue 3", "Quasar 2", "TypeScript"],
+    "backend": ["Laravel", "PHP", "IMAP"],
+    "database": ["MySQL", "MongoDB"],
+    "devops": [],
+    "mobile_hardware": []
+  }
+}

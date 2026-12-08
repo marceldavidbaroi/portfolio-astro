@@ -1,41 +1,106 @@
 {
   "id": "supercards",
   "title": "Supercards",
-  "subtitle": "Multi-tenant SaaS application suite built with a Quasar/Vue SPA frontend and modular Laravel backend packages.",
-  "description": "Modular multi-tenant SaaS platform spanning workspace collaboration, accounting & Canadian payroll, e-commerce, scheduling, school billing, and operational tooling.",
+  "subtitle": "Dual-mode modular SaaS platform orchestrating 180 independently versioned frontend and backend packages with live workspace/registry switching.",
+  "description": "Core tester, improver, and top root-repository contributor (590 commits) on Supercards' dual-mode 180-package architecture—eliminating MR dependencies so multiple developers ship reusable modules in parallel—while authoring flagship domains across Service Desk, Tasks & Cards, and PennyPerfect accounting.",
   "chip": "Multi-Tenant SaaS Suite",
   "order": 3,
   "featured": false,
+  "role": "Senior Software Engineer",
+  "timeline": "2025 — 2026",
   "lastUpdated": "2026-12-08",
   "status": "Active Production",
   "classification": "🔒 Proprietary Enterprise IP",
   "platformType": "desktop",
   "ownership": "contributed",
   "contribution": {
-    "mode": "contributor",
-    "label": "Contributor",
-    "headline": "Contributed to selected modules across the Supercards suite (specific module case studies to be added).",
-    "scope": []
+    "mode": "co-owner",
+    "startedFrom": "existing",
+    "myShare": "major",
+    "label": "Platform & Flagship Module Author",
+    "team": "Proficient Information Systems",
+    "headline": "Top root-repository contributor (590 commits)—partnering with the company's CEO and three core developers to test, harden, and evolve the dual-mode 180-package architecture that eliminated MR bottlenecks, while authoring flagship domains across Service Desk, Tasks & Cards, PennyPerfect Accounting, and Shared UI Kit.",
+    "scope": [
+      "Core tester and improver on the CEO-architected dual-mode packaging system (120 frontend + 60 Laravel backend packages) designed to eliminate MR dependencies and let developers ship features independently",
+      "Hardened local workspace dev wiring (reverting stale local dist overrides, removing unused style alias maps, and keeping workspace/registry switching reliable)",
+      "Scaffolded, published, and pinned reusable packages across the host shell—including Service Desk, Support Widget, Ticket List, Card Editor, Card Preview, Web Form, and Shared UI Kit tabs",
+      "End-to-end ownership of Service Desk (agent inbox, stream setup wizard, IMAP sync, and embeddable cross-environment support widget)",
+      "Top contributor across Tasks & Cards and PennyPerfect Transactions, plus Capacitor Android local-backend workflow fixes and 35+ Laravel test suites"
+    ]
   },
-  "improvements": [
+  "myImpact": [
     {
-      "area": "Module contributions (pending details)",
-      "before": "Baseline platform modules",
-      "after": "Specific module contributions to be documented",
-      "how": "To be detailed once contributed modules are selected",
+      "label": "Parallel Multi-Dev Velocity",
+      "value": "590 Root Commits · 180 Packages",
+      "detail": "Top root-repo contributor testing, hardening, and wiring dual-mode workspace/registry releases across 120 frontend and 60 backend repositories to eliminate MR bottlenecks.",
+      "attribution": "personal"
+    },
+    {
+      "label": "Service Desk Ownership",
+      "value": "400+ Module Commits · 22 Test Suites",
+      "detail": "Created and led the Service Desk web app, embeddable support widget, and Laravel backend routing with cross-environment ticket proxying.",
+      "attribution": "personal"
+    },
+    {
+      "label": "Dev Server Reliability",
+      "value": "Zero macOS Watcher Crashes",
+      "detail": "Split local packages into selective source-aliased hot-reload sets and prebuilt watch-ignored sets, eliminating macOS open-file limit failures.",
+      "attribution": "personal"
+    },
+    {
+      "label": "Core Domain Delivery",
+      "value": "Tasks, Accounting & UI Kit",
+      "detail": "Top contributor on Core Cards, Task Lists, PennyPerfect Transactions, and creator of the Shared UI Kit tab chrome rolled out across modules.",
       "attribution": "personal"
     }
   ],
-  "myImpact": [],
   "product": {
-    "summary": "Supercards is a multi-tenant SaaS suite organized as modular Quasar/Vue frontend (@itc/*) and Laravel backend (itc/*) packages."
+    "summary": "Supercards is a multi-tenant SaaS suite built around a dual-mode packaging system conceived by the company's CEO—with the core built alongside four core testers and improvers—to eliminate merge-request bottlenecks, maximize module reusability, and let multiple developers ship features independently across 120 Quasar/Vue frontend packages and 60 Laravel backend packages.",
+    "tagline": "Eliminate MR bottlenecks—180 reusable packages where multiple developers build and ship in parallel.",
+    "problem": "Scaling a multi-domain SaaS across 180 independent packages creates severe developer friction—macOS file-watcher exhaustion, split UI runtime instances, and cross-package version drift—while enterprise tenants need cohesive workflows across customer support, task trees, and financial ledgers.",
+    "valueProposition": {
+      "targetCustomer": "Multi-tenant SaaS teams and platform engineers",
+      "showCanvas": true,
+      "items": []
+    }
   },
-  "stack": ["Vue", "Quasar", "Laravel", "MySQL", "MongoDB"],
+  "stack": [
+    "Vue 3",
+    "Quasar 2",
+    "TypeScript",
+    "Vite",
+    "Laravel",
+    "MySQL",
+    "MongoDB",
+    "Capacitor",
+    "Docker"
+  ],
   "techStack": {
-    "frontend": ["Quasar", "Vue"],
-    "backend": ["Laravel"],
-    "database": ["MySQL", "MongoDB"],
-    "devops": ["Docker"],
-    "mobile_hardware": []
+    "frontend": [
+      "Vue 3",
+      "Quasar 2",
+      "TypeScript",
+      "Vite",
+      "Pinia"
+    ],
+    "mobile_hardware": [
+      "Capacitor Android Companion"
+    ],
+    "backend": [
+      "Laravel",
+      "Modular Service Providers",
+      "Role-Based Access Control (RBAC)",
+      "IMAP Mail Sync"
+    ],
+    "database": [
+      "MySQL",
+      "MongoDB"
+    ],
+    "devops": [
+      "pnpm Workspaces",
+      "GitLab Package Registry",
+      "Composer Path Repositories",
+      "Docker"
+    ]
   }
 }

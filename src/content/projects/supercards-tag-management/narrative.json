@@ -1,0 +1,27 @@
+{
+  "problem": {
+    "statement": "Multi-tenant workspaces using tags across tasks, Service Desk tickets, and configuration streams struggle when tag categories render as flat unorganized lists, sort ordering diverges between backend APIs and frontend pickers, and single-select vs. multi-select assignment behaves inconsistently across menus, popups, and inline chips.",
+    "evidence": "internal-use",
+    "whoHurts": [
+      "Workspace users filtering and tagging cards, tasks, and support tickets",
+      "Tenant admins organizing nested tag categories and sort orders",
+      "Module teams embedding tag choosers across tables, dialogs, and inline rows"
+    ]
+  },
+  "keyDecisions": [
+    {
+      "challenge": "Keeping tag sort-by ordering deterministic across backend APIs and multiple frontend chooser surfaces.",
+      "decision": "Aligned sort-by ordering end-to-end from the MySQL tag-category model and API serialization through shared frontend sorting helpers consumed by all tag choosers.",
+      "outcome": "Popups, menus, rich dropdowns, and tag chips display tags in identical, predictable order."
+    },
+    {
+      "challenge": "Supporting related tag category hierarchies without duplicating parent selections or cluttering compact inline pickers.",
+      "decision": "Added nested related-category mapping in the tag chooser layer while keeping tag chips, inline menus, and rich dropdowns decoupled from backend API details.",
+      "outcome": "Users navigate nested categories cleanly in popups and apply single- or multi-select tags inline across lists, tables, and tickets."
+    }
+  ],
+  "securityReliability": [
+    "Tags, tag categories, and polymorphic taggings are strictly tenant-scoped in MySQL.",
+    "Automated backend API tests guard tag category CRUD, sort ordering, and tenant isolation."
+  ]
+}

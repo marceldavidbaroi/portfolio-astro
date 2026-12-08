@@ -1,0 +1,33 @@
+{
+  "problem": {
+    "statement": "Multi-tenant businesses running double-entry accounting inside a workspace suite struggle when tax-inclusive vs. tax-exclusive entry modes are rigid, switching between tenant books retains stale error banners or data, and ledger drill-downs break between transactions and financial statements.",
+    "evidence": "internal-use",
+    "whoHurts": [
+      "Tenant accountants entering mixed-tax invoices, bills, and journal entries",
+      "Finance leads switching between multiple client or sister-company tenant workspaces",
+      "Bookkeepers auditing general ledger balances against income statements and balance sheets"
+    ]
+  },
+  "keyDecisions": [
+    {
+      "challenge": "Preventing stale ledger data or lingering error banners from bleeding across organizations when an accountant switches active tenants.",
+      "decision": "Implemented tenant-change watchers across accounting views that immediately clear prior error states and trigger fresh tenant-scoped data fetches.",
+      "outcome": "Accountants switch between tenant books safely without seeing stale balances or phantom errors from the previous workspace."
+    },
+    {
+      "challenge": "Supporting both tax-exclusive (net) and tax-inclusive (gross) line-item pricing without forcing manual back-calculation during transaction entry.",
+      "decision": "Built explicit net and gross tax pricing mode toggles into the Transactions workspace alongside live totals, attachments, and print previews.",
+      "outcome": "Bookkeepers enter invoices and journal entries matching their source documents while preserving accurate tax and ledger totals."
+    },
+    {
+      "challenge": "Keeping Chart of Accounts, Transactions, General Ledger, Balance Sheet, Income Statement, and Reports cohesive as independently packaged modules.",
+      "decision": "Standardized shared navigation, date-range filtering, error recovery, and Excel/CSV import-export flows across the PennyPerfect submodules.",
+      "outcome": "Users move seamlessly from account setup and daily transactions to ledger audits and period-end financial statements."
+    }
+  ],
+  "securityReliability": [
+    "All accounting views, ledgers, and financial reports are strictly scoped to the active tenant.",
+    "Tenant-switch guards clear prior error states and refetch fresh accounting data automatically.",
+    "Double-entry journal validation ensures debit and credit totals reconcile across Transactions, General Ledger, and Financial Statements."
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "thesis": "Supercards' defining architectural feature—conceived by the company's CEO and hardened with me and three core developers as early testers and improvers—is its dual-mode packaging system: eliminating MR dependencies so multiple developers can build reusable modules and ship products fast across 120 frontend and 60 Laravel backend repositories.",
+  "productHeadline": "Zero MR bottlenecks across 180 reusable packages—parallel feature shipping with live workspace mode and pinned registry releases.",
+  "productBullets": [
+    "Dual-mode package wiring lets engineers switch any module between local workspace source and published registry packages.",
+    "Selective hot-reload aliasing and unified UI runtime shims prevent macOS file-watcher exhaustion during local development.",
+    "Flagship domains—Service Desk, Tasks & Cards, and PennyPerfect Accounting—compose reusable UI Kit, Tagging, and View Manager primitives.",
+    "Shared backend RBAC and tenant scoping govern MySQL and MongoDB data across web and Capacitor Android surfaces."
+  ],
+  "architectureSummary": "A hybrid monorepo-of-submodules architecture: the root repository hosts the Quasar/Vue 3 SPA shell, the Laravel API host, a Capacitor Android wrapper, and workspace CLI tooling. Individual domain capabilities live in standalone @itc/* frontend packages and itc/* Composer backend packages linked via workspace mode for active development or pinned via registry mode for stable builds.",
+  "kernels": [],
+  "scopes": [],
+  "dataDomains": [
+    "tenants & rbac_permissions",
+    "service_desk_streams, tickets & imap_mailboxes",
+    "core_cards, task_lists & tag_assignments",
+    "pennyperfect_transactions, ledger & statements",
+    "shared_ui_views, custom_fields & attachments"
+  ],
+  "diagrams": [
+    {
+      "id": "supercards-package-architecture",
+      "label": "Dual-Mode Packaging: Host Shell ↔ Workspace Source / Registry Releases",
+      "mermaid": "flowchart LR\n  HS[\"<b>Host Shell & Packaging CLI</b><br/>Checkout, publish, menus & UI shims\"] --> WS[\"<b>Workspace Mode (Active Dev)</b><br/>Source-aliased HMR & Composer path links\"]\n  HS --> RG[\"<b>Registry Mode (Stable)</b><br/>Pinned semver NPM & Composer releases\"]\n  WS --> DOM[\"<b>180 Domain Packages</b><br/>120 frontend + 60 Laravel packages\"]\n  RG --> DOM"
+    }
+  ],
+  "stackRationale": [
+    {
+      "tech": "Vue 3 + Quasar 2 + TypeScript",
+      "reason": "Provides a consistent component library, dense data tables, and cross-platform SPA + Capacitor Android delivery from shared UI packages."
+    },
+    {
+      "tech": "pnpm Workspaces + GitLab Registry",
+      "reason": "Enables 120 frontend packages to be developed locally with selective source-aliased HMR or consumed as pinned prebuilt versions."
+    },
+    {
+      "tech": "Laravel + Modular Composer Packages",
+      "reason": "Isolates each domain's routes, controllers, migrations, and service providers into 60 reusable backend packages with feature test coverage."
+    },
+    {
+      "tech": "MySQL + MongoDB",
+      "reason": "Pairs relational integrity for auth, RBAC, and accounting ledgers with flexible document storage for cards, views, and dynamic fields."
+    }
+  ],
+  "invariants": [
+    "Every package runs cleanly in either local workspace mode or pinned registry mode without changing consuming code.",
+    "Development-time framework shims guarantee a single Quasar runtime instance across source-aliased and prebuilt packages.",
+    "Blocked tenant members are excluded at the backend permission layer across all user pickers and assignments.",
+    "Tenant switches in accounting modules clear stale error state and trigger fresh tenant-scoped fetches."
+  ]
+}

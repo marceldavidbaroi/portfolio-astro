@@ -1,0 +1,43 @@
+{
+  "problem": {
+    "statement": "Complex workspace dialogs break down when nested select menus, timer dropdowns, or global search overlays render behind an active modal backdrop, or when tall filter dialogs clip scrolling and misalign footer buttons.",
+    "evidence": "internal-use",
+    "whoHurts": [
+      "Workspace users opening dropdowns, date pickers, or search inside modals",
+      "Support agents using confirmation and tag-filter dialogs",
+      "Frontend teams expecting consistent modal headers, scrolling, and footer buttons"
+    ]
+  },
+  "benefitMatrix": [
+    {
+      "persona": "Workspace & Support User",
+      "pain": "Dropdowns trapped behind modal backdrops and unscrollable filter dialogs",
+      "before": "Nested popups rendered behind modals, select menus lost scrollability, and modal footers varied across screens.",
+      "after": "Coordinated z-index stacking, scrollable select menus inside dialogs, 90vh viewport-capped body scrolling, and unified footer actions.",
+      "measure": {
+        "metric": "Modal & overlay reliability",
+        "from": "Z-index collisions & clipped menus",
+        "to": "Coordinated stacking + pinned footers",
+        "proof": "designed"
+      },
+      "attribution": "personal",
+      "feature": ["Z-Index Stacking", "Viewport-Capped Scroll"]
+    }
+  ],
+  "keyDecisions": [
+    {
+      "challenge": "Resolving z-index collisions when entry-timer dropdowns, global search overlays, or select menus open from inside an active modal.",
+      "decision": "Engineered coordinated dialog-stack CSS rules so nested popups and menus always layer above the active modal backdrop.",
+      "outcome": "Users interact with nested dropdowns and search overlays inside any modal without visual occlusion."
+    },
+    {
+      "challenge": "Keeping modal headers and footer action buttons visible on smaller viewports while allowing long filter or form bodies to scroll.",
+      "decision": "Redesigned the modal card with a 90vh viewport-capped flex-column layout, independent scrollable body, and unified slotted/default footer button styling.",
+      "outcome": "Dialogs remain usable on all screen sizes with consistent footer actions."
+    }
+  ],
+  "securityReliability": [
+    "Confirmation dialogs and nested overlay stacking prevent accidental misclicks behind backdrops.",
+    "Scrollable select-menu fixes preserve native scroll behavior across desktop and touch devices."
+  ]
+}
