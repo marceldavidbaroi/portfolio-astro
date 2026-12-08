@@ -1,0 +1,59 @@
+{
+  "problem": {
+    "statement": "Field collection officers working on mobile devices needed a fast way to check daily branch targets, step through collection dates, filter by cooperative, find borrowers by ID, National ID, or name, and launch repayment entry without wrestling with wide desktop tables or triggering invalid actions on settled or future schedules.",
+    "evidence": "observed",
+    "whoHurts": ["Field collection officers", "Branch supervisors"]
+  },
+  "benefitMatrix": [
+    {
+      "persona": "Field Collection Officer",
+      "pain": "Scanning dense multi-column tables on a phone screen slowed down borrower lookups and phone follow-ups in the field.",
+      "before": "Desktop-oriented collection table with manual scrolling and no quick-call action.",
+      "after": "Touch-friendly mobile card queue with skeleton loaders, day-by-day date navigation, multi-mode borrower search, and one-tap phone dialing.",
+      "measure": {
+        "metric": "Field borrower triage",
+        "from": "Desktop table scrolling",
+        "to": "Mobile cards + 1-tap Call/Collect",
+        "proof": "designed"
+      },
+      "attribution": "personal",
+      "feature": ["Mobile Card Queue", "Borrower Search", "One-Tap Calling"]
+    },
+    {
+      "persona": "Branch Supervisor",
+      "pain": "Collectors needed immediate visibility into daily branch progress and strict guardrails on which schedules can be collected.",
+      "before": "Totals and eligibility rules were hard to verify at a glance on mobile.",
+      "after": "Live summary bar (Total Due, Collected, Rem. Due) paired with status-gated Collect buttons and automatic stale-data clearing on errors.",
+      "measure": {
+        "metric": "Action eligibility accuracy",
+        "from": "Manual status checking",
+        "to": "Status-gated Collect controls",
+        "proof": "designed"
+      },
+      "attribution": "personal",
+      "feature": ["Summary Bar", "Status-Gated Actions"]
+    }
+  ],
+  "keyDecisions": [
+    {
+      "challenge": "Wide financial tables are difficult to scan and tap accurately on narrow mobile screens during field visits.",
+      "decision": "Built a dedicated mobile card list (25 items per page with skeleton placeholders and pagination) displaying member ID, name, calculated amount, status badge, Call button, and Collect button.",
+      "outcome": "Field officers can scan borrower dues and trigger calls or collections comfortably with one hand."
+    },
+    {
+      "challenge": "Loan rows vary across Pending, Upcoming, Paid, Overdue, and savings-only schedules, each requiring different amount math and button states.",
+      "decision": "Centralized status-gating and amount calculation rules so Pending enables Collect, Upcoming disables Collect, Paid/Overdue hide Collect, and amounts accurately reflect installment-plus-savings or savings-only dues.",
+      "outcome": "Eliminates inconsistent totals and prevents collectors from initiating entries on ineligible rows."
+    },
+    {
+      "challenge": "Switching branches, cooperatives, or search modes mid-session can leave mismatched search terms or stale rows on screen.",
+      "decision": "Cleared search drafts on branch, cooperative, or search-mode changes, reset pagination to page 1 on filter updates, and wiped cached rows and totals on API errors.",
+      "outcome": "Keeps displayed borrower lists and branch totals consistent with the active filters."
+    }
+  ],
+  "securityReliability": [
+    "Blocks cooperative and collection API queries until a valid branch is selected in Tenant & Branch Context.",
+    "Clears cached cooperatives, collection rows, and summary totals on failed network requests while surfacing an error dialog.",
+    "Normalizes local Bangladeshi phone numbers with the +88 country prefix before launching native tel: calls."
+  ]
+}

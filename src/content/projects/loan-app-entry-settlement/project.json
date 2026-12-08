@@ -1,0 +1,39 @@
+{
+  "id": "loan-app-entry-settlement",
+  "title": "Final Settlement & Member Search",
+  "lastUpdated": "2026-12-08",
+  "subtitle": "Mobile early loan payoff calculator with rebate, advance, and savings-offset clamping alongside debounced member ID lookup.",
+  "description": "Enabled one-step early loan closure and borrower switching on mobile by computing live payoff breakdowns with clamped rebate, advance, and savings offsets alongside debounced member ID search.",
+  "chip": "Collection Entry · Submodule",
+  "order": 4,
+  "featured": false,
+  "platformType": "mobile",
+  "ownership": "owned",
+  "status": "Completed",
+  "classification": "🔒 Proprietary Enterprise IP",
+  "domainContext": {
+    "scopes": ["mobile-field"],
+    "dataDomains": ["loans", "savings", "settlements", "members"],
+    "invariants": [
+      "Applied advance balance is clamped between zero and the lesser of available advance or outstanding loan minus rebate.",
+      "Applied savings offset is clamped between zero and the borrower's current savings balance.",
+      "Net cash required for settlement never drops below zero and recalculates live as rebate, advance, or savings inputs change."
+    ]
+  },
+  "product": {
+    "summary": "Early loan closure and borrower lookup submodule inside LoanCollect, giving field officers a live settlement preview with clamped rebate/advance/savings deductions and a debounced member ID search bar."
+  },
+  "stack": [
+    "Vue 3",
+    "Quasar 2",
+    "Pinia",
+    "Capacitor"
+  ],
+  "techStack": {
+    "frontend": ["Vue 3", "Quasar 2", "Pinia", "TypeScript"],
+    "mobile_hardware": ["Capacitor"],
+    "backend": [],
+    "database": [],
+    "devops": []
+  }
+}

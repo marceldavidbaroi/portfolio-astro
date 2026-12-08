@@ -1,0 +1,39 @@
+{
+  "id": "loan-app-collection-entry",
+  "title": "Collection Entry & Settlement",
+  "lastUpdated": "2026-12-08",
+  "subtitle": "Unified mobile borrower workspace coordinating loan repayments, savings deposits, transaction history, and early final settlement.",
+  "description": "Consolidated field repayment, savings, ledger review, and early loan closure into a single mobile workspace by resolving branch and payment-account context and routing collectors directly to the right tab.",
+  "chip": "LoanCollect · Module",
+  "order": 3,
+  "featured": false,
+  "platformType": "mobile",
+  "ownership": "owned",
+  "status": "Completed",
+  "classification": "🔒 Proprietary Enterprise IP",
+  "domainContext": {
+    "scopes": ["mobile-field"],
+    "dataDomains": ["loans", "savings", "transactions", "settlements", "members"],
+    "invariants": [
+      "Every collection, savings, and settlement write inherits the resolved branch and tenant payment account.",
+      "Savings-only borrowers and explicit tab flags route straight to Savings or Transactions without manual tab switching.",
+      "Switching tabs fetches fresh page-1 data for that tab so balances and histories stay current after mutations."
+    ]
+  },
+  "product": {
+    "summary": "Multi-tab mobile collection workspace in LoanCollect where field officers open a borrower from the daily queue, record loan installments or savings deposits, inspect or edit recent transactions, and execute early final settlements."
+  },
+  "stack": [
+    "Vue 3",
+    "Quasar 2",
+    "Pinia",
+    "Capacitor"
+  ],
+  "techStack": {
+    "frontend": ["Vue 3", "Quasar 2", "Pinia", "TypeScript"],
+    "mobile_hardware": ["Capacitor"],
+    "backend": [],
+    "database": [],
+    "devops": []
+  }
+}

@@ -22,3 +22,4 @@ Master CV context sync (when adding/updating `src/content/` or `scripts/cv-profi
 
 - **TradeFlow BD (`tradeflowbd` & its modules/submodules):** `/Users/daviditc/Documents/personal_projects/brandwala-wholesale-quasar-v2` — when asked to update or author TradeFlow BD project data, analyze this repository first.
 - **Legacy Supercards (`legacy-supercards` & its modules):** `/Users/david/Desktop/Project2/boilerplate-quasar-v2` — when asked to update or author Legacy Supercards project data, analyze this repository first.
+- **Loan App (`loan-app` & its modules/submodules):** `/Users/david/Desktop/Project2/loan-app` — when asked to update or author Loan App project data, analyze this repository first.

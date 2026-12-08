@@ -1,0 +1,39 @@
+{
+  "id": "loan-app-collection-list",
+  "title": "Field Collections List",
+  "lastUpdated": "2026-12-08",
+  "subtitle": "Mobile daily collection queue with live branch totals, cooperative and borrower search, status-gated actions, and one-tap member calling.",
+  "description": "Accelerated daily field collection triage by building a branch-scoped mobile queue with live due, collected, and remaining totals, multi-mode borrower search, and status-gated repayment handoffs.",
+  "chip": "LoanCollect · Module",
+  "order": 2,
+  "featured": false,
+  "platformType": "mobile",
+  "ownership": "owned",
+  "status": "Completed",
+  "classification": "🔒 Proprietary Enterprise IP",
+  "domainContext": {
+    "scopes": ["mobile-field"],
+    "dataDomains": ["collections", "cooperatives", "members", "savings"],
+    "invariants": [
+      "All collection rows and summary totals are scoped to the active branch, selected date, and optional cooperative filter.",
+      "Collect actions are enabled only for Pending rows, disabled for Upcoming schedules, and hidden for Paid and Overdue rows.",
+      "Failed cooperative or collection refreshes clear cached rows and summary totals rather than leaving stale figures visible."
+    ]
+  },
+  "product": {
+    "summary": "Mobile-first daily collection queue for LoanCollect where field officers review branch-wide due, collected, and remaining totals, filter by date or cooperative, search borrowers, place one-tap phone calls, and launch collection entry."
+  },
+  "stack": [
+    "Vue 3",
+    "Quasar 2",
+    "Pinia",
+    "Capacitor"
+  ],
+  "techStack": {
+    "frontend": ["Vue 3", "Quasar 2", "Pinia", "TypeScript"],
+    "mobile_hardware": ["Capacitor"],
+    "backend": [],
+    "database": [],
+    "devops": []
+  }
+}

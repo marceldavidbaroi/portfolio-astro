@@ -1,0 +1,39 @@
+{
+  "id": "loan-app-setting",
+  "title": "Tenant & Branch Context",
+  "lastUpdated": "2026-12-08",
+  "subtitle": "Mobile tenant and branch context switcher that scopes lending workflows and prevents stale branch submissions across organization switches.",
+  "description": "Scoped field lending workflows to the right organization and branch by building a persistent tenant-and-branch selector that auto-refreshes branch lists on tenant switch and clears stale selections on API failure.",
+  "chip": "LoanCollect · Module",
+  "order": 1,
+  "featured": false,
+  "platformType": "mobile",
+  "ownership": "owned",
+  "status": "Completed",
+  "classification": "🔒 Proprietary Enterprise IP",
+  "domainContext": {
+    "scopes": ["mobile-field"],
+    "dataDomains": ["tenants", "branches"],
+    "invariants": [
+      "Field collectors cannot proceed to collection workflows without an active branch selection.",
+      "Switching tenants automatically reloads available branches and clears any branch selection that no longer matches the active organization.",
+      "Failed branch refreshes wipe cached branch options and reset the active branch rather than leaving stale choices selectable."
+    ]
+  },
+  "product": {
+    "summary": "Entry-point context module for LoanCollect where field officers select their active organization (tenant) and branch before opening daily collection lists or recording repayments, with persistent local state and fail-safe refresh guards."
+  },
+  "stack": [
+    "Vue 3",
+    "Quasar 2",
+    "Pinia",
+    "Capacitor"
+  ],
+  "techStack": {
+    "frontend": ["Vue 3", "Quasar 2", "Pinia", "TypeScript"],
+    "mobile_hardware": ["Capacitor"],
+    "backend": [],
+    "database": [],
+    "devops": []
+  }
+}

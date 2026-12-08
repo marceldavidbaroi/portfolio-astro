@@ -1,0 +1,65 @@
+{
+  "id": "loan-app",
+  "title": "LoanCollect",
+  "lastUpdated": "2026-12-08",
+  "subtitle": "Android-first field loan collection and early settlement suite built as modular Vue 3 / Quasar 2 packages over a Capacitor 8 shell.",
+  "description": "Delivered an Android field-collection suite (LoanCollect) from scratch across 4 modular packages, enabling branch-scoped daily queues, balance-capped repayments, paired savings, and clamped early settlements.",
+  "chip": "Mobile Field App",
+  "order": 5,
+  "featured": false,
+  "platformType": "mobile",
+  "role": "Lead Mobile & Frontend Engineer",
+  "timeline": "May 2026 — Sep 2026",
+  "status": "Completed",
+  "classification": "🔒 Proprietary Enterprise IP",
+  "ownership": "owned",
+  "contribution": {
+    "mode": "owner",
+    "startedFrom": "scratch",
+    "myShare": "lead",
+    "label": "Lead Architect & Sole Builder",
+    "headline": "Designed and built the standalone LoanCollect Android/mobile app from scratch, extracting 4 modular packages and integrating shared multi-tenant authentication.",
+    "scope": [
+      "Mobile Host Shell & Auth Integration: Capacitor 8 Android shell, token-validated route guards, Pinia runtime deduplication, and safe-area status-bar boot",
+      "Tenant & Branch Context: Persistent organization and branch selector with cascading branch reload and fail-safe stale-state clearing",
+      "Field Collections List: Mobile card queue with live branch summary bar, day-by-day date navigation, multi-mode borrower search, and status-gated actions",
+      "Collection Entry & Settlement: Multi-tab borrower workspace covering Loan Repayments, Savings Deposits, Transaction History & Edits, and Final Settlement & Member Search"
+    ]
+  },
+  "myImpact": [
+    {
+      "label": "Modular Architecture",
+      "value": "4 Modules · 4 Submodules",
+      "detail": "Decomposed field lending into independently versioned packages sharing one Capacitor 8 host shell.",
+      "attribution": "personal"
+    },
+    {
+      "label": "Delivery Span",
+      "value": "May — Sep 2026",
+      "detail": "23 repository commits from initial Capacitor bootstrap through Android safe-area, Pinia chunking, and search polish.",
+      "attribution": "personal"
+    },
+    {
+      "label": "Field Safety Guards",
+      "value": "4 Financial Invariants",
+      "detail": "Enforces branch scoping, balance-capped installments, withdrawal limits, and clamped final-settlement deductions.",
+      "attribution": "personal"
+    }
+  ],
+  "product": {
+    "summary": "Standalone Android and mobile web application for microfinance field officers to select their branch, triage daily collection schedules, call borrowers, record loan installments and savings deposits, audit recent transactions, and close loans via final settlement."
+  },
+  "stack": [
+    "Vue 3",
+    "Quasar 2",
+    "Pinia",
+    "Capacitor"
+  ],
+  "techStack": {
+    "frontend": ["Vue 3.5", "Quasar 2", "Pinia 3", "TypeScript", "Axios"],
+    "mobile_hardware": ["Capacitor 8", "Android Status Bar"],
+    "backend": ["Shared Multi-Tenant REST API"],
+    "database": [],
+    "devops": ["Vite", "ESLint", "Dual Local/Registry Package Sync"]
+  }
+}

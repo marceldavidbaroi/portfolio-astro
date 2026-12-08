@@ -1,0 +1,60 @@
+{
+  "problem": {
+    "statement": "Microfinance field officers working outside the branch needed a dedicated mobile application instead of navigating desktop-oriented web tables on phones, while still enforcing the same tenant isolation, branch scoping, paired savings rules, and settlement math.",
+    "evidence": "observed",
+    "whoHurts": ["Field collection officers", "Branch supervisors", "Mobile release engineers"]
+  },
+  "benefitMatrix": [
+    {
+      "persona": "Field Collection Officer",
+      "pain": "Desktop-sized lending tables, manual branch tracking, and multi-screen navigation slowed down daily doorstep collections.",
+      "before": "Desktop web forms on small phone screens with no one-tap borrower calling or mobile card queue.",
+      "after": "Dedicated Android mobile app with branch-scoped card queues, one-tap +88 calling, prefilled repayments, and single-dialog final settlement.",
+      "measure": {
+        "metric": "Field workflow ergonomics",
+        "from": "Desktop web on mobile",
+        "to": "Purpose-built Capacitor Android app",
+        "proof": "designed"
+      },
+      "attribution": "personal",
+      "feature": ["Field Collections List", "Collection Entry & Settlement"]
+    },
+    {
+      "persona": "Branch Supervisor",
+      "pain": "Unreliable cellular connectivity or stale cached sessions could risk collections being entered against the wrong branch or expired schedules.",
+      "before": "Risk of stale branch options or unverified persisted login state after app restarts.",
+      "after": "Token-validated route guards, forced post-login branch confirmation, status-gated Collect buttons, and automatic stale-state clearing on API errors.",
+      "measure": {
+        "metric": "Branch & schedule guardrails",
+        "from": "Manual operator checks",
+        "to": "Client-enforced state & math guards",
+        "proof": "designed"
+      },
+      "attribution": "personal",
+      "feature": ["Tenant & Branch Context", "Mobile Host Shell & Auth Integration"]
+    }
+  ],
+  "keyDecisions": [
+    {
+      "challenge": "Building a dedicated mobile field app without duplicating core lending, savings, and authentication business logic across separate codebases.",
+      "decision": "Packaged Tenant & Branch Context, Field Collections List, and Collection Entry & Settlement as modular TypeScript libraries wired into a thin Capacitor 8 host shell with dual local/registry dependency syncing.",
+      "outcome": "Each domain module ships and versions cleanly while sharing one authenticated API client and reactive state runtime."
+    },
+    {
+      "challenge": "Production Capacitor builds with linked workspace packages broke Pinia store hydration when multiple copies of the state library were bundled, and edge-to-edge Android WebViews overlapped status bars.",
+      "decision": "Deduplicated Pinia into a dedicated vendor chunk in the bundler config and added an Android safe-area boot step disabling status-bar WebView overlay.",
+      "outcome": "Consistent reactive store state and clean, non-overlapping mobile headers across Android devices."
+    },
+    {
+      "challenge": "Persisted login flags without valid tokens or cached branch selections could skip branch verification on fresh logins.",
+      "decision": "Enforced token presence in the global router guard and routed every fresh login through Tenant & Branch Context before opening the collections queue.",
+      "outcome": "Collectors always confirm their active organization and branch before recording any financial transaction."
+    }
+  ],
+  "securityReliability": [
+    "Token-validated route guards reset stale persisted sessions lacking a valid API token.",
+    "401 unauthorized API responses trigger automated logout cleanup and immediate redirect to login.",
+    "Failed branch, cooperative, or collection API calls wipe cached options/rows to prevent stale-context submissions.",
+    "Enforces balance-capped loan prefills, remaining-savings withdrawal limits, creation-date edit windows, and clamped final-settlement deductions."
+  ]
+}

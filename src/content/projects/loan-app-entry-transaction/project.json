@@ -1,0 +1,39 @@
+{
+  "id": "loan-app-entry-transaction",
+  "title": "Transaction History & Edits",
+  "lastUpdated": "2026-12-08",
+  "subtitle": "Mobile member transaction ledger with deposit/withdrawal totals, time-windowed edit permissions, and disbursement protection.",
+  "description": "Protected member ledger integrity on mobile by enforcing time-windowed edit permissions, locking disbursed principal and dues rows, and normalizing transaction edits across loan, savings, and fee entries.",
+  "chip": "Collection Entry · Submodule",
+  "order": 3,
+  "featured": false,
+  "platformType": "mobile",
+  "ownership": "owned",
+  "status": "Completed",
+  "classification": "🔒 Proprietary Enterprise IP",
+  "domainContext": {
+    "scopes": ["mobile-field"],
+    "dataDomains": ["transactions", "loans", "savings"],
+    "invariants": [
+      "Dues rows are strictly read-only, and loan principal/disbursement rows are locked once a loan is ongoing or completed.",
+      "Installment fee and savings rows can only be edited within the tenant's configured creation-date duration window.",
+      "Loan principal rows with non-positive amounts or non-disbursed loan statuses are filtered out of the transaction ledger."
+    ]
+  },
+  "product": {
+    "summary": "Member transaction history and audit-guarded editing workspace inside LoanCollect, displaying paginated deposit and withdrawal totals while enforcing strict per-row modification rules."
+  },
+  "stack": [
+    "Vue 3",
+    "Quasar 2",
+    "Pinia",
+    "Capacitor"
+  ],
+  "techStack": {
+    "frontend": ["Vue 3", "Quasar 2", "Pinia", "TypeScript"],
+    "mobile_hardware": ["Capacitor"],
+    "backend": [],
+    "database": [],
+    "devops": []
+  }
+}

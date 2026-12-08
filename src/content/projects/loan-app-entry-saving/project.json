@@ -1,0 +1,39 @@
+{
+  "id": "loan-app-entry-saving",
+  "title": "Savings Deposits",
+  "lastUpdated": "2026-12-08",
+  "subtitle": "Mobile member savings deposit and withdrawal entry with regular/term classification, balance-capped withdrawals, and live ledger summaries.",
+  "description": "Enabled field officers to record regular or term savings deposits and balance-capped withdrawals on mobile by syncing default dates with active loan schedules and enforcing withdrawal limits against net savings.",
+  "chip": "Collection Entry · Submodule",
+  "order": 2,
+  "featured": false,
+  "platformType": "mobile",
+  "ownership": "owned",
+  "status": "Completed",
+  "classification": "🔒 Proprietary Enterprise IP",
+  "domainContext": {
+    "scopes": ["mobile-field"],
+    "dataDomains": ["savings", "transactions", "members"],
+    "invariants": [
+      "Savings withdrawals cannot exceed the member's net remaining savings balance (plus the original withdrawal amount when editing an existing withdrawal).",
+      "Default entry dates align with the active loan's next installment date (or pre-selected collection date) rather than drifting out of sync.",
+      "Every deposit is classified as either Regular or Term savings and scoped to the tenant's selected payment account."
+    ]
+  },
+  "product": {
+    "summary": "Member savings workspace inside LoanCollect where field officers record Regular or Term deposits, process balance-capped withdrawals, review total/withdrawn/remaining balances, and edit or delete entries."
+  },
+  "stack": [
+    "Vue 3",
+    "Quasar 2",
+    "Pinia",
+    "Capacitor"
+  ],
+  "techStack": {
+    "frontend": ["Vue 3", "Quasar 2", "Pinia", "TypeScript"],
+    "mobile_hardware": ["Capacitor"],
+    "backend": [],
+    "database": [],
+    "devops": []
+  }
+}

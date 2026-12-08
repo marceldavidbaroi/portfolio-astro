@@ -138,7 +138,7 @@ Between 2020 and early 2025 (Q1), provided dedicated academic tutoring and STEM 
 ----------------------------------------------------------------------------
 
 ============================================================================
-PROJECTS & CASE STUDIES (58 TOTAL)
+PROJECTS & CASE STUDIES (63 TOTAL)
 ============================================================================
 
 [01] TradeFlow BD · Enterprise ERP & SaaS · 2025 — Present · Active Production · Updated 2026-12-07
@@ -199,6 +199,13 @@ Tech Stack: Vue 3, Quasar 2, Pinia, Axios
 
 ----------------------------------------------------------------------------
 
+[loan-app-entry-loan] Loan Repayments · Collection Entry · Submodule · Completed · Updated 2026-12-08
+Subtitle: Mobile installment repayment entry with balance-capped prefill math, paired regular savings deposits, and last-installment editing.
+Overview: Streamlined field installment collection by computing balance-capped repayment prefills, pairing regular savings deposits on matching dates, and gating edits to the latest installment.
+Tech Stack: Vue 3, Quasar 2, Pinia, Capacitor
+
+----------------------------------------------------------------------------
+
 [proxy-people-access] Proxy Profiles & Portal Access · Proxy Purchase · Updated 2026-12-07
 Subtitle: Manages proxy-purchase customer, supplier, and cargo profiles alongside email-based external portal access.
 Overview: Separates external proxy-purchase counterparties into Customer, Supplier, and Cargo groups with distinct billing, margin, and login rules. Issues scoped portal access to invited customer and supplier members while keeping cargo partners as bills-only freight parties without portal logins.
@@ -245,6 +252,13 @@ Tech Stack: Vue 3.5, Quasar 2, TypeScript, Pinia, Supabase, PostgreSQL
 Subtitle: Loan origination with pending-loan guards, status-filtered portfolios, printable agreements, and savings-offset final settlement.
 Overview: Manages loan creation with active/pending-loan eligibility checks, completed-loan status filtering, printable external loan forms, and early/final settlement calculating net cash payoff after rebates and applied savings.
 Tech Stack: Vue 3, Quasar 2, Pinia, Axios
+
+----------------------------------------------------------------------------
+
+[loan-app-entry-saving] Savings Deposits · Collection Entry · Submodule · Completed · Updated 2026-12-08
+Subtitle: Mobile member savings deposit and withdrawal entry with regular/term classification, balance-capped withdrawals, and live ledger summaries.
+Overview: Enabled field officers to record regular or term savings deposits and balance-capped withdrawals on mobile by syncing default dates with active loan schedules and enforcing withdrawal limits against net savings.
+Tech Stack: Vue 3, Quasar 2, Pinia, Capacitor
 
 ----------------------------------------------------------------------------
 
@@ -301,6 +315,13 @@ Tech Stack: Vue 3.5, Quasar 2, TypeScript, Supabase, PostgreSQL
 Subtitle: Daily collection sheets, live summary totals, combined loan + savings entry, and remaining-balance-capped installment prefill.
 Overview: Powers daily field collection sheets with live due/collected/remaining summary bars, debounced member search, status-gated Collect actions, unified loan/savings/transaction tabs, and overdue-aware installment prefill math.
 Tech Stack: Vue 3, Quasar 2, Pinia, Axios
+
+----------------------------------------------------------------------------
+
+[loan-app-entry-transaction] Transaction History & Edits · Collection Entry · Submodule · Completed · Updated 2026-12-08
+Subtitle: Mobile member transaction ledger with deposit/withdrawal totals, time-windowed edit permissions, and disbursement protection.
+Overview: Protected member ledger integrity on mobile by enforcing time-windowed edit permissions, locking disbursed principal and dues rows, and normalizing transaction edits across loan, savings, and fee entries.
+Tech Stack: Vue 3, Quasar 2, Pinia, Capacitor
 
 ----------------------------------------------------------------------------
 
@@ -364,6 +385,13 @@ Tech Stack: Vue 3.5, Quasar 2, TypeScript, Pinia, Supabase, PostgreSQL
 Subtitle: Validated spreadsheet imports with audit logs plus Monthly Summary, Collection Sheet, Account Statement, and LLP reports.
 Overview: Handles bulk CSV/Excel imports for members, transactions, collections, savings, and holidays alongside Monthly Summary, Collection Sheet, Member Account Statement, and Loan Loss Provisioning (LLP) reports with print previews.
 Tech Stack: Vue 3, Quasar 2, Pinia, Axios
+
+----------------------------------------------------------------------------
+
+[loan-app-entry-settlement] Final Settlement & Member Search · Collection Entry · Submodule · Completed · Updated 2026-12-08
+Subtitle: Mobile early loan payoff calculator with rebate, advance, and savings-offset clamping alongside debounced member ID lookup.
+Overview: Enabled one-step early loan closure and borrower switching on mobile by computing live payoff breakdowns with clamped rebate, advance, and savings offsets alongside debounced member ID search.
+Tech Stack: Vue 3, Quasar 2, Pinia, Capacitor
 
 ----------------------------------------------------------------------------
 
@@ -616,6 +644,32 @@ Tech Stack: Vue 3.5, Quasar 2, TypeScript, Pinia, TanStack Query, Supabase, Post
 Subtitle: Prepares URL-sourced pre-order costing sheets across Admin, Staff, Viewer, and Customer roles with tiered cargo rates and customer-facing offer views.
 Overview: Manages standalone pre-order costing files for custom or website-sourced items outside the master SKU catalog. Supports 1kg/2kg tiered cargo rates, FX conversion, admin and customer profit margins, per-file viewer access grants, and dedicated storefront offer previews for customers.
 Tech Stack: Vue 3.5, Quasar 2, TypeScript, Pinia, TanStack Query, Supabase, PostgreSQL
+
+----------------------------------------------------------------------------
+
+[loan-app] LoanCollect · Mobile Field App · May 2026 — Sep 2026 · Completed · Updated 2026-12-08
+Role: Lead Mobile & Frontend Engineer
+Subtitle: Android-first field loan collection and early settlement suite built as modular Vue 3 / Quasar 2 packages over a Capacitor 8 shell.
+Overview: Delivered an Android field-collection suite (LoanCollect) from scratch across 4 modular packages, enabling branch-scoped daily queues, balance-capped repayments, paired savings, and clamped early settlements.
+Contribution: Lead Architect & Sole Builder | owner | scratch | lead
+  Designed and built the standalone LoanCollect Android/mobile app from scratch, extracting 4 modular packages and integrating shared multi-tenant authentication.
+  - Scope: Mobile Host Shell & Auth Integration: Capacitor 8 Android shell, token-validated route guards, Pinia runtime deduplication, and safe-area status-bar boot
+  - Scope: Tenant & Branch Context: Persistent organization and branch selector with cascading branch reload and fail-safe stale-state clearing
+  - Scope: Field Collections List: Mobile card queue with live branch summary bar, day-by-day date navigation, multi-mode borrower search, and status-gated actions
+  - Scope: Collection Entry & Settlement: Multi-tab borrower workspace covering Loan Repayments, Savings Deposits, Transaction History & Edits, and Final Settlement & Member Search
+Problem: Microfinance field officers working outside the branch needed a dedicated mobile application instead of navigating desktop-oriented web tables on phones, while still enforcing the same tenant isolation, branch scoping, paired savings rules, and settlement math.
+Key Outcomes / Benefit Matrix:
+  - Field Collection Officer — Desktop-sized lending tables, manual branch tracking, and multi-screen navigation slowed down daily doorstep collections.: Dedicated Android mobile app with branch-scoped card queues, one-tap +88 calling, prefilled repayments, and single-dialog final settlement. [Field workflow ergonomics: Desktop web on mobile -> Purpose-built Capacitor Android app (designed)]
+  - Branch Supervisor — Unreliable cellular connectivity or stale cached sessions could risk collections being entered against the wrong branch or expired schedules.: Token-validated route guards, forced post-login branch confirmation, status-gated Collect buttons, and automatic stale-state clearing on API errors. [Branch & schedule guardrails: Manual operator checks -> Client-enforced state & math guards (designed)]
+Impact:
+  - Modular Architecture: 4 Modules · 4 Submodules — Decomposed field lending into independently versioned packages sharing one Capacitor 8 host shell.
+  - Delivery Span: May — Sep 2026 — 23 repository commits from initial Capacitor bootstrap through Android safe-area, Pinia chunking, and search polish.
+  - Field Safety Guards: 4 Financial Invariants — Enforces branch scoping, balance-capped installments, withdrawal limits, and clamped final-settlement deductions.
+Key Technical Decisions:
+  - Packaged Tenant & Branch Context, Field Collections List, and Collection Entry & Settlement as modular TypeScript libraries wired into a thin Capacitor 8 host shell with dual local/registry dependency syncing.
+  - Deduplicated Pinia into a dedicated vendor chunk in the bundler config and added an Android safe-area boot step disabling status-bar WebView overlay.
+  - Enforced token presence in the global router guard and routed every fresh login through Tenant & Branch Context before opening the collections queue.
+Tech Stack: Vue 3, Quasar 2, Pinia, Capacitor
 
 ----------------------------------------------------------------------------
 

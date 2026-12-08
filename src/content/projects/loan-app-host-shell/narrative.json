@@ -1,0 +1,60 @@
+{
+  "problem": {
+    "statement": "Modular lending, settings, and authentication packages needed a unified Android mobile host shell that prevents stale session restoration, avoids duplicate state-store instances in production bundles, keeps headers clear of Android system bars, and gives field officers quick visibility into their active tenant and branch.",
+    "evidence": "observed",
+    "whoHurts": ["Field collection officers", "Mobile release engineers"]
+  },
+  "benefitMatrix": [
+    {
+      "persona": "Field Collection Officer",
+      "pain": "Expired tokens or stale cached sessions could land users on broken screens, while inner pages needed clear back navigation and active context visibility.",
+      "before": "Unverified persisted login flags and no unified mobile header showing active tenant and branch.",
+      "after": "Token-validated route guards, forced post-login branch confirmation, context-aware back button, and an account menu displaying user profile, tenant, and branch.",
+      "measure": {
+        "metric": "Session & context safety",
+        "from": "Stale-session risk",
+        "to": "Token-gated + branch-confirmed entry",
+        "proof": "designed"
+      },
+      "attribution": "personal",
+      "feature": ["Auth Route Guards", "Account & Context Menu"]
+    },
+    {
+      "persona": "Mobile / Android Deployment",
+      "pain": "Bundling multiple workspace packages risked duplicate state-store runtimes in production builds and edge-to-edge Android WebViews overlapped system status bars.",
+      "before": "Split state instances across packages and unpadded Android status bar overlap.",
+      "after": "Single deduplicated state runtime chunk and native Android safe-area configuration with status-bar styling.",
+      "measure": {
+        "metric": "Android WebView stability",
+        "from": "Store mismatch & bar overlap",
+        "to": "Single store chunk + safe-area padding",
+        "proof": "designed"
+      },
+      "attribution": "personal",
+      "feature": ["State Deduplication", "Android Safe-Area Boot"]
+    }
+  ],
+  "keyDecisions": [
+    {
+      "challenge": "Persisted login state can be restored without a usable API token on a fresh or reset mobile WebView, causing premature redirects into protected lending screens.",
+      "decision": "Verified both the authenticated flag and a non-empty token in the global route guard, resetting stale sessions to logged-out state and always routing fresh logins through Tenant & Branch Context first.",
+      "outcome": "Eliminates broken post-login redirects and ensures every field session confirms its branch before loading collections."
+    },
+    {
+      "challenge": "Linking local workspace packages alongside the host app can bundle multiple copies of the state-management library, breaking store hydration in production Capacitor builds.",
+      "decision": "Deduplicated the state-management dependency in the bundler configuration and isolated it into a dedicated shared vendor chunk.",
+      "outcome": "All modular packages and the host layout read and mutate the exact same reactive auth, tenant, and branch stores."
+    },
+    {
+      "challenge": "Edge-to-edge Capacitor WebViews on Android can render app toolbars underneath system status and navigation bars, especially on older devices.",
+      "decision": "Added a native mobile boot step that disables WebView status-bar overlay, applies dark status-bar styling, and enables safe-area layout classes with CSS fallbacks.",
+      "outcome": "App headers and account controls stay legible and tappable across Android screen sizes and OS versions."
+    }
+  ],
+  "securityReliability": [
+    "Resets persisted sessions that lack a valid token before evaluating protected route access.",
+    "Handles 401 unauthorized API responses by triggering logout cleanup and immediately replacing the route with the login screen.",
+    "Sanitizes post-login redirect targets to internal app paths and prevents auto-routing directly into collection entry.",
+    "Completes local sign-out and redirects to login even when the server logout call fails due to offline connectivity."
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "thesis": "LoanCollect packages microfinance field operations into four modular Vue 3 / Quasar 2 libraries—Tenant & Branch Context, Field Collections List, Collection Entry & Settlement, and Mobile Host Shell—connected to a single authenticated multi-tenant backend.",
+  "productHeadline": "Four modular packages, four entry submodules, and strict mobile financial guardrails.",
+  "productBullets": [
+    "Every session confirms tenant and branch context after login before any collection queue or repayment form loads.",
+    "Field officers triage daily dues on mobile cards, dial borrowers in one tap, and jump straight into prefilled repayments or savings.",
+    "Collection Entry coordinates four focused submodules—Loan Repayments, Savings Deposits, Transaction History & Edits, and Final Settlement & Member Search—under one resolved branch and payment account.",
+    "Capacitor 8 Android packaging deduplicates the shared state runtime and configures edge-to-edge safe-area headers."
+  ],
+  "architectureSummary": "A modular Vue 3.5 / Quasar 2 / Pinia 3 frontend packaged with Capacitor 8 for Android. Local workspace packages expose configure-once API clients and Pinia stores that the host shell binds to the shared authenticated REST client at startup.",
+  "kernels": [],
+  "scopes": [
+    {
+      "id": "mobile-field",
+      "scope": "Android / Mobile Field App",
+      "who": "Microfinance Field Officers & Branch Collectors",
+      "does": "Confirms branch context, triages daily collection queues, calls members, records installments and savings, audits recent transactions, and executes early final settlements."
+    }
+  ],
+  "dataDomains": [
+    "sessions & tenants",
+    "branches & cooperatives",
+    "daily_collections & summary",
+    "loans, installments & settlements",
+    "regular & term savings",
+    "member_transactions"
+  ],
+  "stackRationale": [
+    {
+      "tech": "Vue 3.5 + Quasar 2 + TypeScript",
+      "reason": "Shared UI component system across desktop ERP and mobile field packages so lending, savings, and auth modules reuse consistent validation, date handling, and responsive card/dialog patterns."
+    },
+    {
+      "tech": "Capacitor 8",
+      "reason": "Native Android WebView wrapper that packages the modular Vue/Quasar app as an installable APK while preserving native tel: dialing and safe-area status-bar layout."
+    },
+    {
+      "tech": "Pinia 3 (Deduplicated Vendor Chunk)",
+      "reason": "Single shared reactive store runtime across the host shell and @itc/* packages, preventing split store instances in production Rollup/Capacitor builds."
+    }
+  ]
+}

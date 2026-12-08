@@ -1,0 +1,59 @@
+{
+  "problem": {
+    "statement": "Field officers working across multiple microfinance organizations or branches needed a fast mobile selector to lock in their active tenant and branch before recording collections, without risking submissions against a stale branch after switching organizations or losing network connectivity.",
+    "evidence": "observed",
+    "whoHurts": ["Field collection officers", "Branch supervisors"]
+  },
+  "benefitMatrix": [
+    {
+      "persona": "Field Collection Officer",
+      "pain": "Switching organizations or reopening the app could leave an old branch selected or require repeated setup on every screen.",
+      "before": "No dedicated mobile context gate; branch state had to be tracked manually across collection screens.",
+      "after": "Single persistent tenant-and-branch selector that pre-scopes the collections list and entry screens automatically.",
+      "measure": {
+        "metric": "Context setup across screens",
+        "from": "Per-screen manual selection",
+        "to": "Single persistent selection",
+        "proof": "designed"
+      },
+      "attribution": "personal",
+      "feature": ["Tenant & Branch Selector"]
+    },
+    {
+      "persona": "Branch Supervisor",
+      "pain": "Network drops during branch refresh could leave outdated branch options selectable on a collector's device.",
+      "before": "Failed API refreshes risked leaving stale branch lists visible.",
+      "after": "Failed refreshes immediately clear cached branch options, reset the active branch, and surface an error dialog.",
+      "measure": {
+        "metric": "Stale branch risk on error",
+        "from": "Cached options retained",
+        "to": "Cleared & action gated",
+        "proof": "designed"
+      },
+      "attribution": "personal",
+      "feature": ["Fail-Safe Refresh"]
+    }
+  ],
+  "keyDecisions": [
+    {
+      "challenge": "Switching tenants invalidates the previously loaded branch list, and mismatched ID types (numeric vs. string) can break dropdown matching.",
+      "decision": "Triggered an automatic branch reload on every tenant change and normalized persisted branch IDs against the freshly loaded options by string comparison before enabling navigation.",
+      "outcome": "Collectors never carry an invalid branch across organizations and retain valid selections seamlessly across app reloads."
+    },
+    {
+      "challenge": "Poor cellular connectivity in the field can cause branch fetches to fail mid-session.",
+      "decision": "Cleared both the branch list and selected branch inside the error handler and blocked the Go button until a valid branch is selected, while displaying a readable error dialog.",
+      "outcome": "Prevents collectors from entering collection workflows with outdated branch context."
+    },
+    {
+      "challenge": "Long organization and branch names caused dropdown controls to wrap and jump vertically on narrow mobile screens.",
+      "decision": "Configured single-line ellipsis truncation and fixed minimum control heights in the embedded host view, delegating post-selection routing to the host shell.",
+      "outcome": "Keeps the mobile context card visually stable and reusable across different host routes."
+    }
+  ],
+  "securityReliability": [
+    "Requires an authenticated tenant-scoped API client configured at app startup before fetching branches.",
+    "Validates redirect targets in the host wrapper to internal app paths before navigating after branch confirmation.",
+    "Resets branch options and active selection on failed network requests to prevent stale-context submissions."
+  ]
+}

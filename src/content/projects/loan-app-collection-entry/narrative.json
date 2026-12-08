@@ -1,0 +1,29 @@
+{
+  "problem": {
+    "statement": "Field officers arriving from the daily collection queue needed one cohesive mobile workspace to handle loan installments, standalone or paired savings, transaction audits, and early loan closures without losing their active branch, payment account, or return-to-list filters.",
+    "evidence": "observed",
+    "whoHurts": ["Field collection officers", "Branch supervisors"]
+  },
+  "keyDecisions": [
+    {
+      "challenge": "Collectors can arrive from the daily list, a deep link, or a fresh app resume where branch context or target tab varies by borrower.",
+      "decision": "Resolved the active branch across a deterministic fallback chain (host prop, route query, branch context store, user preference) and auto-selected the Loan, Savings, or Transactions tab based on query flags and whether the borrower holds an active loan.",
+      "outcome": "Savings-only borrowers open directly on Savings Deposits while active loan accounts land on Loan Repayments with zero extra taps."
+    },
+    {
+      "challenge": "Switching between Loan, Savings, and Transactions after recording a payment or settlement can show stale balances if tabs rely on cached lists.",
+      "decision": "Triggered a fresh page-1 fetch whenever the collector switches tabs and synchronized the selected installment date from Loan Repayments into Savings Deposits.",
+      "outcome": "Balances, transaction histories, and default savings dates remain consistent across all tabs."
+    },
+    {
+      "challenge": "All three financial tabs need the tenant's designated payment account and a clean way to return to the filtered daily queue.",
+      "decision": "Extracted the tenant payment account ID once at the workspace level for all child tabs and preserved the caller's origin path and filter query for back navigation.",
+      "outcome": "Prevents misrouted account postings and returns collectors to their exact previous list state."
+    }
+  ],
+  "securityReliability": [
+    "Scopes member lookups and all financial writes to the resolved branch and tenant payment account.",
+    "Surfaces a modal error dialog when member lookup or tab data loading fails rather than failing silently.",
+    "Validates and restores origin path and query state cleanly when returning to the daily collection queue."
+  ]
+}
