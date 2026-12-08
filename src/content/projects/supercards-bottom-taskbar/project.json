@@ -1,33 +1,56 @@
 {
   "id": "supercards-bottom-taskbar",
   "title": "Bottom Taskbar",
-  "subtitle": "Shared minimized-window taskbar",
-  "description": "Contributor on the Supercards Bottom Taskbar module (Frontend (@itc/bottom-taskbar)). Detailed case study pending.",
+  "subtitle": "Shared minimized-window taskbar for floating panels across Supercards feature packages.",
+  "description": "Eliminated floating action button overlap across Supercards pages by dynamically measuring the minimized-window taskbar height and lifting bottom-sticky page controls above it whenever minimized panels are active.",
   "chip": "Supercards · Contributor",
   "order": 8,
   "featured": false,
   "lastUpdated": "2026-12-08",
+  "role": "Software Engineer · Proficient Information Systems",
+  "timeline": "2026",
   "status": "Active Production",
   "classification": "🔒 Proprietary Enterprise IP",
   "platformType": "desktop",
   "ownership": "contributed",
   "contribution": {
     "mode": "contributor",
+    "startedFrom": "existing",
+    "myShare": "minor",
     "label": "Contributor",
-    "headline": "Contributor for Supercards Bottom Taskbar (Frontend (@itc/bottom-taskbar)); details pending.",
-    "scope": []
+    "team": "Proficient Information Systems",
+    "headline": "Contributed 1 commit to the shared Bottom Taskbar package—resolving overlap between the minimized-window bar and bottom-pinned floating action buttons in task lists and workspace pages.",
+    "scope": [
+      "Added live height measurement via a resize observer on the minimized-window taskbar whenever floating panel items are present",
+      "Published an active taskbar state class and dynamic height variable on the document root, clearing them automatically when all minimized items close or the bar unmounts",
+      "Added layout offset rules so bottom-sticky floating action buttons automatically shift above the active taskbar with clearance",
+      "Updated inline package stylesheet injection to refresh existing style tags cleanly on re-import"
+    ]
+  },
+  "domainContext": {
+    "scopes": ["app-shell"],
+    "dataDomains": ["ui-chrome", "floating-windows"],
+    "invariants": [
+      "The taskbar renders only when one or more feature packages have registered minimized floating panels.",
+      "Document-level height offsets are applied only while the taskbar has positive rendered height and are cleaned up on empty state or unmount.",
+      "Bottom-sticky floating action buttons across all host pages remain clickable above the taskbar without per-page layout overrides."
+    ]
   },
   "product": {
-    "summary": "Shared minimized-window taskbar"
+    "summary": "Application-level minimized-window taskbar mounted near the host layout root so feature packages can minimize, restore, and close floating panels while keeping page-level floating action buttons unobstructed."
   },
   "stack": [
     "Vue 3",
-    "Quasar 2"
+    "Quasar 2",
+    "TypeScript",
+    "Vite"
   ],
   "techStack": {
     "frontend": [
       "Vue 3",
-      "Quasar 2"
+      "Quasar 2",
+      "TypeScript",
+      "Vite"
     ],
     "backend": [],
     "database": [],
@@ -36,10 +59,10 @@
   },
   "improvements": [
     {
-      "area": "Bottom Taskbar module (pending details)",
-      "before": "Baseline module state",
-      "after": "Contributions to be documented",
-      "how": "To be detailed from Supercards git history",
+      "area": "Floating action button clearance above minimized taskbar",
+      "before": "Bottom-sticky create buttons overlapped with the minimized-window taskbar when panels were minimized",
+      "after": "Bottom-sticky controls automatically shift above the taskbar based on its measured live height",
+      "how": "Measured the taskbar element with a resize observer to toggle a root state class and CSS height variable cleared on empty or unmount",
       "attribution": "personal"
     }
   ]

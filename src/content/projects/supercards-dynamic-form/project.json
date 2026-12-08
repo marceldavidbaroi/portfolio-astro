@@ -1,33 +1,56 @@
 {
   "id": "supercards-dynamic-form",
   "title": "Dynamic Form",
-  "subtitle": "Schema-driven form (repo dynamics-form)",
-  "description": "Contributor on the Supercards Dynamic Form module (Frontend (@itc/dynamic-form)). Detailed case study pending.",
+  "subtitle": "Schema-driven form renderer with built-in field types, validation rules, and custom slot overrides.",
+  "description": "Migrated Supercards' schema-driven form library to TypeScript across 2 commits—generating type declarations for all field schemas and validators, standardizing package naming, and publishing consumer integration docs.",
   "chip": "Supercards · Contributor",
   "order": 45,
   "featured": false,
   "lastUpdated": "2026-12-08",
+  "role": "Software Engineer · Proficient Information Systems",
+  "timeline": "2026",
   "status": "Active Production",
   "classification": "🔒 Proprietary Enterprise IP",
   "platformType": "desktop",
   "ownership": "contributed",
   "contribution": {
     "mode": "contributor",
+    "startedFrom": "existing",
+    "myShare": "minor",
     "label": "Contributor",
-    "headline": "Contributor for Supercards Dynamic Form (Frontend (@itc/dynamic-form)); details pending.",
-    "scope": []
+    "team": "Proficient Information Systems",
+    "headline": "Contributed 2 commits to the Dynamic Form package—converting the schema form engine and validators to TypeScript with generated type definitions and standardizing package naming and docs.",
+    "scope": [
+      "Migrated the schema-driven form engine, rich-text field wrapper, and built-in validation rules (email, URL, international phone, numeric, and identifier patterns) to TypeScript",
+      "Configured dual-format library bundling with automated TypeScript declaration generation for host consumers",
+      "Authored consumer documentation covering schema definitions, per-field validation rules, responsive grid layouts, and custom slot overrides",
+      "Standardized the published package name and documentation references to Dynamic Form"
+    ]
+  },
+  "domainContext": {
+    "scopes": ["ui-primitives"],
+    "dataDomains": ["forms", "validation", "schemas"],
+    "invariants": [
+      "Forms render from declarative JSON schemas supporting text, numeric, date/time, select, toggle, rich-text, file, and custom-slot fields.",
+      "Type-specific validation rules (email, URL, phone, numeric) compose with custom per-field rules before form submission.",
+      "Host applications bind reactive form state via two-way model binding and receive unified submit and reset events."
+    ]
   },
   "product": {
-    "summary": "Schema-driven form (repo dynamics-form)"
+    "summary": "Schema-driven Vue 3 and Quasar form engine for Supercards that turns JSON field definitions into validated, responsive forms with custom slot escape hatches."
   },
   "stack": [
     "Vue 3",
-    "Quasar 2"
+    "Quasar 2",
+    "TypeScript",
+    "Vite"
   ],
   "techStack": {
     "frontend": [
       "Vue 3",
-      "Quasar 2"
+      "Quasar 2",
+      "TypeScript",
+      "Vite"
     ],
     "backend": [],
     "database": [],
@@ -36,10 +59,10 @@
   },
   "improvements": [
     {
-      "area": "Dynamic Form module (pending details)",
-      "before": "Baseline module state",
-      "after": "Contributions to be documented",
-      "how": "To be detailed from Supercards git history",
+      "area": "TypeScript migration and typed library distribution",
+      "before": "Untyped JavaScript form utilities and validators without generated declaration files",
+      "after": "Full TypeScript codebase with generated type declarations and standardized package naming",
+      "how": "Converted form helpers and validators to TypeScript and configured declaration emission in the library build",
       "attribution": "personal"
     }
   ]

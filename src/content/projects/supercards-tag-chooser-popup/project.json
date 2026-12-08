@@ -1,46 +1,61 @@
 {
   "id": "supercards-tag-chooser-popup",
   "title": "Tag Chooser Popup",
-  "subtitle": "Reusable tag chooser dialog UI",
-  "description": "Built / Primary Author on the Supercards Tag Chooser Popup module (Frontend (@itc/tag-chooser-popup)). Detailed case study pending.",
+  "subtitle": "Multi-category tag assignment dialog with category search, nested related categories, and on-demand API category fetching.",
+  "description": "Created and led Supercards' Tag Chooser Popup package (24/69 commits, top contributor)—delivering multi-category tag selection with nested related categories, slug-filtered API fetching, bulk-tag support, and scrollable tag-filter dropdowns across Service Desk and card views.",
   "chip": "Supercards · Built / Primary Author",
   "order": 127,
   "featured": false,
   "lastUpdated": "2026-12-08",
+  "role": "Software Engineer · Proficient Information Systems",
+  "timeline": "2026",
   "status": "Active Production",
   "classification": "🔒 Proprietary Enterprise IP",
   "platformType": "desktop",
   "ownership": "contributed",
   "contribution": {
-    "mode": "contributor",
-    "label": "Built / Primary Author",
-    "headline": "Built / Primary Author for Supercards Tag Chooser Popup (Frontend (@itc/tag-chooser-popup)); details pending.",
-    "scope": []
+    "mode": "owner",
+    "startedFrom": "scratch",
+    "myShare": "lead",
+    "label": "Creator & Top Contributor (24 Commits)",
+    "team": "Proficient Information Systems",
+    "headline": "Created and led the Tag Chooser Popup package (24/69 commits)—powering multi-category tag assignment, nested related categories, and tag filtering across Service Desk, DocStash, and card editors.",
+    "scope": [
+      "Built the multi-category tag chooser dialog supporting single- and multi-select modes, category search, and customizable save/delete footer actions",
+      "Added nested related-category rendering and slug-allowlist API fetching that automatically expands dependent categories on dialog open",
+      "Implemented dropdown filtering, bulk-tag assignment fixes, and scrollable menu support inside Filter by Tags",
+      "Removed redundant action-button dependencies and resolved dropdown visibility, global-search overlap, and Service Desk stream-filter issues"
+    ]
+  },
+  "domainContext": {
+    "scopes": ["workspace-ui"],
+    "dataDomains": ["tags", "service-desk", "cards", "docstash"],
+    "invariants": [
+      "Slug-filtered category fetching automatically resolves dependent related categories and restores seeded tag selections.",
+      "Category post-filtering hooks allow hosts to enforce permission rules before presenting selectable tags."
+    ]
   },
   "product": {
-    "summary": "Reusable tag chooser dialog UI"
+    "summary": "Full-featured multi-category tag chooser dialog in Supercards supporting category search, nested related categories, slug-filtered API fetching, and bulk or single-card tag assignment."
   },
   "stack": [
     "Vue 3",
-    "Quasar 2"
+    "Quasar 2",
+    "TypeScript",
+    "Axios",
+    "Vite"
   ],
   "techStack": {
     "frontend": [
       "Vue 3",
-      "Quasar 2"
+      "Quasar 2",
+      "TypeScript",
+      "Axios",
+      "Vite"
     ],
     "backend": [],
     "database": [],
     "devops": [],
     "mobile_hardware": []
-  },
-  "improvements": [
-    {
-      "area": "Tag Chooser Popup module (pending details)",
-      "before": "Baseline module state",
-      "after": "Contributions to be documented",
-      "how": "To be detailed from Supercards git history",
-      "attribution": "personal"
-    }
-  ]
+  }
 }

@@ -1,49 +1,71 @@
 {
   "id": "supercards-service-desk",
   "title": "Service Desk",
-  "subtitle": "Supercards Service Desk module (Frontend (@itc/service-desk) & Backend (itc/service-desk)).",
-  "description": "Built / Primary Author on the Supercards Service Desk module (Frontend (@itc/service-desk) & Backend (itc/service-desk)). Detailed case study pending.",
+  "subtitle": "Full-stack multi-tenant customer support suite with ticket inbox, stream configuration wizard, IMAP email sync, public intake forms, and cross-environment routing.",
+  "description": "Architected and delivered Supercards' flagship Service Desk platform across frontend (233/258 commits) and Laravel BFF backend (122/137 commits)—unifying agent ticket triage, IMAP mailbox ingestion, public forms, canned responses, and cross-environment ticket routing.",
   "chip": "Supercards · Built / Primary Author",
   "order": 115,
   "featured": false,
   "lastUpdated": "2026-12-08",
+  "role": "Software Engineer · Proficient Information Systems",
+  "timeline": "2026",
   "status": "Active Production",
   "classification": "🔒 Proprietary Enterprise IP",
   "platformType": "desktop",
   "ownership": "contributed",
   "contribution": {
-    "mode": "contributor",
-    "label": "Built / Primary Author",
-    "headline": "Built / Primary Author for Supercards Service Desk (Frontend (@itc/service-desk) & Backend (itc/service-desk)); details pending.",
-    "scope": []
+    "mode": "owner",
+    "startedFrom": "scratch",
+    "myShare": "lead",
+    "label": "Creator & Primary Author (355+ Commits)",
+    "team": "Proficient Information Systems",
+    "headline": "Created and led the full-stack Service Desk suite (233 frontend commits, 122 backend commits, and 22+ feature test suites)—delivering agent inbox triage, stream configuration, IMAP email ingestion, public intake forms, and cross-environment support routing.",
+    "scope": [
+      "Built the agent ticket inbox, floating ticket detail windows, inline ticket reference/title editing, bulk assign/close/delete, and multi-criteria inbox filtering",
+      "Created the full-width Service Desk configuration shell, guided stream-creation wizard, mailbox sync health monitor, and unified responses workspace",
+      "Engineered the Laravel BFF backend bridging MongoDB support cards with MySQL streams, IMAP mailboxes, public forms, email templates, canned responses, and role-based permissions",
+      "Implemented cross-environment support destination routing and server-to-server ticket/attachment proxying so internal users can file tickets across environments",
+      "Authored the in-app operating manual, contextual empty-state and header Help tips, and 22+ automated backend feature test suites covering IMAP, SLA, widget apps, and cross-env routing"
+    ]
+  },
+  "domainContext": {
+    "scopes": ["tenant-support", "public-intake"],
+    "dataDomains": ["tickets", "streams", "imap-mailboxes", "public-forms", "templates", "sla"],
+    "invariants": [
+      "Support tickets are stored as MongoDB cards while streams, mailboxes, public forms, and templates live in MySQL under strict tenant isolation and Service Desk RBAC actions.",
+      "Agents and end users interact exclusively through the Service Desk BFF, which enforces visibility, stream policies, email ingress, and attachment proxying.",
+      "Cross-environment ticket filing proxies server-to-server using bearer-authenticated inbound endpoints without exposing destination credentials or URLs to browsers."
+    ]
   },
   "product": {
-    "summary": "Supercards Service Desk module (Frontend (@itc/service-desk) & Backend (itc/service-desk))."
+    "summary": "End-to-end multi-tenant customer support and ticketing platform in Supercards combining an agent inbox, guided stream setup wizard, IMAP email ingestion and outbound replies, embeddable public forms, canned responses, and an in-app operating manual."
   },
   "stack": [
     "Vue 3",
     "Quasar 2",
-    "Laravel"
+    "Laravel",
+    "MongoDB",
+    "MySQL",
+    "TypeScript"
   ],
   "techStack": {
     "frontend": [
       "Vue 3",
-      "Quasar 2"
+      "Quasar 2",
+      "Vue Router",
+      "TypeScript",
+      "Axios"
     ],
     "backend": [
-      "Laravel"
+      "Laravel",
+      "PHP",
+      "IMAP"
     ],
-    "database": [],
+    "database": [
+      "MongoDB",
+      "MySQL"
+    ],
     "devops": [],
     "mobile_hardware": []
-  },
-  "improvements": [
-    {
-      "area": "Service Desk module (pending details)",
-      "before": "Baseline module state",
-      "after": "Contributions to be documented",
-      "how": "To be detailed from Supercards git history",
-      "attribution": "personal"
-    }
-  ]
+  }
 }

@@ -1,33 +1,53 @@
 {
   "id": "supercards-hover-card",
   "title": "Hover Card",
-  "subtitle": "Hover/tooltip wrapper",
-  "description": "Contributor on the Supercards Hover Card module (Frontend (@itc/hover-card)). Detailed case study pending.",
+  "subtitle": "Reusable hover-card and popover wrapper for contextual previews across Supercards.",
+  "description": "Migrated Supercards' Hover Card package entry and examples to TypeScript, updated Vite library bundling, and added preview visuals and consumer integration documentation.",
   "chip": "Supercards · Contributor",
   "order": 65,
   "featured": false,
   "lastUpdated": "2026-12-08",
+  "role": "Software Engineer · Proficient Information Systems",
+  "timeline": "2026",
   "status": "Active Production",
   "classification": "🔒 Proprietary Enterprise IP",
   "platformType": "desktop",
   "ownership": "contributed",
   "contribution": {
     "mode": "contributor",
+    "startedFrom": "existing",
+    "myShare": "minor",
     "label": "Contributor",
-    "headline": "Contributor for Supercards Hover Card (Frontend (@itc/hover-card)); details pending.",
-    "scope": []
+    "team": "Proficient Information Systems",
+    "headline": "Contributed 1 commit to Hover Card—converting package entry and usage examples to TypeScript, updating Vite bundling, and adding preview documentation.",
+    "scope": [
+      "Migrated the package entry point and usage examples to TypeScript for typed host integration",
+      "Updated Vite library build configuration and package metadata",
+      "Added component preview imagery and streamlined consumer documentation"
+    ]
+  },
+  "domainContext": {
+    "scopes": ["ui-primitives"],
+    "dataDomains": ["popovers", "previews"],
+    "invariants": [
+      "Hover card wrappers export typed props and slots compatible with host TypeScript builds."
+    ]
   },
   "product": {
-    "summary": "Hover/tooltip wrapper"
+    "summary": "Reusable hover-triggered popover wrapper in Supercards for surfacing contextual details without navigating away."
   },
   "stack": [
     "Vue 3",
-    "Quasar 2"
+    "Quasar 2",
+    "TypeScript",
+    "Vite"
   ],
   "techStack": {
     "frontend": [
       "Vue 3",
-      "Quasar 2"
+      "Quasar 2",
+      "TypeScript",
+      "Vite"
     ],
     "backend": [],
     "database": [],
@@ -36,10 +56,10 @@
   },
   "improvements": [
     {
-      "area": "Hover Card module (pending details)",
-      "before": "Baseline module state",
-      "after": "Contributions to be documented",
-      "how": "To be detailed from Supercards git history",
+      "area": "TypeScript packaging and preview documentation",
+      "before": "Untyped JavaScript entry/examples and boilerplate package documentation",
+      "after": "Typed TypeScript entry/examples, updated Vite bundling, and visual preview documentation",
+      "how": "Converted entry and example modules to TypeScript and updated build config and README",
       "attribution": "personal"
     }
   ]

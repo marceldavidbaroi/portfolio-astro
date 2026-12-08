@@ -1,33 +1,55 @@
 {
   "id": "supercards-table-view",
   "title": "Table View",
-  "subtitle": "Quasar data/cards table wrappers",
-  "description": "Built / Primary Author on the Supercards Table View module (Frontend (@itc/table-view)). Detailed case study pending.",
+  "subtitle": "Configurable data and cards table wrappers with grouped row headers, due-date indicators, inline pickers, and saved view alignment.",
+  "description": "Upgraded Supercards' shared cards table across 13 commits by aligning group-by sorting with list views, preventing accidental detail opens on overlay-dismiss clicks, restoring creator avatars, and adding contextual due-date formatting and auto-closing date pickers.",
   "chip": "Supercards · Built / Primary Author",
   "order": 123,
   "featured": false,
   "lastUpdated": "2026-12-08",
+  "role": "Software Engineer · Proficient Information Systems",
+  "timeline": "2026",
   "status": "Active Production",
   "classification": "🔒 Proprietary Enterprise IP",
   "platformType": "desktop",
   "ownership": "contributed",
   "contribution": {
     "mode": "contributor",
+    "startedFrom": "existing",
+    "myShare": "major",
     "label": "Built / Primary Author",
-    "headline": "Built / Primary Author for Supercards Table View (Frontend (@itc/table-view)); details pending.",
-    "scope": []
+    "team": "Proficient Information Systems",
+    "headline": "Contributed 13 commits to Table View—aligning grouped table views with list display preferences, fixing row-click and overlay-dismiss interactions, restoring creator avatars, and polishing due-date and assignee pickers.",
+    "scope": [
+      "Aligned table group-by behavior (assignee, creator, and tag sorting) with list display menus, persisted group-by in saved views, and polished grouped row headers and star styling",
+      "Fixed accidental task-detail openings by filtering out overlay-dismiss clicks on blank table space so only intentional row clicks open detail panels",
+      "Added contextual due-date messages, auto-closing date pickers on selection, menu-only assignee pickers, and restored creator avatars",
+      "Aligned Service Desk table column definitions and resolved TypeScript 6 build configuration issues"
+    ]
+  },
+  "domainContext": {
+    "scopes": ["workspace-ui"],
+    "dataDomains": ["cards", "tasks", "views", "service-desk"],
+    "invariants": [
+      "Clicking outside an open menu or popup to dismiss it never triggers row-selection or opens task detail panels.",
+      "Grouped table views persist group-by state alongside saved views and share sorting semantics with list views."
+    ]
   },
   "product": {
-    "summary": "Quasar data/cards table wrappers"
+    "summary": "Reusable Quasar data and cards table package in Supercards providing paginated card grids, grouped row headers, inline date and assignee pickers, and shared date/string utilities."
   },
   "stack": [
     "Vue 3",
-    "Quasar 2"
+    "Quasar 2",
+    "TypeScript",
+    "Vite"
   ],
   "techStack": {
     "frontend": [
       "Vue 3",
-      "Quasar 2"
+      "Quasar 2",
+      "TypeScript",
+      "Vite"
     ],
     "backend": [],
     "database": [],
@@ -36,10 +58,10 @@
   },
   "improvements": [
     {
-      "area": "Table View module (pending details)",
-      "before": "Baseline module state",
-      "after": "Contributions to be documented",
-      "how": "To be detailed from Supercards git history",
+      "area": "Grouped table UX, row-click accuracy, and inline pickers",
+      "before": "Table group-by diverged from list views, overlay-dismiss clicks accidentally opened card details, and creator avatars were missing",
+      "after": "Unified group-by persistence, intentional row-click filtering, restored creator avatars, and contextual due-date/assignee pickers",
+      "how": "Aligned row-mapping and tag-sorting with saved views, filtered overlay-dismiss events, and updated date/avatar helpers",
       "attribution": "personal"
     }
   ]

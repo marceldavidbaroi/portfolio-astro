@@ -1,34 +1,56 @@
 {
   "id": "supercards-view-manager",
   "title": "View Manager",
-  "subtitle": "Saved list views (boards) and `/api/v1/views` REST API",
-  "description": "Built / Primary Author on the Supercards View Manager module (Frontend (@itc/view-manager) & Backend (itc/view-manager)). Detailed case study pending.",
+  "subtitle": "Configurable saved-view and board picker with grouped scopes, favorites, toolbar actions, and Service Desk view sync.",
+  "description": "Enhanced Supercards' saved-view management across 11 frontend commits and 1 Laravel backend commit—adding view filter and column-selector search, fixing board cloning and tag-chooser dropdowns, and aligning Service Desk view persistence.",
   "chip": "Supercards · Built / Primary Author",
   "order": 142,
   "featured": false,
   "lastUpdated": "2026-12-08",
+  "role": "Software Engineer · Proficient Information Systems",
+  "timeline": "2026",
   "status": "Active Production",
   "classification": "🔒 Proprietary Enterprise IP",
   "platformType": "desktop",
   "ownership": "contributed",
   "contribution": {
     "mode": "contributor",
+    "startedFrom": "existing",
+    "myShare": "major",
     "label": "Built / Primary Author",
-    "headline": "Built / Primary Author for Supercards View Manager (Frontend (@itc/view-manager) & Backend (itc/view-manager)); details pending.",
-    "scope": []
+    "team": "Proficient Information Systems",
+    "headline": "Contributed 12 commits across frontend and backend View Manager—delivering view filter and column-selector search, board-cloning fixes, and Service Desk saved-view alignment.",
+    "scope": [
+      "Added search filtering for saved views and column selectors so users quickly locate boards and columns in large workspaces",
+      "Fixed board-view cloning bugs, filter highlight styling, and tag-chooser dropdown visibility inside view toolbars",
+      "Aligned Service Desk saved views across both the frontend view picker and Laravel backend view API",
+      "Refined tree-view, card-list, and intentional row-click interactions across view-driven workspaces"
+    ]
+  },
+  "domainContext": {
+    "scopes": ["tenant-workspace"],
+    "dataDomains": ["views", "boards", "cards", "service-desk"],
+    "invariants": [
+      "The frontend view picker is stateless regarding API persistence; parent hosts handle save, clone, favorite, and delete mutations.",
+      "Saved views remain tenant-scoped and preserve filter, group-by, and column configurations across reloads."
+    ]
   },
   "product": {
-    "summary": "Saved list views (boards) and `/api/v1/views` REST API"
+    "summary": "Configurable saved-view and board picker in Supercards supporting grouped navigation, favorites, search, and save/clone/delete toolbar actions backed by a tenant-scoped views API."
   },
   "stack": [
     "Vue 3",
     "Quasar 2",
-    "Laravel"
+    "Laravel",
+    "TypeScript",
+    "Vite"
   ],
   "techStack": {
     "frontend": [
       "Vue 3",
-      "Quasar 2"
+      "Quasar 2",
+      "TypeScript",
+      "Vite"
     ],
     "backend": [
       "Laravel"
@@ -39,10 +61,10 @@
   },
   "improvements": [
     {
-      "area": "View Manager module (pending details)",
-      "before": "Baseline module state",
-      "after": "Contributions to be documented",
-      "how": "To be detailed from Supercards git history",
+      "area": "View search, board cloning, and Service Desk view sync",
+      "before": "No column/view search in selectors, broken board-view cloning, and Service Desk view mismatches",
+      "after": "Searchable view and column selectors, reliable board cloning, and aligned Service Desk view persistence",
+      "how": "Added search inputs to view/column selectors, fixed clone handlers, and updated both frontend and Laravel backend view logic",
       "attribution": "personal"
     }
   ]

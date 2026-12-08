@@ -1,33 +1,56 @@
 {
   "id": "supercards-menu-system",
   "title": "Menu System",
-  "subtitle": "Menu auto-discovery, routing, and layout for ITC apps",
-  "description": "Contributor on the Supercards Menu System module (Frontend (@itc/menu-system)). Detailed case study pending.",
+  "subtitle": "Plugin menu auto-discovery, hierarchical navigation, and active-route matching for Supercards apps.",
+  "description": "Improved Supercards' plugin Menu System across 6 commits by implementing longest-prefix active route matching, fixing package menu auto-discovery edge cases, updating registry metadata, and publishing releases 3.0.1 and 3.0.2.",
   "chip": "Supercards · Contributor",
   "order": 82,
   "featured": false,
   "lastUpdated": "2026-12-08",
+  "role": "Software Engineer · Proficient Information Systems",
+  "timeline": "2026",
   "status": "Active Production",
   "classification": "🔒 Proprietary Enterprise IP",
   "platformType": "desktop",
   "ownership": "contributed",
   "contribution": {
     "mode": "contributor",
+    "startedFrom": "existing",
+    "myShare": "minor",
     "label": "Contributor",
-    "headline": "Contributor for Supercards Menu System (Frontend (@itc/menu-system)); details pending.",
-    "scope": []
+    "team": "Proficient Information Systems",
+    "headline": "Contributed 6 commits to the Menu System package—implementing longest-prefix active route matching, fixing plugin menu auto-discovery, and publishing releases 3.0.1 and 3.0.2.",
+    "scope": [
+      "Implemented longest-prefix active route matching so nested sub-routes highlight their most specific navigation item instead of parent fallbacks",
+      "Fixed plugin menu auto-discovery script edge cases when scanning workspace packages for routes and menu definitions",
+      "Updated package registry and repository metadata and published releases 1.0.2, 3.0.1, and 3.0.2"
+    ]
+  },
+  "domainContext": {
+    "scopes": ["app-shell"],
+    "dataDomains": ["navigation", "routing", "plugin-discovery"],
+    "invariants": [
+      "Active sidebar highlighting selects the longest matching route prefix so nested views never mis-highlight sibling or root entries.",
+      "Auto-discovery scans installed feature packages deterministically to assemble host navigation trees."
+    ]
   },
   "product": {
-    "summary": "Menu auto-discovery, routing, and layout for ITC apps"
+    "summary": "Shared navigation and plugin menu discovery system for Supercards that compiles sidebar menus from installed feature packages and tracks active route state."
   },
   "stack": [
     "Vue 3",
-    "Quasar 2"
+    "Quasar 2",
+    "Vue Router",
+    "TypeScript",
+    "Vite"
   ],
   "techStack": {
     "frontend": [
       "Vue 3",
-      "Quasar 2"
+      "Quasar 2",
+      "Vue Router",
+      "TypeScript",
+      "Vite"
     ],
     "backend": [],
     "database": [],
@@ -36,10 +59,10 @@
   },
   "improvements": [
     {
-      "area": "Menu System module (pending details)",
-      "before": "Baseline module state",
-      "after": "Contributions to be documented",
-      "how": "To be detailed from Supercards git history",
+      "area": "Longest-prefix active route matching and menu discovery",
+      "before": "Nested routes highlighted parent menu items ambiguously and auto-discovery hit edge-case failures",
+      "after": "Accurate longest-prefix active route highlighting and reliable plugin menu discovery",
+      "how": "Added longest-prefix route matching logic and fixed package scanning in the auto-discovery script",
       "attribution": "personal"
     }
   ]

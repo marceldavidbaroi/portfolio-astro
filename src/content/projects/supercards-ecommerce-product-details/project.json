@@ -1,33 +1,52 @@
 {
   "id": "supercards-ecommerce-product-details",
   "title": "Ecommerce Product Details",
-  "subtitle": "Product detail editing panel (price, quantity, slug, images)",
-  "description": "Contributor on the Supercards Ecommerce Product Details module (Frontend (@itc/ecommerce-product-details)). Detailed case study pending.",
+  "subtitle": "Product detail editing panel for pricing, inventory quantity, URL slugs, and product media.",
+  "description": "Linked Supercards' Ecommerce Product Details package to local workspace tag-management development on the tag-chooser catalog cache branch to validate product tagging against cached tag catalogs.",
   "chip": "Supercards · Contributor",
   "order": 51,
   "featured": false,
   "lastUpdated": "2026-12-08",
+  "role": "Software Engineer · Proficient Information Systems",
+  "timeline": "2026",
   "status": "Active Production",
   "classification": "🔒 Proprietary Enterprise IP",
   "platformType": "desktop",
   "ownership": "contributed",
   "contribution": {
     "mode": "contributor",
+    "startedFrom": "existing",
+    "myShare": "minor",
     "label": "Contributor",
-    "headline": "Contributor for Supercards Ecommerce Product Details (Frontend (@itc/ecommerce-product-details)); details pending.",
-    "scope": []
+    "team": "Proficient Information Systems",
+    "headline": "Contributed 1 commit to Ecommerce Product Details—linking the workspace tag-management dependency for cross-package tag-chooser catalog caching and saved-views testing.",
+    "scope": [
+      "Switched the package's tag-management dependency to workspace linking on the tag-chooser cache branch",
+      "Validated product detail tag assignment flows against live local cache updates"
+    ]
+  },
+  "domainContext": {
+    "scopes": ["tenant-workspace"],
+    "dataDomains": ["products", "pricing", "inventory", "tags"],
+    "invariants": [
+      "Product detail forms consume the shared tag-management catalog for product categorization."
+    ]
   },
   "product": {
-    "summary": "Product detail editing panel (price, quantity, slug, images)"
+    "summary": "Product detail editing panel in Supercards E-Commerce for managing pricing, stock quantities, slugs, images, and product tags."
   },
   "stack": [
     "Vue 3",
-    "Quasar 2"
+    "Quasar 2",
+    "TypeScript",
+    "Vite"
   ],
   "techStack": {
     "frontend": [
       "Vue 3",
-      "Quasar 2"
+      "Quasar 2",
+      "TypeScript",
+      "Vite"
     ],
     "backend": [],
     "database": [],
@@ -36,10 +55,10 @@
   },
   "improvements": [
     {
-      "area": "Ecommerce Product Details module (pending details)",
-      "before": "Baseline module state",
-      "after": "Contributions to be documented",
-      "how": "To be detailed from Supercards git history",
+      "area": "Tag-chooser catalog cache workspace integration",
+      "before": "Pinned to a static registry version of tag-management during cache work",
+      "after": "Linked to local workspace tag-management for integrated product-tag testing",
+      "how": "Updated package dependency linking on the tag-chooser cache branch",
       "attribution": "personal"
     }
   ]

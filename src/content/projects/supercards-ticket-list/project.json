@@ -1,46 +1,59 @@
 {
   "id": "supercards-ticket-list",
   "title": "Ticket List",
-  "subtitle": "Gmail-style ticket inbox list UI",
-  "description": "Built / Primary Author on the Supercards Ticket List module (Frontend (@itc/ticket-list)). Detailed case study pending.",
+  "subtitle": "Gmail-style ticket inbox list with desktop/mobile row layouts, bulk selection, star toggles, and pinned tag overflow.",
+  "description": "Created and led Supercards' Gmail-style Ticket List package (10/19 commits, top contributor)—delivering responsive desktop and mobile inbox rows, bulk selection for ticket assignment, star toggles, and hover-aware tag pinning.",
   "chip": "Supercards · Built / Primary Author",
   "order": 134,
   "featured": false,
   "lastUpdated": "2026-12-08",
+  "role": "Software Engineer · Proficient Information Systems",
+  "timeline": "2026",
   "status": "Active Production",
   "classification": "🔒 Proprietary Enterprise IP",
   "platformType": "desktop",
   "ownership": "contributed",
   "contribution": {
-    "mode": "contributor",
-    "label": "Built / Primary Author",
-    "headline": "Built / Primary Author for Supercards Ticket List (Frontend (@itc/ticket-list)); details pending.",
-    "scope": []
+    "mode": "owner",
+    "startedFrom": "scratch",
+    "myShare": "lead",
+    "label": "Creator & Top Contributor (10 Commits)",
+    "team": "Proficient Information Systems",
+    "headline": "Created and led the Ticket List package (10/19 commits)—powering Service Desk's Gmail-style ticket inbox across desktop and mobile viewports.",
+    "scope": [
+      "Created the presentational Gmail-style ticket list with master/detail selection highlighting, star toggles, row overflow menus, and configurable dividers",
+      "Built a dedicated mobile row layout for extra-small viewports alongside responsive CSS fixes",
+      "Added multi-row checkbox selection and bulk-assign support across both desktop and mobile ticket rows",
+      "Implemented pinned tag counts and hover-revealed tag display to keep dense inbox rows scannable"
+    ]
+  },
+  "domainContext": {
+    "scopes": ["workspace-ui", "service-desk"],
+    "dataDomains": ["tickets", "service-desk", "tags"],
+    "invariants": [
+      "The list component is purely presentational; hosts map API ticket models into list items and handle star, selection, and bulk-action persistence.",
+      "Desktop and extra-small mobile row layouts share the same selection and bulk-action contract."
+    ]
   },
   "product": {
-    "summary": "Gmail-style ticket inbox list UI"
+    "summary": "Gmail-style ticket inbox list component in Supercards supporting responsive desktop and mobile rows, bulk selection, star toggles, and pinned tag overflow."
   },
   "stack": [
     "Vue 3",
-    "Quasar 2"
+    "Quasar 2",
+    "TypeScript",
+    "Vite"
   ],
   "techStack": {
     "frontend": [
       "Vue 3",
-      "Quasar 2"
+      "Quasar 2",
+      "TypeScript",
+      "Vite"
     ],
     "backend": [],
     "database": [],
     "devops": [],
     "mobile_hardware": []
-  },
-  "improvements": [
-    {
-      "area": "Ticket List module (pending details)",
-      "before": "Baseline module state",
-      "after": "Contributions to be documented",
-      "how": "To be detailed from Supercards git history",
-      "attribution": "personal"
-    }
-  ]
+  }
 }

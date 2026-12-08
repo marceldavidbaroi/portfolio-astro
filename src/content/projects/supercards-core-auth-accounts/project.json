@@ -1,43 +1,64 @@
 {
   "id": "supercards-core-auth-accounts",
   "title": "Core Auth Accounts",
-  "subtitle": "User, tenant, and membership domain models",
-  "description": "Contributor on the Supercards Core Auth Accounts module (Backend (itc/core-auth-accounts)). Detailed case study pending.",
+  "subtitle": "User, tenant, and membership domain models with tenant preferences and membership enforcement.",
+  "description": "Extended Supercards' core account and tenant domain models across 2 backend commits—adding persisted JSON tenant preferences and enforcing blocked-member exclusion across user pickers and tenant membership middleware.",
   "chip": "Supercards · Contributor",
   "order": 29,
   "featured": false,
   "lastUpdated": "2026-12-08",
+  "role": "Software Engineer · Proficient Information Systems",
+  "timeline": "2026",
   "status": "Active Production",
   "classification": "🔒 Proprietary Enterprise IP",
   "platformType": "desktop",
   "ownership": "contributed",
   "contribution": {
     "mode": "contributor",
+    "startedFrom": "existing",
+    "myShare": "minor",
     "label": "Contributor",
-    "headline": "Contributor for Supercards Core Auth Accounts (Backend (itc/core-auth-accounts)); details pending.",
-    "scope": []
+    "team": "Proficient Information Systems",
+    "headline": "Contributed 2 commits to Core Auth Accounts—adding persisted JSON tenant preferences and enforcing blocked-member exclusion across tenant membership middleware and user pickers.",
+    "scope": [
+      "Added a nullable JSON tenant-preference column and model attribute cast so tenant-level configuration persists cleanly",
+      "Excluded blocked tenant members from user-picker queries, tenant membership middleware, and membership cache lookups while preserving visibility for unblocking in Team Settings"
+    ]
+  },
+  "domainContext": {
+    "scopes": ["tenant-workspace"],
+    "dataDomains": ["accounts", "tenants", "memberships", "tenant-preferences"],
+    "invariants": [
+      "Blocked tenant members are denied workspace access by membership middleware and omitted from active user pickers.",
+      "Tenant preferences persist as structured JSON on each tenant record and hydrate on login."
+    ]
   },
   "product": {
-    "summary": "User, tenant, and membership domain models"
+    "summary": "Core Laravel domain package defining user, tenant, and membership models, tenant preference storage, and membership verification middleware for Supercards."
   },
   "stack": [
-    "Laravel"
+    "Laravel",
+    "PHP",
+    "MySQL"
   ],
   "techStack": {
     "frontend": [],
     "backend": [
-      "Laravel"
+      "Laravel",
+      "PHP"
     ],
-    "database": [],
+    "database": [
+      "MySQL"
+    ],
     "devops": [],
     "mobile_hardware": []
   },
   "improvements": [
     {
-      "area": "Core Auth Accounts module (pending details)",
-      "before": "Baseline module state",
-      "after": "Contributions to be documented",
-      "how": "To be detailed from Supercards git history",
+      "area": "Tenant preference storage and blocked-member exclusion",
+      "before": "No tenant-level preference column and blocked members surfaced in general user pickers",
+      "after": "Persisted JSON tenant preferences and automatic blocked-member exclusion in middleware, cache, and user queries",
+      "how": "Added a tenant-preference migration/cast and updated membership middleware, cache, and user query scopes",
       "attribution": "personal"
     }
   ]

@@ -1,33 +1,52 @@
 {
   "id": "supercards-meetnsync-standup",
   "title": "MeetNSync Standup",
-  "subtitle": "Meet N Sync Standup — list/create standups filtered by Standup type tag",
-  "description": "Contributor on the Supercards MeetNSync Standup module (Frontend (@itc/meetnsync-standup)). Detailed case study pending.",
+  "subtitle": "Daily standup tracker and creation workflow filtered by Standup type tags.",
+  "description": "Linked MeetNSync Standup to local workspace tag-management development on the tag-chooser catalog cache branch to validate standup tag filtering against cached tag catalogs.",
   "chip": "Supercards · Contributor",
   "order": 79,
   "featured": false,
   "lastUpdated": "2026-12-08",
+  "role": "Software Engineer · Proficient Information Systems",
+  "timeline": "2026",
   "status": "Active Production",
   "classification": "🔒 Proprietary Enterprise IP",
   "platformType": "desktop",
   "ownership": "contributed",
   "contribution": {
     "mode": "contributor",
+    "startedFrom": "existing",
+    "myShare": "minor",
     "label": "Contributor",
-    "headline": "Contributor for Supercards MeetNSync Standup (Frontend (@itc/meetnsync-standup)); details pending.",
-    "scope": []
+    "team": "Proficient Information Systems",
+    "headline": "Contributed 1 commit to MeetNSync Standup—wiring workspace tag-management linking for tag-chooser catalog cache and saved-views testing.",
+    "scope": [
+      "Linked MeetNSync Standup to the local workspace tag-management package on the tag-chooser cache branch",
+      "Validated standup creation and tag-filtered list flows against cached tag catalog updates"
+    ]
+  },
+  "domainContext": {
+    "scopes": ["tenant-workspace"],
+    "dataDomains": ["standups", "meetings", "tags"],
+    "invariants": [
+      "Standup lists filter reliably by Standup type tags sourced from the shared tag-management catalog."
+    ]
   },
   "product": {
-    "summary": "Meet N Sync Standup — list/create standups filtered by Standup type tag"
+    "summary": "Standup management view in the MeetNSync suite for listing and creating team standups filtered by Standup type tags."
   },
   "stack": [
     "Vue 3",
-    "Quasar 2"
+    "Quasar 2",
+    "TypeScript",
+    "Vite"
   ],
   "techStack": {
     "frontend": [
       "Vue 3",
-      "Quasar 2"
+      "Quasar 2",
+      "TypeScript",
+      "Vite"
     ],
     "backend": [],
     "database": [],
@@ -36,10 +55,10 @@
   },
   "improvements": [
     {
-      "area": "MeetNSync Standup module (pending details)",
-      "before": "Baseline module state",
-      "after": "Contributions to be documented",
-      "how": "To be detailed from Supercards git history",
+      "area": "Standup tag-chooser cache integration",
+      "before": "Pinned to a static registry version of tag-management during cache work",
+      "after": "Linked to local workspace tag-management for live standup tag-filter validation",
+      "how": "Updated package dependency linking on the tag-chooser cache feature branch",
       "attribution": "personal"
     }
   ]

@@ -1,33 +1,55 @@
 {
   "id": "supercards-global-search",
   "title": "Global Search",
-  "subtitle": "Header-mounted global search for cards",
-  "description": "Contributor on the Supercards Global Search module (Frontend (@itc/global-search)). Detailed case study pending.",
+  "subtitle": "Header-mounted global search and cross-workspace filter bar for Supercards cards and tickets.",
+  "description": "Enhanced Supercards' header-mounted Global Search across 4 commits—adding dedicated loading and empty states, fixing overlay z-index collisions on teleported filter popups, polishing UI alignment, and wiring workspace tag-cache dependencies.",
   "chip": "Supercards · Contributor",
   "order": 64,
   "featured": false,
   "lastUpdated": "2026-12-08",
+  "role": "Software Engineer · Proficient Information Systems",
+  "timeline": "2026",
   "status": "Active Production",
   "classification": "🔒 Proprietary Enterprise IP",
   "platformType": "desktop",
   "ownership": "contributed",
   "contribution": {
     "mode": "contributor",
+    "startedFrom": "existing",
+    "myShare": "minor",
     "label": "Contributor",
-    "headline": "Contributor for Supercards Global Search (Frontend (@itc/global-search)); details pending.",
-    "scope": []
+    "team": "Proficient Information Systems",
+    "headline": "Contributed 4 commits to Global Search—adding loading and empty-state feedback, fixing teleported filter overlay overlaps, polishing layout, and linking workspace tag-cache dependencies.",
+    "scope": [
+      "Added dedicated loading and empty-state UI components so search queries communicate progress and zero-result states clearly",
+      "Fixed overlay overlap and z-index stacking issues on the teleported global filter bar",
+      "Polished search bar and result layout alignment across host shell viewports",
+      "Linked workspace tag-management dependencies on the tag-chooser catalog cache branch"
+    ]
+  },
+  "domainContext": {
+    "scopes": ["app-shell", "tenant-workspace"],
+    "dataDomains": ["search", "cards", "tags"],
+    "invariants": [
+      "Global search queries are scoped to the active tenant and surface clear loading or empty states rather than blank result panels.",
+      "Teleported global filter popups layer cleanly without colliding with active modals or header chrome."
+    ]
   },
   "product": {
-    "summary": "Header-mounted global search for cards"
+    "summary": "Header-mounted search and filter bar across Supercards that lets users find cards and apply workspace filters from anywhere in the shell."
   },
   "stack": [
     "Vue 3",
-    "Quasar 2"
+    "Quasar 2",
+    "TypeScript",
+    "Vite"
   ],
   "techStack": {
     "frontend": [
       "Vue 3",
-      "Quasar 2"
+      "Quasar 2",
+      "TypeScript",
+      "Vite"
     ],
     "backend": [],
     "database": [],
@@ -36,10 +58,10 @@
   },
   "improvements": [
     {
-      "area": "Global Search module (pending details)",
-      "before": "Baseline module state",
-      "after": "Contributions to be documented",
-      "how": "To be detailed from Supercards git history",
+      "area": "Search feedback states and teleported filter stacking",
+      "before": "No dedicated empty/loading feedback and overlapping teleported filter popups",
+      "after": "Explicit loading/empty states and conflict-free filter overlay stacking",
+      "how": "Added empty-state UI and adjusted teleported filter positioning and z-index layering",
       "attribution": "personal"
     }
   ]

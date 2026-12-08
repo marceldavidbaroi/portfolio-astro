@@ -1,46 +1,58 @@
 {
   "id": "supercards-contact-card",
   "title": "Contact Card",
-  "subtitle": "Contact card display component",
-  "description": "Built / Primary Author on the Supercards Contact Card module (Frontend (@itc/contact-card)). Detailed case study pending.",
+  "subtitle": "Presentational contact card with image-or-initials avatar, identity details, role badge, and extensible action slots.",
+  "description": "Standardized contact display across Supercards directory, contacts, and e-commerce modules by building a standalone Contact Card package with automatic initials fallback, role badges, and host slots.",
   "chip": "Supercards · Built / Primary Author",
   "order": 25,
   "featured": false,
   "lastUpdated": "2026-12-08",
+  "role": "Software Engineer · Proficient Information Systems",
+  "timeline": "2026",
   "status": "Active Production",
   "classification": "🔒 Proprietary Enterprise IP",
   "platformType": "desktop",
   "ownership": "contributed",
   "contribution": {
-    "mode": "contributor",
+    "mode": "owner",
+    "startedFrom": "scratch",
+    "myShare": "lead",
     "label": "Built / Primary Author",
-    "headline": "Built / Primary Author for Supercards Contact Card (Frontend (@itc/contact-card)); details pending.",
-    "scope": []
+    "team": "Proficient Information Systems",
+    "headline": "Created the Contact Card package from scratch (3 commits) to provide a reusable identity card across contacts, directory, and e-commerce views.",
+    "scope": [
+      "Scaffolded the standalone Vue 3 and Quasar 2 package with TypeScript and Vite library bundling",
+      "Built the contact card layout displaying avatar image or initials fallback, full name, email address, and optional role chip",
+      "Exposed extra content and action slots so parent apps attach domain-specific buttons without duplicating card chrome"
+    ]
+  },
+  "domainContext": {
+    "scopes": ["workspace-ui"],
+    "dataDomains": ["contacts", "directory", "ecommerce"],
+    "invariants": [
+      "Contacts without a profile image automatically render deterministic initials avatars.",
+      "The card is purely presentational; parent hosts supply actions and click behavior through slots."
+    ]
   },
   "product": {
-    "summary": "Contact card display component"
+    "summary": "Reusable presentational contact card in Supercards displaying avatar or initials, name, email, role chip, and extensible action slots for contacts and directory interfaces."
   },
   "stack": [
     "Vue 3",
-    "Quasar 2"
+    "Quasar 2",
+    "TypeScript",
+    "Vite"
   ],
   "techStack": {
     "frontend": [
       "Vue 3",
-      "Quasar 2"
+      "Quasar 2",
+      "TypeScript",
+      "Vite"
     ],
     "backend": [],
     "database": [],
     "devops": [],
     "mobile_hardware": []
-  },
-  "improvements": [
-    {
-      "area": "Contact Card module (pending details)",
-      "before": "Baseline module state",
-      "after": "Contributions to be documented",
-      "how": "To be detailed from Supercards git history",
-      "attribution": "personal"
-    }
-  ]
+  }
 }

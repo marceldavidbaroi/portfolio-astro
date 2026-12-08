@@ -1,48 +1,72 @@
 {
   "id": "supercards-tag-management",
   "title": "Tag Management",
-  "subtitle": "MySQL tags, tag categories, and `taggables` for relational models",
-  "description": "Contributor on the Supercards Tag Management module (Frontend (@itc/tag-management) & Backend (itc/tag-management)). Detailed case study pending.",
+  "subtitle": "Tenant-scoped tags, nested tag categories, and relational taggings across Supercards.",
+  "description": "Improved Supercards' Tag Management system across 8 frontend and 2 backend commits—delivering nested related-category mapping in tag choosers, consistent tag sort-by ordering across API and UI, and TypeScript build fixes.",
   "chip": "Supercards · Contributor",
   "order": 130,
   "featured": false,
   "lastUpdated": "2026-12-08",
+  "role": "Software Engineer · Proficient Information Systems",
+  "timeline": "2026",
   "status": "Active Production",
   "classification": "🔒 Proprietary Enterprise IP",
   "platformType": "desktop",
   "ownership": "contributed",
   "contribution": {
     "mode": "contributor",
+    "startedFrom": "existing",
+    "myShare": "major",
     "label": "Contributor",
-    "headline": "Contributor for Supercards Tag Management (Frontend (@itc/tag-management) & Backend (itc/tag-management)); details pending.",
-    "scope": []
+    "team": "Proficient Information Systems",
+    "headline": "Contributed 8 frontend and 2 backend commits to Tag Management—implementing nested category mapping, cross-stack tag sort-by fixes, and shared tag sorting utilities.",
+    "scope": [
+      "Added nested related-category mapping in the frontend tag chooser so hierarchical categories render with clearer visual grouping",
+      "Fixed tag sort-by ordering end-to-end across the Laravel tag-category model, API resource serialization, and frontend tag sorting utilities",
+      "Updated required-tags section behavior and category settings composables for task list workflows",
+      "Resolved TypeScript configuration issues and exported shared tag sorting helpers for downstream packages"
+    ]
+  },
+  "domainContext": {
+    "scopes": ["tenant-workspace"],
+    "dataDomains": ["tags", "tag-categories", "taggables"],
+    "invariants": [
+      "Tags and tag categories are tenant-scoped in MySQL and sorted consistently by configured sort-by rules across API responses and UI choosers.",
+      "Related tag categories nest hierarchically in chooser popups without duplicating parent selections."
+    ]
   },
   "product": {
-    "summary": "MySQL tags, tag categories, and `taggables` for relational models"
+    "summary": "Core taxonomy and tagging engine in Supercards managing MySQL tag categories, tags, sort ordering, and polymorphic taggings across cards, tickets, and workspace modules."
   },
   "stack": [
     "Vue 3",
     "Quasar 2",
-    "Laravel"
+    "TypeScript",
+    "Laravel",
+    "MySQL"
   ],
   "techStack": {
     "frontend": [
       "Vue 3",
-      "Quasar 2"
+      "Quasar 2",
+      "TypeScript",
+      "Vite"
     ],
     "backend": [
       "Laravel"
     ],
-    "database": [],
+    "database": [
+      "MySQL"
+    ],
     "devops": [],
     "mobile_hardware": []
   },
   "improvements": [
     {
-      "area": "Tag Management module (pending details)",
-      "before": "Baseline module state",
-      "after": "Contributions to be documented",
-      "how": "To be detailed from Supercards git history",
+      "area": "Nested tag category mapping and cross-stack sort ordering",
+      "before": "Flat tag chooser category lists and inconsistent tag sort-by ordering between backend APIs and frontend choosers",
+      "after": "Nested related-category presentation and deterministic tag sort-by ordering across Laravel and Vue",
+      "how": "Updated tag-category model/resource sorting on the backend and added nested category mapping and sort utilities on the frontend",
       "attribution": "personal"
     }
   ]

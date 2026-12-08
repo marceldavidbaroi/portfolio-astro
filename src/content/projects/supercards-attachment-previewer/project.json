@@ -1,33 +1,56 @@
 {
   "id": "supercards-attachment-previewer",
   "title": "Attachment Previewer",
-  "subtitle": "Generic browser-local image, PDF, DOCX, spreadsheet, and CSV attachment previews",
-  "description": "Built / Primary Author on the Supercards Attachment Previewer module (Frontend (@itc/attachment-previewer)). Detailed case study pending.",
+  "subtitle": "Browser-local image, PDF, Word, spreadsheet, and CSV attachment previewer for Supercards.",
+  "description": "Hardened Supercards' universal attachment previewer across 4 commits—fixing task-detail attachment URL resolution and format detection, resolving package stylesheet imports, and ensuring preview modals layer cleanly above floating windows.",
   "chip": "Supercards · Built / Primary Author",
   "order": 4,
   "featured": false,
   "lastUpdated": "2026-12-08",
+  "role": "Software Engineer · Proficient Information Systems",
+  "timeline": "2026",
   "status": "Active Production",
   "classification": "🔒 Proprietary Enterprise IP",
   "platformType": "desktop",
   "ownership": "contributed",
   "contribution": {
     "mode": "contributor",
+    "startedFrom": "existing",
+    "myShare": "minor",
     "label": "Built / Primary Author",
-    "headline": "Built / Primary Author for Supercards Attachment Previewer (Frontend (@itc/attachment-previewer)); details pending.",
-    "scope": []
+    "team": "Proficient Information Systems",
+    "headline": "Contributed 4 commits to the Attachment Previewer package—fixing task-detail URL resolution and format detection, repairing CSS bundle exports, and ensuring preview dialogs layer above floating windows.",
+    "scope": [
+      "Fixed attachment URL resolution and format detection for task-detail attachments with unit-test coverage",
+      "Enhanced the preview dialog and inline previewer for reliable rendering across images, PDFs, Word documents, spreadsheets, and CSVs",
+      "Resolved package stylesheet export and build configuration issues so host apps load preview styles cleanly",
+      "Added dialog stacking rules so attachment preview modals always render above open floating windows"
+    ]
+  },
+  "domainContext": {
+    "scopes": ["ui-primitives", "tenant-workspace"],
+    "dataDomains": ["attachments", "media-previews"],
+    "invariants": [
+      "Attachment URLs and MIME/extension formats resolve consistently whether opened from card lists, task details, or comment threads.",
+      "Preview dialogs always layer above active floating windows and nested modals.",
+      "Supported document and media types preview locally in the browser without requiring external viewer redirects."
+    ]
   },
   "product": {
-    "summary": "Generic browser-local image, PDF, DOCX, spreadsheet, and CSV attachment previews"
+    "summary": "Shared browser-local attachment preview library for Supercards, supporting inline thumbnails and full-screen modal previews for images, PDFs, DOCX, spreadsheets, and CSV files."
   },
   "stack": [
     "Vue 3",
-    "Quasar 2"
+    "Quasar 2",
+    "TypeScript",
+    "Vite"
   ],
   "techStack": {
     "frontend": [
       "Vue 3",
-      "Quasar 2"
+      "Quasar 2",
+      "TypeScript",
+      "Vite"
     ],
     "backend": [],
     "database": [],
@@ -36,10 +59,10 @@
   },
   "improvements": [
     {
-      "area": "Attachment Previewer module (pending details)",
-      "before": "Baseline module state",
-      "after": "Contributions to be documented",
-      "how": "To be detailed from Supercards git history",
+      "area": "Task-detail URL resolution, CSS exports, and floating-window z-index",
+      "before": "Task attachments failed to resolve or render behind floating windows, and package CSS imports broke in host builds",
+      "after": "Reliable URL/format resolution with tests, clean stylesheet exports, and top-most preview modal stacking",
+      "how": "Updated URL resolution and preview dialog stacking rules while fixing library build stylesheet outputs",
       "attribution": "personal"
     }
   ]

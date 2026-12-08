@@ -1,33 +1,55 @@
 {
   "id": "supercards-custom-fields",
   "title": "Custom Fields",
-  "subtitle": "Reusable custom field builder and form UI",
-  "description": "Built / Primary Author on the Supercards Custom Fields module (Frontend (@itc/custom-fields)). Detailed case study pending.",
+  "subtitle": "Schema-driven custom field builder and dynamic form renderer with locked fields, reordering, and inline editing.",
+  "description": "Led development of Supercards' Custom Fields package (10/18 commits, top contributor), delivering a reusable field builder and schema-driven form renderer that powers Service Desk intake forms, auto-save workflows, and optional confirmation-free ticket creation.",
   "chip": "Supercards · Built / Primary Author",
   "order": 39,
   "featured": false,
   "lastUpdated": "2026-12-08",
+  "role": "Software Engineer · Proficient Information Systems",
+  "timeline": "2026",
   "status": "Active Production",
   "classification": "🔒 Proprietary Enterprise IP",
   "platformType": "desktop",
   "ownership": "contributed",
   "contribution": {
     "mode": "contributor",
-    "label": "Built / Primary Author",
-    "headline": "Built / Primary Author for Supercards Custom Fields (Frontend (@itc/custom-fields)); details pending.",
-    "scope": []
+    "startedFrom": "scratch",
+    "myShare": "lead",
+    "label": "Top Contributor (10 Commits)",
+    "team": "Proficient Information Systems",
+    "headline": "Top contributor on Custom Fields (10/18 commits)—building the reusable field-definition builder and form renderer and integrating it into Service Desk and Web Form flows.",
+    "scope": [
+      "Initialized and built the reusable custom field builder supporting add, reorder, duplicate, delete, locked-field guards, and inline or question-card layouts",
+      "Built the schema-driven form renderer consumed by dynamic web forms and Service Desk intake experiences",
+      "Added auto-save support and section UI refinements for Service Desk form configuration",
+      "Enabled automatic ticket creation without confirmation email for streamlined form submissions"
+    ]
+  },
+  "domainContext": {
+    "scopes": ["workspace-ui", "service-desk"],
+    "dataDomains": ["custom-fields", "forms", "service-desk"],
+    "invariants": [
+      "Field definitions are stored and persisted by the host application; the package operates purely on schema definitions and form values.",
+      "Locked system fields remain protected from accidental deletion or key mutation while staying renderable alongside user-defined fields."
+    ]
   },
   "product": {
-    "summary": "Reusable custom field builder and form UI"
+    "summary": "Reusable custom field builder and schema-driven form renderer in Supercards used by Web Form, Service Desk, and dynamic entity metadata workflows."
   },
   "stack": [
     "Vue 3",
-    "Quasar 2"
+    "Quasar 2",
+    "TypeScript",
+    "Vite"
   ],
   "techStack": {
     "frontend": [
       "Vue 3",
-      "Quasar 2"
+      "Quasar 2",
+      "TypeScript",
+      "Vite"
     ],
     "backend": [],
     "database": [],
@@ -36,10 +58,10 @@
   },
   "improvements": [
     {
-      "area": "Custom Fields module (pending details)",
-      "before": "Baseline module state",
-      "after": "Contributions to be documented",
-      "how": "To be detailed from Supercards git history",
+      "area": "Dynamic form building and Service Desk intake workflows",
+      "before": "No shared schema-driven custom field builder or auto-save form integration",
+      "after": "Reusable field builder and form renderer powering Service Desk auto-save and streamlined ticket creation",
+      "how": "Built the field builder and form renderer with locked-field guards, auto-save support, and confirmation-free submission options",
       "attribution": "personal"
     }
   ]

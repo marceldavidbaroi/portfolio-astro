@@ -1,46 +1,60 @@
 {
   "id": "supercards-card-editor",
   "title": "Card Editor",
-  "subtitle": "Supercards Card Editor module (Frontend (@itc/card-editor)).",
-  "description": "Built / Primary Author on the Supercards Card Editor module (Frontend (@itc/card-editor)). Detailed case study pending.",
+  "subtitle": "Split-pane card editor and preview shell embedding task details, configurable sections, and floating-window handoff.",
+  "description": "Enabled inline task inspection and editing inside Supercards task lists by building a split-pane card editor shell with configurable detail sections, floating-window handoff, and host-forwarded lifecycle events.",
   "chip": "Supercards · Built / Primary Author",
   "order": 13,
   "featured": false,
   "lastUpdated": "2026-12-08",
+  "role": "Software Engineer · Proficient Information Systems",
+  "timeline": "2026",
   "status": "Active Production",
   "classification": "🔒 Proprietary Enterprise IP",
   "platformType": "desktop",
   "ownership": "contributed",
   "contribution": {
-    "mode": "contributor",
+    "mode": "owner",
+    "startedFrom": "scratch",
+    "myShare": "lead",
     "label": "Built / Primary Author",
-    "headline": "Built / Primary Author for Supercards Card Editor (Frontend (@itc/card-editor)); details pending.",
-    "scope": []
+    "team": "Proficient Information Systems",
+    "headline": "Created the Card Editor package from scratch (4 original author commits) to provide a split-pane card preview and editing shell for Supercards task lists.",
+    "scope": [
+      "Built the split-pane preview shell with header controls to close the side pane or pop the card out into a floating window",
+      "Embedded the full card-details experience with sensible default visibility for child cards, assignees, tags, custom fields, dates, attachments, estimated hours, and owner/watcher captions",
+      "Forwarded card lifecycle events (edit, delete, duplicate, back-to-parent, and loaded card state) and bridged card-form dialog context from the host",
+      "Resolved TypeScript declaration build issues and added creator/owner detail display support"
+    ]
+  },
+  "domainContext": {
+    "scopes": ["workspace-ui"],
+    "dataDomains": ["cards", "tasks"],
+    "invariants": [
+      "The editor shell owns layout and event forwarding only; all card CRUD requests remain in the embedded card-details and core-cards layers.",
+      "Host-provided card-form dialog context is re-provided to embedded detail views when present.",
+      "Section visibility defaults to a full task workspace while allowing hosts to toggle minimal mode, edit mode, or individual detail panels."
+    ]
   },
   "product": {
-    "summary": "Supercards Card Editor module (Frontend (@itc/card-editor))."
+    "summary": "Split-pane card editor and preview shell in Supercards that lets users inspect, edit, duplicate, or pop out tasks into a floating window directly alongside task lists."
   },
   "stack": [
     "Vue 3",
-    "Quasar 2"
+    "Quasar 2",
+    "TypeScript",
+    "Vite"
   ],
   "techStack": {
     "frontend": [
       "Vue 3",
-      "Quasar 2"
+      "Quasar 2",
+      "TypeScript",
+      "Vite"
     ],
     "backend": [],
     "database": [],
     "devops": [],
     "mobile_hardware": []
-  },
-  "improvements": [
-    {
-      "area": "Card Editor module (pending details)",
-      "before": "Baseline module state",
-      "after": "Contributions to be documented",
-      "how": "To be detailed from Supercards git history",
-      "attribution": "personal"
-    }
-  ]
+  }
 }

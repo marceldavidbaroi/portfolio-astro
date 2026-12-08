@@ -1,33 +1,52 @@
 {
   "id": "supercards-work",
   "title": "Work",
-  "subtitle": "Supercards Work module (Frontend (@itc/work)).",
-  "description": "Contributor on the Supercards Work module (Frontend (@itc/work)). Detailed case study pending.",
+  "subtitle": "Unified work management shell integrating tasks, time tracking, and workspace views.",
+  "description": "Coordinated Supercards' Work package across 2 commits to link and release the updated Time Entries 3.0.2 dependency alongside Service Desk stream layout and in-app panel updates.",
   "chip": "Supercards · Contributor",
   "order": 146,
   "featured": false,
   "lastUpdated": "2026-12-08",
+  "role": "Software Engineer · Proficient Information Systems",
+  "timeline": "2026",
   "status": "Active Production",
   "classification": "🔒 Proprietary Enterprise IP",
   "platformType": "desktop",
   "ownership": "contributed",
   "contribution": {
     "mode": "contributor",
+    "startedFrom": "existing",
+    "myShare": "minor",
     "label": "Contributor",
-    "headline": "Contributor for Supercards Work (Frontend (@itc/work)); details pending.",
-    "scope": []
+    "team": "Proficient Information Systems",
+    "headline": "Contributed 2 commits to the Work package—integrating workspace Time Entries updates and publishing release 3.0.1.",
+    "scope": [
+      "Linked the Work package to local workspace Time Entries updates during Service Desk in-app panel and stream layout work",
+      "Updated dependency pins to Time Entries 3.0.2 and published Work package release 3.0.1"
+    ]
+  },
+  "domainContext": {
+    "scopes": ["tenant-workspace"],
+    "dataDomains": ["work-management", "time-tracking"],
+    "invariants": [
+      "Work shell dependency pins stay synchronized with published Time Entries releases."
+    ]
   },
   "product": {
-    "summary": "Supercards Work module (Frontend (@itc/work))."
+    "summary": "Work management shell package in Supercards coordinating task and time-tracking workflows."
   },
   "stack": [
     "Vue 3",
-    "Quasar 2"
+    "Quasar 2",
+    "TypeScript",
+    "Vite"
   ],
   "techStack": {
     "frontend": [
       "Vue 3",
-      "Quasar 2"
+      "Quasar 2",
+      "TypeScript",
+      "Vite"
     ],
     "backend": [],
     "database": [],
@@ -36,10 +55,10 @@
   },
   "improvements": [
     {
-      "area": "Work module (pending details)",
-      "before": "Baseline module state",
-      "after": "Contributions to be documented",
-      "how": "To be detailed from Supercards git history",
+      "area": "Time-entries dependency synchronization and release",
+      "before": "Pinned to an older Time Entries release prior to searchable project dropdown fixes",
+      "after": "Updated to Time Entries 3.0.2 and released Work 3.0.1",
+      "how": "Tested via workspace linking and published the updated package release",
       "attribution": "personal"
     }
   ]

@@ -1,48 +1,64 @@
 {
   "id": "supercards-webhook",
   "title": "Webhook",
-  "subtitle": "Webhook integration settings and ingress scaffold",
-  "description": "Contributor on the Supercards Webhook module (Frontend (@itc/webhook) & Backend (itc/webhook)). Detailed case study pending.",
+  "subtitle": "Webhook app registration, endpoint URL copying, and integration configuration UI.",
+  "description": "Aligned Supercards' Webhook integration settings page across 2 commits with the host shell's unified header and skeleton stream by removing redundant inner section headings.",
   "chip": "Supercards · Contributor",
   "order": 145,
   "featured": false,
   "lastUpdated": "2026-12-08",
+  "role": "Software Engineer · Proficient Information Systems",
+  "timeline": "2026",
   "status": "Active Production",
   "classification": "🔒 Proprietary Enterprise IP",
   "platformType": "desktop",
   "ownership": "contributed",
   "contribution": {
     "mode": "contributor",
+    "startedFrom": "existing",
+    "myShare": "minor",
     "label": "Contributor",
-    "headline": "Contributor for Supercards Webhook (Frontend (@itc/webhook) & Backend (itc/webhook)); details pending.",
-    "scope": []
+    "team": "Proficient Information Systems",
+    "headline": "Contributed 2 commits to the Webhook frontend package—aligning the webhook app management view with the host shell's unified header and skeleton stream.",
+    "scope": [
+      "Removed redundant inner heading chrome from the Webhook Apps page during the cross-package skeleton stream update",
+      "Merged layout alignment cleanly into the main development branch"
+    ]
+  },
+  "domainContext": {
+    "scopes": ["tenant-workspace"],
+    "dataDomains": ["webhooks", "integrations"],
+    "invariants": [
+      "Webhook app lists and endpoint URL controls render cleanly inside the host shell layout without duplicate section headers."
+    ]
   },
   "product": {
-    "summary": "Webhook integration settings and ingress scaffold"
+    "summary": "Webhook integration management UI in Supercards for registering webhook apps, selecting endpoints, and copying ingress URLs."
   },
   "stack": [
     "Vue 3",
     "Quasar 2",
-    "Laravel"
+    "TypeScript",
+    "Vite"
   ],
   "techStack": {
     "frontend": [
       "Vue 3",
-      "Quasar 2"
+      "Quasar 2",
+      "TypeScript",
+      "Vite"
     ],
-    "backend": [
-      "Laravel"
-    ],
+    "backend": [],
     "database": [],
     "devops": [],
     "mobile_hardware": []
   },
   "improvements": [
     {
-      "area": "Webhook module (pending details)",
-      "before": "Baseline module state",
-      "after": "Contributions to be documented",
-      "how": "To be detailed from Supercards git history",
+      "area": "Webhook page shell alignment",
+      "before": "Redundant inner section heading rendered inside the Webhook Apps column",
+      "after": "Streamlined Webhook Apps layout aligned with the host shell header",
+      "how": "Removed duplicate heading markup during the skeleton stream cleanup",
       "attribution": "personal"
     }
   ]

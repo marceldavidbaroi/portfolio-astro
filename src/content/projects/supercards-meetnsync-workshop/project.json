@@ -1,33 +1,54 @@
 {
   "id": "supercards-meetnsync-workshop",
   "title": "MeetNSync Workshop",
-  "subtitle": "Meet N Sync Workshop — list/create workshops filtered by Workshop type tag",
-  "description": "Built / Primary Author on the Supercards MeetNSync Workshop module (Frontend (@itc/meetnsync-workshop)). Detailed case study pending.",
+  "subtitle": "Workshop hub configuration, rate-reminder bar, and query-preserving route bridge into the unified Meet workspace.",
+  "description": "Connected Supercards' Workshop experience to the unified Meet hub and maintained its cross-package alignment across 3 commits—integrating task-number title formatting, date/tag-sort fixes, and workshop rate-reminder controls.",
   "chip": "Supercards · Built / Primary Author",
   "order": 80,
   "featured": false,
   "lastUpdated": "2026-12-08",
+  "role": "Software Engineer · Proficient Information Systems",
+  "timeline": "2026",
   "status": "Active Production",
   "classification": "🔒 Proprietary Enterprise IP",
   "platformType": "desktop",
   "ownership": "contributed",
   "contribution": {
     "mode": "contributor",
+    "startedFrom": "existing",
+    "myShare": "minor",
     "label": "Built / Primary Author",
-    "headline": "Built / Primary Author for Supercards MeetNSync Workshop (Frontend (@itc/meetnsync-workshop)); details pending.",
-    "scope": []
+    "team": "Proficient Information Systems",
+    "headline": "Contributed to MeetNSync Workshop (3 commits) to keep Workshop hub configuration, rate-reminder UI, and core-card detail dependencies aligned with platform updates.",
+    "scope": [
+      "Integrated core card-details updates including task-number-before-title formatting, date validation fixes, and tag-sort alignment",
+      "Maintained Workshop hub configuration and rate-reminder bar wiring alongside office bounty reminders",
+      "Preserved query-parameter routing from legacy workshop URLs into the unified Meet hub"
+    ]
+  },
+  "domainContext": {
+    "scopes": ["workspace-ui"],
+    "dataDomains": ["workshops", "meetings", "office-bounty"],
+    "invariants": [
+      "Legacy workshop routes redirect to the unified meetings hub while preserving query parameters.",
+      "Workshops are filtered by the Workshop type tag and share underlying card-detail and bounty reminder workflows."
+    ]
   },
   "product": {
-    "summary": "Meet N Sync Workshop — list/create workshops filtered by Workshop type tag"
+    "summary": "Workshop hub configuration and rate-reminder module in Supercards' MeetNSync suite, bridging workshop routes into the unified Meet workspace with Workshop-type filtering."
   },
   "stack": [
     "Vue 3",
-    "Quasar 2"
+    "Quasar 2",
+    "Vue Router",
+    "TypeScript"
   ],
   "techStack": {
     "frontend": [
       "Vue 3",
-      "Quasar 2"
+      "Quasar 2",
+      "Vue Router",
+      "TypeScript"
     ],
     "backend": [],
     "database": [],
@@ -36,10 +57,10 @@
   },
   "improvements": [
     {
-      "area": "MeetNSync Workshop module (pending details)",
-      "before": "Baseline module state",
-      "after": "Contributions to be documented",
-      "how": "To be detailed from Supercards git history",
+      "area": "Workshop hub alignment with core card details",
+      "before": "Workshop dependencies lagged behind core card-details date, tag-sort, and title-number fixes",
+      "after": "Synchronized workshop views with task-number title prefixes, anchored date validation, and tag sorting",
+      "how": "Integrated updated card-details and core-cards packages into the Workshop hub configuration",
       "attribution": "personal"
     }
   ]

@@ -1,33 +1,62 @@
 {
   "id": "supercards-auth",
   "title": "Auth",
-  "subtitle": "Login UI and session handling (pairs with `itc/core-auth-api`)",
-  "description": "Contributor on the Supercards Auth module (Frontend (@itc/auth)). Detailed case study pending.",
+  "subtitle": "Shared login, password recovery, OTP verification, and persisted session/tenant state for Supercards hosts.",
+  "description": "Expanded Supercards' shared authentication module across 8 commits by adding full email and phone password-recovery flows, structured API error dialogs, persisted user/tenant preferences, and configurable registration prompts.",
   "chip": "Supercards · Contributor",
   "order": 5,
   "featured": false,
   "lastUpdated": "2026-12-08",
+  "role": "Software Engineer · Proficient Information Systems",
+  "timeline": "2026",
   "status": "Active Production",
   "classification": "🔒 Proprietary Enterprise IP",
   "platformType": "desktop",
   "ownership": "contributed",
   "contribution": {
     "mode": "contributor",
+    "startedFrom": "existing",
+    "myShare": "minor",
     "label": "Contributor",
-    "headline": "Contributor for Supercards Auth (Frontend (@itc/auth)); details pending.",
-    "scope": []
+    "team": "Proficient Information Systems",
+    "headline": "Contributed 8 commits to the shared authentication package—delivering end-to-end password recovery with email/phone OTP verification, structured error dialogs, and user/tenant preference hydration.",
+    "scope": [
+      "Added full password-recovery, email confirmation, phone OTP verification, and password-reset flows with lazy-loaded public routes",
+      "Built structured API error parsing and modal error dialogs across login, logout, password recovery, and OTP verification actions",
+      "Extended session and tenant stores to persist user preferences, hydrate full tenant objects with tenant preferences, and resolve the active tenant on login",
+      "Added configurable registration prompt visibility on the login screen and injected package styles automatically on import"
+    ]
+  },
+  "domainContext": {
+    "scopes": ["public-auth", "tenant-workspace"],
+    "dataDomains": ["accounts", "sessions", "tenants", "otp-verification"],
+    "invariants": [
+      "Authentication and recovery routes remain publicly accessible without an active session and delegate API transport to the host-injected HTTP client.",
+      "User session tokens, roles, and user preferences are persisted locally while full tenant objects and active tenant selection are hydrated on login.",
+      "API failures across authentication actions surface sanitized, field-aware error messages in a shared modal dialog or fallback toast notification."
+    ]
   },
   "product": {
-    "summary": "Login UI and session handling (pairs with `itc/core-auth-api`)"
+    "summary": "Reusable authentication and tenant-context module for Supercards and companion Quasar applications, providing login, password recovery, OTP verification, persisted session stores, and centralized API error handling."
   },
   "stack": [
     "Vue 3",
-    "Quasar 2"
+    "Quasar 2",
+    "Pinia",
+    "Vue Router",
+    "TypeScript",
+    "Axios",
+    "Vite"
   ],
   "techStack": {
     "frontend": [
       "Vue 3",
-      "Quasar 2"
+      "Quasar 2",
+      "Pinia",
+      "Vue Router",
+      "TypeScript",
+      "Axios",
+      "Vite"
     ],
     "backend": [],
     "database": [],
@@ -36,10 +65,10 @@
   },
   "improvements": [
     {
-      "area": "Auth module (pending details)",
-      "before": "Baseline module state",
-      "after": "Contributions to be documented",
-      "how": "To be detailed from Supercards git history",
+      "area": "Password recovery, error dialogs, and tenant preference hydration",
+      "before": "Login-only authentication routes with basic error logging and lightweight company lists without tenant or user preference hydration",
+      "after": "Complete email/phone password-recovery and OTP flows, sanitized API error dialogs, and persisted user/tenant preference hydration on login",
+      "how": "Added lazy-loaded recovery/OTP/reset routes, shared API error formatting with modal dialog presentation, and tenant/user preference parsing in the persisted stores",
       "attribution": "personal"
     }
   ]

@@ -1,48 +1,73 @@
 {
   "id": "supercards-notes",
   "title": "Notes",
-  "subtitle": "Hierarchical Notes folders backed by Supercards cards",
-  "description": "Built / Primary Author on the Supercards Notes module (Frontend (@itc/notes) & Backend (itc/notes)). Detailed case study pending.",
+  "subtitle": "Hierarchical tenant-scoped Notes folders and rich-text note cards backed by MongoDB.",
+  "description": "Built the Notes workspace foundation in Legacy Supercards and resolved full-view note preview truncation in the extracted frontend package across 2 commits with unit-tested description helpers.",
   "chip": "Supercards · Built / Primary Author",
   "order": 84,
   "featured": false,
   "lastUpdated": "2026-12-08",
+  "role": "Software Engineer · Proficient Information Systems",
+  "timeline": "2025 — 2026",
   "status": "Active Production",
   "classification": "🔒 Proprietary Enterprise IP",
   "platformType": "desktop",
   "ownership": "contributed",
   "contribution": {
     "mode": "contributor",
+    "startedFrom": "existing",
+    "myShare": "major",
     "label": "Built / Primary Author",
-    "headline": "Built / Primary Author for Supercards Notes (Frontend (@itc/notes) & Backend (itc/notes)); details pending.",
-    "scope": []
+    "team": "Proficient Information Systems",
+    "headline": "Built the original Notes system in Legacy Supercards and contributed 2 frontend commits to the extracted Notes package—fixing full-view preview truncation and adding unit-tested description helpers.",
+    "scope": [
+      "Built the hierarchical folder-and-note workspace backed by MongoDB cards with pin, move, and soft-delete vs. permanent delete flows",
+      "Fixed full-view note previews showing premature ellipsis truncation instead of complete note content",
+      "Added unit-tested note description normalization utilities and updated workspace autosave coordination",
+      "Updated frontend Notes package documentation for host integration"
+    ]
+  },
+  "domainContext": {
+    "scopes": ["tenant-workspace"],
+    "dataDomains": ["notes", "folders", "cards", "rich-text"],
+    "invariants": [
+      "Note folders are scoped to the authenticated creator within the active tenant.",
+      "Notes are stored as MongoDB cards linked to folder trees, supporting pinning, moving, and soft vs. permanent deletion.",
+      "Full-view note rendering displays complete normalized note content without preview truncation."
+    ]
   },
   "product": {
-    "summary": "Hierarchical Notes folders backed by Supercards cards"
+    "summary": "Personal and team-tenant hierarchical Notes workspace in Supercards, organizing rich-text notes inside nested folders with autosave, pinning, and card-backed storage."
   },
   "stack": [
     "Vue 3",
     "Quasar 2",
-    "Laravel"
+    "TypeScript",
+    "Laravel",
+    "MongoDB"
   ],
   "techStack": {
     "frontend": [
       "Vue 3",
-      "Quasar 2"
+      "Quasar 2",
+      "TypeScript",
+      "Vite"
     ],
     "backend": [
       "Laravel"
     ],
-    "database": [],
+    "database": [
+      "MongoDB"
+    ],
     "devops": [],
     "mobile_hardware": []
   },
   "improvements": [
     {
-      "area": "Notes module (pending details)",
-      "before": "Baseline module state",
-      "after": "Contributions to be documented",
-      "how": "To be detailed from Supercards git history",
+      "area": "Full-view note rendering and description normalization",
+      "before": "Full-view notes displayed truncated ellipsis previews and lacked unit-tested description normalization",
+      "after": "Full-view notes render complete content cleanly with unit-tested description helpers and synchronized autosave",
+      "how": "Added a dedicated note description utility with unit tests and updated the workspace composable and autosave coordinator",
       "attribution": "personal"
     }
   ]

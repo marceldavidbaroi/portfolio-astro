@@ -592,6 +592,27 @@ Tech Stack: Vue, Quasar, Laravel, MySQL, MongoDB
 
 ----------------------------------------------------------------------------
 
+[product-catalog] Product Catalog · Shop & Order · Updated 2026-12-07
+Subtitle: Maintains a parent-scoped master SKU, brand, and category catalog shared across wholesale, procurement, and storefront channels.
+Overview: Centralizes master product records, barcodes, brand and category taxonomies, package weights, and currency-paired reference pricing at the parent company level. Supports cursor-paginated catalog search, bulk CSV/Excel sheet imports, and shared visibility across child brands and sales desks without duplicating SKUs or mixing catalog metadata with live warehouse stock.
+Tech Stack: Vue 3.5, Quasar 2, TypeScript, Pinia, TanStack Query, Supabase, PostgreSQL
+
+----------------------------------------------------------------------------
+
+[product-based-costing] Product-Based Costing (PBC) · Shop & Order · Updated 2026-12-07
+Subtitle: Quotes and costs pre-order catalog SKUs before inventory arrives, handing confirmed demand to procurement and tracking shortfalls in a backlog.
+Overview: Builds pre-order costing files linked directly to master catalog SKUs with multi-currency FX rates, package-weight cargo math, and configurable offer formulas. Locks confirmed demand onto the procurement desk without creating sellable warehouse stock until inbound shipments arrive, and captures unfulfilled shortfalls into a reusable backlog.
+Tech Stack: Vue 3.5, Quasar 2, TypeScript, Pinia, TanStack Query, Supabase, PostgreSQL
+
+----------------------------------------------------------------------------
+
+[preorder-costing] Pre-Order Costing File · Shop & Order · Updated 2026-12-07
+Subtitle: Prepares URL-sourced pre-order costing sheets across Admin, Staff, Viewer, and Customer roles with tiered cargo rates and customer-facing offer views.
+Overview: Manages standalone pre-order costing files for custom or website-sourced items outside the master SKU catalog. Supports 1kg/2kg tiered cargo rates, FX conversion, admin and customer profit margins, per-file viewer access grants, and dedicated storefront offer previews for customers.
+Tech Stack: Vue 3.5, Quasar 2, TypeScript, Pinia, TanStack Query, Supabase, PostgreSQL
+
+----------------------------------------------------------------------------
+
 [legacy-supercards] Legacy Supercards · Legacy SaaS Platform · Jan 29, 2025 — Jun 9, 2026 · Archived · Updated 2026-12-08
 Role: Software Engineer · Proficient Information Systems
 Subtitle: Multi-tenant Quasar/Vue SaaS platform spanning microfinance lending, double-entry accounting, documentation, and workspace tools.
@@ -623,27 +644,6 @@ Key Technical Decisions:
   - Added cross-module integrity guards that block edits or deletions on loan- and member-originated ledger rows.
   - Split monolithic quiz forms across 43 commits and deduplicated login/navigation API calls while persisting mini-sidebar state across tenant switches.
 Tech Stack: Vue 3, Quasar 2, Pinia, Vue Router, Capacitor 7, Electron 34, ApexCharts, Laravel Echo
-
-----------------------------------------------------------------------------
-
-[product-catalog] Product Catalog · Shop & Order · Updated 2026-12-07
-Subtitle: Maintains a parent-scoped master SKU, brand, and category catalog shared across wholesale, procurement, and storefront channels.
-Overview: Centralizes master product records, barcodes, brand and category taxonomies, package weights, and currency-paired reference pricing at the parent company level. Supports cursor-paginated catalog search, bulk CSV/Excel sheet imports, and shared visibility across child brands and sales desks without duplicating SKUs or mixing catalog metadata with live warehouse stock.
-Tech Stack: Vue 3.5, Quasar 2, TypeScript, Pinia, TanStack Query, Supabase, PostgreSQL
-
-----------------------------------------------------------------------------
-
-[product-based-costing] Product-Based Costing (PBC) · Shop & Order · Updated 2026-12-07
-Subtitle: Quotes and costs pre-order catalog SKUs before inventory arrives, handing confirmed demand to procurement and tracking shortfalls in a backlog.
-Overview: Builds pre-order costing files linked directly to master catalog SKUs with multi-currency FX rates, package-weight cargo math, and configurable offer formulas. Locks confirmed demand onto the procurement desk without creating sellable warehouse stock until inbound shipments arrive, and captures unfulfilled shortfalls into a reusable backlog.
-Tech Stack: Vue 3.5, Quasar 2, TypeScript, Pinia, TanStack Query, Supabase, PostgreSQL
-
-----------------------------------------------------------------------------
-
-[preorder-costing] Pre-Order Costing File · Shop & Order · Updated 2026-12-07
-Subtitle: Prepares URL-sourced pre-order costing sheets across Admin, Staff, Viewer, and Customer roles with tiered cargo rates and customer-facing offer views.
-Overview: Manages standalone pre-order costing files for custom or website-sourced items outside the master SKU catalog. Supports 1kg/2kg tiered cargo rates, FX conversion, admin and customer profit margins, per-file viewer access grants, and dedicated storefront offer previews for customers.
-Tech Stack: Vue 3.5, Quasar 2, TypeScript, Pinia, TanStack Query, Supabase, PostgreSQL
 
 ----------------------------------------------------------------------------
 

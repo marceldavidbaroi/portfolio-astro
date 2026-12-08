@@ -1,33 +1,58 @@
 {
   "id": "supercards-coreservices",
   "title": "Core Services",
-  "subtitle": "Shared frontend services (Axios client, auth helpers, tenant context)",
-  "description": "Contributor on the Supercards Core Services module (Frontend (@itc/coreservices)). Detailed case study pending.",
+  "subtitle": "Shared HTTP client with auth, tenant, project, and timezone headers plus centralized loading and notification handling.",
+  "description": "Standardized onboarding for Supercards' shared HTTP client package by authoring comprehensive integration documentation covering store-injected API calls, multi-tenant request headers, per-request loading/toast flags, and 401 session handling.",
   "chip": "Supercards · Contributor",
   "order": 36,
   "featured": false,
   "lastUpdated": "2026-12-08",
+  "role": "Software Engineer · Proficient Information Systems",
+  "timeline": "2026",
   "status": "Active Production",
   "classification": "🔒 Proprietary Enterprise IP",
   "platformType": "desktop",
   "ownership": "contributed",
   "contribution": {
     "mode": "contributor",
+    "startedFrom": "existing",
+    "myShare": "minor",
     "label": "Contributor",
-    "headline": "Contributor for Supercards Core Services (Frontend (@itc/coreservices)); details pending.",
-    "scope": []
+    "team": "Proficient Information Systems",
+    "headline": "Contributed 1 commit to the Core Services package—replacing boilerplate template docs with complete consumer documentation for the shared multi-tenant HTTP client.",
+    "scope": [
+      "Documented the store-injected API client and manual client factory for host applications",
+      "Specified automatic request interceptor behavior for authorization, tenant, project, application, and local timezone headers",
+      "Documented per-request overrides for authentication enforcement, loading-state indicators, and toast notifications",
+      "Cataloged exported client types and store integration interfaces for feature package consumers"
+    ]
+  },
+  "domainContext": {
+    "scopes": ["app-shell", "tenant-workspace"],
+    "dataDomains": ["http-transport", "tenant-context", "session-auth"],
+    "invariants": [
+      "Authenticated requests automatically attach authorization, tenant, optional project, application, and timezone headers from injected stores.",
+      "Unauthorized (401) responses trigger session cleanup unless a request explicitly opts out of authentication enforcement.",
+      "Loading indicators and success notifications can be toggled per request without duplicating interceptor logic across feature packages."
+    ]
   },
   "product": {
-    "summary": "Shared frontend services (Axios client, auth helpers, tenant context)"
+    "summary": "Shared Axios transport layer for Supercards frontend packages that injects auth, tenant, project, and timezone context into every API call while coordinating loading states and user notifications."
   },
   "stack": [
     "Vue 3",
-    "Quasar 2"
+    "Quasar 2",
+    "TypeScript",
+    "Axios",
+    "Vite"
   ],
   "techStack": {
     "frontend": [
       "Vue 3",
-      "Quasar 2"
+      "Quasar 2",
+      "TypeScript",
+      "Axios",
+      "Vite"
     ],
     "backend": [],
     "database": [],
@@ -36,10 +61,10 @@
   },
   "improvements": [
     {
-      "area": "Core Services module (pending details)",
-      "before": "Baseline module state",
-      "after": "Contributions to be documented",
-      "how": "To be detailed from Supercards git history",
+      "area": "Shared HTTP client integration documentation",
+      "before": "Generic starter-kit documentation with no details on tenant headers, store injection, or request overrides",
+      "after": "Complete package reference covering client factories, multi-tenant headers, per-request flags, and exported interfaces",
+      "how": "Replaced the boilerplate README with concrete usage examples and configuration specifications",
       "attribution": "personal"
     }
   ]

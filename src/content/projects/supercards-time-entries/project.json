@@ -1,48 +1,66 @@
 {
   "id": "supercards-time-entries",
   "title": "Time Entries",
-  "subtitle": "Time tracking API (`activities` table, `/api/v1/times` routes)",
-  "description": "Contributor on the Supercards Time Entries module (Frontend (@itc/time-entries) & Backend (itc/time-entries)). Detailed case study pending.",
+  "subtitle": "Time tracking, timer entry forms, and activity logging for Supercards workspaces.",
+  "description": "Improved Supercards' Time Entries package across 3 commits by making the entry form's project selector searchable, fixing dropdown stacking inside modal dialogs, and publishing release 3.0.2.",
   "chip": "Supercards · Contributor",
   "order": 135,
   "featured": false,
   "lastUpdated": "2026-12-08",
+  "role": "Software Engineer · Proficient Information Systems",
+  "timeline": "2026",
   "status": "Active Production",
   "classification": "🔒 Proprietary Enterprise IP",
   "platformType": "desktop",
   "ownership": "contributed",
   "contribution": {
     "mode": "contributor",
+    "startedFrom": "existing",
+    "myShare": "minor",
     "label": "Contributor",
-    "headline": "Contributor for Supercards Time Entries (Frontend (@itc/time-entries) & Backend (itc/time-entries)); details pending.",
-    "scope": []
+    "team": "Proficient Information Systems",
+    "headline": "Contributed 3 commits to the Time Entries package—adding live search filtering to the project picker, fixing modal dropdown stacking, and publishing release 3.0.2.",
+    "scope": [
+      "Added live text filtering to the time-entry project selector so users can search long project lists directly while logging time",
+      "Applied shared dialog select-stacking props so the project dropdown layers cleanly above modal overlays without clipping",
+      "Published package release 3.0.2 with updated lockfile dependencies for downstream workspace consumers"
+    ]
+  },
+  "domainContext": {
+    "scopes": ["tenant-workspace"],
+    "dataDomains": ["time-tracking", "activities", "projects"],
+    "invariants": [
+      "Project selection in timer entry forms filters against the user's available projects without losing selected state on popup close.",
+      "Dropdown menus opened inside time-entry modals layer above parent dialogs."
+    ]
   },
   "product": {
-    "summary": "Time tracking API (`activities` table, `/api/v1/times` routes)"
+    "summary": "Time tracking and activity-entry module in Supercards supporting live timers, manual time entries, and project-tagged work logs."
   },
   "stack": [
     "Vue 3",
     "Quasar 2",
-    "Laravel"
+    "TypeScript",
+    "Vite"
   ],
   "techStack": {
     "frontend": [
       "Vue 3",
-      "Quasar 2"
+      "Quasar 2",
+      "TypeScript",
+      "Vite"
     ],
-    "backend": [
-      "Laravel"
-    ],
+    "backend": [],
     "database": [],
     "devops": [],
     "mobile_hardware": []
   },
   "improvements": [
     {
-      "area": "Time Entries module (pending details)",
-      "before": "Baseline module state",
-      "after": "Contributions to be documented",
-      "how": "To be detailed from Supercards git history",
+      "area": "Searchable project picker and modal dropdown stacking",
+      "before": "Unfiltered project dropdown in time-entry forms that overlapped or clipped inside modal dialogs",
+      "after": "Type-to-filter project selector with coordinated modal z-index stacking",
+      "how": "Added live case-insensitive project filtering and bound shared dialog select-stacking props",
       "attribution": "personal"
     }
   ]

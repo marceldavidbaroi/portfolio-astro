@@ -1,33 +1,54 @@
 {
   "id": "supercards-file-uploader",
   "title": "File Uploader",
-  "subtitle": "File upload component",
-  "description": "Built / Primary Author on the Supercards File Uploader module (Frontend (@itc/file-uploader)). Detailed case study pending.",
+  "subtitle": "Responsive drag-and-drop and native mobile file uploader with extension validation, size guards, and filename truncation.",
+  "description": "Improved mobile and desktop attachment usability across Supercards by adding responsive upload dialog sizing, an opt-in mobile dialog mode for Service Desk, and flex-safe filename ellipsis truncation with hover tooltips.",
   "chip": "Supercards · Built / Primary Author",
   "order": 63,
   "featured": false,
   "lastUpdated": "2026-12-08",
+  "role": "Software Engineer · Proficient Information Systems",
+  "timeline": "2026",
   "status": "Active Production",
   "classification": "🔒 Proprietary Enterprise IP",
   "platformType": "desktop",
   "ownership": "contributed",
   "contribution": {
     "mode": "contributor",
+    "startedFrom": "existing",
+    "myShare": "minor",
     "label": "Built / Primary Author",
-    "headline": "Built / Primary Author for Supercards File Uploader (Frontend (@itc/file-uploader)); details pending.",
-    "scope": []
+    "team": "Proficient Information Systems",
+    "headline": "Contributed 2 commits to File Uploader—fixing filename overflow in upload lists, adding responsive dialog sizing, and enabling opt-in dialog mode on mobile screens.",
+    "scope": [
+      "Fixed long filename overflow in the selected-files list using flex-safe single-line ellipsis truncation and hover tooltips",
+      "Added responsive dialog card sizing and an opt-in dialog flag so mobile workflows like Service Desk attachments can review files before uploading",
+      "Fixed TypeScript declaration emission and updated package documentation for monorepo consumers"
+    ]
+  },
+  "domainContext": {
+    "scopes": ["workspace-ui"],
+    "dataDomains": ["attachments", "media", "service-desk"],
+    "invariants": [
+      "Selected files are validated against supported extensions and maximum upload size limits before emitting to the host.",
+      "Desktop and opt-in mobile flows present a reviewable drag-and-drop dialog, while default mobile views trigger the native OS picker directly."
+    ]
   },
   "product": {
-    "summary": "File upload component"
+    "summary": "Reusable file upload component in Supercards supporting desktop drag-and-drop dialogs, native mobile file picking, extension and size validation, image thumbnails, and single- or multi-file selection."
   },
   "stack": [
     "Vue 3",
-    "Quasar 2"
+    "Quasar 2",
+    "TypeScript",
+    "Vite"
   ],
   "techStack": {
     "frontend": [
       "Vue 3",
-      "Quasar 2"
+      "Quasar 2",
+      "TypeScript",
+      "Vite"
     ],
     "backend": [],
     "database": [],
@@ -36,10 +57,10 @@
   },
   "improvements": [
     {
-      "area": "File Uploader module (pending details)",
-      "before": "Baseline module state",
-      "after": "Contributions to be documented",
-      "how": "To be detailed from Supercards git history",
+      "area": "Selected-file filename overflow and mobile upload dialog",
+      "before": "Long filenames overflowed the upload list and mobile screens could not open the review dialog",
+      "after": "Flex-safe single-line ellipsis truncation with tooltips, responsive dialog sizing, and opt-in mobile dialog mode",
+      "how": "Applied min-width flex constraints on file metadata rows and added a show-dialog flag for mobile Service Desk uploads",
       "attribution": "personal"
     }
   ]

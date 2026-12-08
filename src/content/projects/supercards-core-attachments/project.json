@@ -1,43 +1,68 @@
 {
   "id": "supercards-core-attachments",
   "title": "Core Attachments",
-  "subtitle": "Generic entity attachments API (Spatie Media Library)",
-  "description": "Built / Primary Author on the Supercards Core Attachments module (Backend (itc/core-attachments)). Detailed case study pending.",
+  "subtitle": "Polymorphic entity attachments REST API on Spatie Media Library for users, cards, and comments.",
+  "description": "Built the foundational entity attachments system in Legacy Supercards and hardened the extracted Laravel package with authorship-gated mutation checks so users can only upload or delete attachments on their own comments.",
   "chip": "Supercards · Built / Primary Author",
   "order": 28,
   "featured": false,
   "lastUpdated": "2026-12-08",
+  "role": "Software Engineer · Proficient Information Systems",
+  "timeline": "2025 — 2026",
   "status": "Active Production",
   "classification": "🔒 Proprietary Enterprise IP",
   "platformType": "desktop",
   "ownership": "contributed",
   "contribution": {
     "mode": "contributor",
+    "startedFrom": "existing",
+    "myShare": "major",
     "label": "Built / Primary Author",
-    "headline": "Built / Primary Author for Supercards Core Attachments (Backend (itc/core-attachments)); details pending.",
-    "scope": []
+    "team": "Proficient Information Systems",
+    "headline": "Built the legacy entity attachments foundation and contributed authorship-gated mutation enforcement in the extracted Core Attachments backend package.",
+    "scope": [
+      "Designed polymorphic attachment upload, listing, renaming, download, and deletion endpoints mapped by entity slug",
+      "Enforced model-level update authorization on attachment upload and delete endpoints so users can only modify attachments on their own comments and internal notes",
+      "Configured image media conversions and profile photo synchronization hooks for user and card entities"
+    ]
+  },
+  "domainContext": {
+    "scopes": ["tenant-workspace"],
+    "dataDomains": ["attachments", "media", "permissions"],
+    "invariants": [
+      "Entity slugs map strictly to registered host models; unregistered entity types are rejected.",
+      "Self-only entities restrict access to the authenticated user, while models supporting ownership checks block unauthorized attachment mutations with 403 Forbidden.",
+      "Supports both numeric relational IDs and 24-character MongoDB card IDs."
+    ]
   },
   "product": {
-    "summary": "Generic entity attachments API (Spatie Media Library)"
+    "summary": "Shared Laravel media-attachment API for Supercards that handles file uploads, image conversions, downloads, and ownership-gated deletions across cards, comments, and user profiles."
   },
   "stack": [
-    "Laravel"
+    "Laravel",
+    "PHP",
+    "MySQL",
+    "MongoDB"
   ],
   "techStack": {
     "frontend": [],
     "backend": [
-      "Laravel"
+      "Laravel",
+      "PHP"
     ],
-    "database": [],
+    "database": [
+      "MySQL",
+      "MongoDB"
+    ],
     "devops": [],
     "mobile_hardware": []
   },
   "improvements": [
     {
-      "area": "Core Attachments module (pending details)",
-      "before": "Baseline module state",
-      "after": "Contributions to be documented",
-      "how": "To be detailed from Supercards git history",
+      "area": "Authorship-gated attachment mutations",
+      "before": "Attachment upload and delete endpoints lacked model-level ownership checks for comment and internal-note attachments",
+      "after": "Attachment mutations verify model update permissions and reject unauthorized edits with 403 Forbidden",
+      "how": "Added an ownership guard in the attachment controller that delegates to the target model's update authorization check",
       "attribution": "personal"
     }
   ]

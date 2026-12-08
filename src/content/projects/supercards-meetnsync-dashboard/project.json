@@ -1,33 +1,52 @@
 {
   "id": "supercards-meetnsync-dashboard",
   "title": "MeetNSync Dashboard",
-  "subtitle": "Meet N Sync dashboard UI",
-  "description": "Contributor on the Supercards MeetNSync Dashboard module (Frontend (@itc/meetnsync-dashboard)). Detailed case study pending.",
+  "subtitle": "Central dashboard for upcoming meetings, standups, and scheduling metrics.",
+  "description": "Updated MeetNSync Dashboard across 2 commits to align its compiled output with the removal of the action-button-group dependency from shared tag-chooser components.",
   "chip": "Supercards · Contributor",
   "order": 76,
   "featured": false,
   "lastUpdated": "2026-12-08",
+  "role": "Software Engineer · Proficient Information Systems",
+  "timeline": "2026",
   "status": "Active Production",
   "classification": "🔒 Proprietary Enterprise IP",
   "platformType": "desktop",
   "ownership": "contributed",
   "contribution": {
     "mode": "contributor",
+    "startedFrom": "existing",
+    "myShare": "minor",
     "label": "Contributor",
-    "headline": "Contributor for Supercards MeetNSync Dashboard (Frontend (@itc/meetnsync-dashboard)); details pending.",
-    "scope": []
+    "team": "Proficient Information Systems",
+    "headline": "Contributed 2 commits to MeetNSync Dashboard—rebuilding and merging dashboard bundles after decoupling action-button-group from shared tag-chooser modals.",
+    "scope": [
+      "Rebuilt MeetNSync Dashboard distribution bundles after removing the action-button-group dependency from tag-chooser components",
+      "Merged the tag-chooser compatibility fix cleanly into the main development branch"
+    ]
+  },
+  "domainContext": {
+    "scopes": ["tenant-workspace"],
+    "dataDomains": ["meetings", "dashboard", "tags"],
+    "invariants": [
+      "Dashboard tag filtering and modal actions operate without relying on deprecated action-button-group coupling."
+    ]
   },
   "product": {
-    "summary": "Meet N Sync dashboard UI"
+    "summary": "Overview dashboard in the MeetNSync suite surfacing upcoming meetings, quick actions, and tag-filtered activity."
   },
   "stack": [
     "Vue 3",
-    "Quasar 2"
+    "Quasar 2",
+    "TypeScript",
+    "Vite"
   ],
   "techStack": {
     "frontend": [
       "Vue 3",
-      "Quasar 2"
+      "Quasar 2",
+      "TypeScript",
+      "Vite"
     ],
     "backend": [],
     "database": [],
@@ -36,10 +55,10 @@
   },
   "improvements": [
     {
-      "area": "MeetNSync Dashboard module (pending details)",
-      "before": "Baseline module state",
-      "after": "Contributions to be documented",
-      "how": "To be detailed from Supercards git history",
+      "area": "Tag-chooser dependency decoupling",
+      "before": "Dashboard bundle coupled to action-button-group inside tag-chooser flows",
+      "after": "Cleanly rebuilt dashboard output aligned with the decoupled tag-chooser package",
+      "how": "Rebuilt and merged the updated dashboard package on the tag-chooser fix branch",
       "attribution": "personal"
     }
   ]

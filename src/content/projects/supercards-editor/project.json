@@ -1,33 +1,56 @@
 {
   "id": "supercards-editor",
   "title": "Editor",
-  "subtitle": "Markdown/rich-text editor component for card content",
-  "description": "Contributor on the Supercards Editor module (Frontend (@itc/editor)). Detailed case study pending.",
+  "subtitle": "Shared markdown and rich-text editor component for Supercards notes, cards, and task descriptions.",
+  "description": "Enhanced Supercards' shared rich-text and markdown editor across 8 commits—adding markdown-style list keyboard shortcuts, fixing note full-view ellipsis truncation, and restoring reliable dirty-state propagation for task Save buttons.",
   "chip": "Supercards · Contributor",
   "order": 59,
   "featured": false,
   "lastUpdated": "2026-12-08",
+  "role": "Software Engineer · Proficient Information Systems",
+  "timeline": "2026",
   "status": "Active Production",
   "classification": "🔒 Proprietary Enterprise IP",
   "platformType": "desktop",
   "ownership": "contributed",
   "contribution": {
     "mode": "contributor",
+    "startedFrom": "existing",
+    "myShare": "minor",
     "label": "Contributor",
-    "headline": "Contributor for Supercards Editor (Frontend (@itc/editor)); details pending.",
-    "scope": []
+    "team": "Proficient Information Systems",
+    "headline": "Contributed 8 commits to the Editor package—delivering markdown-style list shortcuts, fixing full-view note ellipsis truncation, and restoring dirty-state propagation for task-detail Save buttons.",
+    "scope": [
+      "Added markdown-style list shortcuts so typing bullet or numbered prefixes automatically converts lines into formatted lists",
+      "Fixed note full-view rendering where long rich-text content was prematurely truncated with ellipsis",
+      "Propagated editor input updates reliably to parent bindings so task-detail Save buttons enable immediately on edit",
+      "Updated TypeScript configuration for workspace compatibility and published release 3.0.5"
+    ]
+  },
+  "domainContext": {
+    "scopes": ["ui-primitives", "tenant-workspace"],
+    "dataDomains": ["rich-text", "markdown", "notes", "cards"],
+    "invariants": [
+      "Rich-text edits immediately emit model updates so parent card and task editors track dirty state accurately.",
+      "List shortcut triggers convert typed prefixes into native unordered or ordered lists without disrupting cursor position.",
+      "Full-view note mode displays complete content without applying preview truncation."
+    ]
   },
   "product": {
-    "summary": "Markdown/rich-text editor component for card content"
+    "summary": "Reusable rich-text and markdown editor package powering card descriptions, notes, and task detail views across Supercards."
   },
   "stack": [
     "Vue 3",
-    "Quasar 2"
+    "Quasar 2",
+    "TypeScript",
+    "Vite"
   ],
   "techStack": {
     "frontend": [
       "Vue 3",
-      "Quasar 2"
+      "Quasar 2",
+      "TypeScript",
+      "Vite"
     ],
     "backend": [],
     "database": [],
@@ -36,10 +59,10 @@
   },
   "improvements": [
     {
-      "area": "Editor module (pending details)",
-      "before": "Baseline module state",
-      "after": "Contributions to be documented",
-      "how": "To be detailed from Supercards git history",
+      "area": "Rich-text list shortcuts, full-view rendering, and dirty-state sync",
+      "before": "No auto-list shortcuts, truncated note full-view previews, and missed model updates blocking task Save buttons",
+      "after": "Auto-converting bullet/numbered list shortcuts, untruncated full-view notes, and reliable parent Save state updates",
+      "how": "Added list-shortcut handling, adjusted full-view preview styles, and wired editor input events to parent model updates",
       "attribution": "personal"
     }
   ]

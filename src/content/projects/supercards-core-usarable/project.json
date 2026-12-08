@@ -1,43 +1,63 @@
 {
   "id": "supercards-core-usarable",
   "title": "Core Userable",
-  "subtitle": "Polymorphic assign-user API (`userable`) for cards and other entities",
-  "description": "Contributor on the Supercards Core Userable module (Backend (itc/core-usarable)). Detailed case study pending.",
+  "subtitle": "Polymorphic user-assignment and watcher API for Supercards cards and entities.",
+  "description": "Refactored Supercards' polymorphic user-assignment API across 2 backend commits to conditionally separate watcher IDs from regular assignees via an explicit watcher flag.",
   "chip": "Supercards · Contributor",
   "order": 35,
   "featured": false,
   "lastUpdated": "2026-12-08",
+  "role": "Software Engineer · Proficient Information Systems",
+  "timeline": "2026",
   "status": "Active Production",
   "classification": "🔒 Proprietary Enterprise IP",
   "platformType": "desktop",
   "ownership": "contributed",
   "contribution": {
     "mode": "contributor",
+    "startedFrom": "existing",
+    "myShare": "minor",
     "label": "Contributor",
-    "headline": "Contributor for Supercards Core Userable (Backend (itc/core-usarable)); details pending.",
-    "scope": []
+    "team": "Proficient Information Systems",
+    "headline": "Contributed 2 commits to Core Userable—refactoring polymorphic assignment responses to separate watcher IDs from regular assignees via an explicit watcher flag.",
+    "scope": [
+      "Updated the polymorphic assignment controller to conditionally return watcher IDs based on the watcher flag",
+      "Clarified distinction between task/ticket assignees and watchers across downstream consumers"
+    ]
+  },
+  "domainContext": {
+    "scopes": ["tenant-workspace"],
+    "dataDomains": ["assignments", "watchers", "cards"],
+    "invariants": [
+      "Watcher lists and assignee lists are differentiated explicitly by the watcher flag rather than conflated in a single user-assignment array."
+    ]
   },
   "product": {
-    "summary": "Polymorphic assign-user API (`userable`) for cards and other entities"
+    "summary": "Polymorphic user-assignment Laravel package for Supercards managing assignees and watchers across cards, tickets, and other workspace entities."
   },
   "stack": [
-    "Laravel"
+    "Laravel",
+    "PHP",
+    "MySQL"
   ],
   "techStack": {
     "frontend": [],
     "backend": [
-      "Laravel"
+      "Laravel",
+      "PHP"
     ],
-    "database": [],
+    "database": [
+      "MySQL"
+    ],
     "devops": [],
     "mobile_hardware": []
   },
   "improvements": [
     {
-      "area": "Core Userable module (pending details)",
-      "before": "Baseline module state",
-      "after": "Contributions to be documented",
-      "how": "To be detailed from Supercards git history",
+      "area": "Conditional watcher vs. assignee separation",
+      "before": "User assignment responses did not conditionally separate watcher IDs using an explicit watcher flag",
+      "after": "Assignment responses conditionally expose watcher IDs when requested as watchers",
+      "how": "Refactored the assignment controller response logic around the watcher flag",
       "attribution": "personal"
     }
   ]

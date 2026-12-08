@@ -1,48 +1,64 @@
 {
   "id": "supercards-meetnsync-bookings",
   "title": "MeetNSync Bookings",
-  "subtitle": "Public booking pages, availability, and reservations",
-  "description": "Contributor on the Supercards MeetNSync Bookings module (Frontend (@itc/meetnsync-bookings) & Backend (itc/meetnsync-bookings)). Detailed case study pending.",
+  "subtitle": "Public booking pages, availability scheduling, and reservation management.",
+  "description": "Connected MeetNSync Bookings to local workspace tag-management and tag-chooser packages during cross-package tag-chooser catalog cache and saved-views integration.",
   "chip": "Supercards · Contributor",
   "order": 75,
   "featured": false,
   "lastUpdated": "2026-12-08",
+  "role": "Software Engineer · Proficient Information Systems",
+  "timeline": "2026",
   "status": "Active Production",
   "classification": "🔒 Proprietary Enterprise IP",
   "platformType": "desktop",
   "ownership": "contributed",
   "contribution": {
     "mode": "contributor",
+    "startedFrom": "existing",
+    "myShare": "minor",
     "label": "Contributor",
-    "headline": "Contributor for Supercards MeetNSync Bookings (Frontend (@itc/meetnsync-bookings) & Backend (itc/meetnsync-bookings)); details pending.",
-    "scope": []
+    "team": "Proficient Information Systems",
+    "headline": "Contributed 1 commit to MeetNSync Bookings—wiring workspace tag dependencies for cross-package tag-chooser catalog caching and saved-views testing.",
+    "scope": [
+      "Switched tag-management and tag-chooser dependencies to workspace linking on the tag-chooser cache feature branch",
+      "Enabled end-to-end verification of booking availability and reservation tagging against live cache updates"
+    ]
+  },
+  "domainContext": {
+    "scopes": ["public-booking", "tenant-workspace"],
+    "dataDomains": ["bookings", "availability", "tags"],
+    "invariants": [
+      "Booking pages and availability rules consume shared tag-management categories consistently with the main workspace."
+    ]
   },
   "product": {
-    "summary": "Public booking pages, availability, and reservations"
+    "summary": "Public-facing booking and availability scheduling module in the MeetNSync suite."
   },
   "stack": [
     "Vue 3",
     "Quasar 2",
-    "Laravel"
+    "TypeScript",
+    "Vite"
   ],
   "techStack": {
     "frontend": [
       "Vue 3",
-      "Quasar 2"
+      "Quasar 2",
+      "TypeScript",
+      "Vite"
     ],
-    "backend": [
-      "Laravel"
-    ],
+    "backend": [],
     "database": [],
     "devops": [],
     "mobile_hardware": []
   },
   "improvements": [
     {
-      "area": "MeetNSync Bookings module (pending details)",
-      "before": "Baseline module state",
-      "after": "Contributions to be documented",
-      "how": "To be detailed from Supercards git history",
+      "area": "Cross-package tag-chooser cache wiring",
+      "before": "Pinned to registry tag-management versions during cache development",
+      "after": "Linked to local workspace tag packages for synchronized booking-tag testing",
+      "how": "Updated dependency references to workspace linking on the tag-chooser cache branch",
       "attribution": "personal"
     }
   ]

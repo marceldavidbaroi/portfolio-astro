@@ -1,33 +1,52 @@
 {
   "id": "supercards-tooltip",
   "title": "Tooltip",
-  "subtitle": "Typed QTooltip wrapper",
-  "description": "Contributor on the Supercards Tooltip module (Frontend (@itc/tooltip)). Detailed case study pending.",
+  "subtitle": "Typed Quasar tooltip wrapper for consistent hover hints across Supercards.",
+  "description": "Created the initial Supercards Tooltip wrapper component across 2 commits, replacing starter boilerplate with a typed Quasar tooltip primitive, preview imagery, and consumer docs.",
   "chip": "Supercards · Contributor",
   "order": 137,
   "featured": false,
   "lastUpdated": "2026-12-08",
+  "role": "Software Engineer · Proficient Information Systems",
+  "timeline": "2025 — 2026",
   "status": "Active Production",
   "classification": "🔒 Proprietary Enterprise IP",
   "platformType": "desktop",
   "ownership": "contributed",
   "contribution": {
     "mode": "contributor",
+    "startedFrom": "scratch",
+    "myShare": "minor",
     "label": "Contributor",
-    "headline": "Contributor for Supercards Tooltip (Frontend (@itc/tooltip)); details pending.",
-    "scope": []
+    "team": "Proficient Information Systems",
+    "headline": "Authored the initial 2 commits of the Tooltip package—building the typed Quasar tooltip wrapper and publishing preview documentation.",
+    "scope": [
+      "Built the initial typed Quasar tooltip wrapper component and replaced starter-template boilerplate",
+      "Added component preview imagery and concise installation/usage documentation"
+    ]
+  },
+  "domainContext": {
+    "scopes": ["ui-primitives"],
+    "dataDomains": ["tooltips"],
+    "invariants": [
+      "Tooltip wrappers expose consistent default placement and styling across all consuming feature packages."
+    ]
   },
   "product": {
-    "summary": "Typed QTooltip wrapper"
+    "summary": "Typed Quasar tooltip wrapper package used across Supercards to standardize hover hints on buttons, icons, and truncated labels."
   },
   "stack": [
     "Vue 3",
-    "Quasar 2"
+    "Quasar 2",
+    "TypeScript",
+    "Vite"
   ],
   "techStack": {
     "frontend": [
       "Vue 3",
-      "Quasar 2"
+      "Quasar 2",
+      "TypeScript",
+      "Vite"
     ],
     "backend": [],
     "database": [],
@@ -36,10 +55,10 @@
   },
   "improvements": [
     {
-      "area": "Tooltip module (pending details)",
-      "before": "Baseline module state",
-      "after": "Contributions to be documented",
-      "how": "To be detailed from Supercards git history",
+      "area": "Initial typed tooltip component",
+      "before": "Empty library starter template",
+      "after": "Production typed tooltip wrapper with preview documentation",
+      "how": "Implemented the Quasar tooltip wrapper component and authored package docs",
       "attribution": "personal"
     }
   ]

@@ -1,33 +1,56 @@
 {
   "id": "supercards-loadmore",
   "title": "Load More",
-  "subtitle": "Load-more button for Vue 3 + Quasar pagination",
-  "description": "Built / Primary Author on the Supercards Load More module (Frontend (@itc/loadmore)). Detailed case study pending.",
+  "subtitle": "Paginated list load-more control with page-counter binding, loading state, and optional URL query synchronization.",
+  "description": "Stabilized Supercards' shared Load More pagination package across 5 commits by resolving TypeScript build and declaration errors, updating task-list UI integration, and documenting host usage.",
   "chip": "Supercards · Built / Primary Author",
   "order": 72,
   "featured": false,
   "lastUpdated": "2026-12-08",
+  "role": "Software Engineer · Proficient Information Systems",
+  "timeline": "2026",
   "status": "Active Production",
   "classification": "🔒 Proprietary Enterprise IP",
   "platformType": "desktop",
   "ownership": "contributed",
   "contribution": {
     "mode": "contributor",
+    "startedFrom": "existing",
+    "myShare": "minor",
     "label": "Built / Primary Author",
-    "headline": "Built / Primary Author for Supercards Load More (Frontend (@itc/loadmore)); details pending.",
-    "scope": []
+    "team": "Proficient Information Systems",
+    "headline": "Contributed 5 commits to Load More—supporting task-list pagination UI updates, fixing TypeScript declaration builds, and documenting host integration.",
+    "scope": [
+      "Updated the load-more pagination control for task-list UI improvements and rebuilt distributed package artifacts",
+      "Fixed TypeScript configuration and Vite declaration generation errors for downstream consumers",
+      "Updated package documentation covering page-state binding, loading/disabled states, and optional route-query synchronization"
+    ]
+  },
+  "domainContext": {
+    "scopes": ["workspace-ui"],
+    "dataDomains": ["pagination", "tasks"],
+    "invariants": [
+      "Clicking the control increments the current page index and emits the next page number to the host without fetching data directly.",
+      "When route synchronization is enabled, the active page number stays aligned with URL query parameters."
+    ]
   },
   "product": {
-    "summary": "Load-more button for Vue 3 + Quasar pagination"
+    "summary": "Reusable pagination button in Supercards that increments page counters, manages loading and disabled states, and optionally synchronizes page state with router query parameters."
   },
   "stack": [
     "Vue 3",
-    "Quasar 2"
+    "Quasar 2",
+    "Vue Router",
+    "TypeScript",
+    "Vite"
   ],
   "techStack": {
     "frontend": [
       "Vue 3",
-      "Quasar 2"
+      "Quasar 2",
+      "Vue Router",
+      "TypeScript",
+      "Vite"
     ],
     "backend": [],
     "database": [],
@@ -36,10 +59,10 @@
   },
   "improvements": [
     {
-      "area": "Load More module (pending details)",
-      "before": "Baseline module state",
-      "after": "Contributions to be documented",
-      "how": "To be detailed from Supercards git history",
+      "area": "Task-list pagination UI and TypeScript declaration builds",
+      "before": "TypeScript build errors and outdated task-list pagination integration",
+      "after": "Clean library builds with generated declarations and updated task-list pagination integration",
+      "how": "Resolved TypeScript/Vite declaration issues and updated the pagination control for task-list views",
       "attribution": "personal"
     }
   ]

@@ -1,43 +1,63 @@
 {
   "id": "supercards-itc-laravel-event-broker",
   "title": "ITC Laravel Event Broker",
-  "subtitle": "Optional RabbitMQ event broker and `event_logs` (see [README](../../backend/packages/itc/itc-laravel-event-broker/README.md))",
-  "description": "Contributor on the Supercards ITC Laravel Event Broker module (Backend (itc/itc-laravel-event-broker)). Detailed case study pending.",
+  "subtitle": "Optional RabbitMQ event broker and event-log auditing package for Supercards services.",
+  "description": "Updated Supercards' Laravel Event Broker package across 2 commits alongside the cross-package star-task improvement release.",
   "chip": "Supercards · Contributor",
   "order": 68,
   "featured": false,
   "lastUpdated": "2026-12-08",
+  "role": "Software Engineer · Proficient Information Systems",
+  "timeline": "2026",
   "status": "Active Production",
   "classification": "🔒 Proprietary Enterprise IP",
   "platformType": "desktop",
   "ownership": "contributed",
   "contribution": {
     "mode": "contributor",
+    "startedFrom": "existing",
+    "myShare": "minor",
     "label": "Contributor",
-    "headline": "Contributor for Supercards ITC Laravel Event Broker (Backend (itc/itc-laravel-event-broker)); details pending.",
-    "scope": []
+    "team": "Proficient Information Systems",
+    "headline": "Contributed 2 commits to ITC Laravel Event Broker—updating package documentation and merging changes alongside the star-task improvement release.",
+    "scope": [
+      "Updated package documentation during the cross-package star-task improvement effort",
+      "Merged updates cleanly into the release and development branches"
+    ]
+  },
+  "domainContext": {
+    "scopes": ["backend-infrastructure"],
+    "dataDomains": ["event-bus", "event-logs", "rabbitmq"],
+    "invariants": [
+      "Event broker publishing and event-log persistence remain optional and decoupled from core synchronous API requests."
+    ]
   },
   "product": {
-    "summary": "Optional RabbitMQ event broker and `event_logs` (see [README](../../backend/packages/itc/itc-laravel-event-broker/README.md))"
+    "summary": "Optional RabbitMQ event broker and event-log auditing package for Supercards Laravel microservices."
   },
   "stack": [
-    "Laravel"
+    "Laravel",
+    "PHP",
+    "RabbitMQ"
   ],
   "techStack": {
     "frontend": [],
     "backend": [
-      "Laravel"
+      "Laravel",
+      "PHP"
     ],
     "database": [],
-    "devops": [],
+    "devops": [
+      "RabbitMQ"
+    ],
     "mobile_hardware": []
   },
   "improvements": [
     {
-      "area": "ITC Laravel Event Broker module (pending details)",
-      "before": "Baseline module state",
-      "after": "Contributions to be documented",
-      "how": "To be detailed from Supercards git history",
+      "area": "Documentation and release alignment",
+      "before": "Minor documentation drift during cross-package star-task updates",
+      "after": "Synchronized documentation and clean branch merge for release",
+      "how": "Updated package documentation and merged the feature branch into release/develop",
       "attribution": "personal"
     }
   ]

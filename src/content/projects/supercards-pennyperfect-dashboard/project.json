@@ -1,46 +1,56 @@
 {
   "id": "supercards-pennyperfect-dashboard",
   "title": "Pennyperfect Dashboard",
-  "subtitle": "Supercards Pennyperfect Dashboard module (Frontend (@itc/pennyperfect-dashboard)).",
-  "description": "Built / Primary Author on the Supercards Pennyperfect Dashboard module (Frontend (@itc/pennyperfect-dashboard)). Detailed case study pending.",
+  "subtitle": "Financial overview dashboard for the PennyPerfect multi-tenant accounting suite.",
+  "description": "Designed and built the PennyPerfect accounting dashboard in Legacy Supercards to give tenant finance teams an at-a-glance view of cashflow, account balances, and quick-access reporting.",
   "chip": "Supercards · Built / Primary Author",
   "order": 91,
   "featured": false,
   "lastUpdated": "2026-12-08",
+  "role": "Software Engineer · Proficient Information Systems",
+  "timeline": "2025 — 2026",
   "status": "Active Production",
   "classification": "🔒 Proprietary Enterprise IP",
   "platformType": "desktop",
   "ownership": "contributed",
   "contribution": {
-    "mode": "contributor",
+    "mode": "owner",
+    "startedFrom": "scratch",
+    "myShare": "lead",
     "label": "Built / Primary Author",
-    "headline": "Built / Primary Author for Supercards Pennyperfect Dashboard (Frontend (@itc/pennyperfect-dashboard)); details pending.",
-    "scope": []
+    "team": "Proficient Information Systems",
+    "headline": "Built the PennyPerfect Dashboard module in Legacy Supercards as the central financial summary landing view for tenant accounting workspaces.",
+    "scope": [
+      "Built tenant-scoped financial summary widgets surfacing key accounting metrics and recent activity",
+      "Connected dashboard drill-downs to transactions, chart of accounts, income statements, and balance sheet reports",
+      "Integrated tenant-switching reactivity so financial figures refresh cleanly when changing active organizations"
+    ]
+  },
+  "domainContext": {
+    "scopes": ["tenant-workspace"],
+    "dataDomains": ["accounting", "dashboard", "financial-reporting"],
+    "invariants": [
+      "All displayed financial summaries are strictly scoped to the active tenant.",
+      "Switching tenants invalidates cached dashboard metrics and refetches from the accounting API."
+    ]
   },
   "product": {
-    "summary": "Supercards Pennyperfect Dashboard module (Frontend (@itc/pennyperfect-dashboard))."
+    "summary": "Executive accounting landing view for PennyPerfect in Supercards, summarizing tenant financial health and linking directly into ledgers, transactions, and financial statements."
   },
   "stack": [
     "Vue 3",
-    "Quasar 2"
+    "Quasar 2",
+    "TypeScript"
   ],
   "techStack": {
     "frontend": [
       "Vue 3",
-      "Quasar 2"
+      "Quasar 2",
+      "TypeScript"
     ],
     "backend": [],
     "database": [],
     "devops": [],
     "mobile_hardware": []
-  },
-  "improvements": [
-    {
-      "area": "Pennyperfect Dashboard module (pending details)",
-      "before": "Baseline module state",
-      "after": "Contributions to be documented",
-      "how": "To be detailed from Supercards git history",
-      "attribution": "personal"
-    }
-  ]
+  }
 }

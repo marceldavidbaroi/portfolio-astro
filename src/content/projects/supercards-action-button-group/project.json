@@ -1,46 +1,60 @@
 {
   "id": "supercards-action-button-group",
   "title": "Action Button Group",
-  "subtitle": "Reusable action button group (tooltips, confirm dialogs)",
-  "description": "Built / Primary Author on the Supercards Action Button Group module (Frontend (@itc/action-button-group)). Detailed case study pending.",
+  "subtitle": "Context-aware, event-driven action toolbar for task, meeting, document, and e-commerce detail panels.",
+  "description": "Standardized card and detail-panel toolbars across four Supercards item types by building a reusable, event-driven action bar package with type-based button presets, host slots, and zero coupled API side effects.",
   "chip": "Supercards · Built / Primary Author",
   "order": 2,
   "featured": false,
   "lastUpdated": "2026-12-08",
+  "role": "Software Engineer · Proficient Information Systems",
+  "timeline": "2026",
   "status": "Active Production",
   "classification": "🔒 Proprietary Enterprise IP",
   "platformType": "desktop",
   "ownership": "contributed",
   "contribution": {
-    "mode": "contributor",
+    "mode": "owner",
+    "startedFrom": "scratch",
+    "myShare": "lead",
     "label": "Built / Primary Author",
-    "headline": "Built / Primary Author for Supercards Action Button Group (Frontend (@itc/action-button-group)); details pending.",
-    "scope": []
+    "team": "Proficient Information Systems",
+    "headline": "Created the Action Button Group package from scratch (3 original author commits) as a shared, event-driven toolbar for Supercards detail panels.",
+    "scope": [
+      "Built an icon-and-tooltip toolbar supporting preview, edit, attachment upload, commenting, child-task creation, meeting topics, tagging, duplication, calendar, link copy, thread chat, starring, deletion, and workshop joining",
+      "Added item-type visibility presets for tasks, meetings, DocStash documents, and e-commerce items alongside per-host hide/show flags and injected panel configuration",
+      "Exposed dedicated host slots for user-assignment and follower controls so member pickers stay decoupled from the shared bar",
+      "Packaged as a standalone Vue 3 and Quasar 2 library emitting pure UI events so parent hosts retain ownership of API calls and confirmation dialogs"
+    ]
+  },
+  "domainContext": {
+    "scopes": ["workspace-ui"],
+    "dataDomains": ["tasks", "meetings", "docstash", "e-commerce", "workshops"],
+    "invariants": [
+      "The toolbar never calls APIs or opens confirmation dialogs; parent hosts own all mutations and side effects.",
+      "Action visibility adapts automatically by item type (such as showing topic creation for meetings or duplication for tasks and documents) and host overrides.",
+      "User-assignment and follower controls are injected through host slots while respecting the toolbar's hide-assignment flag."
+    ]
   },
   "product": {
-    "summary": "Reusable action button group (tooltips, confirm dialogs)"
+    "summary": "Shared Quasar action toolbar used across Supercards card and detail headers to render consistent, tooltipped action buttons across tasks, meetings, DocStash documents, e-commerce items, and workshops while delegating all actions to the host."
   },
   "stack": [
     "Vue 3",
-    "Quasar 2"
+    "Quasar 2",
+    "TypeScript",
+    "Vite"
   ],
   "techStack": {
     "frontend": [
       "Vue 3",
-      "Quasar 2"
+      "Quasar 2",
+      "TypeScript",
+      "Vite"
     ],
     "backend": [],
     "database": [],
     "devops": [],
     "mobile_hardware": []
-  },
-  "improvements": [
-    {
-      "area": "Action Button Group module (pending details)",
-      "before": "Baseline module state",
-      "after": "Contributions to be documented",
-      "how": "To be detailed from Supercards git history",
-      "attribution": "personal"
-    }
-  ]
+  }
 }

@@ -1,43 +1,64 @@
 {
   "id": "supercards-core-auth-api",
   "title": "Core Auth API",
-  "subtitle": "REST authentication API compatible with `@itc/auth` frontend",
-  "description": "Contributor on the Supercards Core Auth API module (Backend (itc/core-auth-api)). Detailed case study pending.",
+  "subtitle": "REST authentication, OTP verification, and tenant-context API for Supercards hosts.",
+  "description": "Extended Supercards' REST authentication API across 2 backend commits—adding Service Desk mail branding for OTP emails and excluding blocked tenant members from user-picker endpoints.",
   "chip": "Supercards · Contributor",
   "order": 30,
   "featured": false,
   "lastUpdated": "2026-12-08",
+  "role": "Software Engineer · Proficient Information Systems",
+  "timeline": "2026",
   "status": "Active Production",
   "classification": "🔒 Proprietary Enterprise IP",
   "platformType": "desktop",
   "ownership": "contributed",
   "contribution": {
     "mode": "contributor",
+    "startedFrom": "existing",
+    "myShare": "minor",
     "label": "Contributor",
-    "headline": "Contributor for Supercards Core Auth API (Backend (itc/core-auth-api)); details pending.",
-    "scope": []
+    "team": "Proficient Information Systems",
+    "headline": "Contributed 2 commits to Core Auth API—configuring Service Desk mail branding for OTP verification emails and excluding blocked tenant members from tenant user endpoints.",
+    "scope": [
+      "Added Service Desk mail brand configuration so OTP verification emails render with the appropriate product branding",
+      "Updated tenant user endpoints to exclude blocked tenant members from active user pickers while retaining Team Settings visibility"
+    ]
+  },
+  "domainContext": {
+    "scopes": ["public-auth", "tenant-workspace"],
+    "dataDomains": ["authentication", "otp-verification", "tenants"],
+    "invariants": [
+      "OTP verification emails respect configured product mail branding (such as Service Desk).",
+      "Blocked tenant members are filtered out of general tenant user-picker responses."
+    ]
   },
   "product": {
-    "summary": "REST authentication API compatible with `@itc/auth` frontend"
+    "summary": "Laravel REST authentication API for Supercards handling login, registration, OTP verification, password recovery, and tenant-scoped user lookups."
   },
   "stack": [
-    "Laravel"
+    "Laravel",
+    "PHP",
+    "MySQL"
   ],
   "techStack": {
     "frontend": [],
     "backend": [
-      "Laravel"
+      "Laravel",
+      "PHP"
     ],
-    "database": [],
+    "database": [
+      "MySQL"
+    ],
     "devops": [],
     "mobile_hardware": []
   },
   "improvements": [
     {
-      "area": "Core Auth API module (pending details)",
-      "before": "Baseline module state",
-      "after": "Contributions to be documented",
-      "how": "To be detailed from Supercards git history",
+      "area": "Service Desk OTP branding and blocked-member filtering",
+      "before": "Generic OTP mail branding and blocked members returned in tenant user-picker endpoints",
+      "after": "Product-specific Service Desk OTP email branding and filtered active tenant user endpoints",
+      "how": "Added mail brand configuration and filtered blocked memberships in the tenant controller",
       "attribution": "personal"
     }
   ]

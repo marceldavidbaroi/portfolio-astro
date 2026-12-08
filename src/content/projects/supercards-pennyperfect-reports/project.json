@@ -1,46 +1,63 @@
 {
   "id": "supercards-pennyperfect-reports",
   "title": "Pennyperfect Reports",
-  "subtitle": "Supercards Pennyperfect Reports module (Frontend (@itc/pennyperfect-reports)).",
-  "description": "Built / Primary Author on the Supercards Pennyperfect Reports module (Frontend (@itc/pennyperfect-reports)). Detailed case study pending.",
+  "subtitle": "Multi-tenant financial reporting suite with monthly/daily account summaries, debit/credit voucher previews, and chrome-free print routes.",
+  "description": "Created PennyPerfect's financial reports module from scratch (13 commits), delivering monthly and daily account summaries, debit/credit voucher previews, responsive external print routes, and tenant-switch data refetching.",
   "chip": "Supercards · Built / Primary Author",
   "order": 98,
   "featured": false,
   "lastUpdated": "2026-12-08",
+  "role": "Software Engineer · Proficient Information Systems",
+  "timeline": "2026",
   "status": "Active Production",
   "classification": "🔒 Proprietary Enterprise IP",
   "platformType": "desktop",
   "ownership": "contributed",
   "contribution": {
-    "mode": "contributor",
+    "mode": "owner",
+    "startedFrom": "scratch",
+    "myShare": "lead",
     "label": "Built / Primary Author",
-    "headline": "Built / Primary Author for Supercards Pennyperfect Reports (Frontend (@itc/pennyperfect-reports)); details pending.",
-    "scope": []
+    "team": "Proficient Information Systems",
+    "headline": "Created the PennyPerfect Reports package from scratch (13 commits)—building monthly/daily summaries, debit and credit voucher print previews, external print routes, and tenant-reactive data fetching.",
+    "scope": [
+      "Built the financial reporting workspace from scratch with multi-account selectors, flexible date controllers, monthly summaries, and daily summaries",
+      "Implemented debit and credit voucher previews with dedicated chrome-free external print routes and responsive print-preview layouts",
+      "Built the Pinia store and Axios API service with tenant-scoped branch, account, and summary endpoints",
+      "Added reactive tenant-change watching across report and external voucher views to prevent stale data and handle errors cleanly"
+    ]
+  },
+  "domainContext": {
+    "scopes": ["tenant-accounting"],
+    "dataDomains": ["financial-reports", "vouchers", "branches", "chart-of-accounts"],
+    "invariants": [
+      "Branch, account, and summary queries require an active tenant context and refetch automatically when the tenant changes.",
+      "External print routes render voucher and report previews without application navigation chrome for clean printing and PDF export."
+    ]
   },
   "product": {
-    "summary": "Supercards Pennyperfect Reports module (Frontend (@itc/pennyperfect-reports))."
+    "summary": "Financial reporting and voucher-printing module in Supercards' PennyPerfect suite providing monthly and daily account summaries, debit/credit voucher previews, and print-ready external views."
   },
   "stack": [
     "Vue 3",
-    "Quasar 2"
+    "Quasar 2",
+    "Pinia",
+    "Vue Router",
+    "TypeScript",
+    "Axios"
   ],
   "techStack": {
     "frontend": [
       "Vue 3",
-      "Quasar 2"
+      "Quasar 2",
+      "Pinia",
+      "Vue Router",
+      "TypeScript",
+      "Axios"
     ],
     "backend": [],
     "database": [],
     "devops": [],
     "mobile_hardware": []
-  },
-  "improvements": [
-    {
-      "area": "Pennyperfect Reports module (pending details)",
-      "before": "Baseline module state",
-      "after": "Contributions to be documented",
-      "how": "To be detailed from Supercards git history",
-      "attribution": "personal"
-    }
-  ]
+  }
 }

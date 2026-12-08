@@ -1,33 +1,52 @@
 {
   "id": "supercards-sites-docstash",
   "title": "Sites DocStash",
-  "subtitle": "DocStash sub-module for `@itc/sites`: document-stash site management UI",
-  "description": "Contributor on the Supercards Sites DocStash module (Frontend (@itc/sites-docstash)). Detailed case study pending.",
+  "subtitle": "Document-stash site management UI sub-module for Supercards Sites.",
+  "description": "Connected Supercards' Sites DocStash package to local workspace tag-management and tag-chooser development on the tag-chooser catalog cache branch.",
   "chip": "Supercards · Contributor",
   "order": 121,
   "featured": false,
   "lastUpdated": "2026-12-08",
+  "role": "Software Engineer · Proficient Information Systems",
+  "timeline": "2026",
   "status": "Active Production",
   "classification": "🔒 Proprietary Enterprise IP",
   "platformType": "desktop",
   "ownership": "contributed",
   "contribution": {
     "mode": "contributor",
+    "startedFrom": "existing",
+    "myShare": "minor",
     "label": "Contributor",
-    "headline": "Contributor for Supercards Sites DocStash (Frontend (@itc/sites-docstash)); details pending.",
-    "scope": []
+    "team": "Proficient Information Systems",
+    "headline": "Contributed 1 commit to Sites DocStash—linking workspace tag-management and tag-chooser dependencies for cross-package catalog cache testing.",
+    "scope": [
+      "Switched tag-management and tag-chooser dependencies to workspace linking on the tag-chooser cache branch",
+      "Enabled end-to-end validation of document-stash site tagging against live cache updates"
+    ]
+  },
+  "domainContext": {
+    "scopes": ["tenant-workspace"],
+    "dataDomains": ["docstash", "sites", "tags"],
+    "invariants": [
+      "Document-stash site views consume shared tag-management and tag-chooser packages consistently with the rest of Supercards."
+    ]
   },
   "product": {
-    "summary": "DocStash sub-module for `@itc/sites`: document-stash site management UI"
+    "summary": "Document-stash site management interface for Supercards Sites, enabling teams to organize and tag published documentation stashes."
   },
   "stack": [
     "Vue 3",
-    "Quasar 2"
+    "Quasar 2",
+    "TypeScript",
+    "Vite"
   ],
   "techStack": {
     "frontend": [
       "Vue 3",
-      "Quasar 2"
+      "Quasar 2",
+      "TypeScript",
+      "Vite"
     ],
     "backend": [],
     "database": [],
@@ -36,10 +55,10 @@
   },
   "improvements": [
     {
-      "area": "Sites DocStash module (pending details)",
-      "before": "Baseline module state",
-      "after": "Contributions to be documented",
-      "how": "To be detailed from Supercards git history",
+      "area": "Cross-package tag-chooser cache wiring",
+      "before": "Pinned to registry tag packages during cache refactoring",
+      "after": "Linked to local workspace tag packages for integrated testing",
+      "how": "Updated dependency references to workspace linking on the tag-chooser cache branch",
       "attribution": "personal"
     }
   ]

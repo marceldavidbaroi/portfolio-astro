@@ -1,46 +1,58 @@
 {
   "id": "supercards-user-chip",
   "title": "User Chip",
-  "subtitle": "User assignment chips",
-  "description": "Built / Primary Author on the Supercards User Chip module (Frontend (@itc/user-chip)). Detailed case study pending.",
+  "subtitle": "Presentational user-assignment chip list with avatars, removable pills, and optional lazy user lookup.",
+  "description": "Created Supercards' User Chip package from scratch (3 author commits)—delivering a domain-free user-assignment chip list with avatars, removal controls, and host-injected lazy user resolution.",
   "chip": "Supercards · Built / Primary Author",
   "order": 140,
   "featured": false,
   "lastUpdated": "2026-12-08",
+  "role": "Software Engineer · Proficient Information Systems",
+  "timeline": "2026",
   "status": "Active Production",
   "classification": "🔒 Proprietary Enterprise IP",
   "platformType": "desktop",
   "ownership": "contributed",
   "contribution": {
-    "mode": "contributor",
+    "mode": "owner",
+    "startedFrom": "scratch",
+    "myShare": "lead",
     "label": "Built / Primary Author",
-    "headline": "Built / Primary Author for Supercards User Chip (Frontend (@itc/user-chip)); details pending.",
-    "scope": []
+    "team": "Proficient Information Systems",
+    "headline": "Created the User Chip package from scratch (3 commits)—standardizing user-assignment pills with avatars, removal events, and optional host-injected user lookup.",
+    "scope": [
+      "Created the presentational user-chip list component rendering user avatars, display names, and optional remove controls",
+      "Added an optional dependency-injection lookup hook so hosts can lazily resolve user details from ID arrays without coupling the component to tenant APIs",
+      "Configured TypeScript/Vite library bundling and authored usage examples and visual documentation for the package gallery"
+    ]
+  },
+  "domainContext": {
+    "scopes": ["workspace-ui"],
+    "dataDomains": ["users", "assignments", "cards"],
+    "invariants": [
+      "User chips remain domain-free and emit remove and click events so parent hosts own assignment mutations.",
+      "Lazy user fetching by ID runs only when the host injects a resolver callback."
+    ]
   },
   "product": {
-    "summary": "User assignment chips"
+    "summary": "Reusable user-assignment chip list component in Supercards displaying user avatars, names, and removal controls with optional host-injected user resolution."
   },
   "stack": [
     "Vue 3",
-    "Quasar 2"
+    "Quasar 2",
+    "TypeScript",
+    "Vite"
   ],
   "techStack": {
     "frontend": [
       "Vue 3",
-      "Quasar 2"
+      "Quasar 2",
+      "TypeScript",
+      "Vite"
     ],
     "backend": [],
     "database": [],
     "devops": [],
     "mobile_hardware": []
-  },
-  "improvements": [
-    {
-      "area": "User Chip module (pending details)",
-      "before": "Baseline module state",
-      "after": "Contributions to be documented",
-      "how": "To be detailed from Supercards git history",
-      "attribution": "personal"
-    }
-  ]
+  }
 }

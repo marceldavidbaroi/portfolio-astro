@@ -1,33 +1,52 @@
 {
   "id": "supercards-spreadheader",
   "title": "Spread Header",
-  "subtitle": "Quasar SpreadHeader Vue component",
-  "description": "Contributor on the Supercards Spread Header module (Frontend (@itc/spreadheader)). Detailed case study pending.",
+  "subtitle": "Full-width Quasar spread-header toolbar component for Supercards workspace pages.",
+  "description": "Resolved TypeScript compilation errors in Supercards' Spread Header component across 2 commits, modernized Vite library bundling, and cleaned up tracked build artifacts.",
   "chip": "Supercards · Contributor",
   "order": 122,
   "featured": false,
   "lastUpdated": "2026-12-08",
+  "role": "Software Engineer · Proficient Information Systems",
+  "timeline": "2026",
   "status": "Active Production",
   "classification": "🔒 Proprietary Enterprise IP",
   "platformType": "desktop",
   "ownership": "contributed",
   "contribution": {
     "mode": "contributor",
+    "startedFrom": "existing",
+    "myShare": "minor",
     "label": "Contributor",
-    "headline": "Contributor for Supercards Spread Header (Frontend (@itc/spreadheader)); details pending.",
-    "scope": []
+    "team": "Proficient Information Systems",
+    "headline": "Contributed 2 commits to Spread Header—fixing TypeScript errors, modernizing Vite library bundling, and cleaning up tracked build outputs.",
+    "scope": [
+      "Fixed TypeScript type errors inside the Spread Header component",
+      "Updated Vite library build configuration and removed tracked build artifacts from version control"
+    ]
+  },
+  "domainContext": {
+    "scopes": ["ui-primitives"],
+    "dataDomains": ["layout-chrome", "toolbars"],
+    "invariants": [
+      "Spread Header builds cleanly under strict TypeScript checking and exports standard ESM/CJS library bundles."
+    ]
   },
   "product": {
-    "summary": "Quasar SpreadHeader Vue component"
+    "summary": "Reusable full-width header and action bar component for Quasar-based Supercards pages."
   },
   "stack": [
     "Vue 3",
-    "Quasar 2"
+    "Quasar 2",
+    "TypeScript",
+    "Vite"
   ],
   "techStack": {
     "frontend": [
       "Vue 3",
-      "Quasar 2"
+      "Quasar 2",
+      "TypeScript",
+      "Vite"
     ],
     "backend": [],
     "database": [],
@@ -36,10 +55,10 @@
   },
   "improvements": [
     {
-      "area": "Spread Header module (pending details)",
-      "before": "Baseline module state",
-      "after": "Contributions to be documented",
-      "how": "To be detailed from Supercards git history",
+      "area": "TypeScript build cleanliness",
+      "before": "TypeScript errors in component source and stale build artifacts tracked in git",
+      "after": "Clean TypeScript compilation and streamlined Vite library build",
+      "how": "Fixed component type issues, updated Vite build config, and untracked generated output",
       "attribution": "personal"
     }
   ]

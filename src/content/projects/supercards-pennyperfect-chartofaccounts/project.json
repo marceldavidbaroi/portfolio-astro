@@ -1,33 +1,56 @@
 {
   "id": "supercards-pennyperfect-chartofaccounts",
   "title": "PennyPerfect Chart of Accounts",
-  "subtitle": "Chart of accounts UI",
-  "description": "Built / Primary Author on the Supercards PennyPerfect Chart of Accounts module (Frontend (@itc/pennyperfect-chartofaccounts)). Detailed case study pending.",
+  "subtitle": "Multi-tenant general-ledger account management with branch filtering, account-number uniqueness checks, and system-account safeguards.",
+  "description": "Kept PennyPerfect's Chart of Accounts accurate across tenant switches and updated API pagination across 6 commits by adding reactive account-type and branch refetching, updated paginator support, and host plugin registration.",
   "chip": "Supercards · Built / Primary Author",
   "order": 90,
   "featured": false,
   "lastUpdated": "2026-12-08",
+  "role": "Software Engineer · Proficient Information Systems",
+  "timeline": "2026",
   "status": "Active Production",
   "classification": "🔒 Proprietary Enterprise IP",
   "platformType": "desktop",
   "ownership": "contributed",
   "contribution": {
     "mode": "contributor",
+    "startedFrom": "existing",
+    "myShare": "minor",
     "label": "Built / Primary Author",
-    "headline": "Built / Primary Author for Supercards PennyPerfect Chart of Accounts (Frontend (@itc/pennyperfect-chartofaccounts)); details pending.",
-    "scope": []
+    "team": "Proficient Information Systems",
+    "headline": "Contributed 6 commits to PennyPerfect Chart of Accounts—adding tenant-change refetching for account types and branches, updated paginator integration, and host plugin configuration.",
+    "scope": [
+      "Refactored the Chart of Accounts table to support updated backend pagination structures and refined table styling",
+      "Added reactive tenant-change watching to automatically refetch account types and branch lists on workspace switch",
+      "Configured application plugin metadata for PennyPerfect host menu discovery and updated module documentation"
+    ]
+  },
+  "domainContext": {
+    "scopes": ["tenant-accounting"],
+    "dataDomains": ["chart-of-accounts", "account-types", "branches"],
+    "invariants": [
+      "Switching the active tenant immediately refetches account types and branches so new accounts are never created against stale company metadata.",
+      "System accounts surface explicit warning dialogs before destructive edits, and account numbers are validated against existing ledger entries."
+    ]
   },
   "product": {
-    "summary": "Chart of accounts UI"
+    "summary": "General-ledger Chart of Accounts module in Supercards' PennyPerfect suite for listing, creating, and editing accounts with branch filtering, account-number checks, and system-account warning dialogs."
   },
   "stack": [
     "Vue 3",
-    "Quasar 2"
+    "Quasar 2",
+    "Pinia",
+    "TypeScript",
+    "Vite"
   ],
   "techStack": {
     "frontend": [
       "Vue 3",
-      "Quasar 2"
+      "Quasar 2",
+      "Pinia",
+      "TypeScript",
+      "Vite"
     ],
     "backend": [],
     "database": [],
@@ -36,10 +59,10 @@
   },
   "improvements": [
     {
-      "area": "PennyPerfect Chart of Accounts module (pending details)",
-      "before": "Baseline module state",
-      "after": "Contributions to be documented",
-      "how": "To be detailed from Supercards git history",
+      "area": "Tenant-reactive account metadata and updated pagination",
+      "before": "Stale account types/branches after tenant switch and legacy paginator shape",
+      "after": "Automatic refetch of account types and branches on tenant switch with updated table pagination",
+      "how": "Added tenant-change watchers and refactored the index table to match the updated backend paginator structure",
       "attribution": "personal"
     }
   ]

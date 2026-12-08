@@ -1,33 +1,52 @@
 {
   "id": "supercards-profile-integration",
   "title": "Profile Integration",
-  "subtitle": "Supercards Profile Integration module (Frontend (@itc/profile-integration)).",
-  "description": "Contributor on the Supercards Profile Integration module (Frontend (@itc/profile-integration)). Detailed case study pending.",
+  "subtitle": "External account and Google Calendar connection settings for Meet N Sync and workspace features.",
+  "description": "Aligned Supercards' Profile Integration page across 2 commits with the host shell's unified header and skeleton stream by removing redundant inner page headings.",
   "chip": "Supercards · Contributor",
   "order": 103,
   "featured": false,
   "lastUpdated": "2026-12-08",
+  "role": "Software Engineer · Proficient Information Systems",
+  "timeline": "2026",
   "status": "Active Production",
   "classification": "🔒 Proprietary Enterprise IP",
   "platformType": "desktop",
   "ownership": "contributed",
   "contribution": {
     "mode": "contributor",
+    "startedFrom": "existing",
+    "myShare": "minor",
     "label": "Contributor",
-    "headline": "Contributor for Supercards Profile Integration (Frontend (@itc/profile-integration)); details pending.",
-    "scope": []
+    "team": "Proficient Information Systems",
+    "headline": "Contributed 2 commits to Profile Integration—aligning the external calendar connection page with the host shell's unified header and skeleton layout.",
+    "scope": [
+      "Removed duplicate inner page headings from the Google Calendar and external account connection view during the shell skeleton stream update",
+      "Merged layout alignment cleanly into the main development branch"
+    ]
+  },
+  "domainContext": {
+    "scopes": ["tenant-workspace"],
+    "dataDomains": ["integrations", "calendar", "user-profile"],
+    "invariants": [
+      "External account connections (such as Google Calendar for meeting organizers) render inside the host shell header without duplicate titles."
+    ]
   },
   "product": {
-    "summary": "Supercards Profile Integration module (Frontend (@itc/profile-integration))."
+    "summary": "User-level external integration settings page in Supercards for connecting Google Calendar and third-party accounts used by Meet N Sync."
   },
   "stack": [
     "Vue 3",
-    "Quasar 2"
+    "Quasar 2",
+    "TypeScript",
+    "Vite"
   ],
   "techStack": {
     "frontend": [
       "Vue 3",
-      "Quasar 2"
+      "Quasar 2",
+      "TypeScript",
+      "Vite"
     ],
     "backend": [],
     "database": [],
@@ -36,10 +55,10 @@
   },
   "improvements": [
     {
-      "area": "Profile Integration module (pending details)",
-      "before": "Baseline module state",
-      "after": "Contributions to be documented",
-      "how": "To be detailed from Supercards git history",
+      "area": "Host shell header and skeleton alignment",
+      "before": "Duplicate inner heading rendered below the host shell header",
+      "after": "Clean page chrome aligned with the unified shell header",
+      "how": "Removed the redundant heading during the cross-package skeleton stream update",
       "attribution": "personal"
     }
   ]

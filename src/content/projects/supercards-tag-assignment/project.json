@@ -1,34 +1,53 @@
 {
   "id": "supercards-tag-assignment",
   "title": "Tag Assignment",
-  "subtitle": "Permissioned tag user assignments via `user_tag_permission`",
-  "description": "Built / Primary Author on the Supercards Tag Assignment module (Frontend (@itc/tag-assignment) & Backend (itc/tag-assignment)). Detailed case study pending.",
+  "subtitle": "Permissioned user-to-tag access control and assignment management across Supercards.",
+  "description": "Built the permissioned Tag Assignment module in Legacy Supercards (later extracted into standalone frontend and backend packages) to let workspace admins grant and audit user access per tag and category.",
   "chip": "Supercards · Built / Primary Author",
   "order": 124,
   "featured": false,
   "lastUpdated": "2026-12-08",
+  "role": "Software Engineer · Proficient Information Systems",
+  "timeline": "2025 — 2026",
   "status": "Active Production",
   "classification": "🔒 Proprietary Enterprise IP",
   "platformType": "desktop",
   "ownership": "contributed",
   "contribution": {
-    "mode": "contributor",
+    "mode": "owner",
+    "startedFrom": "scratch",
+    "myShare": "lead",
     "label": "Built / Primary Author",
-    "headline": "Built / Primary Author for Supercards Tag Assignment (Frontend (@itc/tag-assignment) & Backend (itc/tag-assignment)); details pending.",
-    "scope": []
+    "team": "Proficient Information Systems",
+    "headline": "Built the original Tag Assignment permissions system in Legacy Supercards prior to its extraction into standalone frontend and backend packages.",
+    "scope": [
+      "Built user-to-tag permission assignment workflows so workspace admins can control which team members access specific tags",
+      "Integrated user selection and tag category lookups for bulk and individual permission updates",
+      "Connected frontend assignment UI with backend permission persistence scoped per tenant"
+    ]
+  },
+  "domainContext": {
+    "scopes": ["tenant-workspace"],
+    "dataDomains": ["tags", "permissions", "users"],
+    "invariants": [
+      "Tag permissions are scoped to the active tenant and restrict tag visibility and assignment to authorized users.",
+      "Changes to user tag permissions propagate immediately to downstream card, ticket, and filter views."
+    ]
   },
   "product": {
-    "summary": "Permissioned tag user assignments via `user_tag_permission`"
+    "summary": "Tag-level access control module in Supercards allowing administrators to assign users to specific tags and manage permissioned tag visibility across workspaces."
   },
   "stack": [
     "Vue 3",
     "Quasar 2",
+    "TypeScript",
     "Laravel"
   ],
   "techStack": {
     "frontend": [
       "Vue 3",
-      "Quasar 2"
+      "Quasar 2",
+      "TypeScript"
     ],
     "backend": [
       "Laravel"
@@ -36,14 +55,5 @@
     "database": [],
     "devops": [],
     "mobile_hardware": []
-  },
-  "improvements": [
-    {
-      "area": "Tag Assignment module (pending details)",
-      "before": "Baseline module state",
-      "after": "Contributions to be documented",
-      "how": "To be detailed from Supercards git history",
-      "attribution": "personal"
-    }
-  ]
+  }
 }

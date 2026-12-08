@@ -1,46 +1,63 @@
 {
   "id": "supercards-pennyperfect-incomestatement",
   "title": "PennyPerfect Income Statement",
-  "subtitle": "Supercards PennyPerfect Income Statement module (Frontend (@itc/pennyperfect-incomestatement)).",
-  "description": "Built / Primary Author on the Supercards PennyPerfect Income Statement module (Frontend (@itc/pennyperfect-incomestatement)). Detailed case study pending.",
+  "subtitle": "Multi-tenant Income Statement reporting UI with branch and date-range filters, revenue/expense breakdowns, and default-branch preferences.",
+  "description": "Created PennyPerfect's standalone Income Statement module from scratch (11 commits), delivering branch and date-range filtering, formatted income/expense breakdowns, loading skeletons, tenant-aware API interceptors, and saved default-branch preferences.",
   "chip": "Supercards · Built / Primary Author",
   "order": 94,
   "featured": false,
   "lastUpdated": "2026-12-08",
+  "role": "Software Engineer · Proficient Information Systems",
+  "timeline": "2026",
   "status": "Active Production",
   "classification": "🔒 Proprietary Enterprise IP",
   "platformType": "desktop",
   "ownership": "contributed",
   "contribution": {
-    "mode": "contributor",
+    "mode": "owner",
+    "startedFrom": "scratch",
+    "myShare": "lead",
     "label": "Built / Primary Author",
-    "headline": "Built / Primary Author for Supercards PennyPerfect Income Statement (Frontend (@itc/pennyperfect-incomestatement)); details pending.",
-    "scope": []
+    "team": "Proficient Information Systems",
+    "headline": "Created the PennyPerfect Income Statement package from scratch (11 commits)—building the reporting UI, Pinia store, tenant-scoped API service, loading skeletons, and default-branch preference handling.",
+    "scope": [
+      "Built the Income Statement reporting page with branch and date-range filters, income and expense account breakdowns, and formatted currency totals",
+      "Implemented the Pinia store and API service with authentication and tenant-ID request interceptors plus structured error handling",
+      "Added user-preference persistence for default branch selection and built skeleton loading wrappers for report fetches",
+      "Configured application plugin routing and menu discovery under the PennyPerfect accounting navigation"
+    ]
+  },
+  "domainContext": {
+    "scopes": ["tenant-accounting"],
+    "dataDomains": ["income-statement", "branches", "chart-of-accounts"],
+    "invariants": [
+      "Every income statement query is scoped by the active tenant ID and selected branch/date range.",
+      "User default-branch preferences are applied on load so multi-branch companies open directly to their primary branch."
+    ]
   },
   "product": {
-    "summary": "Supercards PennyPerfect Income Statement module (Frontend (@itc/pennyperfect-incomestatement))."
+    "summary": "Financial Income Statement reporting module in Supercards' PennyPerfect suite displaying revenue and expense breakdowns, branch and date-range filters, and formatted totals."
   },
   "stack": [
     "Vue 3",
-    "Quasar 2"
+    "Quasar 2",
+    "Pinia",
+    "TypeScript",
+    "Axios",
+    "Vite"
   ],
   "techStack": {
     "frontend": [
       "Vue 3",
-      "Quasar 2"
+      "Quasar 2",
+      "Pinia",
+      "TypeScript",
+      "Axios",
+      "Vite"
     ],
     "backend": [],
     "database": [],
     "devops": [],
     "mobile_hardware": []
-  },
-  "improvements": [
-    {
-      "area": "PennyPerfect Income Statement module (pending details)",
-      "before": "Baseline module state",
-      "after": "Contributions to be documented",
-      "how": "To be detailed from Supercards git history",
-      "attribution": "personal"
-    }
-  ]
+  }
 }

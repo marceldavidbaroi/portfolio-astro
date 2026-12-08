@@ -1,33 +1,61 @@
 {
   "id": "supercards-pennyperfect-transactions",
   "title": "Pennyperfect Transactions",
-  "subtitle": "Journal entries and transactions UI",
-  "description": "Built / Primary Author on the Supercards Pennyperfect Transactions module (Frontend (@itc/pennyperfect-transactions)). Detailed case study pending.",
+  "subtitle": "Multi-tenant accounting transactions and journal-entry workspace with net/gross tax modes, bulk import/export, and printable previews.",
+  "description": "Led development of PennyPerfect's core Transactions module (61/117 commits, top contributor)—delivering net/gross tax pricing modes, journal entry editing with attachments, Excel/CSV import-export, opening/closing balance summaries, and tenant-safe error recovery.",
   "chip": "Supercards · Built / Primary Author",
   "order": 100,
   "featured": false,
   "lastUpdated": "2026-12-08",
+  "role": "Software Engineer · Proficient Information Systems",
+  "timeline": "2025 — 2026",
   "status": "Active Production",
   "classification": "🔒 Proprietary Enterprise IP",
   "platformType": "desktop",
   "ownership": "contributed",
   "contribution": {
     "mode": "contributor",
-    "label": "Built / Primary Author",
-    "headline": "Built / Primary Author for Supercards Pennyperfect Transactions (Frontend (@itc/pennyperfect-transactions)); details pending.",
-    "scope": []
+    "startedFrom": "existing",
+    "myShare": "lead",
+    "label": "Top Contributor (61 Commits)",
+    "team": "Proficient Information Systems",
+    "headline": "Top contributor on PennyPerfect Transactions (61/117 commits)—driving tax pricing modes, journal editing, bulk import/export, print previews, and tenant-safe state recovery.",
+    "scope": [
+      "Implemented net and gross amount calculations driven by sales tax pricing modes across transaction creation and ledger views",
+      "Built full journal-entry editing with prefilled data, attachment management, delete confirmation dialogs, and persisted default-branch preferences",
+      "Added Excel and CSV bulk import/export dialogs with downloadable sample templates and opening/closing balance summaries",
+      "Built print-ready transaction preview pages with account-based debit/credit color coding, dynamic tenant/branch headers, and loading skeletons",
+      "Added tenant-ID API interceptors, reactive tenant-switch refetching, and statement/general-ledger clearing on load errors"
+    ]
+  },
+  "domainContext": {
+    "scopes": ["tenant-accounting"],
+    "dataDomains": ["transactions", "journal-entries", "general-ledger", "sales-tax", "attachments"],
+    "invariants": [
+      "Failed ledger or statement fetches clear displayed balances and notify the user so stale financial figures never persist.",
+      "Switching the active tenant triggers fresh initial data fetches and updates all Axios auth and tenant headers.",
+      "Journal entries enforce single-line deletion guards and compute net or gross line totals according to the active tax pricing mode."
+    ]
   },
   "product": {
-    "summary": "Journal entries and transactions UI"
+    "summary": "Core accounting transactions and journal-entry module in Supercards' PennyPerfect suite supporting income/expense and journal workflows, tax-mode calculations, bulk Excel/CSV import/export, attachments, and printable previews."
   },
   "stack": [
     "Vue 3",
-    "Quasar 2"
+    "Quasar 2",
+    "Pinia",
+    "Vue Router",
+    "TypeScript",
+    "Axios"
   ],
   "techStack": {
     "frontend": [
       "Vue 3",
-      "Quasar 2"
+      "Quasar 2",
+      "Pinia",
+      "Vue Router",
+      "TypeScript",
+      "Axios"
     ],
     "backend": [],
     "database": [],
@@ -36,10 +64,10 @@
   },
   "improvements": [
     {
-      "area": "Pennyperfect Transactions module (pending details)",
-      "before": "Baseline module state",
-      "after": "Contributions to be documented",
-      "how": "To be detailed from Supercards git history",
+      "area": "Tax pricing modes, journal editing, bulk import/export, and ledger error recovery",
+      "before": "No net/gross tax-mode switching, no journal editing or Excel/CSV import, and stale ledger balances on errors",
+      "after": "Net/gross tax pricing support, full journal editing with attachments, Excel/CSV import-export, and automatic ledger clearing on errors",
+      "how": "Implemented tax-mode amount calculations, journal prefill/save flows, import/export dialogs, print previews, and tenant-change watchers",
       "attribution": "personal"
     }
   ]

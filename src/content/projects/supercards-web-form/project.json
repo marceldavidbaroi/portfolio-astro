@@ -1,46 +1,61 @@
 {
   "id": "supercards-web-form",
   "title": "Web Form",
-  "subtitle": "Google Forms–style form builder (canvas, editor, preview, themes) — pairs with `@itc/custom-fields`",
-  "description": "Built / Primary Author on the Supercards Web Form module (Frontend (@itc/web-form)). Detailed case study pending.",
+  "subtitle": "Google Forms-style visual form builder with multi-page sections, themes, banner cropping, live preview, and file uploads.",
+  "description": "Created and led Supercards' Google Forms-style Web Form builder (10/17 commits, top contributor)—delivering a multi-page question canvas, theme and banner-crop customization, file-upload fields, auto-save, and unit-tested field contract helpers.",
   "chip": "Supercards · Built / Primary Author",
   "order": 144,
   "featured": false,
   "lastUpdated": "2026-12-08",
+  "role": "Software Engineer · Proficient Information Systems",
+  "timeline": "2026",
   "status": "Active Production",
   "classification": "🔒 Proprietary Enterprise IP",
   "platformType": "desktop",
   "ownership": "contributed",
   "contribution": {
-    "mode": "contributor",
-    "label": "Built / Primary Author",
-    "headline": "Built / Primary Author for Supercards Web Form (Frontend (@itc/web-form)); details pending.",
-    "scope": []
+    "mode": "owner",
+    "startedFrom": "scratch",
+    "myShare": "lead",
+    "label": "Creator & Top Contributor (10 Commits)",
+    "team": "Proficient Information Systems",
+    "headline": "Created and led the Web Form builder package (10/17 commits)—delivering a full Google Forms-style canvas, question editors, theming, banner cropping, and visitor preview for Service Desk and dynamic forms.",
+    "scope": [
+      "Built the visual form canvas, floating question toolbar, mobile action button, multi-page section grouping, and delete-undo workflow",
+      "Implemented specialized question editors (choice options, grids, linear scales, ratings, and file uploads) paired with visitor-facing field rendering",
+      "Added theme selection, banner image upload with interactive aspect-ratio cropping, live preview panels, and branding footers",
+      "Integrated Service Desk auto-save, contract-field email enforcement, and unit-tested field/file-upload validation utilities"
+    ]
+  },
+  "domainContext": {
+    "scopes": ["workspace-ui", "service-desk", "public-intake"],
+    "dataDomains": ["forms", "custom-fields", "service-desk", "attachments"],
+    "invariants": [
+      "Contract-field helpers ensure required requester fields (such as email) remain enforced and protected from accidental removal.",
+      "Section dividers split flat field arrays into multi-page visitor experiences without changing underlying field storage."
+    ]
   },
   "product": {
-    "summary": "Google Forms–style form builder (canvas, editor, preview, themes) — pairs with `@itc/custom-fields`"
+    "summary": "Google Forms-style visual form builder and visitor preview package in Supercards supporting multi-page sections, rich question types, file uploads, custom themes, and banner cropping."
   },
   "stack": [
     "Vue 3",
-    "Quasar 2"
+    "Quasar 2",
+    "TypeScript",
+    "Vitest",
+    "Vite"
   ],
   "techStack": {
     "frontend": [
       "Vue 3",
-      "Quasar 2"
+      "Quasar 2",
+      "TypeScript",
+      "Vitest",
+      "Vite"
     ],
     "backend": [],
     "database": [],
     "devops": [],
     "mobile_hardware": []
-  },
-  "improvements": [
-    {
-      "area": "Web Form module (pending details)",
-      "before": "Baseline module state",
-      "after": "Contributions to be documented",
-      "how": "To be detailed from Supercards git history",
-      "attribution": "personal"
-    }
-  ]
+  }
 }

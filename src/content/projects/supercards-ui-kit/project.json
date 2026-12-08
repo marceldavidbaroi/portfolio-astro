@@ -1,33 +1,54 @@
 {
   "id": "supercards-ui-kit",
   "title": "UI Kit",
-  "subtitle": "Canonical ui-kit — generic presentational Vue 3 + Quasar components in `src/modules/<name>/`; legacy `@itc/*` kit packages are compat re-export shims",
-  "description": "Built / Primary Author on the Supercards UI Kit module (Frontend (@itc/ui-kit)). Detailed case study pending.",
+  "subtitle": "Canonical Supercards design-system package housing shared Vue 3 and Quasar components, design tokens, and module styles.",
+  "description": "Extended Supercards' canonical UI Kit design system across 6 commits by creating reusable folder-tab and navigation-tab components, refining dialogue action chrome, and polishing load-more and tab alignment for Service Desk.",
   "chip": "Supercards · Built / Primary Author",
   "order": 138,
   "featured": false,
   "lastUpdated": "2026-12-08",
+  "role": "Software Engineer · Proficient Information Systems",
+  "timeline": "2026",
   "status": "Active Production",
   "classification": "🔒 Proprietary Enterprise IP",
   "platformType": "desktop",
   "ownership": "contributed",
   "contribution": {
     "mode": "contributor",
+    "startedFrom": "existing",
+    "myShare": "major",
     "label": "Built / Primary Author",
-    "headline": "Built / Primary Author for Supercards UI Kit (Frontend (@itc/ui-kit)); details pending.",
-    "scope": []
+    "team": "Proficient Information Systems",
+    "headline": "Contributed 6 commits to Supercards' canonical UI Kit—introducing shared folder-tab and navigation-tab chrome, dialogue action styling, and load-more UI polish.",
+    "scope": [
+      "Designed and built reusable folder-tab and navigation-tab components with dedicated stylesheet rules for Service Desk and host workspaces",
+      "Added shared dialogue action-chrome helpers to unify modal footer button styling across dependent packages",
+      "Refined load-more button presentation and folder-tab alignment for the Service Desk configuration shell and v2 inbox"
+    ]
+  },
+  "domainContext": {
+    "scopes": ["design-system"],
+    "dataDomains": ["ui-kit", "design-tokens", "navigation-chrome"],
+    "invariants": [
+      "All generic presentational widgets live in the canonical UI Kit while legacy individual packages act as compatibility re-export shims.",
+      "Brand colors and surface styling are driven by shared CSS design tokens rather than hardcoded per-component hex values."
+    ]
   },
   "product": {
-    "summary": "Canonical ui-kit — generic presentational Vue 3 + Quasar components in `src/modules/<name>/`; legacy `@itc/*` kit packages are compat re-export shims"
+    "summary": "Canonical Supercards UI Kit package providing domain-free Vue 3 and Quasar components, CSS design tokens, and subpath module exports for tables, dialogs, tabs, chips, uploaders, and previews."
   },
   "stack": [
     "Vue 3",
-    "Quasar 2"
+    "Quasar 2",
+    "TypeScript",
+    "Vite"
   ],
   "techStack": {
     "frontend": [
       "Vue 3",
-      "Quasar 2"
+      "Quasar 2",
+      "TypeScript",
+      "Vite"
     ],
     "backend": [],
     "database": [],
@@ -36,10 +57,10 @@
   },
   "improvements": [
     {
-      "area": "UI Kit module (pending details)",
-      "before": "Baseline module state",
-      "after": "Contributions to be documented",
-      "how": "To be detailed from Supercards git history",
+      "area": "Shared tab navigation chrome and load-more/dialogue polish",
+      "before": "Custom per-app tab bars and inconsistent modal/load-more styling across Service Desk views",
+      "after": "Reusable folder-tab and navigation-tab components with unified dialogue chrome and load-more styling",
+      "how": "Built canonical tab modules in UI Kit, added dialogue action-chrome helpers, and rolled them out to Service Desk and host views",
       "attribution": "personal"
     }
   ]

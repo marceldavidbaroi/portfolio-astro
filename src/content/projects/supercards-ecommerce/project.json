@@ -1,48 +1,65 @@
 {
   "id": "supercards-ecommerce",
   "title": "Ecommerce",
-  "subtitle": "E-commerce — products, stores, categories, approval, SEO",
-  "description": "Contributor on the Supercards Ecommerce module (Frontend (@itc/ecommerce) & Backend (itc/ecommerce)). Detailed case study pending.",
+  "subtitle": "E-commerce admin workspace for products, stores, categories, seller requests, and orders.",
+  "description": "Linked Supercards' E-Commerce admin package to local workspace tag-management development during cross-package tag-chooser catalog caching and saved-views integration.",
   "chip": "Supercards · Contributor",
   "order": 46,
   "featured": false,
   "lastUpdated": "2026-12-08",
+  "role": "Software Engineer · Proficient Information Systems",
+  "timeline": "2026",
   "status": "Active Production",
   "classification": "🔒 Proprietary Enterprise IP",
   "platformType": "desktop",
   "ownership": "contributed",
   "contribution": {
     "mode": "contributor",
+    "startedFrom": "existing",
+    "myShare": "minor",
     "label": "Contributor",
-    "headline": "Contributor for Supercards Ecommerce (Frontend (@itc/ecommerce) & Backend (itc/ecommerce)); details pending.",
-    "scope": []
+    "team": "Proficient Information Systems",
+    "headline": "Contributed 1 commit to the E-Commerce frontend package—wiring the workspace tag-management dependency for cross-package tag-chooser catalog caching and saved-views testing.",
+    "scope": [
+      "Switched the E-Commerce package's tag-management dependency to workspace linking during tag-chooser catalog cache and saved-views store integration",
+      "Verified E-Commerce product and category workflows against live local changes in the shared tag-management library"
+    ]
+  },
+  "domainContext": {
+    "scopes": ["tenant-workspace"],
+    "dataDomains": ["products", "categories", "orders", "tags"],
+    "invariants": [
+      "E-Commerce catalog and category screens consume the shared tag-management package for tag assignment and filtering.",
+      "Workspace dependency linking allows cross-package changes in tag caching to be tested end-to-end before publishing registry versions."
+    ]
   },
   "product": {
-    "summary": "E-commerce — products, stores, categories, approval, SEO"
+    "summary": "Merchant and marketplace administration module in Supercards covering product catalogs, categories, seller applications, orders, contacts, and store configuration."
   },
   "stack": [
     "Vue 3",
     "Quasar 2",
-    "Laravel"
+    "TypeScript",
+    "Vite"
   ],
   "techStack": {
     "frontend": [
       "Vue 3",
-      "Quasar 2"
+      "Quasar 2",
+      "TypeScript",
+      "Vite"
     ],
-    "backend": [
-      "Laravel"
-    ],
+    "backend": [],
     "database": [],
     "devops": [],
     "mobile_hardware": []
   },
   "improvements": [
     {
-      "area": "Ecommerce module (pending details)",
-      "before": "Baseline module state",
-      "after": "Contributions to be documented",
-      "how": "To be detailed from Supercards git history",
+      "area": "Cross-package tag-chooser cache integration",
+      "before": "Pinned to a static registry version of the tag-management dependency during feature development",
+      "after": "Linked to the local workspace tag-management package for integrated catalog-cache testing",
+      "how": "Updated the package dependency reference to workspace linking on the tag-chooser cache feature branch",
       "attribution": "personal"
     }
   ]

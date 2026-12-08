@@ -1,46 +1,58 @@
 {
   "id": "supercards-tag-chooser-rich-dropdown",
   "title": "Tag Chooser Rich Dropdown",
-  "subtitle": "Rich tag chooser dropdown",
-  "description": "Built / Primary Author on the Supercards Tag Chooser Rich Dropdown module (Frontend (@itc/tag-chooser-rich-dropdown)). Detailed case study pending.",
+  "subtitle": "Rich tag-selection dropdown with colored chips, tag media avatars, archive filtering, and stable sorting.",
+  "description": "Created Supercards' Tag Chooser Rich Dropdown package from scratch (5 author commits)—delivering single- and multi-select tag dropdowns with colored chips, media avatars, archived-tag filtering, and stable option sorting.",
   "chip": "Supercards · Built / Primary Author",
   "order": 128,
   "featured": false,
   "lastUpdated": "2026-12-08",
+  "role": "Software Engineer · Proficient Information Systems",
+  "timeline": "2026",
   "status": "Active Production",
   "classification": "🔒 Proprietary Enterprise IP",
   "platformType": "desktop",
   "ownership": "contributed",
   "contribution": {
-    "mode": "contributor",
+    "mode": "owner",
+    "startedFrom": "scratch",
+    "myShare": "lead",
     "label": "Built / Primary Author",
-    "headline": "Built / Primary Author for Supercards Tag Chooser Rich Dropdown (Frontend (@itc/tag-chooser-rich-dropdown)); details pending.",
-    "scope": []
+    "team": "Proficient Information Systems",
+    "headline": "Created the Tag Chooser Rich Dropdown package from scratch (5 commits)—giving DocStash, marketplace, and form hosts a visual chip-and-avatar tag dropdown.",
+    "scope": [
+      "Built the rich tag dropdown supporting single- and multi-select modes, colored tag chips, and optional avatars from tag media",
+      "Added automatic archived-tag filtering, optional stable sorting, and customizable avatar/color resolver hooks",
+      "Exposed full select passthrough options, required-field validation, and select/clear event payloads alongside package documentation"
+    ]
+  },
+  "domainContext": {
+    "scopes": ["workspace-ui"],
+    "dataDomains": ["tags", "docstash", "ecommerce"],
+    "invariants": [
+      "Archived tags are excluded by default so deprecated categories cannot be assigned to new records.",
+      "The dropdown operates on host-supplied tag options without coupling to backend API calls."
+    ]
   },
   "product": {
-    "summary": "Rich tag chooser dropdown"
+    "summary": "Rich Quasar select-based tag dropdown in Supercards displaying colored chips, tag media avatars, and archive-filtered options for DocStash, marketplace, and form workflows."
   },
   "stack": [
     "Vue 3",
-    "Quasar 2"
+    "Quasar 2",
+    "TypeScript",
+    "Vite"
   ],
   "techStack": {
     "frontend": [
       "Vue 3",
-      "Quasar 2"
+      "Quasar 2",
+      "TypeScript",
+      "Vite"
     ],
     "backend": [],
     "database": [],
     "devops": [],
     "mobile_hardware": []
-  },
-  "improvements": [
-    {
-      "area": "Tag Chooser Rich Dropdown module (pending details)",
-      "before": "Baseline module state",
-      "after": "Contributions to be documented",
-      "how": "To be detailed from Supercards git history",
-      "attribution": "personal"
-    }
-  ]
+  }
 }

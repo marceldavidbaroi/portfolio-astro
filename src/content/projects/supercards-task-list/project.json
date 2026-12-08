@@ -1,46 +1,59 @@
 {
   "id": "supercards-task-list",
   "title": "Task List",
-  "subtitle": "Task list UI",
-  "description": "Built / Primary Author on the Supercards Task List module (Frontend (@itc/task-list)). Detailed case study pending.",
+  "subtitle": "Reusable task-list composite with collapsible grouped sections, leading avatars, star toggles, inline chip dropdowns, and time-estimate editing.",
+  "description": "Created and led Supercards' reusable Task List component (30/59 commits, top contributor)—refactoring an initial task-list page into a domain-free composite supporting collapsible sections, per-row star toggles, dark/light tag colors, inline time estimates, and skeleton loading.",
   "chip": "Supercards · Built / Primary Author",
   "order": 131,
   "featured": false,
   "lastUpdated": "2026-12-08",
+  "role": "Software Engineer · Proficient Information Systems",
+  "timeline": "2026",
   "status": "Active Production",
   "classification": "🔒 Proprietary Enterprise IP",
   "platformType": "desktop",
   "ownership": "contributed",
   "contribution": {
-    "mode": "contributor",
-    "label": "Built / Primary Author",
-    "headline": "Built / Primary Author for Supercards Task List (Frontend (@itc/task-list)); details pending.",
-    "scope": []
+    "mode": "owner",
+    "startedFrom": "scratch",
+    "myShare": "lead",
+    "label": "Creator & Top Contributor (30 Commits)",
+    "team": "Proficient Information Systems",
+    "headline": "Created and led the Task List package (30/59 commits)—delivering a reusable, presentational task-row composite with grouped sections, star toggles, chip dropdowns, time estimates, and skeleton states.",
+    "scope": [
+      "Initialized the Task List package and refactored it into a reusable, presentational composite decoupled from backend APIs and stores",
+      "Added collapsible grouped sections, creator/assignee leading avatars, per-row star toggles, configurable row dividers, and bright/dark-mode tag colors",
+      "Implemented inline time-estimate display with an editing dialog alongside skeleton loading states and dynamic row styling",
+      "Resolved TypeScript and library build issues for downstream card and ticket consumers"
+    ]
+  },
+  "domainContext": {
+    "scopes": ["workspace-ui"],
+    "dataDomains": ["tasks", "cards", "tags"],
+    "invariants": [
+      "The task list is purely presentational: hosts map domain records into list items and handle all API mutations on emitted row, star, and chip events.",
+      "Tag chip styling supports both light and dark mode palettes without per-host CSS overrides."
+    ]
   },
   "product": {
-    "summary": "Task list UI"
+    "summary": "Reusable task-list UI component in Supercards rendering collapsible task sections, leading avatars, star toggles, inline chip dropdowns, time estimates, and loading skeletons."
   },
   "stack": [
     "Vue 3",
-    "Quasar 2"
+    "Quasar 2",
+    "TypeScript",
+    "Vite"
   ],
   "techStack": {
     "frontend": [
       "Vue 3",
-      "Quasar 2"
+      "Quasar 2",
+      "TypeScript",
+      "Vite"
     ],
     "backend": [],
     "database": [],
     "devops": [],
     "mobile_hardware": []
-  },
-  "improvements": [
-    {
-      "area": "Task List module (pending details)",
-      "before": "Baseline module state",
-      "after": "Contributions to be documented",
-      "how": "To be detailed from Supercards git history",
-      "attribution": "personal"
-    }
-  ]
+  }
 }

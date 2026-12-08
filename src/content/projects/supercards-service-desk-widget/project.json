@@ -1,46 +1,61 @@
 {
   "id": "supercards-service-desk-widget",
   "title": "Service Desk Widget",
-  "subtitle": "Supercards Service Desk Widget module (Frontend (@itc/service-desk-widget)).",
-  "description": "Built / Primary Author on the Supercards Service Desk Widget module (Frontend (@itc/service-desk-widget)). Detailed case study pending.",
+  "subtitle": "Embeddable in-app Help lifebuoy, slide-out support ticket drawer with diagnostics capture, and member Support portal.",
+  "description": "Created Supercards' embeddable Service Desk Widget from scratch (54/64 commits)—delivering a header lifebuoy trigger, slide-out ticket panel with screenshot/diagnostics capture, member self-service portal, and cross-environment ticket routing.",
   "chip": "Supercards · Built / Primary Author",
   "order": 117,
   "featured": false,
   "lastUpdated": "2026-12-08",
+  "role": "Software Engineer · Proficient Information Systems",
+  "timeline": "2026",
   "status": "Active Production",
   "classification": "🔒 Proprietary Enterprise IP",
   "platformType": "desktop",
   "ownership": "contributed",
   "contribution": {
-    "mode": "contributor",
-    "label": "Built / Primary Author",
-    "headline": "Built / Primary Author for Supercards Service Desk Widget (Frontend (@itc/service-desk-widget)); details pending.",
-    "scope": []
+    "mode": "owner",
+    "startedFrom": "scratch",
+    "myShare": "lead",
+    "label": "Creator & Primary Author (54 Commits)",
+    "team": "Proficient Information Systems",
+    "headline": "Created and led the Service Desk Widget package (54/64 commits)—enabling any Quasar host app to embed in-app support filing, diagnostics capture, and a member ticket portal.",
+    "scope": [
+      "Built the global header lifebuoy trigger and slide-out in-app ticket panel with draft persistence, attachments, and annotated screenshot/diagnostics capture",
+      "Created the member self-service Support portal with personal ticket list, comment threads, and embedded operating manual access",
+      "Implemented cross-environment support ticket destination selection and attachment proxying for external and internal host apps",
+      "Authored complete host integration documentation covering registry setup, origin allowlists, request headers, and layout mounts"
+    ]
+  },
+  "domainContext": {
+    "scopes": ["tenant-support", "embeddable-widget"],
+    "dataDomains": ["tickets", "diagnostics", "attachments", "widget-apps"],
+    "invariants": [
+      "Every authenticated widget request identifies its host application and origin so the backend routes tickets to the registered support stream.",
+      "End-user member portals and slide-out drawers isolate access to the signed-in user's own tickets and permitted cross-environment destinations."
+    ]
   },
   "product": {
-    "summary": "Supercards Service Desk Widget module (Frontend (@itc/service-desk-widget))."
+    "summary": "Embeddable in-app Help widget and member Support portal in Supercards providing a header lifebuoy button, slide-out ticket composer with host diagnostics capture, and self-service ticket tracking."
   },
   "stack": [
     "Vue 3",
-    "Quasar 2"
+    "Quasar 2",
+    "Vue Router",
+    "TypeScript",
+    "Axios"
   ],
   "techStack": {
     "frontend": [
       "Vue 3",
-      "Quasar 2"
+      "Quasar 2",
+      "Vue Router",
+      "TypeScript",
+      "Axios"
     ],
     "backend": [],
     "database": [],
     "devops": [],
     "mobile_hardware": []
-  },
-  "improvements": [
-    {
-      "area": "Service Desk Widget module (pending details)",
-      "before": "Baseline module state",
-      "after": "Contributions to be documented",
-      "how": "To be detailed from Supercards git history",
-      "attribution": "personal"
-    }
-  ]
+  }
 }

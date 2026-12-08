@@ -1,46 +1,58 @@
 {
   "id": "supercards-tag-chooser-menu",
   "title": "Tag Chooser Menu",
-  "subtitle": "Tag chooser menu",
-  "description": "Built / Primary Author on the Supercards Tag Chooser Menu module (Frontend (@itc/tag-chooser-menu)). Detailed case study pending.",
+  "subtitle": "Inline popup-edit tag picker with selected tag chips, searchable option list, and custom key/label mappers.",
+  "description": "Created Supercards' lightweight Tag Chooser Menu package from scratch (6 author commits)—delivering an inline popup-edit tag selector with removable chips, duplicate-filtering options, and flexible data mappers for forms and tables.",
   "chip": "Supercards · Built / Primary Author",
   "order": 126,
   "featured": false,
   "lastUpdated": "2026-12-08",
+  "role": "Software Engineer · Proficient Information Systems",
+  "timeline": "2026",
   "status": "Active Production",
   "classification": "🔒 Proprietary Enterprise IP",
   "platformType": "desktop",
   "ownership": "contributed",
   "contribution": {
-    "mode": "contributor",
+    "mode": "owner",
+    "startedFrom": "scratch",
+    "myShare": "lead",
     "label": "Built / Primary Author",
-    "headline": "Built / Primary Author for Supercards Tag Chooser Menu (Frontend (@itc/tag-chooser-menu)); details pending.",
-    "scope": []
+    "team": "Proficient Information Systems",
+    "headline": "Created the Tag Chooser Menu package from scratch (6 commits)—giving forms and tables a compact inline tag-selection popup without requiring a full modal dialog.",
+    "scope": [
+      "Built the inline popup-edit tag selector displaying selected tag chips above a searchable option list",
+      "Added configurable key and label mappers plus an option to hide already-selected tags from the dropdown list",
+      "Refactored the popup-edit architecture, resolved selection-event edge cases, and authored usage documentation"
+    ]
+  },
+  "domainContext": {
+    "scopes": ["workspace-ui"],
+    "dataDomains": ["tags", "forms", "tables"],
+    "invariants": [
+      "The menu is domain-free and delegates tag persistence to the host via select and remove events.",
+      "Custom key and label mappers allow hosts to bind arbitrary tag shapes without transforming data upfront."
+    ]
   },
   "product": {
-    "summary": "Tag chooser menu"
+    "summary": "Compact inline popup-edit tag picker in Supercards used in forms and tables to select and remove tags via chips without opening a full modal dialog."
   },
   "stack": [
     "Vue 3",
-    "Quasar 2"
+    "Quasar 2",
+    "TypeScript",
+    "Vite"
   ],
   "techStack": {
     "frontend": [
       "Vue 3",
-      "Quasar 2"
+      "Quasar 2",
+      "TypeScript",
+      "Vite"
     ],
     "backend": [],
     "database": [],
     "devops": [],
     "mobile_hardware": []
-  },
-  "improvements": [
-    {
-      "area": "Tag Chooser Menu module (pending details)",
-      "before": "Baseline module state",
-      "after": "Contributions to be documented",
-      "how": "To be detailed from Supercards git history",
-      "attribution": "personal"
-    }
-  ]
+  }
 }

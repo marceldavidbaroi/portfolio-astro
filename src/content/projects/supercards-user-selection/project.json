@@ -1,33 +1,57 @@
 {
   "id": "supercards-user-selection",
   "title": "User Selection",
-  "subtitle": "Global user selection dropdown for tenant users",
-  "description": "Built / Primary Author on the Supercards User Selection module (Frontend (@itc/user-selection)). Detailed case study pending.",
+  "subtitle": "Searchable multi-select tenant user picker with chip display, menu-only mode, and avatar resolution.",
+  "description": "Enhanced Supercards' shared User Selection dropdown across 9 commits by supporting Service Desk permission and stream member flows, restoring missing user avatars on assignee chips, and fixing task-list user filter UX.",
   "chip": "Supercards · Built / Primary Author",
   "order": 141,
   "featured": false,
   "lastUpdated": "2026-12-08",
+  "role": "Software Engineer · Proficient Information Systems",
+  "timeline": "2026",
   "status": "Active Production",
   "classification": "🔒 Proprietary Enterprise IP",
   "platformType": "desktop",
   "ownership": "contributed",
   "contribution": {
     "mode": "contributor",
+    "startedFrom": "existing",
+    "myShare": "major",
     "label": "Built / Primary Author",
-    "headline": "Built / Primary Author for Supercards User Selection (Frontend (@itc/user-selection)); details pending.",
-    "scope": []
+    "team": "Proficient Information Systems",
+    "headline": "Contributed 9 commits to User Selection—extending member-picker behavior for Service Desk permissions and stream defaults, restoring user avatars, and fixing task-list filter dropdown UX.",
+    "scope": [
+      "Extended user dropdown behavior for Service Desk permission checks and stream member defaults",
+      "Fixed task-list user filter selection and dropdown item rendering issues",
+      "Restored user avatars on assignee chips and profile photos via unified avatar URL resolution",
+      "Updated user selection types for web-form workflows and resolved TypeScript 6 build configuration issues"
+    ]
+  },
+  "domainContext": {
+    "scopes": ["tenant-workspace"],
+    "dataDomains": ["users", "memberships", "service-desk", "tasks"],
+    "invariants": [
+      "Tenant user lists are scoped to the active tenant context and exclude unauthorized or blocked members.",
+      "Assign and unassign events emit selected user IDs and objects so parent hosts own persistence."
+    ]
   },
   "product": {
-    "summary": "Global user selection dropdown for tenant users"
+    "summary": "Reusable tenant user picker in Supercards offering searchable single- and multi-select dropdowns, chip display, menu-only assignment mode, and automatic tenant user loading."
   },
   "stack": [
     "Vue 3",
-    "Quasar 2"
+    "Quasar 2",
+    "Pinia",
+    "TypeScript",
+    "Vite"
   ],
   "techStack": {
     "frontend": [
       "Vue 3",
-      "Quasar 2"
+      "Quasar 2",
+      "Pinia",
+      "TypeScript",
+      "Vite"
     ],
     "backend": [],
     "database": [],
@@ -36,10 +60,10 @@
   },
   "improvements": [
     {
-      "area": "User Selection module (pending details)",
-      "before": "Baseline module state",
-      "after": "Contributions to be documented",
-      "how": "To be detailed from Supercards git history",
+      "area": "User filter UX, avatar resolution, and Service Desk member support",
+      "before": "Broken user filter interactions, missing assignee chip avatars, and no Service Desk stream/permission member modes",
+      "after": "Reliable task-list user filtering, restored profile avatars, and Service Desk permission/stream member support",
+      "how": "Updated dropdown filtering and item rendering, fixed avatar URL resolution, and added Service Desk member configuration",
       "attribution": "personal"
     }
   ]

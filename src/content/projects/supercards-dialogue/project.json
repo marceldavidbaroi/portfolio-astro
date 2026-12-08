@@ -1,33 +1,56 @@
 {
   "id": "supercards-dialogue",
   "title": "Dialogue",
-  "subtitle": "Reusable modal/dialog component (compat shim → `@itc/ui-kit`)",
-  "description": "Contributor on the Supercards Dialogue module (Frontend (@itc/dialogue)). Detailed case study pending.",
+  "subtitle": "Shared modal, confirmation dialog, and layered popup-stacking system for Supercards applications.",
+  "description": "Hardened Supercards' shared modal and confirmation dialog package across 13 commits—solving nested z-index stacking collisions, restoring scrollable dropdowns inside modals, and unifying responsive modal headers, scrollable bodies, and footer action buttons.",
   "chip": "Supercards · Contributor",
   "order": 41,
   "featured": false,
   "lastUpdated": "2026-12-08",
+  "role": "Software Engineer · Proficient Information Systems",
+  "timeline": "2026",
   "status": "Active Production",
   "classification": "🔒 Proprietary Enterprise IP",
   "platformType": "desktop",
   "ownership": "contributed",
   "contribution": {
     "mode": "contributor",
+    "startedFrom": "existing",
+    "myShare": "major",
     "label": "Contributor",
-    "headline": "Contributor for Supercards Dialogue (Frontend (@itc/dialogue)); details pending.",
-    "scope": []
+    "team": "Proficient Information Systems",
+    "headline": "Contributed 13 commits to the Dialogue package—resolving nested dialog and dropdown z-index collisions, restoring select menu scrolling inside modals, and unifying modal layout and footer button styling.",
+    "scope": [
+      "Engineered coordinated z-index stacking for nested modals, entry-timer dropdowns, global search overlays, and select menus opened from within dialogs",
+      "Restored scrollable dropdown menus inside tag-filter and confirmation dialogs without clipping",
+      "Redesigned modal card layout with viewport-capped flex sizing, scrollable body regions, and unified footer action button styling across slotted and default actions",
+      "Resolved TypeScript build configuration issues and published package releases across workspace consumers"
+    ]
+  },
+  "domainContext": {
+    "scopes": ["ui-primitives", "app-shell"],
+    "dataDomains": ["modals", "confirmations", "overlay-stacking"],
+    "invariants": [
+      "Nested popups, select menus, and search overlays opened inside an active modal always layer above the parent dialog backdrop.",
+      "Modal bodies scroll independently within a 90vh viewport cap so headers and footer actions remain pinned.",
+      "Dropdown menus inside filter and confirmation dialogs preserve native scroll behavior across desktop and touch devices."
+    ]
   },
   "product": {
-    "summary": "Reusable modal/dialog component (compat shim → `@itc/ui-kit`)"
+    "summary": "Core modal and confirmation dialog library shared across Supercards feature packages, providing consistent header/body/footer chrome and conflict-free overlay stacking."
   },
   "stack": [
     "Vue 3",
-    "Quasar 2"
+    "Quasar 2",
+    "TypeScript",
+    "Vite"
   ],
   "techStack": {
     "frontend": [
       "Vue 3",
-      "Quasar 2"
+      "Quasar 2",
+      "TypeScript",
+      "Vite"
     ],
     "backend": [],
     "database": [],
@@ -36,10 +59,10 @@
   },
   "improvements": [
     {
-      "area": "Dialogue module (pending details)",
-      "before": "Baseline module state",
-      "after": "Contributions to be documented",
-      "how": "To be detailed from Supercards git history",
+      "area": "Layered dialog z-index stacking and modal scroll UX",
+      "before": "Dropdowns, timer menus, and global search overlays rendered behind active modals or lost scrollability inside filter dialogs",
+      "after": "Coordinated z-index stacking across nested overlays, restored scrollable select menus, and pinned modal headers/footers with independent body scrolling",
+      "how": "Added shared dialog-stack CSS rules, select-menu stacking coordination, and flex-column viewport constraints",
       "attribution": "personal"
     }
   ]

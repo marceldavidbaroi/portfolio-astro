@@ -1,33 +1,56 @@
 {
   "id": "supercards-content-loader",
   "title": "Content Loader",
-  "subtitle": "Content loading overlay",
-  "description": "Contributor on the Supercards Content Loader module (Frontend (@itc/content-loader)). Detailed case study pending.",
+  "subtitle": "Slot-based content loading overlay with configurable spinners and enter/leave transitions for Supercards.",
+  "description": "Created the initial Supercards Content Loader package across 2 foundational commits, delivering a slot-based loading overlay with 22 Quasar spinner presets, customizable enter/leave transitions, and peer-only runtime packaging.",
   "chip": "Supercards · Contributor",
   "order": 27,
   "featured": false,
   "lastUpdated": "2026-12-08",
+  "role": "Software Engineer · Proficient Information Systems",
+  "timeline": "2025 — 2026",
   "status": "Active Production",
   "classification": "🔒 Proprietary Enterprise IP",
   "platformType": "desktop",
   "ownership": "contributed",
   "contribution": {
     "mode": "contributor",
+    "startedFrom": "scratch",
+    "myShare": "minor",
     "label": "Contributor",
-    "headline": "Contributor for Supercards Content Loader (Frontend (@itc/content-loader)); details pending.",
-    "scope": []
+    "team": "Proficient Information Systems",
+    "headline": "Authored the initial 2 commits of the Content Loader package—building the slot-based loading overlay with configurable spinners and transitions, then finalizing peer-dependency packaging.",
+    "scope": [
+      "Built the initial slot-based loading wrapper combining an inner loading overlay with smooth enter and leave content transitions",
+      "Added support for 22 Quasar spinner variants with configurable size, theme color, and animation classes",
+      "Cleaned up starter-template scaffolding and authored package usage documentation",
+      "Configured Vue and Quasar strictly as peer dependencies to prevent duplicate runtime instances in host applications"
+    ]
+  },
+  "domainContext": {
+    "scopes": ["ui-primitives"],
+    "dataDomains": ["loading-states"],
+    "invariants": [
+      "Wrapped slot content remains hidden during active loading and fades in smoothly once loading completes.",
+      "Unknown spinner names fall back safely to the default grid spinner without breaking the host view.",
+      "Framework dependencies remain peer-only so the host shell provides a single shared Vue and Quasar runtime."
+    ]
   },
   "product": {
-    "summary": "Content loading overlay"
+    "summary": "Reusable loading wrapper for Supercards views and cards that displays a configurable spinner overlay while data loads and reveals wrapped content with smooth transitions."
   },
   "stack": [
     "Vue 3",
-    "Quasar 2"
+    "Quasar 2",
+    "TypeScript",
+    "Vite"
   ],
   "techStack": {
     "frontend": [
       "Vue 3",
-      "Quasar 2"
+      "Quasar 2",
+      "TypeScript",
+      "Vite"
     ],
     "backend": [],
     "database": [],
@@ -36,10 +59,10 @@
   },
   "improvements": [
     {
-      "area": "Content Loader module (pending details)",
-      "before": "Baseline module state",
-      "after": "Contributions to be documented",
-      "how": "To be detailed from Supercards git history",
+      "area": "Shared loading wrapper and peer-only packaging",
+      "before": "Starter library template with bundled framework dependencies and no reusable loading component",
+      "after": "Production slot-based content loader with 22 spinner presets, transition controls, and peer-only runtime dependencies",
+      "how": "Implemented the loading overlay wrapper with dynamic spinner selection and moved Vue and Quasar to peer dependencies",
       "attribution": "personal"
     }
   ]

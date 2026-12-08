@@ -1,33 +1,54 @@
 {
   "id": "supercards-chip-dropdown",
   "title": "Chip Dropdown",
-  "subtitle": "Chip with searchable dropdown menu (compat shim → `@itc/ui-kit`)",
-  "description": "Built / Primary Author on the Supercards Chip Dropdown module (Frontend (@itc/chip-dropdown)). Detailed case study pending.",
+  "subtitle": "Searchable chip-triggered dropdown menu for tag and attribute selection across Supercards views.",
+  "description": "Improved tag and table selection ergonomics across Supercards by adding option-aware interactivity and tooltips, TypeScript declaration generation, and tag-chooser UX updates to the shared chip-dropdown package.",
   "chip": "Supercards · Built / Primary Author",
   "order": 18,
   "featured": false,
   "lastUpdated": "2026-12-08",
+  "role": "Software Engineer · Proficient Information Systems",
+  "timeline": "2026",
   "status": "Active Production",
   "classification": "🔒 Proprietary Enterprise IP",
   "platformType": "desktop",
   "ownership": "contributed",
   "contribution": {
     "mode": "contributor",
+    "startedFrom": "existing",
+    "myShare": "minor",
     "label": "Built / Primary Author",
-    "headline": "Built / Primary Author for Supercards Chip Dropdown (Frontend (@itc/chip-dropdown)); details pending.",
-    "scope": []
+    "team": "Proficient Information Systems",
+    "headline": "Contributed 3 commits to Chip Dropdown—refining interactive cursor and tooltip states, TypeScript declarations, and tag-chooser UX.",
+    "scope": [
+      "Added computed interactivity so cursor styles and hover tooltips adapt to whether dropdown options are available",
+      "Enabled TypeScript declaration generation and modern module resolution for host package consumption",
+      "Refined tag-chooser dropdown behavior alongside card table pagination updates"
+    ]
+  },
+  "domainContext": {
+    "scopes": ["workspace-ui"],
+    "dataDomains": ["tags", "cards"],
+    "invariants": [
+      "Chips only expose interactive pointer cues and selection tooltips when selectable options exist.",
+      "Searchable menu filtering stays decoupled from backend tag persistence."
+    ]
   },
   "product": {
-    "summary": "Chip with searchable dropdown menu (compat shim → `@itc/ui-kit`)"
+    "summary": "Compact chip-triggered dropdown control in Supercards providing searchable tag and option selection across card views, tables, and the package gallery."
   },
   "stack": [
     "Vue 3",
-    "Quasar 2"
+    "Quasar 2",
+    "TypeScript",
+    "Vite"
   ],
   "techStack": {
     "frontend": [
       "Vue 3",
-      "Quasar 2"
+      "Quasar 2",
+      "TypeScript",
+      "Vite"
     ],
     "backend": [],
     "database": [],
@@ -36,10 +57,10 @@
   },
   "improvements": [
     {
-      "area": "Chip Dropdown module (pending details)",
-      "before": "Baseline module state",
-      "after": "Contributions to be documented",
-      "how": "To be detailed from Supercards git history",
+      "area": "Option-aware chip interactivity and TypeScript declarations",
+      "before": "Static pointer cursor and missing type declarations for downstream card/tag consumers",
+      "after": "Computed interactive state with conditional tooltips and generated TypeScript declarations",
+      "how": "Added option-availability checks for cursor/tooltip behavior and enabled declaration generation in the build config",
       "attribution": "personal"
     }
   ]

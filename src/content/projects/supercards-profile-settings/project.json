@@ -1,48 +1,67 @@
 {
   "id": "supercards-profile-settings",
   "title": "Profile Settings",
-  "subtitle": "User profile edit UI",
-  "description": "Contributor on the Supercards Profile Settings module (Frontend (@itc/profile-settings) & Backend (itc/profile-settings)). Detailed case study pending.",
+  "subtitle": "User profile editor, avatar management, and Word resume import for Supercards accounts.",
+  "description": "Improved Supercards' Profile Settings package across 9 commits—fixing profile avatar URL resolution and display, hardening Word resume import merging, fixing dropdown selection bugs, and resolving Vite build issues.",
   "chip": "Supercards · Contributor",
   "order": 105,
   "featured": false,
   "lastUpdated": "2026-12-08",
+  "role": "Software Engineer · Proficient Information Systems",
+  "timeline": "2026",
   "status": "Active Production",
   "classification": "🔒 Proprietary Enterprise IP",
   "platformType": "desktop",
   "ownership": "contributed",
   "contribution": {
     "mode": "contributor",
+    "startedFrom": "existing",
+    "myShare": "minor",
     "label": "Contributor",
-    "headline": "Contributor for Supercards Profile Settings (Frontend (@itc/profile-settings) & Backend (itc/profile-settings)); details pending.",
-    "scope": []
+    "team": "Proficient Information Systems",
+    "headline": "Contributed 9 commits to Profile Settings—fixing profile image URL resolution, improving DOCX resume import merging and dropdown behavior, and resolving Vite build issues.",
+    "scope": [
+      "Fixed profile avatar image URL resolution and rendering when user photos failed to display across profile views",
+      "Hardened Word resume import parsing and field merging so imported profile sections map cleanly without overwriting valid data",
+      "Fixed dropdown selection behavior on user profile view and edit screens",
+      "Aligned profile pages with the shell skeleton stream and resolved Vite build configuration issues"
+    ]
+  },
+  "domainContext": {
+    "scopes": ["tenant-workspace"],
+    "dataDomains": ["user-profile", "avatars", "resume-import"],
+    "invariants": [
+      "Profile photo URLs resolve consistently across upload, preview, and persisted user session state.",
+      "DOCX resume imports merge parsed sections into the user profile without corrupting existing fields."
+    ]
   },
   "product": {
-    "summary": "User profile edit UI"
+    "summary": "User profile management module in Supercards supporting avatar uploads, personal details, and structured DOCX resume import."
   },
   "stack": [
     "Vue 3",
     "Quasar 2",
-    "Laravel"
+    "TypeScript",
+    "Vite"
   ],
   "techStack": {
     "frontend": [
       "Vue 3",
-      "Quasar 2"
+      "Quasar 2",
+      "TypeScript",
+      "Vite"
     ],
-    "backend": [
-      "Laravel"
-    ],
+    "backend": [],
     "database": [],
     "devops": [],
     "mobile_hardware": []
   },
   "improvements": [
     {
-      "area": "Profile Settings module (pending details)",
-      "before": "Baseline module state",
-      "after": "Contributions to be documented",
-      "how": "To be detailed from Supercards git history",
+      "area": "Profile avatar URL resolution and resume import UX",
+      "before": "Broken profile image URLs, rough DOCX resume merging, and dropdown selection glitches",
+      "after": "Reliable avatar rendering, clean resume import merging, and responsive profile dropdowns",
+      "how": "Fixed avatar URL resolution, refined resume merge logic, and resolved Vite/dropdown issues",
       "attribution": "personal"
     }
   ]

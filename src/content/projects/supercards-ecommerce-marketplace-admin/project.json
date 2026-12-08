@@ -1,33 +1,53 @@
 {
   "id": "supercards-ecommerce-marketplace-admin",
   "title": "Ecommerce Marketplace Admin",
-  "subtitle": "Marketplace Admin Panel — dashboard, users, sellers, products, orders, categories, reports, settings",
-  "description": "Contributor on the Supercards Ecommerce Marketplace Admin module (Frontend (@itc/ecommerce-marketplace-admin)). Detailed case study pending.",
+  "subtitle": "Marketplace admin panel covering dashboard, users, sellers, products, orders, categories, reports, and settings.",
+  "description": "Resolved broken stylesheet export resolution in Supercards' Marketplace Admin package so host Vite and bundler builds load compiled marketplace styles reliably across workspace and registry installs.",
   "chip": "Supercards · Contributor",
   "order": 49,
   "featured": false,
   "lastUpdated": "2026-12-08",
+  "role": "Software Engineer · Proficient Information Systems",
+  "timeline": "2026",
   "status": "Active Production",
   "classification": "🔒 Proprietary Enterprise IP",
   "platformType": "desktop",
   "ownership": "contributed",
   "contribution": {
     "mode": "contributor",
+    "startedFrom": "existing",
+    "myShare": "minor",
     "label": "Contributor",
-    "headline": "Contributor for Supercards Ecommerce Marketplace Admin (Frontend (@itc/ecommerce-marketplace-admin)); details pending.",
-    "scope": []
+    "team": "Proficient Information Systems",
+    "headline": "Contributed 1 commit to the Ecommerce Marketplace Admin package—fixing CSS export map paths so host applications resolve compiled marketplace stylesheets cleanly.",
+    "scope": [
+      "Corrected the package export map for compiled marketplace admin stylesheets under both style subpath and built output conditions",
+      "Restored clean stylesheet resolution in host Vite builds without manual path overrides"
+    ]
+  },
+  "domainContext": {
+    "scopes": ["tenant-workspace"],
+    "dataDomains": ["marketplace-admin", "sellers", "orders", "reports"],
+    "invariants": [
+      "Marketplace admin routes and styles are consumed as an external plugin package by the Supercards host shell.",
+      "Package export maps must resolve compiled CSS assets consistently across dev, build, and published registry modes."
+    ]
   },
   "product": {
-    "summary": "Marketplace Admin Panel — dashboard, users, sellers, products, orders, categories, reports, settings"
+    "summary": "Marketplace administration console in Supercards for managing sellers, users, product catalogs, categories, orders, reports, and marketplace settings."
   },
   "stack": [
     "Vue 3",
-    "Quasar 2"
+    "Quasar 2",
+    "TypeScript",
+    "Vite"
   ],
   "techStack": {
     "frontend": [
       "Vue 3",
-      "Quasar 2"
+      "Quasar 2",
+      "TypeScript",
+      "Vite"
     ],
     "backend": [],
     "database": [],
@@ -36,10 +56,10 @@
   },
   "improvements": [
     {
-      "area": "Ecommerce Marketplace Admin module (pending details)",
-      "before": "Baseline module state",
-      "after": "Contributions to be documented",
-      "how": "To be detailed from Supercards git history",
+      "area": "Package stylesheet export resolution",
+      "before": "Stylesheet export map pointed to mismatched output paths, breaking host CSS imports",
+      "after": "Host builds resolve compiled marketplace admin styles cleanly via standard package style exports",
+      "how": "Aligned CSS export conditions and built stylesheet paths in the package manifest",
       "attribution": "personal"
     }
   ]

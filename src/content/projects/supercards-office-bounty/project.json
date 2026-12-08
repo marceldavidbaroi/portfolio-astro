@@ -1,48 +1,76 @@
 {
   "id": "supercards-office-bounty",
   "title": "Office Bounty",
-  "subtitle": "Office bounty management: awards, allocations, leaderboards, automated calculation",
-  "description": "Built / Primary Author on the Supercards Office Bounty module (Frontend (@itc/office-bounty) & Backend (itc/office-bounty)). Detailed case study pending.",
+  "subtitle": "Employee recognition and penalty-tracking platform with bounty awards, allocations, leaderboards, automated rules, and exportable period reports.",
+  "description": "Built the legacy Office Bounty backend and delivered 13 frontend commits—implementing paginated leaderboards, given-bounty management dialogs, period-filtered exports, avatar handling, and loading states across multi-tier recognition awards and Slack-style penalties.",
   "chip": "Supercards · Built / Primary Author",
   "order": 86,
   "featured": false,
   "lastUpdated": "2026-12-08",
+  "role": "Software Engineer · Proficient Information Systems",
+  "timeline": "2025 — 2026",
   "status": "Active Production",
   "classification": "🔒 Proprietary Enterprise IP",
   "platformType": "desktop",
   "ownership": "contributed",
   "contribution": {
     "mode": "contributor",
+    "startedFrom": "existing",
+    "myShare": "major",
     "label": "Built / Primary Author",
-    "headline": "Built / Primary Author for Supercards Office Bounty (Frontend (@itc/office-bounty) & Backend (itc/office-bounty)); details pending.",
-    "scope": []
+    "team": "Proficient Information Systems",
+    "headline": "Built the legacy Office Bounty backend and contributed 13 commits to the extracted frontend package—delivering leaderboard pagination, bounty-award management dialogs, period filters with data export, and store documentation.",
+    "scope": [
+      "Built the legacy Laravel backend foundation covering bounty awards, user allocations, running balances, automated rule triggers, monthly star tracking, and parallel Slack-style penalties",
+      "Enhanced the frontend leaderboard with pagination, loading states, and consistent user avatar rendering",
+      "Refactored given-bounty forms and management dialogs for consistent validation and editing workflows",
+      "Added period-filter export options and loading-state management across the main Office Bounty workspace"
+    ]
+  },
+  "domainContext": {
+    "scopes": ["tenant-workspace"],
+    "dataDomains": ["office-bounty", "allocations", "leaderboards", "tags", "time-entries"],
+    "invariants": [
+      "All bounty and Slack-penalty endpoints enforce tenant membership and giver/manager authorization rules.",
+      "Bounty awards support multiple tiers (points, silver, platinum, and gold coins) backed by per-user allocation pools and running balances in MySQL.",
+      "Automated bounty rules and time-entry activity listeners recalculate awards via event-broker triggers without manual intervention."
+    ]
   },
   "product": {
-    "summary": "Office bounty management: awards, allocations, leaderboards, automated calculation"
+    "summary": "Team recognition and accountability suite in Supercards where managers and peers award multi-tier bounties or tag-backed Slack penalties, track monthly stars and leaderboards, manage user allocations, and export period reports."
   },
   "stack": [
     "Vue 3",
     "Quasar 2",
-    "Laravel"
+    "Pinia",
+    "Laravel",
+    "MySQL"
   ],
   "techStack": {
     "frontend": [
       "Vue 3",
-      "Quasar 2"
+      "Quasar 2",
+      "Pinia",
+      "TypeScript",
+      "Axios"
     ],
     "backend": [
       "Laravel"
     ],
-    "database": [],
-    "devops": [],
+    "database": [
+      "MySQL"
+    ],
+    "devops": [
+      "RabbitMQ"
+    ],
     "mobile_hardware": []
   },
   "improvements": [
     {
-      "area": "Office Bounty module (pending details)",
-      "before": "Baseline module state",
-      "after": "Contributions to be documented",
-      "how": "To be detailed from Supercards git history",
+      "area": "Leaderboard pagination, bounty dialogs, and period exports",
+      "before": "Unpaginated leaderboards, inconsistent bounty management dialogs, and no period export controls",
+      "after": "Paginated leaderboards with loading states, unified given-bounty dialogs, and exportable period filters",
+      "how": "Added pagination and avatar handling to the leaderboard, refactored bounty dialogs, and added export options to period filters",
       "attribution": "personal"
     }
   ]

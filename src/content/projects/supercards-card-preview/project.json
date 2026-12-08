@@ -1,46 +1,59 @@
 {
   "id": "supercards-card-preview",
   "title": "Card Preview",
-  "subtitle": "Supercards Card Preview module (Frontend (@itc/card-preview)).",
-  "description": "Built / Primary Author on the Supercards Card Preview module (Frontend (@itc/card-preview)). Detailed case study pending.",
+  "subtitle": "Domain-agnostic preview pane shell with a sticky action header, close control, and scrollable body for embedded detail views.",
+  "description": "Eliminated duplicate side-pane chrome across Supercards workspaces by building a reusable preview shell package with a sticky right-aligned action header, optional header toggle, and flex-safe scrollable body.",
   "chip": "Supercards · Built / Primary Author",
   "order": 14,
   "featured": false,
   "lastUpdated": "2026-12-08",
+  "role": "Software Engineer · Proficient Information Systems",
+  "timeline": "2026",
   "status": "Active Production",
   "classification": "🔒 Proprietary Enterprise IP",
   "platformType": "desktop",
   "ownership": "contributed",
   "contribution": {
-    "mode": "contributor",
+    "mode": "owner",
+    "startedFrom": "scratch",
+    "myShare": "lead",
     "label": "Built / Primary Author",
-    "headline": "Built / Primary Author for Supercards Card Preview (Frontend (@itc/card-preview)); details pending.",
-    "scope": []
+    "team": "Proficient Information Systems",
+    "headline": "Created the Card Preview package from scratch (5 original author commits) to standardize side-pane preview chrome across Card Editor, Cards Tree View, and Service Desk.",
+    "scope": [
+      "Built the reusable preview shell with a sticky right-aligned toolbar grouping host actions beside an accessible close button",
+      "Designed a flex-column scrollable body container so nested task and ticket detail views scroll cleanly without layout clipping",
+      "Added an optional header visibility toggle to support Service Desk SLA and embedded inbox layouts",
+      "Fixed Service Desk preview scroll and stylesheet bundling behavior for consistent production rendering"
+    ]
+  },
+  "domainContext": {
+    "scopes": ["workspace-ui"],
+    "dataDomains": ["cards", "service-desk"],
+    "invariants": [
+      "The preview shell is purely presentational and holds no API or domain logic; hosts supply body content and header actions via slots.",
+      "Body scrolling is isolated inside a min-height-constrained flex column so nested detail panels remain scrollable in split-pane layouts."
+    ]
   },
   "product": {
-    "summary": "Supercards Card Preview module (Frontend (@itc/card-preview))."
+    "summary": "Reusable side-pane preview shell in Supercards providing a sticky action/close header and scrollable container for embedded card editors, tree views, and Service Desk ticket previews."
   },
   "stack": [
     "Vue 3",
-    "Quasar 2"
+    "Quasar 2",
+    "TypeScript",
+    "Vite"
   ],
   "techStack": {
     "frontend": [
       "Vue 3",
-      "Quasar 2"
+      "Quasar 2",
+      "TypeScript",
+      "Vite"
     ],
     "backend": [],
     "database": [],
     "devops": [],
     "mobile_hardware": []
-  },
-  "improvements": [
-    {
-      "area": "Card Preview module (pending details)",
-      "before": "Baseline module state",
-      "after": "Contributions to be documented",
-      "how": "To be detailed from Supercards git history",
-      "attribution": "personal"
-    }
-  ]
+  }
 }

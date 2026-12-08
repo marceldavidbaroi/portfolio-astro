@@ -1,46 +1,58 @@
 {
   "id": "supercards-pennyperfect-general-ledger",
   "title": "PennyPerfect General Ledger",
-  "subtitle": "Supercards PennyPerfect General Ledger module (Frontend (@itc/pennyperfect-general-ledger)).",
-  "description": "Built / Primary Author on the Supercards PennyPerfect General Ledger module (Frontend (@itc/pennyperfect-general-ledger)). Detailed case study pending.",
+  "subtitle": "Account-level general ledger view with debit/credit journal entries, running balances, and date-range filtering.",
+  "description": "Built the PennyPerfect General Ledger module in Legacy Supercards (later extracted into a standalone package) to let accountants inspect account-by-account journal entries, running balances, and date-filtered audit trails.",
   "chip": "Supercards · Built / Primary Author",
   "order": 92,
   "featured": false,
   "lastUpdated": "2026-12-08",
+  "role": "Software Engineer · Proficient Information Systems",
+  "timeline": "2025 — 2026",
   "status": "Active Production",
   "classification": "🔒 Proprietary Enterprise IP",
   "platformType": "desktop",
   "ownership": "contributed",
   "contribution": {
-    "mode": "contributor",
+    "mode": "owner",
+    "startedFrom": "scratch",
+    "myShare": "lead",
     "label": "Built / Primary Author",
-    "headline": "Built / Primary Author for Supercards PennyPerfect General Ledger (Frontend (@itc/pennyperfect-general-ledger)); details pending.",
-    "scope": []
+    "team": "Proficient Information Systems",
+    "headline": "Built the original General Ledger module in Legacy Supercards prior to its extraction into the standalone @itc/pennyperfect-general-ledger package.",
+    "scope": [
+      "Built account-level general ledger views displaying debit, credit, and running balance columns",
+      "Implemented date-range, account, and tenant-scoped filtering for audit and reconciliation workflows",
+      "Connected general ledger drill-downs with PennyPerfect transactions and financial statement reports"
+    ]
+  },
+  "domainContext": {
+    "scopes": ["tenant-workspace"],
+    "dataDomains": ["accounting", "general-ledger", "journal-entries"],
+    "invariants": [
+      "Ledger entries are scoped to the active tenant and ordered chronologically with accurate running balances.",
+      "Debit and credit totals reconcile against posted double-entry transactions."
+    ]
   },
   "product": {
-    "summary": "Supercards PennyPerfect General Ledger module (Frontend (@itc/pennyperfect-general-ledger))."
+    "summary": "General ledger module for PennyPerfect in Supercards, providing account-by-account transaction history, running balances, and date-filtered audit views."
   },
   "stack": [
     "Vue 3",
-    "Quasar 2"
+    "Quasar 2",
+    "TypeScript",
+    "Vite"
   ],
   "techStack": {
     "frontend": [
       "Vue 3",
-      "Quasar 2"
+      "Quasar 2",
+      "TypeScript",
+      "Vite"
     ],
     "backend": [],
     "database": [],
     "devops": [],
     "mobile_hardware": []
-  },
-  "improvements": [
-    {
-      "area": "PennyPerfect General Ledger module (pending details)",
-      "before": "Baseline module state",
-      "after": "Contributions to be documented",
-      "how": "To be detailed from Supercards git history",
-      "attribution": "personal"
-    }
-  ]
+  }
 }

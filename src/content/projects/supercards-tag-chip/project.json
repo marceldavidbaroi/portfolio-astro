@@ -1,46 +1,59 @@
 {
   "id": "supercards-tag-chip",
   "title": "Tag Chip",
-  "subtitle": "Colored tag chip with menu",
-  "description": "Built / Primary Author on the Supercards Tag Chip module (Frontend (@itc/tag-chip)). Detailed case study pending.",
+  "subtitle": "Colored tag chip component with optional dropdown selection menu, remove affordance, and click-propagation control.",
+  "description": "Created Supercards' reusable Tag Chip package from scratch (5 author commits)—delivering color-coded tag pills with optional selection menus, removable controls, and shared tag TypeScript types across Service Desk, DocStash, and card views.",
   "chip": "Supercards · Built / Primary Author",
   "order": 125,
   "featured": false,
   "lastUpdated": "2026-12-08",
+  "role": "Software Engineer · Proficient Information Systems",
+  "timeline": "2025 — 2026",
   "status": "Active Production",
   "classification": "🔒 Proprietary Enterprise IP",
   "platformType": "desktop",
   "ownership": "contributed",
   "contribution": {
-    "mode": "contributor",
+    "mode": "owner",
+    "startedFrom": "scratch",
+    "myShare": "lead",
     "label": "Built / Primary Author",
-    "headline": "Built / Primary Author for Supercards Tag Chip (Frontend (@itc/tag-chip)); details pending.",
-    "scope": []
+    "team": "Proficient Information Systems",
+    "headline": "Created the Tag Chip package from scratch (5 commits)—standardizing color-coded tag pills, optional swap menus, and shared tag types across Supercards.",
+    "scope": [
+      "Created the Tag Chip component rendering tag-defined primary and text colors with optional remove controls",
+      "Added optional dropdown menu support so users can swap tags inline and emit selection events to parent workflows",
+      "Defined shared TypeScript models for tags, tag categories, tag metadata, media, and custom fields",
+      "Updated build configuration, preview assets, and documentation for package-gallery and monorepo consumption"
+    ]
+  },
+  "domainContext": {
+    "scopes": ["workspace-ui"],
+    "dataDomains": ["tags", "cards", "service-desk", "docstash"],
+    "invariants": [
+      "Tag chips render colors directly from tag metadata and emit click, remove, and select events without mutating backend state.",
+      "Click-propagation stopping is enabled by default so interacting with a tag chip inside a card row does not unintentionally open the parent card."
+    ]
   },
   "product": {
-    "summary": "Colored tag chip with menu"
+    "summary": "Reusable colored tag chip component in Supercards supporting tag-driven color theming, optional inline swap menus, and removable controls across card, Service Desk, and DocStash UIs."
   },
   "stack": [
     "Vue 3",
-    "Quasar 2"
+    "Quasar 2",
+    "TypeScript",
+    "Vite"
   ],
   "techStack": {
     "frontend": [
       "Vue 3",
-      "Quasar 2"
+      "Quasar 2",
+      "TypeScript",
+      "Vite"
     ],
     "backend": [],
     "database": [],
     "devops": [],
     "mobile_hardware": []
-  },
-  "improvements": [
-    {
-      "area": "Tag Chip module (pending details)",
-      "before": "Baseline module state",
-      "after": "Contributions to be documented",
-      "how": "To be detailed from Supercards git history",
-      "attribution": "personal"
-    }
-  ]
+  }
 }

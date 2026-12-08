@@ -1,33 +1,52 @@
 {
   "id": "supercards-meetnsync",
   "title": "MeetNSync",
-  "subtitle": "Meet N Sync meeting management UI",
-  "description": "Contributor on the Supercards MeetNSync module (Frontend (@itc/meetnsync)). Detailed case study pending.",
+  "subtitle": "Meeting management, agenda, and participant coordination workspace in Supercards.",
+  "description": "Integrated MeetNSync with local workspace tag-management development on the tag-chooser catalog cache branch so meeting tagging and saved-views updates could be validated end-to-end.",
   "chip": "Supercards · Contributor",
   "order": 74,
   "featured": false,
   "lastUpdated": "2026-12-08",
+  "role": "Software Engineer · Proficient Information Systems",
+  "timeline": "2026",
   "status": "Active Production",
   "classification": "🔒 Proprietary Enterprise IP",
   "platformType": "desktop",
   "ownership": "contributed",
   "contribution": {
     "mode": "contributor",
+    "startedFrom": "existing",
+    "myShare": "minor",
     "label": "Contributor",
-    "headline": "Contributor for Supercards MeetNSync (Frontend (@itc/meetnsync)); details pending.",
-    "scope": []
+    "team": "Proficient Information Systems",
+    "headline": "Contributed 1 commit to MeetNSync—linking the workspace tag-management dependency for cross-package tag-chooser catalog caching and saved-views testing.",
+    "scope": [
+      "Linked MeetNSync to the local workspace tag-management package during tag-chooser catalog cache and saved-views development",
+      "Validated meeting tagging flows against live cross-package caching changes"
+    ]
+  },
+  "domainContext": {
+    "scopes": ["tenant-workspace"],
+    "dataDomains": ["meetings", "tags"],
+    "invariants": [
+      "Meeting records and tag assignments stay synchronized with the shared tag-management catalog cache."
+    ]
   },
   "product": {
-    "summary": "Meet N Sync meeting management UI"
+    "summary": "Core meeting management application in the MeetNSync suite for organizing meetings, participants, and tagged follow-ups."
   },
   "stack": [
     "Vue 3",
-    "Quasar 2"
+    "Quasar 2",
+    "TypeScript",
+    "Vite"
   ],
   "techStack": {
     "frontend": [
       "Vue 3",
-      "Quasar 2"
+      "Quasar 2",
+      "TypeScript",
+      "Vite"
     ],
     "backend": [],
     "database": [],
@@ -36,10 +55,10 @@
   },
   "improvements": [
     {
-      "area": "MeetNSync module (pending details)",
-      "before": "Baseline module state",
-      "after": "Contributions to be documented",
-      "how": "To be detailed from Supercards git history",
+      "area": "Tag-chooser catalog cache workspace integration",
+      "before": "Pinned to a static registry version of tag-management during cache refactoring",
+      "after": "Linked to the live workspace tag-management package for integrated testing",
+      "how": "Switched the package dependency to workspace linking on the tag-chooser cache branch",
       "attribution": "personal"
     }
   ]

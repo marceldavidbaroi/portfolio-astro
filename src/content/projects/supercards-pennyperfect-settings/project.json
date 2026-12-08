@@ -1,33 +1,59 @@
 {
   "id": "supercards-pennyperfect-settings",
   "title": "Pennyperfect Settings",
-  "subtitle": "PennyPerfect settings (loan app configuration)",
-  "description": "Built / Primary Author on the Supercards Pennyperfect Settings module (Frontend (@itc/pennyperfect-settings)). Detailed case study pending.",
+  "subtitle": "Accounting configuration hub for legal entities, branches, sales tax codes, holiday calendars, and user preferences.",
+  "description": "Expanded PennyPerfect's accounting configuration suite across 13 commits by building the end-to-end Sales Tax code management UI, standardizing delete confirmation dialogs, and adding reactive tenant-switch refetching across all settings pages.",
   "chip": "Supercards · Built / Primary Author",
   "order": 99,
   "featured": false,
   "lastUpdated": "2026-12-08",
+  "role": "Software Engineer · Proficient Information Systems",
+  "timeline": "2026",
   "status": "Active Production",
   "classification": "🔒 Proprietary Enterprise IP",
   "platformType": "desktop",
   "ownership": "contributed",
   "contribution": {
     "mode": "contributor",
+    "startedFrom": "existing",
+    "myShare": "major",
     "label": "Built / Primary Author",
-    "headline": "Built / Primary Author for Supercards Pennyperfect Settings (Frontend (@itc/pennyperfect-settings)); details pending.",
-    "scope": []
+    "team": "Proficient Information Systems",
+    "headline": "Contributed 13 commits to PennyPerfect Settings—delivering Sales Tax code management, standardized delete confirmations, and tenant-change data refetching across accounting configuration pages.",
+    "scope": [
+      "Built the Sales Tax management page, tax-code table, and creation/editing dialog alongside store actions and API endpoints",
+      "Standardized modal styling and added delete confirmation dialogs across agents, branches, cooperatives, and off-days settings",
+      "Implemented reactive tenant-change watching across all six settings views so switching workspaces refetches configuration data and clears stale state",
+      "Updated fallback API URL resolution and package documentation for host integration"
+    ]
+  },
+  "domainContext": {
+    "scopes": ["tenant-accounting"],
+    "dataDomains": ["settings", "sales-tax", "branches", "entities"],
+    "invariants": [
+      "Switching the active tenant immediately refetches branches, tax codes, agents, cooperatives, off-days, and preferences to prevent cross-tenant configuration leaks.",
+      "Destructive configuration actions require explicit confirmation dialogs, and default legal entities cannot be deleted."
+    ]
   },
   "product": {
-    "summary": "PennyPerfect settings (loan app configuration)"
+    "summary": "Administrative settings module in Supercards' PennyPerfect accounting suite for managing legal entities, holiday calendars, branches, sales tax codes, and default user preferences."
   },
   "stack": [
     "Vue 3",
-    "Quasar 2"
+    "Quasar 2",
+    "Pinia",
+    "Vue Router",
+    "TypeScript",
+    "Axios"
   ],
   "techStack": {
     "frontend": [
       "Vue 3",
-      "Quasar 2"
+      "Quasar 2",
+      "Pinia",
+      "Vue Router",
+      "TypeScript",
+      "Axios"
     ],
     "backend": [],
     "database": [],
@@ -36,10 +62,10 @@
   },
   "improvements": [
     {
-      "area": "Pennyperfect Settings module (pending details)",
-      "before": "Baseline module state",
-      "after": "Contributions to be documented",
-      "how": "To be detailed from Supercards git history",
+      "area": "Sales Tax management and tenant-reactive settings",
+      "before": "No Sales Tax code UI and stale settings state when switching tenants",
+      "after": "Complete Sales Tax code table/dialog, unified delete confirmations, and automatic refetch across all six settings views",
+      "how": "Built the Sales Tax management workflow, standardized modal confirmations, and wired tenant-change watchers into every settings page",
       "attribution": "personal"
     }
   ]

@@ -1,43 +1,65 @@
 {
   "id": "supercards-core-auth-permissions",
   "title": "Core Auth Permissions",
-  "subtitle": "Optional tenant RBAC (roles, actions, team management)",
-  "description": "Contributor on the Supercards Core Auth Permissions module (Backend (itc/core-auth-permissions)). Detailed case study pending.",
+  "subtitle": "Tenant RBAC, role/action permissions, team member management, and member blocking.",
+  "description": "Extended Supercards' tenant RBAC and team management backend across 11 commits—implementing tenant member blocking with guard enforcement, fixing Service Desk permission checks, and adding team profile avatar serialization.",
   "chip": "Supercards · Contributor",
   "order": 31,
   "featured": false,
   "lastUpdated": "2026-12-08",
+  "role": "Software Engineer · Proficient Information Systems",
+  "timeline": "2026",
   "status": "Active Production",
   "classification": "🔒 Proprietary Enterprise IP",
   "platformType": "desktop",
   "ownership": "contributed",
   "contribution": {
     "mode": "contributor",
+    "startedFrom": "existing",
+    "myShare": "major",
     "label": "Contributor",
-    "headline": "Contributor for Supercards Core Auth Permissions (Backend (itc/core-auth-permissions)); details pending.",
-    "scope": []
+    "team": "Proficient Information Systems",
+    "headline": "Contributed 11 commits to Core Auth Permissions—delivering tenant member blocking and guard enforcement, Service Desk RBAC fixes, and team profile image serialization.",
+    "scope": [
+      "Implemented tenant member block/unblock persistence, guard exceptions, list filtering, and API endpoints so blocked members are excluded from user pickers yet manageable in Team Settings",
+      "Fixed Service Desk RBAC permission resolution across user-permission and member-permission endpoints",
+      "Added team member profile photo serialization and contact-card fields to tenant member API responses"
+    ]
+  },
+  "domainContext": {
+    "scopes": ["tenant-workspace"],
+    "dataDomains": ["rbac", "permissions", "roles", "team-members"],
+    "invariants": [
+      "Blocked tenant members are guarded at the API layer and excluded from standard user pickers while remaining visible in admin member-management lists.",
+      "Role and per-member permissions evaluate deterministically for Service Desk and workspace actions."
+    ]
   },
   "product": {
-    "summary": "Optional tenant RBAC (roles, actions, team management)"
+    "summary": "Laravel tenant role-based access control and team-management API for Supercards, managing roles, granular member permissions, and member block status."
   },
   "stack": [
-    "Laravel"
+    "Laravel",
+    "PHP",
+    "MySQL"
   ],
   "techStack": {
     "frontend": [],
     "backend": [
-      "Laravel"
+      "Laravel",
+      "PHP"
     ],
-    "database": [],
+    "database": [
+      "MySQL"
+    ],
     "devops": [],
     "mobile_hardware": []
   },
   "improvements": [
     {
-      "area": "Core Auth Permissions module (pending details)",
-      "before": "Baseline module state",
-      "after": "Contributions to be documented",
-      "how": "To be detailed from Supercards git history",
+      "area": "Tenant member blocking, Service Desk RBAC, and team avatars",
+      "before": "No member-blocking support, Service Desk RBAC edge-case failures, and missing profile images in team responses",
+      "after": "Full member block/unblock API with guards, accurate Service Desk RBAC evaluation, and serialized team avatars",
+      "how": "Added block-status migration, guard helpers, permission service fixes, and member resource avatar serialization",
       "attribution": "personal"
     }
   ]

@@ -1,48 +1,78 @@
 {
   "id": "supercards-core-cards",
   "title": "Core Cards",
-  "subtitle": "MongoDB card documents and `/api/v1/cards` REST API",
-  "description": "Contributor on the Supercards Core Cards module (Frontend (@itc/core-cards) & Backend (itc/core-cards)). Detailed case study pending.",
+  "subtitle": "Multi-view task, board, table, and tree workspace backed by MongoDB card documents and REST APIs.",
+  "description": "Top contributor on Supercards' flagship Core Cards module across 64 frontend and 14 backend commits—delivering split-pane card editing, persisted user view preferences, grouped table pagination, bulk tag replacement, star-task and watcher filters, and subtree-hydrated tree queries.",
   "chip": "Supercards · Contributor",
   "order": 33,
   "featured": false,
   "lastUpdated": "2026-12-08",
+  "role": "Software Engineer · Proficient Information Systems",
+  "timeline": "2026",
   "status": "Active Production",
   "classification": "🔒 Proprietary Enterprise IP",
   "platformType": "desktop",
   "ownership": "contributed",
   "contribution": {
     "mode": "contributor",
+    "startedFrom": "existing",
+    "myShare": "major",
     "label": "Contributor",
-    "headline": "Contributor for Supercards Core Cards (Frontend (@itc/core-cards) & Backend (itc/core-cards)); details pending.",
-    "scope": []
+    "team": "Proficient Information Systems",
+    "headline": "Top frontend contributor (64/178 commits) and backend contributor (14/135 commits) on Core Cards—driving split-pane card views, persisted filter/layout preferences, grouped table pagination, bulk tag replacement, and subtree-hydrated tree queries.",
+    "scope": [
+      "Built split-pane card detail layout, card ID synchronization across card pages, star-task toggles, time estimates, and automatic view-chrome hiding when task details open",
+      "Persisted user filters, list-filter tree preferences, and view layouts across reloads without duplicate preference saves",
+      "Aligned grouped table UX with list view, wired table pagination page sizes, and added a menu-only assignee picker plus skeleton loaders and auto-closing date pickers",
+      "Implemented single-select tag replacement on bulk tag add, searchable view filters and column selectors, and fixed board-selector, view-clone, and configuration-dialog loop bugs",
+      "Extended the Laravel/MongoDB cards API with tag-filtered tree queries and root subtree hydration, watcher-me and combined star-task filters, and bulk tag updates"
+    ]
+  },
+  "domainContext": {
+    "scopes": ["tenant-workspace"],
+    "dataDomains": ["cards", "tasks", "tags", "views", "user-preferences"],
+    "invariants": [
+      "Card documents are tenant-scoped in MongoDB and shared across list, board, table, tree, and release views.",
+      "Single-select tag categories replace existing tags rather than accumulating duplicates during bulk card updates.",
+      "Tag-filtered tree queries hydrate matching subtrees from root nodes while user view and filter preferences persist per user without redundant API writes."
+    ]
   },
   "product": {
-    "summary": "MongoDB card documents and `/api/v1/cards` REST API"
+    "summary": "Core task and card management hub of Supercards, combining list, board, grouped table, tree, and release views over a unified MongoDB card model and REST API."
   },
   "stack": [
     "Vue 3",
     "Quasar 2",
-    "Laravel"
+    "Pinia",
+    "TypeScript",
+    "Laravel",
+    "MongoDB"
   ],
   "techStack": {
     "frontend": [
       "Vue 3",
-      "Quasar 2"
+      "Quasar 2",
+      "Pinia",
+      "Vue Router",
+      "TypeScript",
+      "Axios",
+      "Vite"
     ],
     "backend": [
       "Laravel"
     ],
-    "database": [],
+    "database": [
+      "MongoDB"
+    ],
     "devops": [],
     "mobile_hardware": []
   },
   "improvements": [
     {
-      "area": "Core Cards module (pending details)",
-      "before": "Baseline module state",
-      "after": "Contributions to be documented",
-      "how": "To be detailed from Supercards git history",
+      "area": "Multi-view card workspace, persisted preferences, and tree/table UX",
+      "before": "Cards views lacked persisted filter/layout preferences, table pagination wiring, bulk single-select tag replacement, and subtree-hydrated tag-filtered tree queries",
+      "after": "Persisted user filters and layouts, grouped table pagination with menu-only assignee picker, bulk tag replacement, star/watcher filters, and subtree-hydrated tree lists",
+      "how": "Added user-preference persistence, split-pane card details, bulk tag replacement, and MongoDB query-builder extensions across 78 combined frontend and backend commits",
       "attribution": "personal"
     }
   ]

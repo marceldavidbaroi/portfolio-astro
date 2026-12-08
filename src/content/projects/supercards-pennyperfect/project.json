@@ -1,48 +1,63 @@
 {
   "id": "supercards-pennyperfect",
   "title": "PennyPerfect",
-  "subtitle": "PennyPerfect accounting APIs (accounts, tax codes, transactions, reports)",
-  "description": "Contributor on the Supercards PennyPerfect module (Frontend (@itc/pennyperfect) & Backend (itc/pennyperfect)). Detailed case study pending.",
+  "subtitle": "Core accounting shell and shared client utilities for the PennyPerfect financial suite.",
+  "description": "Replaced boilerplate starter documentation in Supercards' core PennyPerfect frontend package with clear consumer integration docs for the accounting suite.",
   "chip": "Supercards · Contributor",
   "order": 88,
   "featured": false,
   "lastUpdated": "2026-12-08",
+  "role": "Software Engineer · Proficient Information Systems",
+  "timeline": "2026",
   "status": "Active Production",
   "classification": "🔒 Proprietary Enterprise IP",
   "platformType": "desktop",
   "ownership": "contributed",
   "contribution": {
     "mode": "contributor",
+    "startedFrom": "existing",
+    "myShare": "minor",
     "label": "Contributor",
-    "headline": "Contributor for Supercards PennyPerfect (Frontend (@itc/pennyperfect) & Backend (itc/pennyperfect)); details pending.",
-    "scope": []
+    "team": "Proficient Information Systems",
+    "headline": "Contributed 1 commit to the core PennyPerfect frontend package—replacing template boilerplate with clean accounting suite documentation.",
+    "scope": [
+      "Replaced generic library template documentation with focused PennyPerfect integration and usage guidance"
+    ]
+  },
+  "domainContext": {
+    "scopes": ["tenant-workspace"],
+    "dataDomains": ["accounting", "financial-reporting"],
+    "invariants": [
+      "Core PennyPerfect accounting modules operate within the active tenant context."
+    ]
   },
   "product": {
-    "summary": "PennyPerfect accounting APIs (accounts, tax codes, transactions, reports)"
+    "summary": "Core frontend package for the PennyPerfect multi-tenant accounting suite in Supercards, coordinating shared accounting shell setup and sub-module integration."
   },
   "stack": [
     "Vue 3",
     "Quasar 2",
-    "Laravel"
+    "TypeScript",
+    "Vite"
   ],
   "techStack": {
     "frontend": [
       "Vue 3",
-      "Quasar 2"
+      "Quasar 2",
+      "TypeScript",
+      "Vite"
     ],
-    "backend": [
-      "Laravel"
-    ],
+    "backend": [],
     "database": [],
     "devops": [],
     "mobile_hardware": []
   },
   "improvements": [
     {
-      "area": "PennyPerfect module (pending details)",
-      "before": "Baseline module state",
-      "after": "Contributions to be documented",
-      "how": "To be detailed from Supercards git history",
+      "area": "Accounting suite package documentation",
+      "before": "Generic starter-kit README with unrelated template instructions",
+      "after": "Focused consumer documentation for the PennyPerfect frontend package",
+      "how": "Replaced boilerplate template docs with PennyPerfect-specific guidance",
       "attribution": "personal"
     }
   ]

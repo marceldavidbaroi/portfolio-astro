@@ -1,46 +1,59 @@
 {
   "id": "supercards-email-templete",
   "title": "Email Template",
-  "subtitle": "Mail template editor (subject/body, variables, preview, attachments)",
-  "description": "Built / Primary Author on the Supercards Email Template module (Frontend (@itc/email-templete)). Detailed case study pending.",
+  "subtitle": "Rich-text email template composer with variable placeholder chips, required-variable validation, and sample-data preview.",
+  "description": "Built and led Supercards' Email Template composer (13/24 commits, top contributor), delivering a Gmail-style rich-text editor with clickable variable placeholder chips, variable validation, and canned-response integration for Service Desk.",
   "chip": "Supercards · Built / Primary Author",
   "order": 60,
   "featured": false,
   "lastUpdated": "2026-12-08",
+  "role": "Software Engineer · Proficient Information Systems",
+  "timeline": "2026",
   "status": "Active Production",
   "classification": "🔒 Proprietary Enterprise IP",
   "platformType": "desktop",
   "ownership": "contributed",
   "contribution": {
-    "mode": "contributor",
-    "label": "Built / Primary Author",
-    "headline": "Built / Primary Author for Supercards Email Template (Frontend (@itc/email-templete)); details pending.",
-    "scope": []
+    "mode": "owner",
+    "startedFrom": "scratch",
+    "myShare": "lead",
+    "label": "Top Contributor (13 Commits)",
+    "team": "Proficient Information Systems",
+    "headline": "Top contributor on Email Template (13/24 commits)—creating the rich-text template composer and extending it for Service Desk canned responses and production CSS bundling.",
+    "scope": [
+      "Created the Gmail-style email template composer with optional subject line, rich-text body toolbar, and save/discard/delete actions",
+      "Built clickable variable chips that insert dynamic placeholders, paired with validation for required variables and sample-data rendering",
+      "Extended the composer to power Service Desk canned responses and updated ticket communication flows",
+      "Resolved production build and e-commerce CSS import issues so host apps bundle template styles reliably"
+    ]
+  },
+  "domainContext": {
+    "scopes": ["workspace-ui", "service-desk"],
+    "dataDomains": ["email-templates", "canned-responses", "notifications"],
+    "invariants": [
+      "Templates validate that required placeholder variables are present before saving or applying sample data.",
+      "The composer remains storage-agnostic, emitting structured subject and body payloads to the host application."
+    ]
   },
   "product": {
-    "summary": "Mail template editor (subject/body, variables, preview, attachments)"
+    "summary": "Reusable rich-text email template and canned-response composer in Supercards featuring placeholder variable chips, validation, and sample-data preview."
   },
   "stack": [
     "Vue 3",
-    "Quasar 2"
+    "Quasar 2",
+    "TypeScript",
+    "Vite"
   ],
   "techStack": {
     "frontend": [
       "Vue 3",
-      "Quasar 2"
+      "Quasar 2",
+      "TypeScript",
+      "Vite"
     ],
     "backend": [],
     "database": [],
     "devops": [],
     "mobile_hardware": []
-  },
-  "improvements": [
-    {
-      "area": "Email Template module (pending details)",
-      "before": "Baseline module state",
-      "after": "Contributions to be documented",
-      "how": "To be detailed from Supercards git history",
-      "attribution": "personal"
-    }
-  ]
+  }
 }

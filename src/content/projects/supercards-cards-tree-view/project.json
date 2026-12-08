@@ -1,33 +1,58 @@
 {
   "id": "supercards-cards-tree-view",
   "title": "Cards Tree View",
-  "subtitle": "Supercards Cards Tree View module (Frontend (@itc/cards-tree-view)).",
-  "description": "Built / Primary Author on the Supercards Cards Tree View module (Frontend (@itc/cards-tree-view)). Detailed case study pending.",
+  "subtitle": "Hierarchical task tree workspace with paginated root/child expansion, tag-filtered subtree hydration, and split-pane card editing.",
+  "description": "Transformed Supercards' hierarchical task tree across 28 commits by integrating split-pane card editing, on-demand child pagination, tag-filtered subtree hydration with muted non-match rows, and stable filter preference persistence.",
   "chip": "Supercards · Built / Primary Author",
   "order": 15,
   "featured": false,
   "lastUpdated": "2026-12-08",
+  "role": "Software Engineer · Proficient Information Systems",
+  "timeline": "2026",
   "status": "Active Production",
   "classification": "🔒 Proprietary Enterprise IP",
   "platformType": "desktop",
   "ownership": "contributed",
   "contribution": {
     "mode": "contributor",
+    "startedFrom": "existing",
+    "myShare": "major",
     "label": "Built / Primary Author",
-    "headline": "Built / Primary Author for Supercards Cards Tree View (Frontend (@itc/cards-tree-view)); details pending.",
-    "scope": []
+    "team": "Proficient Information Systems",
+    "headline": "Contributed 28 commits to Cards Tree View—delivering split-pane card editing, paginated child expansion, tag-filtered subtree hydration, skeleton loading, and filter-preference stability.",
+    "scope": [
+      "Integrated the split-pane card editor alongside the hierarchical tree so users inspect and edit tasks without losing tree context",
+      "Implemented on-demand pagination for child nodes on tree expand and tag-filtered subtree hydration with muted styling for non-matching ancestor rows",
+      "Added skeleton loaders, contextual due-date indicators, and auto-closing date pickers to improve task-list responsiveness",
+      "Fixed list-filter preference persistence without duplicate saves, view-configuration dialog loops, first-click board selection, and inline title typing bugs"
+    ]
+  },
+  "domainContext": {
+    "scopes": ["workspace-ui"],
+    "dataDomains": ["cards", "tasks", "tags", "views"],
+    "invariants": [
+      "Root and child card nodes paginate independently on demand so large hierarchies load incrementally.",
+      "When tag filters are active, matching subtrees hydrate under their root cards while non-matching context rows remain visually muted.",
+      "Tree filter preferences and view configurations persist without triggering duplicate save requests or dialog re-render loops."
+    ]
   },
   "product": {
-    "summary": "Supercards Cards Tree View module (Frontend (@itc/cards-tree-view))."
+    "summary": "Hierarchical task and card tree application in Supercards supporting incremental root/child pagination, tag-filtered subtree views, inline due-date and tag controls, and split-pane card editing."
   },
   "stack": [
     "Vue 3",
-    "Quasar 2"
+    "Quasar 2",
+    "Pinia",
+    "TypeScript",
+    "Axios"
   ],
   "techStack": {
     "frontend": [
       "Vue 3",
-      "Quasar 2"
+      "Quasar 2",
+      "Pinia",
+      "TypeScript",
+      "Axios"
     ],
     "backend": [],
     "database": [],
@@ -36,10 +61,10 @@
   },
   "improvements": [
     {
-      "area": "Cards Tree View module (pending details)",
-      "before": "Baseline module state",
-      "after": "Contributions to be documented",
-      "how": "To be detailed from Supercards git history",
+      "area": "Hierarchical tree performance, tag filtering, and split-pane editing",
+      "before": "Unpaginated child expansion, no split-pane editor, and duplicate filter preference saves",
+      "after": "On-demand child pagination, tag-filtered subtree hydration with muted non-match rows, and inline split-pane card editing",
+      "how": "Integrated the split-pane card editor, paginated child loading, subtree hydration, and deduplicated filter preference persistence",
       "attribution": "personal"
     }
   ]

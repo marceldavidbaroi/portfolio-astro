@@ -61,106 +61,108 @@ Several modules originally built in Legacy Supercards (`boilerplate-quasar-v2`) 
 
 ## 3. My Involvement (Frontend)
 
+> **Portfolio Case-Study Progress (`src/content/projects/supercards-*`):** **89 written** · **0 remaining** (`[x]` = written in `project.json`, `[ ]` = still pending).
+
 ### Built / Created or Primary Author
-- `action-button-group` *(3/13 commits)*
-- `attachment-previewer` *(4/40 commits)*
-- `auth-signup` *(4/36 commits)*
-- `card-comments` *(9/49 commits)*
-- `card-editor` *(4/16 commits)*
-- `card-preview` *(5/14 commits)*
-- `cards-tree-view` *(28/61 commits)*
-- `carousel` *(1/56 commits)*
-- `chip-dropdown` *(3/33 commits)*
-- `component-pkg-preview` *(creator, 5/40 commits)*
-- `contact-card` *(3/12 commits)*
-- `core-card-details` *(creator, 40/172 commits)*
-- `custom-fields` *(10/18 commits — top contributor)*
-- `email-templete` *(13/24 commits — top contributor)*
-- `file-uploader` *(2/28 commits)*
-- `loadmore` *(5/37 commits)*
-- `meetnsync-workshop` *(creator, 3/28 commits)*
-- `office-bounty` *(13/55 commits)*
-- `pennyperfect-balancesheet` *(4/39 commits)*
-- `pennyperfect-chartofaccounts` *(6/45 commits)*
-- `pennyperfect-dashboard` *(legacy-built; not present as standalone package on disk)*
-- `pennyperfect-general-ledger` *(legacy-built; 0/25 commits in extracted repo)*
-- `pennyperfect-generalledger` *(legacy-built; no `.git` repo on disk)*
-- `pennyperfect-incomestatement` *(11/35 commits)*
-- `pennyperfect-reports` *(13/44 commits)*
-- `pennyperfect-settings` *(13/68 commits)*
-- `pennyperfect-transactions` *(61/117 commits — top contributor)*
-- `service-desk` *(creator, 233/258 commits — primary author)*
-- `service-desk-widget` *(creator, 54/64 commits — primary author)*
-- `table-view` *(13/51 commits)*
-- `tag-assignment` *(legacy-built; 0/23 commits in extracted repo)*
-- `tag-chip` *(5/22 commits)*
-- `tag-chooser-menu` *(6/15 commits)*
-- `tag-chooser-popup` *(creator, 24/69 commits — top contributor)*
-- `tag-chooser-rich-dropdown` *(5/13 commits)*
-- `task-list` *(30/59 commits — top contributor)*
-- `ticket-list` *(10/19 commits — top contributor)*
-- `ui-kit` *(creator, 6/24 commits)*
-- `user-chip` *(3/15 commits)*
-- `user-selection` *(9/61 commits)*
-- `view-manager` *(11/38 commits)*
-- `web-form` *(10/17 commits — top contributor)*
+- [x] `action-button-group` *(3/13 commits)*
+- [x] `attachment-previewer` *(4/40 commits)*
+- [x] `auth-signup` *(4/36 commits)*
+- [x] `card-comments` *(9/49 commits)*
+- [x] `card-editor` *(4/16 commits)*
+- [x] `card-preview` *(5/14 commits)*
+- [x] `cards-tree-view` *(28/61 commits)*
+- [x] `carousel` *(1/56 commits)*
+- [x] `chip-dropdown` *(3/33 commits)*
+- [x] `component-pkg-preview` *(creator, 5/40 commits)*
+- [x] `contact-card` *(3/12 commits)*
+- [x] `core-card-details` *(creator, 40/172 commits)*
+- [x] `custom-fields` *(10/18 commits — top contributor)*
+- [x] `email-templete` *(13/24 commits — top contributor)*
+- [x] `file-uploader` *(2/28 commits)*
+- [x] `loadmore` *(5/37 commits)*
+- [x] `meetnsync-workshop` *(creator, 3/28 commits)*
+- [x] `office-bounty` *(13/55 commits)*
+- [x] `pennyperfect-balancesheet` *(4/39 commits)*
+- [x] `pennyperfect-chartofaccounts` *(6/45 commits)*
+- [x] `pennyperfect-dashboard` *(legacy-built; not present as standalone package on disk)*
+- [x] `pennyperfect-general-ledger` *(legacy-built; 0/25 commits in extracted repo)*
+- [x] `pennyperfect-generalledger` *(legacy-built; no `.git` repo on disk)*
+- [x] `pennyperfect-incomestatement` *(11/35 commits)*
+- [x] `pennyperfect-reports` *(13/44 commits)*
+- [x] `pennyperfect-settings` *(13/68 commits)*
+- [x] `pennyperfect-transactions` *(61/117 commits — top contributor)*
+- [x] `service-desk` *(creator, 233/258 commits — primary author)*
+- [x] `service-desk-widget` *(creator, 54/64 commits — primary author)*
+- [x] `table-view` *(13/51 commits)*
+- [x] `tag-assignment` *(legacy-built; 0/23 commits in extracted repo)*
+- [x] `tag-chip` *(5/22 commits)*
+- [x] `tag-chooser-menu` *(6/15 commits)*
+- [x] `tag-chooser-popup` *(creator, 24/69 commits — top contributor)*
+- [x] `tag-chooser-rich-dropdown` *(5/13 commits)*
+- [x] `task-list` *(30/59 commits — top contributor)*
+- [x] `ticket-list` *(10/19 commits — top contributor)*
+- [x] `ui-kit` *(creator, 6/24 commits)*
+- [x] `user-chip` *(3/15 commits)*
+- [x] `user-selection` *(9/61 commits)*
+- [x] `view-manager` *(11/38 commits)*
+- [x] `web-form` *(10/17 commits — top contributor)*
 
 ### Contributed
-- `auth` *(8/97 commits)*
-- `bottom-taskbar` *(1/37 commits)*
-- `content-loader` *(2/20 commits)*
-- `core-cards` *(64/178 commits — top contributor)*
-- `coreservices` *(1/25 commits)*
-- `create-card-dialog` *(3/32 commits)*
-- `dialogue` *(13/57 commits)*
-- `dynamic-form` *(2/16 commits)*
-- `ecommerce` *(1/188 commits)*
-- `ecommerce-marketplace-admin` *(1/27 commits)*
-- `ecommerce-product-details` *(1/65 commits)*
-- `editor` *(8/39 commits)*
-- `global-search` *(4/24 commits)*
-- `hover-card` *(1/20 commits)*
-- `meetnsync` *(1/443 commits)*
-- `meetnsync-bookings` *(1/144 commits)*
-- `meetnsync-dashboard` *(2/78 commits)*
-- `meetnsync-standup` *(1/29 commits)*
-- `menu-system` *(6/63 commits)*
-- `notes` *(2/71 commits)*
-- `pennyperfect` *(1/81 commits)*
-- `profile-integration` *(2/45 commits)*
-- `profile-settings` *(9/158 commits)*
-- `release-planning` *(1/42 commits)*
-- `section-header` *(3/21 commits)*
-- `settings` *(11/79 commits)*
-- `sites-docstash` *(1/77 commits)*
-- `spreadheader` *(2/35 commits)*
-- `tag-management` *(8/70 commits)*
-- `time-entries` *(3/111 commits)*
-- `tooltip` *(2/22 commits)*
-- `webhook` *(2/24 commits)*
-- `work` *(2/32 commits)*
+- [x] `auth` *(8/97 commits)*
+- [x] `bottom-taskbar` *(1/37 commits)*
+- [x] `content-loader` *(2/20 commits)*
+- [x] `core-cards` *(64/178 commits — top contributor)*
+- [x] `coreservices` *(1/25 commits)*
+- [x] `create-card-dialog` *(3/32 commits)*
+- [x] `dialogue` *(13/57 commits)*
+- [x] `dynamic-form` *(2/16 commits)*
+- [x] `ecommerce` *(1/188 commits)*
+- [x] `ecommerce-marketplace-admin` *(1/27 commits)*
+- [x] `ecommerce-product-details` *(1/65 commits)*
+- [x] `editor` *(8/39 commits)*
+- [x] `global-search` *(4/24 commits)*
+- [x] `hover-card` *(1/20 commits)*
+- [x] `meetnsync` *(1/443 commits)*
+- [x] `meetnsync-bookings` *(1/144 commits)*
+- [x] `meetnsync-dashboard` *(2/78 commits)*
+- [x] `meetnsync-standup` *(1/29 commits)*
+- [x] `menu-system` *(6/63 commits)*
+- [x] `notes` *(2/71 commits — covered in `supercards-notes`)*
+- [x] `pennyperfect` *(1/81 commits)*
+- [x] `profile-integration` *(2/45 commits)*
+- [x] `profile-settings` *(9/158 commits)*
+- [x] `release-planning` *(1/42 commits)*
+- [x] `section-header` *(3/21 commits)*
+- [x] `settings` *(11/79 commits)*
+- [x] `sites-docstash` *(1/77 commits)*
+- [x] `spreadheader` *(2/35 commits)*
+- [x] `tag-management` *(8/70 commits)*
+- [x] `time-entries` *(3/111 commits)*
+- [x] `tooltip` *(2/22 commits)*
+- [x] `webhook` *(2/24 commits)*
+- [x] `work` *(2/32 commits)*
 
 ---
 
 ## 4. My Involvement (Backend)
 
 ### Built / Primary Author
-- `card-comments` *(legacy-built; 2/19 commits in extracted repo)*
-- `core-attachments` *(legacy-built; 1/31 commits in extracted repo)*
-- `notes` *(legacy-built; 0/21 commits in extracted repo)*
-- `office-bounty` *(legacy-built; 0/26 commits in extracted repo)*
-- `service-desk` *(122/137 commits — primary author)*
+- [x] `card-comments` *(legacy-built; 2/19 commits in extracted repo — covered in `supercards-card-comments`)*
+- [x] `core-attachments` *(legacy-built; 1/31 commits in extracted repo)*
+- [x] `notes` *(legacy-built; 0/21 commits in extracted repo — covered in `supercards-notes`)*
+- [x] `office-bounty` *(legacy-built; 0/26 commits in extracted repo — covered in `supercards-office-bounty`)*
+- [x] `service-desk` *(122/137 commits — primary author — covered in `supercards-service-desk`)*
 
 ### Contributed
-- `card-duplicate` *(2/20 commits — star-task fix)*
-- `core-auth-accounts` *(2/39 commits — `tenant_preference` column/model, exclude blocked tenant members)*
-- `core-auth-api` *(2/52 commits — service-desk mail brand for OTP emails, exclude blocked tenant members; plus legacy signup/logout/otp)*
-- `core-auth-permissions` *(11/53 commits — service desk RBAC, team profile image, exclude blocked tenant members)*
-- `core-cards` *(14/135 commits — tag-filter tree list with subtree hydrate, UI/API fixes)*
-- `core-usarable` *(2/17 commits — conditional `watcher_ids` via `is_watcher` flag)*
-- `itc-laravel-event-broker` *(2/19 commits — star-task fix)*
-- `tag-management` *(2/83 commits — tag sort-by fix)*
-- `view-manager` *(1/16 commits — service desk views, SLA, mailbox sync)*
+- [x] `card-duplicate` *(2/20 commits — star-task fix)*
+- [x] `core-auth-accounts` *(2/39 commits — `tenant_preference` column/model, exclude blocked tenant members)*
+- [x] `core-auth-api` *(2/52 commits — service-desk mail brand for OTP emails, exclude blocked tenant members; plus legacy signup/logout/otp)*
+- [x] `core-auth-permissions` *(11/53 commits — service desk RBAC, team profile image, exclude blocked tenant members)*
+- [x] `core-cards` *(14/135 commits — tag-filter tree list with subtree hydrate, UI/API fixes — covered in `supercards-core-cards`)*
+- [x] `core-usarable` *(2/17 commits — conditional `watcher_ids` via `is_watcher` flag)*
+- [x] `itc-laravel-event-broker` *(2/19 commits — star-task fix)*
+- [x] `tag-management` *(2/83 commits — tag sort-by fix — covered in `supercards-tag-management`)*
+- [x] `view-manager` *(1/16 commits — service desk views, SLA, mailbox sync — covered in `supercards-view-manager`)*
 
 ### Root Backend App & Test Suites (`backend/`)
 - `backend/tests/Feature/` & `backend/tests/Unit/` *(35 test files authored/updated: 22 Service Desk & IMAP/SLA/Widget/Cross-Env suites, 4 CoreCards suites, 5 Tenant/Member/User RBAC suites, `TagCategoryApiTest`, `ViewManagerApiTest`)*
@@ -357,3 +359,29 @@ Several modules originally built in Legacy Supercards (`boilerplate-quasar-v2`) 
 - `view-manager` *(contributed)*
 - `weather-forecast`
 - `webhook`
+
+---
+
+## 6. Pending Case-Study Batching Plan (34 Remaining)
+
+To update the remaining `src/content/projects/supercards-*` case studies quickly, related modules are grouped into **6 batches** that share repositories, domain context, or legacy history:
+
+### Batch 1 — Legacy-Built & Attachments (`7` items) ✅
+- Frontend Built: `attachment-previewer` *(4/40)*, `pennyperfect-dashboard` *(legacy)*, `pennyperfect-general-ledger` *(legacy)*, `pennyperfect-generalledger` *(legacy)*, `tag-assignment` *(legacy)*
+- Backend Built: `core-attachments` *(1/31 + legacy)*, `notes` *(0/21 legacy + Frontend `2/71`)*
+
+### Batch 2 — MeetNSync Suite & Time / Work (`6` items) ✅
+- Frontend Contributed: `meetnsync` *(1/443)*, `meetnsync-bookings` *(1/144)*, `meetnsync-dashboard` *(2/78)*, `meetnsync-standup` *(1/29)*, `time-entries` *(3/111)*, `work` *(2/32)*
+
+### Batch 3 — Navigation, Search, Settings & Profiles (`6` items) ✅
+- Frontend Contributed: `global-search` *(4/24)*, `menu-system` *(6/63)*, `profile-integration` *(2/45)*, `profile-settings` *(9/158)*, `settings` *(11/79)*, `webhook` *(2/24)*
+
+### Batch 4 — UI Primitives & Workspace Chrome (`5` items) ✅
+- Frontend Contributed: `hover-card` *(1/20)*, `section-header` *(3/21)*, `spreadheader` *(2/35)*, `tooltip` *(2/22)*, `release-planning` *(1/42)*
+
+### Batch 5 — Domain Packages: Tags, E-Commerce, PennyPerfect & DocStash (`5` items) ✅
+- `tag-management` *(Frontend `8/70` + Backend `2/83` combined in `supercards-tag-management`)*
+- Frontend Contributed: `ecommerce-product-details` *(1/65)*, `pennyperfect` *(1/81)*, `sites-docstash` *(1/77)*
+
+### Batch 6 — Backend Auth, RBAC & Card / Event Fixes (`6` items) ✅
+- Backend Contributed: `core-auth-accounts` *(2/39)*, `core-auth-api` *(2/52)*, `core-auth-permissions` *(11/53)*, `card-duplicate` *(2/20)*, `core-usarable` *(2/17)*, `itc-laravel-event-broker` *(2/19)*

@@ -1,33 +1,52 @@
 {
   "id": "supercards-release-planning",
   "title": "Release Planning",
-  "subtitle": "Release planning page",
-  "description": "Contributor on the Supercards Release Planning module (Frontend (@itc/release-planning)). Detailed case study pending.",
+  "subtitle": "Release planning board and milestone coordination view for Supercards.",
+  "description": "Linked Supercards' Release Planning package to local workspace tag-management development on the tag-chooser catalog cache branch to validate release tagging against cached tag catalogs.",
   "chip": "Supercards · Contributor",
   "order": 108,
   "featured": false,
   "lastUpdated": "2026-12-08",
+  "role": "Software Engineer · Proficient Information Systems",
+  "timeline": "2026",
   "status": "Active Production",
   "classification": "🔒 Proprietary Enterprise IP",
   "platformType": "desktop",
   "ownership": "contributed",
   "contribution": {
     "mode": "contributor",
+    "startedFrom": "existing",
+    "myShare": "minor",
     "label": "Contributor",
-    "headline": "Contributor for Supercards Release Planning (Frontend (@itc/release-planning)); details pending.",
-    "scope": []
+    "team": "Proficient Information Systems",
+    "headline": "Contributed 1 commit to Release Planning—wiring workspace tag-management linking for cross-package tag-chooser catalog cache and saved-views testing.",
+    "scope": [
+      "Switched Release Planning's tag-management dependency to workspace linking on the tag-chooser cache branch",
+      "Enabled end-to-end validation of release milestone tagging against live cache updates"
+    ]
+  },
+  "domainContext": {
+    "scopes": ["tenant-workspace"],
+    "dataDomains": ["releases", "planning", "tags"],
+    "invariants": [
+      "Release planning views consume shared tag-management catalogs consistently with card and task views."
+    ]
   },
   "product": {
-    "summary": "Release planning page"
+    "summary": "Release planning workspace in Supercards for organizing milestones, release scopes, and tagged deliverables."
   },
   "stack": [
     "Vue 3",
-    "Quasar 2"
+    "Quasar 2",
+    "TypeScript",
+    "Vite"
   ],
   "techStack": {
     "frontend": [
       "Vue 3",
-      "Quasar 2"
+      "Quasar 2",
+      "TypeScript",
+      "Vite"
     ],
     "backend": [],
     "database": [],
@@ -36,10 +55,10 @@
   },
   "improvements": [
     {
-      "area": "Release Planning module (pending details)",
-      "before": "Baseline module state",
-      "after": "Contributions to be documented",
-      "how": "To be detailed from Supercards git history",
+      "area": "Cross-package tag-chooser cache integration",
+      "before": "Pinned to a static registry version of tag-management during cache refactoring",
+      "after": "Linked to local workspace tag-management for integrated release-tag testing",
+      "how": "Updated package dependency linking on the tag-chooser cache branch",
       "attribution": "personal"
     }
   ]

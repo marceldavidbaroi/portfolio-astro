@@ -1,33 +1,56 @@
 {
   "id": "supercards-pennyperfect-balancesheet",
   "title": "PennyPerfect Balance Sheet",
-  "subtitle": "Balance sheet financial reporting UI",
-  "description": "Built / Primary Author on the Supercards PennyPerfect Balance Sheet module (Frontend (@itc/pennyperfect-balancesheet)). Detailed case study pending.",
+  "subtitle": "Multi-tenant Balance Sheet reporting UI with branch filtering, as-of date selection, grouped accounts, and file export.",
+  "description": "Prevented stale cross-tenant financial figures in PennyPerfect's Balance Sheet module across 4 commits by adding reactive tenant-switch refetching, error-state balance resets, and host plugin discovery wiring.",
   "chip": "Supercards · Built / Primary Author",
   "order": 89,
   "featured": false,
   "lastUpdated": "2026-12-08",
+  "role": "Software Engineer · Proficient Information Systems",
+  "timeline": "2026",
   "status": "Active Production",
   "classification": "🔒 Proprietary Enterprise IP",
   "platformType": "desktop",
   "ownership": "contributed",
   "contribution": {
     "mode": "contributor",
+    "startedFrom": "existing",
+    "myShare": "minor",
     "label": "Built / Primary Author",
-    "headline": "Built / Primary Author for Supercards PennyPerfect Balance Sheet (Frontend (@itc/pennyperfect-balancesheet)); details pending.",
-    "scope": []
+    "team": "Proficient Information Systems",
+    "headline": "Contributed 4 commits to PennyPerfect Balance Sheet—adding tenant-change data refetching with error resets, host plugin registration, and Vite build wiring.",
+    "scope": [
+      "Added reactive tenant-switch watching to automatically refetch balance sheet reports when users change workspaces",
+      "Implemented error recovery that resets stale financial figures if a balance sheet request fails",
+      "Configured application plugin metadata and Vite library build scripts for PennyPerfect host menu discovery"
+    ]
+  },
+  "domainContext": {
+    "scopes": ["tenant-accounting"],
+    "dataDomains": ["balance-sheet", "chart-of-accounts", "branches"],
+    "invariants": [
+      "Switching the active tenant immediately clears or refetches report data so one company's balances never linger under another tenant.",
+      "Failed report fetches reset displayed financial totals rather than leaving outdated figures on screen."
+    ]
   },
   "product": {
-    "summary": "Balance sheet financial reporting UI"
+    "summary": "Financial Balance Sheet reporting module in Supercards' PennyPerfect suite supporting branch selection, as-of date filtering, grouped account hierarchies, and downloadable exports."
   },
   "stack": [
     "Vue 3",
-    "Quasar 2"
+    "Quasar 2",
+    "Pinia",
+    "TypeScript",
+    "Vite"
   ],
   "techStack": {
     "frontend": [
       "Vue 3",
-      "Quasar 2"
+      "Quasar 2",
+      "Pinia",
+      "TypeScript",
+      "Vite"
     ],
     "backend": [],
     "database": [],
@@ -36,10 +59,10 @@
   },
   "improvements": [
     {
-      "area": "PennyPerfect Balance Sheet module (pending details)",
-      "before": "Baseline module state",
-      "after": "Contributions to be documented",
-      "how": "To be detailed from Supercards git history",
+      "area": "Cross-tenant Balance Sheet data freshness and error recovery",
+      "before": "Balance sheet figures stayed stale on tenant switches or failed report requests",
+      "after": "Automatic report refetch on tenant switch and immediate financial data reset on errors",
+      "how": "Added reactive tenant-change watching and error-state balance resets alongside host plugin wiring",
       "attribution": "personal"
     }
   ]

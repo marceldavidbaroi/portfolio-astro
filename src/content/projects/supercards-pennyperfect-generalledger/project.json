@@ -1,46 +1,54 @@
 {
   "id": "supercards-pennyperfect-generalledger",
   "title": "PennyPerfect General Ledger (Legacy)",
-  "subtitle": "Supercards PennyPerfect General Ledger (Legacy) module (Frontend (@itc/pennyperfect-generalledger)).",
-  "description": "Built / Primary Author on the Supercards PennyPerfect General Ledger (Legacy) module (Frontend (@itc/pennyperfect-generalledger)). Detailed case study pending.",
+  "subtitle": "Earlier workspace package variant of the PennyPerfect General Ledger module during Legacy-to-Supercards extraction.",
+  "description": "Original Legacy Supercards General Ledger implementation retained alongside the standardized hyphenated package during the modularization of the PennyPerfect accounting suite.",
   "chip": "Supercards · Built / Primary Author",
   "order": 93,
   "featured": false,
   "lastUpdated": "2026-12-08",
-  "status": "Active Production",
+  "role": "Software Engineer · Proficient Information Systems",
+  "timeline": "2025 — 2026",
+  "status": "Archived",
   "classification": "🔒 Proprietary Enterprise IP",
   "platformType": "desktop",
   "ownership": "contributed",
   "contribution": {
-    "mode": "contributor",
+    "mode": "owner",
+    "startedFrom": "scratch",
+    "myShare": "lead",
     "label": "Built / Primary Author",
-    "headline": "Built / Primary Author for Supercards PennyPerfect General Ledger (Legacy) (Frontend (@itc/pennyperfect-generalledger)); details pending.",
-    "scope": []
+    "team": "Proficient Information Systems",
+    "headline": "Authored the original General Ledger UI in Legacy Supercards before package naming was standardized to pennyperfect-general-ledger.",
+    "scope": [
+      "Built the initial General Ledger table, account filter, and running balance views in Legacy Supercards",
+      "Transitioned consumers to the standardized hyphenated General Ledger package during monorepo extraction"
+    ]
+  },
+  "domainContext": {
+    "scopes": ["tenant-workspace"],
+    "dataDomains": ["accounting", "general-ledger"],
+    "invariants": [
+      "Superseded by the standardized PennyPerfect General Ledger package while preserving historical ledger behavior."
+    ]
   },
   "product": {
-    "summary": "Supercards PennyPerfect General Ledger (Legacy) module (Frontend (@itc/pennyperfect-generalledger))."
+    "summary": "Transitional General Ledger package from the Legacy Supercards extraction, superseded by the standardized PennyPerfect General Ledger module."
   },
   "stack": [
     "Vue 3",
-    "Quasar 2"
+    "Quasar 2",
+    "TypeScript"
   ],
   "techStack": {
     "frontend": [
       "Vue 3",
-      "Quasar 2"
+      "Quasar 2",
+      "TypeScript"
     ],
     "backend": [],
     "database": [],
     "devops": [],
     "mobile_hardware": []
-  },
-  "improvements": [
-    {
-      "area": "PennyPerfect General Ledger (Legacy) module (pending details)",
-      "before": "Baseline module state",
-      "after": "Contributions to be documented",
-      "how": "To be detailed from Supercards git history",
-      "attribution": "personal"
-    }
-  ]
+  }
 }

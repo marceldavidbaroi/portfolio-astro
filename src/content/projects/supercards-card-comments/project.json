@@ -1,48 +1,73 @@
 {
   "id": "supercards-card-comments",
   "title": "Card Comments",
-  "subtitle": "Polymorphic comments on cards (MongoDB, ownership-gated edit/delete)",
-  "description": "Built / Primary Author on the Supercards Card Comments module (Frontend (@itc/card-comments) & Backend (itc/card-comments)). Detailed case study pending.",
+  "subtitle": "Polymorphic comment threads with rich text, file attachments, public/private customer notifications, and ownership-gated editing across Supercards.",
+  "description": "Extended Supercards' polymorphic commenting system across frontend and backend (9 frontend and 2 backend commits) by adding attachment uploads with media previews, email-ticket customer notification controls, chronological sort ordering, and author avatar resolution.",
   "chip": "Supercards · Built / Primary Author",
   "order": 11,
   "featured": false,
   "lastUpdated": "2026-12-08",
+  "role": "Software Engineer · Proficient Information Systems",
+  "timeline": "2026",
   "status": "Active Production",
   "classification": "🔒 Proprietary Enterprise IP",
   "platformType": "desktop",
   "ownership": "contributed",
   "contribution": {
     "mode": "contributor",
+    "startedFrom": "existing",
+    "myShare": "major",
     "label": "Built / Primary Author",
-    "headline": "Built / Primary Author for Supercards Card Comments (Frontend (@itc/card-comments) & Backend (itc/card-comments)); details pending.",
-    "scope": []
+    "team": "Proficient Information Systems",
+    "headline": "Built the legacy foundation and contributed 11 commits across the extracted frontend and backend Card Comments packages—delivering comment attachments, Service Desk customer notification controls, sort ordering, and avatar resolution.",
+    "scope": [
+      "Added end-to-end comment attachment support: upload, normalization, media serialization, and inline preview/management in comment threads and edit dialogs",
+      "Implemented public/private comment defaults and a Notify Customer toggle for email-origin Service Desk tickets",
+      "Added ascending/descending chronological sort-order support across the comment API and frontend list caching",
+      "Built author avatar URL resolution and fixed comment edit validation in ticket detail views"
+    ]
+  },
+  "domainContext": {
+    "scopes": ["tenant-workspace"],
+    "dataDomains": ["comments", "attachments", "cards", "service-desk"],
+    "invariants": [
+      "Comments are polymorphic and tenant-scoped in MongoDB, with edit and delete actions gated by authorship.",
+      "Comment attachments use media-library conversions and are eager-loaded on create and list responses.",
+      "Public comments on email-origin tickets can optionally trigger customer email notifications without exposing internal notes."
+    ]
   },
   "product": {
-    "summary": "Polymorphic comments on cards (MongoDB, ownership-gated edit/delete)"
+    "summary": "Polymorphic commenting module shared across Supercards cards and Service Desk tickets, supporting rich-text threads, file attachments, public vs. internal visibility, and ownership-gated edits and soft deletes."
   },
   "stack": [
     "Vue 3",
     "Quasar 2",
-    "Laravel"
+    "TypeScript",
+    "Laravel",
+    "MongoDB"
   ],
   "techStack": {
     "frontend": [
       "Vue 3",
-      "Quasar 2"
+      "Quasar 2",
+      "TypeScript",
+      "Axios"
     ],
     "backend": [
       "Laravel"
     ],
-    "database": [],
+    "database": [
+      "MongoDB"
+    ],
     "devops": [],
     "mobile_hardware": []
   },
   "improvements": [
     {
-      "area": "Card Comments module (pending details)",
-      "before": "Baseline module state",
-      "after": "Contributions to be documented",
-      "how": "To be detailed from Supercards git history",
+      "area": "Comment attachments and customer notification controls",
+      "before": "Text-only comments without media uploads, configurable sort order, or email-ticket notification toggles",
+      "after": "Attachment uploads with media-library previews, asc/desc sort ordering, and Notify Customer toggles on public replies",
+      "how": "Added attachment upload/serialization across frontend and MongoDB backend plus configurable visibility and sort parameters",
       "attribution": "personal"
     }
   ]

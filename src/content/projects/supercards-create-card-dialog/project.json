@@ -1,33 +1,59 @@
 {
   "id": "supercards-create-card-dialog",
   "title": "Create Card Dialog",
-  "subtitle": "Create ticket/card modal",
-  "description": "Contributor on the Supercards Create Card Dialog module (Frontend (@itc/create-card-dialog)). Detailed case study pending.",
+  "subtitle": "Reusable modal dialog and rich-text form for creating and editing Supercards tasks and tickets.",
+  "description": "Improved Supercards' card and ticket creation dialog across 3 commits by expanding the modal and rich-text editor workspace, scoping tag pickers to board-allowed categories, adding configurable action labels, and resolving TypeScript build errors.",
   "chip": "Supercards · Contributor",
   "order": 37,
   "featured": false,
   "lastUpdated": "2026-12-08",
+  "role": "Software Engineer · Proficient Information Systems",
+  "timeline": "2026",
   "status": "Active Production",
   "classification": "🔒 Proprietary Enterprise IP",
   "platformType": "desktop",
   "ownership": "contributed",
   "contribution": {
     "mode": "contributor",
+    "startedFrom": "existing",
+    "myShare": "minor",
     "label": "Contributor",
-    "headline": "Contributor for Supercards Create Card Dialog (Frontend (@itc/create-card-dialog)); details pending.",
-    "scope": []
+    "team": "Proficient Information Systems",
+    "headline": "Contributed 3 commits to the Create Card Dialog package—widening the editor modal, scoping tag pickers to board-allowed categories, supporting custom action labels, and fixing TypeScript compilation.",
+    "scope": [
+      "Expanded the creation modal width from 520px to 900px and doubled the rich-text description editor height from 8rem to 16rem for longer ticket descriptions",
+      "Added a configurable primary action label so host views can customize the save button text per workflow",
+      "Propagated board category allowlists from the dialog shell into the embedded tag chooser so users only see relevant tag categories",
+      "Resolved TypeScript configuration conflicts to restore clean type-checking across workspace builds"
+    ]
+  },
+  "domainContext": {
+    "scopes": ["tenant-workspace"],
+    "dataDomains": ["cards", "tags", "forms"],
+    "invariants": [
+      "Unsaved form content keeps the dialog persistent to prevent accidental data loss on backdrop clicks.",
+      "When a board or view specifies a category allowlist, the embedded tag chooser restricts selectable categories to that allowlist.",
+      "Host applications control submission persistence and loading states through the dialog's primary action props and events."
+    ]
   },
   "product": {
-    "summary": "Create ticket/card modal"
+    "summary": "Shared creation and quick-edit modal for Supercards cards and Service Desk tickets, bundling rich-text editing, project/assignee selection, and scoped tag assignment."
   },
   "stack": [
     "Vue 3",
-    "Quasar 2"
+    "Quasar 2",
+    "Pinia",
+    "TypeScript",
+    "Vite"
   ],
   "techStack": {
     "frontend": [
       "Vue 3",
-      "Quasar 2"
+      "Quasar 2",
+      "Pinia",
+      "Vue Router",
+      "TypeScript",
+      "Vite"
     ],
     "backend": [],
     "database": [],
@@ -36,10 +62,10 @@
   },
   "improvements": [
     {
-      "area": "Create Card Dialog module (pending details)",
-      "before": "Baseline module state",
-      "after": "Contributions to be documented",
-      "how": "To be detailed from Supercards git history",
+      "area": "Ticket creation workspace and category-scoped tag selection",
+      "before": "Narrow 520px modal with a compact description editor, fixed Save label, and unfiltered tag categories",
+      "after": "Spacious 900px modal with 16rem description editor, customizable submit label, and board-scoped tag category filtering",
+      "how": "Adjusted modal/editor sizing props, added primary button label customization, and threaded category allowlists into the tag chooser",
       "attribution": "personal"
     }
   ]

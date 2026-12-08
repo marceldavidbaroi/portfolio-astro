@@ -1,46 +1,62 @@
 {
   "id": "supercards-core-card-details",
   "title": "Core Card Details",
-  "subtitle": "Task/card detail panel UI",
-  "description": "Built / Primary Author on the Supercards Core Card Details module (Frontend (@itc/core-card-details)). Detailed case study pending.",
+  "subtitle": "Floating-window and embedded card detail workspace managing task editing, custom fields, watchers, child tasks, comments, and attachments.",
+  "description": "Architected Supercards' central card-details engine across 40 commits—unifying floating detail windows, rich-text editing, child-task trees, watcher and assignee controls, non-image attachment previews, and anchored date validation across task and Service Desk views.",
   "chip": "Supercards · Built / Primary Author",
   "order": 32,
   "featured": false,
   "lastUpdated": "2026-12-08",
+  "role": "Software Engineer · Proficient Information Systems",
+  "timeline": "2026",
   "status": "Active Production",
   "classification": "🔒 Proprietary Enterprise IP",
   "platformType": "desktop",
   "ownership": "contributed",
   "contribution": {
-    "mode": "contributor",
-    "label": "Built / Primary Author",
-    "headline": "Built / Primary Author for Supercards Core Card Details (Frontend (@itc/core-card-details)); details pending.",
-    "scope": []
+    "mode": "owner",
+    "startedFrom": "scratch",
+    "myShare": "lead",
+    "label": "Creator (40 Commits)",
+    "team": "Proficient Information Systems",
+    "headline": "Created and led the Core Card Details package (40/172 commits)—powering floating card windows, synchronized task state, and every detail-panel workflow across Supercards.",
+    "scope": [
+      "Built floating window management, URL sharing, watcher assignment, child-task hierarchies, and comment integration inside card details",
+      "Added non-image attachment previews, restored assignee/profile avatars, and displayed task numbers ahead of titles",
+      "Preserved rich-text color formatting in description previews, fixed rich-text save behavior, and restored date validation with anchored pickers",
+      "Implemented tag-chooser category nesting, creator/owner detail captions, comment sort ordering, and cross-view task store synchronization"
+    ]
+  },
+  "domainContext": {
+    "scopes": ["workspace-ui"],
+    "dataDomains": ["cards", "tasks", "comments", "attachments", "tags", "custom-fields"],
+    "invariants": [
+      "Floating detail windows and embedded split-pane views share a single synchronized task store so edits reflect immediately across lists and boards.",
+      "Rich-text descriptions preserve inline formatting and color attributes between edit and preview states.",
+      "Anchored date pickers enforce validation without cover-overlay clipping inside nested detail panels."
+    ]
   },
   "product": {
-    "summary": "Task/card detail panel UI"
+    "summary": "Core composite detail workspace in Supercards delivering floating and embedded card inspection, rich-text editing, child tasks, watchers, tags, custom fields, comments, and attachment previews."
   },
   "stack": [
     "Vue 3",
-    "Quasar 2"
+    "Quasar 2",
+    "Pinia",
+    "TypeScript",
+    "Axios"
   ],
   "techStack": {
     "frontend": [
       "Vue 3",
-      "Quasar 2"
+      "Quasar 2",
+      "Pinia",
+      "TypeScript",
+      "Axios"
     ],
     "backend": [],
     "database": [],
     "devops": [],
     "mobile_hardware": []
-  },
-  "improvements": [
-    {
-      "area": "Core Card Details module (pending details)",
-      "before": "Baseline module state",
-      "after": "Contributions to be documented",
-      "how": "To be detailed from Supercards git history",
-      "attribution": "personal"
-    }
-  ]
+  }
 }

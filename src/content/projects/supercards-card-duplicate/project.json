@@ -1,48 +1,63 @@
 {
   "id": "supercards-card-duplicate",
   "title": "Card Duplicate",
-  "subtitle": "Duplicate MongoDB cards with optional children, attachments, and assignments",
-  "description": "Contributor on the Supercards Card Duplicate module (Frontend (@itc/card-duplicate) & Backend (itc/card-duplicate)). Detailed case study pending.",
+  "subtitle": "Backend service for duplicating MongoDB cards with children, attachments, and assignments.",
+  "description": "Fixed star-task state handling during MongoDB card duplication across 2 backend commits so duplicated cards preserve clean star-task metadata.",
   "chip": "Supercards · Contributor",
   "order": 12,
   "featured": false,
   "lastUpdated": "2026-12-08",
+  "role": "Software Engineer · Proficient Information Systems",
+  "timeline": "2026",
   "status": "Active Production",
   "classification": "🔒 Proprietary Enterprise IP",
   "platformType": "desktop",
   "ownership": "contributed",
   "contribution": {
     "mode": "contributor",
+    "startedFrom": "existing",
+    "myShare": "minor",
     "label": "Contributor",
-    "headline": "Contributor for Supercards Card Duplicate (Frontend (@itc/card-duplicate) & Backend (itc/card-duplicate)); details pending.",
-    "scope": []
+    "team": "Proficient Information Systems",
+    "headline": "Contributed 2 backend commits to Card Duplicate—fixing star-task state handling during MongoDB card duplication and merging into develop.",
+    "scope": [
+      "Fixed star-task attribute handling in the card duplication service so duplicated cards do not carry unintended star state",
+      "Merged the star-task duplication fix cleanly into the main development branch"
+    ]
+  },
+  "domainContext": {
+    "scopes": ["tenant-workspace"],
+    "dataDomains": ["cards", "duplication"],
+    "invariants": [
+      "Duplicated MongoDB cards preserve selected child, attachment, and assignment options while resetting or normalizing star-task state cleanly."
+    ]
   },
   "product": {
-    "summary": "Duplicate MongoDB cards with optional children, attachments, and assignments"
+    "summary": "Laravel card duplication service for Supercards that clones MongoDB card trees along with optional subtasks, attachments, and assignees."
   },
   "stack": [
-    "Vue 3",
-    "Quasar 2",
-    "Laravel"
+    "Laravel",
+    "PHP",
+    "MongoDB"
   ],
   "techStack": {
-    "frontend": [
-      "Vue 3",
-      "Quasar 2"
-    ],
+    "frontend": [],
     "backend": [
-      "Laravel"
+      "Laravel",
+      "PHP"
     ],
-    "database": [],
+    "database": [
+      "MongoDB"
+    ],
     "devops": [],
     "mobile_hardware": []
   },
   "improvements": [
     {
-      "area": "Card Duplicate module (pending details)",
-      "before": "Baseline module state",
-      "after": "Contributions to be documented",
-      "how": "To be detailed from Supercards git history",
+      "area": "Star-task state handling on card duplication",
+      "before": "Duplicating starred cards could copy inconsistent star-task state",
+      "after": "Clean star-task handling when cloning MongoDB cards",
+      "how": "Updated the card duplication service to handle star-task fields explicitly",
       "attribution": "personal"
     }
   ]

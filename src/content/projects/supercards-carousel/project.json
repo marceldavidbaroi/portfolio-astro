@@ -1,33 +1,53 @@
 {
   "id": "supercards-carousel",
   "title": "Carousel",
-  "subtitle": "Product-style image carousel (main preview + thumbs)",
-  "description": "Built / Primary Author on the Supercards Carousel module (Frontend (@itc/carousel)). Detailed case study pending.",
+  "subtitle": "Product-style image gallery with main preview, thumbnail strip, optional removal control, and empty-state placeholder.",
+  "description": "Resolved task-details attachment preview rendering issues in Supercards' shared image carousel package by refactoring the gallery component layout, extracted carousel styles, and library build setup.",
   "chip": "Supercards · Built / Primary Author",
   "order": 16,
   "featured": false,
   "lastUpdated": "2026-12-08",
+  "role": "Software Engineer · Proficient Information Systems",
+  "timeline": "2026",
   "status": "Active Production",
   "classification": "🔒 Proprietary Enterprise IP",
   "platformType": "desktop",
   "ownership": "contributed",
   "contribution": {
     "mode": "contributor",
+    "startedFrom": "existing",
+    "myShare": "minor",
     "label": "Built / Primary Author",
-    "headline": "Built / Primary Author for Supercards Carousel (Frontend (@itc/carousel)); details pending.",
-    "scope": []
+    "team": "Proficient Information Systems",
+    "headline": "Contributed to the shared image carousel package to fix task-details attachment preview rendering and separate dedicated gallery styling.",
+    "scope": [
+      "Fixed attachment preview rendering issues inside task detail views",
+      "Extracted dedicated carousel stylesheet rules and updated library build configuration for reliable host styling"
+    ]
+  },
+  "domainContext": {
+    "scopes": ["workspace-ui"],
+    "dataDomains": ["attachments", "media", "ecommerce"],
+    "invariants": [
+      "The carousel renders a synchronized main preview and thumbnail strip with a clean placeholder when no images are present.",
+      "Optional item removal delegates back to the host without mutating attachment records directly."
+    ]
   },
   "product": {
-    "summary": "Product-style image carousel (main preview + thumbs)"
+    "summary": "Reusable image gallery component in Supercards combining a primary preview stage, synchronized thumbnail strip, empty-state placeholder, and optional remove action for task attachments and product media."
   },
   "stack": [
     "Vue 3",
-    "Quasar 2"
+    "Quasar 2",
+    "TypeScript",
+    "Vite"
   ],
   "techStack": {
     "frontend": [
       "Vue 3",
-      "Quasar 2"
+      "Quasar 2",
+      "TypeScript",
+      "Vite"
     ],
     "backend": [],
     "database": [],
@@ -36,10 +56,10 @@
   },
   "improvements": [
     {
-      "area": "Carousel module (pending details)",
-      "before": "Baseline module state",
-      "after": "Contributions to be documented",
-      "how": "To be detailed from Supercards git history",
+      "area": "Task-details attachment preview rendering",
+      "before": "Broken attachment preview layout and bundled style collisions in task details",
+      "after": "Consistent image gallery preview and thumbnail strip with dedicated extracted styles",
+      "how": "Refactored the carousel component layout, extracted dedicated stylesheet rules, and updated the Vite library build",
       "attribution": "personal"
     }
   ]

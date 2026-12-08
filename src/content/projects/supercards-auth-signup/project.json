@@ -1,46 +1,62 @@
 {
   "id": "supercards-auth-signup",
   "title": "Auth Signup",
-  "subtitle": "Registration and email verification for `@itc/auth`",
-  "description": "Built / Primary Author on the Supercards Auth Signup module (Frontend (@itc/auth-signup)). Detailed case study pending.",
+  "subtitle": "Modular user registration and email OTP verification flow for the Supercards authentication shell.",
+  "description": "Decoupled user onboarding from the core authentication shell by building a standalone registration and email verification package supporting tenant invitation codes, query-prefilled emails, and a 5-minute OTP countdown.",
   "chip": "Supercards · Built / Primary Author",
   "order": 7,
   "featured": false,
   "lastUpdated": "2026-12-08",
+  "role": "Software Engineer · Proficient Information Systems",
+  "timeline": "2026",
   "status": "Active Production",
   "classification": "🔒 Proprietary Enterprise IP",
   "platformType": "desktop",
   "ownership": "contributed",
   "contribution": {
-    "mode": "contributor",
+    "mode": "owner",
+    "startedFrom": "scratch",
+    "myShare": "lead",
     "label": "Built / Primary Author",
-    "headline": "Built / Primary Author for Supercards Auth Signup (Frontend (@itc/auth-signup)); details pending.",
-    "scope": []
+    "team": "Proficient Information Systems",
+    "headline": "Created the Auth Signup package from scratch (4 original author commits) to deliver self-service registration and email OTP verification under the shared authentication layout.",
+    "scope": [
+      "Built the registration page collecting full name, email, and confirmed password with strict email character and format validation",
+      "Added route-query prefill for email addresses and tenant invitation codes so invited users land directly in onboarding",
+      "Built the email verification page with a 5-minute OTP countdown timer, resend controls, and retryable error handling",
+      "Structured as an injectable frontend package exporting public authentication routes and callbacks for host-level navigation"
+    ]
+  },
+  "domainContext": {
+    "scopes": ["public-auth"],
+    "dataDomains": ["accounts", "invitations", "otp-verification"],
+    "invariants": [
+      "Both registration and email verification routes remain publicly accessible without an active session.",
+      "Registration and OTP verification requests delegate to the host-injected authentication store and loading state rather than hardcoding API clients.",
+      "Tenant invitation codes and prefilled emails are read from URL query parameters and preserved through onboarding."
+    ]
   },
   "product": {
-    "summary": "Registration and email verification for `@itc/auth`"
+    "summary": "Self-service account registration and email OTP verification module in Supercards that plugs into the shared authentication layout to onboard new users and invited tenant members."
   },
   "stack": [
     "Vue 3",
-    "Quasar 2"
+    "Quasar 2",
+    "Vue Router",
+    "TypeScript",
+    "Vite"
   ],
   "techStack": {
     "frontend": [
       "Vue 3",
-      "Quasar 2"
+      "Quasar 2",
+      "Vue Router",
+      "TypeScript",
+      "Vite"
     ],
     "backend": [],
     "database": [],
     "devops": [],
     "mobile_hardware": []
-  },
-  "improvements": [
-    {
-      "area": "Auth Signup module (pending details)",
-      "before": "Baseline module state",
-      "after": "Contributions to be documented",
-      "how": "To be detailed from Supercards git history",
-      "attribution": "personal"
-    }
-  ]
+  }
 }
