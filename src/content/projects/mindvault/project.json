@@ -1,0 +1,104 @@
+{
+  "id": "09",
+  "title": "MindVault",
+  "subtitle": "Multi-user personal finance ledger and analytics workspace built with Next.js 15, NestJS 11, TypeORM, and PostgreSQL.",
+  "description": "Built a full-stack multi-user personal finance platform as measured by 89 REST endpoints, 24 PostgreSQL entities, and 32 Next.js App Router pages across 135 solo commits, using NestJS, TypeORM, arbitrary-precision decimal arithmetic, and Zustand.",
+  "chip": "Full-Stack Finance App",
+  "order": 9,
+  "featured": false,
+  "role": "Creator & Sole Engineer",
+  "timeline": "Oct 2025 — Dec 2025",
+  "lastUpdated": "2026-12-08",
+  "status": "Completed",
+  "classification": "Personal Project · Public GitHub",
+  "platformType": "desktop",
+  "ownership": "owned",
+  "contribution": {
+    "mode": "owner",
+    "startedFrom": "scratch",
+    "myShare": "lead",
+    "teamSize": 1,
+    "label": "Creator & Sole Engineer",
+    "headline": "Designed, architected, and implemented both the NestJS + PostgreSQL backend (73 main commits) and the Next.js 15 + Zustand frontend (62 commits) solo from scratch.",
+    "scope": [
+      "Arbitrary-precision financial ledger with immutable audit entries and non-negative balance checks across multi-currency accounts",
+      "Incremental summary pipeline maintaining daily, weekly, monthly, yearly, and category rollups on transaction mutations",
+      "Multi-factor authentication (JWT cookies, passkey verification, security questions, active session tracking) and per-account RBAC (Owner, Admin, Editor, Viewer)",
+      "Hierarchical tag groups with soft-delete recycle bin restoration, savings goals, and recurring transaction schedules",
+      "Responsive Next.js 15 App Router client with 32 routes, 92 UI components, 11 domain Zustand stores, and Recharts/Chart.js cash-flow visualizations"
+    ]
+  },
+  "myImpact": [
+    {
+      "label": "Full-Stack Delivery",
+      "value": "135 Solo Commits",
+      "detail": "100% solo-authored across MindVault Backend (73 main commits) and MindVault Frontend (62 commits) from October 17 to December 12, 2025.",
+      "attribution": "personal"
+    },
+    {
+      "label": "Backend API & Schema",
+      "value": "89 Endpoints · 24 Entities",
+      "detail": "11 NestJS modules, 22 controllers, 28 services, 44 DTOs, and 81 automated test cases across 9 spec files.",
+      "attribution": "personal"
+    },
+    {
+      "label": "Frontend Footprint",
+      "value": "32 Routes · 92 Components",
+      "detail": "Next.js 15 App Router interface powered by 11 domain Zustand stores, 10 typed API service modules, and unified create/edit dialogs.",
+      "attribution": "personal"
+    },
+    {
+      "label": "Ledger & Analytics Design",
+      "value": "6 Pre-Aggregated Rollups",
+      "detail": "Arbitrary-precision decimal math eliminates floating-point balance drift, while pre-aggregated summary tables serve trend charts in constant time.",
+      "attribution": "personal"
+    }
+  ],
+  "product": {
+    "summary": "A self-directed full-stack personal finance platform enabling individuals and shared households to track multi-currency accounts, savings goals, hierarchical tags, and cash-flow trends with strict per-account role permissions.",
+    "tagline": "Precision multi-user financial ledger, pre-aggregated analytics, and Next.js 15 dashboard built end-to-end."
+  },
+  "stack": [
+    "Next.js 15",
+    "React 19",
+    "TypeScript",
+    "NestJS 11",
+    "TypeORM",
+    "PostgreSQL",
+    "Zustand",
+    "TailwindCSS 4"
+  ],
+  "techStack": {
+    "frontend": [
+      "Next.js 15 (App Router)",
+      "React 19",
+      "TypeScript",
+      "TailwindCSS 4",
+      "ShadCN UI (Radix UI)",
+      "Zustand",
+      "React Hook Form & Zod",
+      "Recharts & Chart.js"
+    ],
+    "mobile_hardware": [],
+    "backend": [
+      "NestJS 11",
+      "TypeORM",
+      "Passport JWT & Cookie Auth",
+      "decimal.js",
+      "class-validator & Swagger UI"
+    ],
+    "database": [
+      "PostgreSQL",
+      "24 Relational Entities",
+      "CLI Database Seeders"
+    ],
+    "devops": [
+      "Docker & Docker Compose",
+      "Jest & Supertest (81 Test Cases)"
+    ]
+  },
+  "links": {
+    "github": "https://github.com/marceldavidbaroi/MindVault_Frontend",
+    "docs": "https://github.com/marceldavidbaroi/MindVault_Backend"
+  }
+}

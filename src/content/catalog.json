@@ -1516,6 +1516,12 @@
           ]
         }
       ]
+    },
+    {
+      "slug": "mindvault",
+      "featured": false,
+      "showInWorkGrid": true,
+      "children": []
     }
   ]
 }
