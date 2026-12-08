@@ -1,0 +1,36 @@
+{
+  "id": "commons-wiki-graph",
+  "title": "Wiki & Graph",
+  "subtitle": "Multi-tabbed rich-text knowledge base with `[[wiki-link]]` autocomplete, database-synced backlinks, and an interactive force-directed graph.",
+  "description": "Built a networked knowledge workspace combining a recursive folder tree, multi-tab TipTap editor, and force-directed link graph—automatically extracting `[[wiki-link]]` edges in PostgreSQL and keeping backlinks consistent across edits, soft-deletes, and restores.",
+  "chip": "Knowledge & Note-Taking",
+  "order": 1,
+  "featured": false,
+  "platformType": "desktop",
+  "ownership": "owned",
+  "domainContext": {
+    "kernels": ["knowledge"],
+    "scopes": ["wiki", "wiki-graph"],
+    "dataDomains": ["folders", "notes", "note_connections"],
+    "invariants": [
+      "Active note titles are unique per user (case-insensitive); moving a note to trash releases its title for reuse.",
+      "Links between notes are extracted and synchronized in the database on save, forbidding self-links and duplicate edges.",
+      "Soft-deleting a note hides both its outgoing and incoming graph edges, and restoring it reactivates edges only when the linked note is also active."
+    ]
+  },
+  "product": {
+    "summary": "A tabbed, split-pane wiki workspace where users organize notes in nested folders, link ideas with `[[title]]` autocomplete, inspect local backlinks and outgoing links in a side dock, and explore the full knowledge network in an interactive graph view.",
+    "tagline": "Nested folders, `[[wiki-link]]` editing, and a database-synced knowledge graph."
+  },
+  "stack": [
+    "Svelte 5",
+    "SvelteKit 2",
+    "TypeScript",
+    "TipTap",
+    "Supabase",
+    "PostgreSQL"
+  ],
+  "links": {},
+  "images": [],
+  "visualAssets": {}
+}

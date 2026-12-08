@@ -1,0 +1,47 @@
+{
+  "id": "commons-learning-architecture",
+  "title": "Spaced Repetition & Schema Study",
+  "subtitle": "Pairs an SM-2 spaced-repetition flashcard engine with an interactive SQL-parsed ER diagramming and schema study studio.",
+  "description": "Combines long-term memory retention via SM-2 spaced repetition, custom card schemas, and bulk spreadsheet import with interactive 100+ table ER diagramming, SQL DDL/shorthand parsing, and lazy-loaded foreign-key neighbor exploration.",
+  "chip": "The Commons · Module",
+  "order": 3,
+  "featured": false,
+  "platformType": "desktop",
+  "ownership": "owned",
+  "domainContext": {
+    "kernels": ["learning"],
+    "scopes": ["flashcards", "erd"],
+    "dataDomains": [
+      "decks",
+      "card_types",
+      "flashcard_notes",
+      "cards",
+      "card_review_logs",
+      "er_diagrams",
+      "er_groups",
+      "er_tables",
+      "er_notes"
+    ],
+    "invariants": [
+      "Deck counts and large-schema diagram overviews aggregate in security-invoker PostgreSQL views and single-roundtrip RPCs instead of loading full datasets upfront.",
+      "SM-2 card scheduling enforces a 1.30 ease floor, automatic leech suspension, and an append-only review ledger with exact client-to-database parity.",
+      "ER diagrams load tables lazily by hierarchical group or foreign-key neighborhood and reconcile SQL DDL updates without overwriting canvas positions."
+    ]
+  },
+  "product": {
+    "summary": "A dedicated learning and system-study module inside The Commons—helping engineers internalize concepts with SM-2 spaced repetition and study complex relational databases on a lazy-loaded, SQL-driven ER canvas.",
+    "tagline": "SM-2 spaced repetition and lazy-loaded SQL ER diagramming."
+  },
+  "stack": [
+    "Svelte 5",
+    "SvelteKit 2",
+    "TypeScript",
+    "Svelte Flow",
+    "SheetJS",
+    "Supabase",
+    "PostgreSQL"
+  ],
+  "links": {},
+  "images": [],
+  "visualAssets": {}
+}

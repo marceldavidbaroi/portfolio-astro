@@ -1,0 +1,36 @@
+{
+  "id": "commons-tasks-lists",
+  "title": "Tasks & Lists",
+  "subtitle": "Nested task lists with multi-mode keyset pagination, calendar scheduling, live task-chip backlinks, and bundle trash recovery.",
+  "description": "Built a hierarchical task manager supporting nested lists, trigger-maintained active task counts, four indexed sort modes (manual, priority, due date, created), inline task-reference chips with backlinks, and reason-aware list bundle restore.",
+  "chip": "Tasks & Goal Execution",
+  "order": 1,
+  "featured": false,
+  "platformType": "desktop",
+  "ownership": "owned",
+  "domainContext": {
+    "kernels": ["execution"],
+    "scopes": ["tasks", "tasks-lists", "tasks-calendar", "tasks-trash"],
+    "dataDomains": ["lists", "tasks", "task_links"],
+    "invariants": [
+      "List live and active task counts are maintained atomically by database triggers whenever tasks are created, updated, trashed, or restored.",
+      "Every sort mode (created, priority, manual position, due date) uses a matching partial composite index and keyset cursor without offset pagination.",
+      "Trashing a list records a list-level trash reason on its descendant tasks so restoring the list bundle never accidentally resurrects individually deleted tasks."
+    ]
+  },
+  "product": {
+    "summary": "A structured task and calendar workspace organized around nested lists, offering fast table triage with bulk actions, rich-text descriptions with live cross-task reference chips and backlinks, and safe trash recovery.",
+    "tagline": "Nested task lists, indexed multi-mode sorting, calendar scheduling, and cross-task backlinks."
+  },
+  "stack": [
+    "Svelte 5",
+    "SvelteKit 2",
+    "TypeScript",
+    "TipTap",
+    "Supabase",
+    "PostgreSQL"
+  ],
+  "links": {},
+  "images": [],
+  "visualAssets": {}
+}

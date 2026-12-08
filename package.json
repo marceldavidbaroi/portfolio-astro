@@ -9,7 +9,7 @@
     "sync:media": "python3 scripts/sync-media-orientations.py",
     "sync:dates": "node scripts/sync-project-dates.mjs",
     "export:cv": "node scripts/export-master-cv.mjs",
-    "dev": "astro dev",
+    "dev": "astro dev stop >/dev/null 2>&1 || true; lsof -ti :4321 | xargs kill 2>/dev/null || true; astro dev",
     "build": "node scripts/sync-project-dates.mjs && astro build",
     "preview": "astro preview",
     "astro": "astro",

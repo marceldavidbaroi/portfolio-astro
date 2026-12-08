@@ -1,0 +1,36 @@
+{
+  "id": "commons-movies-series",
+  "title": "Movies & Series",
+  "subtitle": "TMDB-hydrated film and TV series tracker with season/episode progress, multi-facet filtering, and server-aggregated recommendations.",
+  "description": "Built a movies and TV series library powered by an authenticated Supabase Edge Function proxy for TMDB metadata hydration, GIN/composite-indexed multi-facet filtering, trigger-normalized tags and IMDb/Letterboxd links, and per-season episode progress tracking.",
+  "chip": "Media Libraries & Personal Assets",
+  "order": 2,
+  "featured": false,
+  "platformType": "desktop",
+  "ownership": "owned",
+  "domainContext": {
+    "kernels": ["media"],
+    "scopes": ["movies", "movie-detail", "tmdb-proxy"],
+    "dataDomains": ["movies"],
+    "invariants": [
+      "TMDB API credentials remain strictly server-side inside an authenticated Edge Function proxy that hydrates lean metadata and season structures.",
+      "Database write triggers normalize and deduplicate tags to lowercase and auto-populate IMDb and Letterboxd URLs from stored IDs.",
+      "Status counts, recommendation counts, and all filter facets (languages, countries, genres, tags) are aggregated server-side in a single security-invoker RPC."
+    ]
+  },
+  "product": {
+    "summary": "A personal film and series tracker covering watchlist, watched, dropped, and recommendation views—hydrating posters, trailers, genres, and season episode counts via a TMDB Edge proxy while keeping personal ratings, audience recommendations, and rewatch logs private.",
+    "tagline": "TMDB Edge hydration, season-level progress, and multi-facet film discovery."
+  },
+  "stack": [
+    "Svelte 5",
+    "SvelteKit 2",
+    "TypeScript",
+    "Supabase Edge Functions",
+    "Supabase",
+    "PostgreSQL"
+  ],
+  "links": {},
+  "images": [],
+  "visualAssets": {}
+}

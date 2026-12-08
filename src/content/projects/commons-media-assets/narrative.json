@@ -1,0 +1,27 @@
+{
+  "problem": {
+    "statement": "Personal media logs, music playlists, and hardware purchase/repair records scatter across streaming apps, spreadsheets, and third-party sites—making multi-attribute filtering slow, exposing API keys in client apps, or obscuring true ownership cost.",
+    "evidence": "internal-use",
+    "whoHurts": [
+      "Individuals curating large multi-language music and cinema libraries",
+      "Hardware owners tracking warranty coverage, repairs, and daily depreciation"
+    ]
+  },
+  "keyDecisions": [
+    {
+      "challenge": "Filtering large music and film catalogs across multiple array attributes (genres, vibes, languages, countries) without loading entire tables into the browser.",
+      "decision": "Indexed array columns with PostgreSQL GIN indexes, moved distinct facet aggregation into dedicated security-invoker RPCs, and paired them with keyset cursor pagination.",
+      "outcome": "Filter sidebars populate in a single RPC call and paginated feeds stay fast regardless of library size."
+    },
+    {
+      "challenge": "Hydrating movie and TV season metadata from TMDB without leaking API credentials or storing bloated third-party payloads.",
+      "decision": "Placed an authenticated Supabase Edge Function proxy in front of TMDB that extracts only lean metadata and season counts, paired with database triggers for tag and external-URL normalization.",
+      "outcome": "TMDB keys never reach the client, bulk imports hydrate cleanly, and personal ratings and episode progress stay private."
+    },
+    {
+      "challenge": "Preventing music shuffle queues from repeating recent tracks while still working on narrow filter selections.",
+      "decision": "Implemented a PostgreSQL shuffle RPC weighted by rating × random() with a 12-hour play-time cooldown and an automatic zero-cooldown retry when a filtered pool is exhausted.",
+      "outcome": "Cross-route playback stays fresh across large libraries and never stalls on small mood or language subsets."
+    }
+  ]
+}

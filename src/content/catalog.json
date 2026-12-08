@@ -1436,6 +1436,133 @@
       "featured": false,
       "showInWorkGrid": true,
       "children": []
+    },
+    {
+      "slug": "the-commons",
+      "featured": false,
+      "showInWorkGrid": true,
+      "children": [
+        {
+          "group": "Modules",
+          "items": [
+            {
+              "slug": "commons-knowledge-notes",
+              "showInWorkGrid": false,
+              "children": [
+                {
+                  "group": "Submodules",
+                  "items": [
+                    {
+                      "slug": "commons-wiki-graph",
+                      "showInWorkGrid": false,
+                      "children": []
+                    },
+                    {
+                      "slug": "commons-quick-note",
+                      "showInWorkGrid": false,
+                      "children": []
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "slug": "commons-execution-planning",
+              "showInWorkGrid": false,
+              "children": [
+                {
+                  "group": "Submodules",
+                  "items": [
+                    {
+                      "slug": "commons-tasks-lists",
+                      "showInWorkGrid": false,
+                      "children": []
+                    },
+                    {
+                      "slug": "commons-goals-milestones",
+                      "showInWorkGrid": false,
+                      "children": []
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "slug": "commons-learning-architecture",
+              "showInWorkGrid": false,
+              "children": [
+                {
+                  "group": "Submodules",
+                  "items": [
+                    {
+                      "slug": "commons-flashcards-srs",
+                      "showInWorkGrid": false,
+                      "children": []
+                    },
+                    {
+                      "slug": "commons-erd-studio",
+                      "showInWorkGrid": false,
+                      "children": []
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "slug": "commons-media-assets",
+              "showInWorkGrid": false,
+              "children": [
+                {
+                  "group": "Submodules",
+                  "items": [
+                    {
+                      "slug": "commons-music-player",
+                      "showInWorkGrid": false,
+                      "children": []
+                    },
+                    {
+                      "slug": "commons-movies-series",
+                      "showInWorkGrid": false,
+                      "children": []
+                    },
+                    {
+                      "slug": "commons-personal-assets",
+                      "showInWorkGrid": false,
+                      "children": []
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "slug": "commons-platform-core",
+              "showInWorkGrid": false,
+              "children": [
+                {
+                  "group": "Submodules",
+                  "items": [
+                    {
+                      "slug": "commons-home-dashboard",
+                      "showInWorkGrid": false,
+                      "children": []
+                    },
+                    {
+                      "slug": "commons-auth-admin",
+                      "showInWorkGrid": false,
+                      "children": []
+                    },
+                    {
+                      "slug": "commons-tagging-theming",
+                      "showInWorkGrid": false,
+                      "children": []
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
     }
   ]
 }

@@ -1,0 +1,36 @@
+{
+  "id": "commons-knowledge-notes",
+  "title": "Knowledge & Note-Taking",
+  "subtitle": "Pairs a networked rich-text wiki and force-directed graph with a fast passcode-locked scratchpad.",
+  "description": "Separates structured long-term knowledge—nested folders, `[[wiki-link]]` autocomplete, database-synced backlinks, and force-directed graph views—from instant scratchpad capture with pinning and SHA-256 passcode locking.",
+  "chip": "The Commons · Module",
+  "order": 1,
+  "featured": false,
+  "platformType": "desktop",
+  "ownership": "owned",
+  "domainContext": {
+    "kernels": ["knowledge"],
+    "scopes": ["wiki", "wiki-graph", "quick-note"],
+    "dataDomains": ["folders", "notes", "note_connections", "quick_notes", "quick_note_settings"],
+    "invariants": [
+      "Structured wiki notes enforce unique active titles per user and maintain bidirectional `[[wiki-link]]` graph edges in PostgreSQL across edits, soft-deletes, and restores.",
+      "Quick notes stay isolated from the wiki graph on a pinned-first keyset-paginated feed with optional per-user SHA-256 passcode locking.",
+      "Both surfaces use soft-delete trash with explicit restore or permanent purge and update client state directly from returned records without re-fetching."
+    ]
+  },
+  "product": {
+    "summary": "Covers both deliberate knowledge building and instant capture inside The Commons—offering a tabbed TipTap wiki with `[[wiki-link]]` backlinks and a global graph alongside a low-friction scratchpad with pinning and passcode protection.",
+    "tagline": "Networked wiki knowledge graph and instant passcode-locked scratchpad."
+  },
+  "stack": [
+    "Svelte 5",
+    "SvelteKit 2",
+    "TypeScript",
+    "TipTap",
+    "Supabase",
+    "PostgreSQL"
+  ],
+  "links": {},
+  "images": [],
+  "visualAssets": {}
+}

@@ -1,0 +1,43 @@
+{
+  "thesis": "The Commons is a pure client-side Svelte 5 operating system backed by PostgreSQL: five domain modules plug into a shared platform shell—enforcing keyset pagination, zero-refetch optimistic state, and strict Row-Level Security across every surface.",
+  "productHeadline": "Five domain modules, 160 Svelte 5 components, and 69 SQL migrations on one RLS-secured database.",
+  "productBullets": [
+    "Invite-only dual-door Google OAuth routes members to a profile-synced widget dashboard and admins to an isolated whitelist console.",
+    "Knowledge tools separate deliberate `[[wiki-link]]` graphs from fast passcode-locked scratchpad capture.",
+    "Execution tools pair nested, four-sort-mode task lists with four-tier milestone-gated goals and Definition of Done checklists.",
+    "Learning tools combine an SM-2 spaced-repetition engine with a lazy-loaded SQL DDL ER diagramming studio, alongside private music, film, and hardware-cost libraries."
+  ],
+  "architectureSummary": "A pure Single-Page Application (SvelteKit 2 + Svelte 5 Runes) deployed on Cloudflare Pages and backed by Supabase (PostgreSQL + Auth + Edge Functions). Every feature follows a strict View → Runes Store → Service → PostgreSQL boundary with 20-record keyset pagination, server-side aggregations, and zero-refetch store mutations.",
+  "kernels": [
+    {
+      "id": "platform",
+      "name": "Platform Shell & Core Systems",
+      "owns": "Dual-door Google OAuth, whitelist verification, isolated admin console, profile-synced home widgets, universal tag drawers, and five-palette View Transition theming.",
+      "invariant": "Unauthorized sessions are signed out on callback before any route renders, and shared stylesheets avoid backdrop-blur filters."
+    },
+    {
+      "id": "knowledge",
+      "name": "Knowledge & Note-Taking",
+      "owns": "Tabbed TipTap wiki with recursive folders, database-synced `[[wiki-link]]` backlinks, force-directed graph view, and a passcode-locked scratchpad.",
+      "invariant": "Active wiki titles are unique per user and soft-deletes hide and restore graph edges bidirectionally only when both endpoints are active."
+    },
+    {
+      "id": "execution",
+      "name": "Tasks & Goal Execution",
+      "owns": "Nested task lists, four indexed sort modes, calendar triage, cross-task backlinks, bundle trash recovery, and four-tier milestone-gated goals.",
+      "invariant": "Task counts and milestone pass totals compute in database triggers and views; goal tasks enforce 15–240 minute time boxes."
+    },
+    {
+      "id": "learning",
+      "name": "Spaced Repetition & Schema Study",
+      "owns": "SM-2 flashcard scheduler, custom card schemas, bulk CSV/XLSX import, and a Svelte Flow ER diagram studio with SQL DDL/shorthand parsing.",
+      "invariant": "Client and PostgreSQL SM-2 math maintain exact parity, while 100+ table ER diagrams lazy-load by group or foreign-key neighborhood."
+    },
+    {
+      "id": "media",
+      "name": "Media Libraries & Personal Assets",
+      "owns": "Persistent cross-route YouTube music player, TMDB-hydrated film/series tracker, and personal hardware depreciation/repair ledger.",
+      "invariant": "TMDB keys stay inside an authenticated Edge proxy, shuffle queues enforce a 12-hour cooldown with fallback, and asset net daily cost freezes on retirement."
+    }
+  ]
+}

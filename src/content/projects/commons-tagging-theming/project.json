@@ -1,0 +1,36 @@
+{
+  "id": "commons-tagging-theming",
+  "title": "Tagging & Theming",
+  "subtitle": "Universal categorized tag taxonomy panels and a five-palette theme engine with radial View Transitions.",
+  "description": "Built a shared tagging and theming layer across The Commons featuring feature-scoped tag categories, resizable management and selector drawers, and five curated color palettes with View Transitions API radial animations and zero-blur CSS tokens.",
+  "chip": "Platform Shell & Core Systems",
+  "order": 3,
+  "featured": false,
+  "platformType": "desktop",
+  "ownership": "owned",
+  "domainContext": {
+    "kernels": ["platform"],
+    "scopes": ["app-shell", "admin-shell"],
+    "dataDomains": ["tag_categories", "tags"],
+    "invariants": [
+      "Tag categories and tags are scoped by feature and user, generating normalized slugs and propagating changes to parent views without re-fetching.",
+      "Theme switches update root theme attributes and dark-mode classes atomically inside a radial View Transition when supported.",
+      "Shared stylesheets avoid backdrop-blur filters to preserve 60–120 FPS scrolling and drawer transitions."
+    ]
+  },
+  "product": {
+    "summary": "Cross-cutting UI infrastructure providing categorized tag management and selection panels alongside a five-palette theme switcher for day and night reading.",
+    "tagline": "Categorized tag taxonomy panels and five-palette View Transition theming."
+  },
+  "stack": [
+    "Svelte 5",
+    "TypeScript",
+    "CSS Custom Properties",
+    "View Transitions API",
+    "Supabase",
+    "PostgreSQL"
+  ],
+  "links": {},
+  "images": [],
+  "visualAssets": {}
+}

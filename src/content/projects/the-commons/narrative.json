@@ -1,0 +1,82 @@
+{
+  "problem": {
+    "statement": "Knowledge workers and engineers scatter notes, tasks, long-term goals, flashcards, database diagrams, music playlists, watchlists, and hardware receipts across a dozen disconnected SaaS tools—each with separate logins, inconsistent UI, slow offset pagination, and fragmented search.",
+    "evidence": "internal-use",
+    "whoHurts": [
+      "Engineers studying complex systems while managing daily tasks and multi-milestone goals",
+      "Knowledge builders who want networked wiki links separate from quick scratchpad notes",
+      "Privacy-conscious individuals tracking personal media, music, and hardware costs under one roof"
+    ]
+  },
+  "benefitMatrix": [
+    {
+      "persona": "Systems Engineer & Learner",
+      "pain": "Disconnected study notes, flashcards, and database diagrams across separate apps",
+      "before": "Switching between markdown editors, Anki, and static ERD tools that choke on 100+ table schemas.",
+      "after": "Database-synced `[[wiki-link]]` notes, SM-2 flashcards with bulk import, and lazy-loaded SQL ER diagrams in one workbench.",
+      "measure": {
+        "metric": "Schema study roundtrips",
+        "from": "Full-schema client dumps",
+        "to": "Single-roundtrip group & FK RPCs",
+        "proof": "designed"
+      },
+      "attribution": "personal",
+      "feature": ["Knowledge & Note-Taking", "Spaced Repetition & Schema Study"]
+    },
+    {
+      "persona": "Daily Operator & Planner",
+      "pain": "Daily task lists disconnected from multi-week goals and calendar schedules",
+      "before": "Flat todo lists without Definition of Done criteria, paired with slow list reloads after every edit.",
+      "after": "Nested task lists with four indexed sort modes, milestone-gated goals, and zero-refetch optimistic updates.",
+      "measure": {
+        "metric": "Post-mutation network fetches",
+        "from": "Full list reload per edit",
+        "to": "Zero-refetch in-place updates",
+        "proof": "designed"
+      },
+      "attribution": "personal",
+      "feature": ["Tasks & Goal Execution", "Platform Shell & Core Systems"]
+    },
+    {
+      "persona": "Private Media & Gear Curator",
+      "pain": "Repeated shuffle queues, exposed API keys, and unknown daily hardware costs",
+      "before": "Static playlists, unencrypted third-party trackers, and spreadsheets for device purchases and repairs.",
+      "after": "12-hour anti-repeat weighted shuffle, authenticated TMDB Edge hydration, and net daily depreciation tracking.",
+      "measure": {
+        "metric": "Media facet & asset aggregation",
+        "from": "Client-side full-list scans",
+        "to": "Server-side PostgreSQL RPCs",
+        "proof": "designed"
+      },
+      "attribution": "personal",
+      "feature": ["Media Libraries & Personal Assets"]
+    }
+  ],
+  "keyDecisions": [
+    {
+      "challenge": "Building a multi-module SPA that stays instant at 60–120 FPS without server-side rendering.",
+      "decision": "Enforced a strict four-layer architecture (View, Runes Store, Typed Service, PostgreSQL) with a zero-refetch policy on CUD operations, explicit column selection, and zero backdrop-blur filters.",
+      "outcome": "Mutations update active UI lists immediately from returned database rows, and drawers/canvases animate without frame drops."
+    },
+    {
+      "challenge": "Preventing list and table queries from slowing down as personal libraries grow.",
+      "decision": "Prohibited offset pagination across the entire codebase, requiring 20-record keyset/cursor pagination backed by matching partial composite indexes and PostgreSQL views/RPCs for all counts and facets.",
+      "outcome": "Directory counts, filter sidebars, and paginated feeds execute in bounded database time without client-side reductions."
+    },
+    {
+      "challenge": "Keeping an invite-only personal suite locked down without building custom auth infrastructure.",
+      "decision": "Built dual-door Google OAuth flows (member and admin) routed through a callback verifier checking profile roles and an active whitelist, backed by Row-Level Security on every table.",
+      "outcome": "Unauthorized sessions are signed out on callback, and every database query is bounded to the authenticated user."
+    }
+  ],
+  "securityReliability": [
+    "Every PostgreSQL table enables Row-Level Security scoped to the authenticated user ID.",
+    "Security-invoker views and RPCs ensure aggregated counts and facets respect caller RLS permissions.",
+    "External TMDB credentials stay isolated inside an authenticated Supabase Edge Function proxy.",
+    "16 Vitest unit and integration suites verify SM-2 scheduling parity, SQL DDL parsing, and domain math."
+  ],
+  "futureRoadmap": [
+    "Expand the Home Dashboard widget registry with study-streak and goal-progress widgets.",
+    "Add cross-module global search spanning wiki notes, tasks, goals, and ER tables."
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "problem": {
+    "statement": "Studying large technical systems requires both long-term recall of core concepts and visual exploration of 100+ table database schemas—yet standalone flashcard tools lack custom structured schemas and typical ERD tools choke when rendering an entire production database at once.",
+    "evidence": "internal-use",
+    "whoHurts": [
+      "Engineers studying complex multi-module database schemas",
+      "Self-learners managing custom technical flashcard decks and bulk study imports"
+    ]
+  },
+  "keyDecisions": [
+    {
+      "challenge": "Keeping SM-2 spaced-repetition previews in the UI identical to the authoritative scheduling transition in PostgreSQL.",
+      "decision": "Implemented identical pure SM-2 state-transition math (learning steps, 1.30 ease floor, leech auto-suspension, and append-only review logs) across the TypeScript engine and the database review RPC.",
+      "outcome": "Immediate optimistic card transitions match persisted due dates and intervals without extra roundtrips."
+    },
+    {
+      "challenge": "Exploring 100+ table ER diagrams smoothly without fetching every table or rendering an unreadable spaghetti graph.",
+      "decision": "Replaced full-diagram fetches with three security-invoker PostgreSQL RPCs (overview, group bundle, and focused FK neighbors) plus many-to-many hierarchical groups.",
+      "outcome": "Large schemas open in a single roundtrip and expand on demand by domain group or foreign-key neighborhood."
+    },
+    {
+      "challenge": "Updating ER table definitions after schema migrations without losing manual layout positions or study notes.",
+      "decision": "Built a custom SQL DDL and live-shorthand parser supporting in-place SQL reconciliation that updates columns and relations while preserving canvas coordinates and attached notes.",
+      "outcome": "Schemas stay synchronized with evolving SQL definitions without re-building diagrams from scratch."
+    }
+  ]
+}

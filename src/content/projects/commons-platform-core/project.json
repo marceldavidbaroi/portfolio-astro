@@ -1,0 +1,43 @@
+{
+  "id": "commons-platform-core",
+  "title": "Platform Shell & Core Systems",
+  "subtitle": "Governs invite-only authentication, profile-synced home widgets, universal tag taxonomy, and five-palette theming across the workspace.",
+  "description": "Unifies dual-door Google OAuth access control, an isolated admin whitelist console, profile-persisted home dashboard widgets, and shared tagging and View Transition theming across every domain module.",
+  "chip": "The Commons · Module",
+  "order": 5,
+  "featured": false,
+  "platformType": "desktop",
+  "ownership": "owned",
+  "domainContext": {
+    "kernels": ["platform"],
+    "scopes": ["login", "admin", "home", "app-shell"],
+    "dataDomains": [
+      "profiles",
+      "allowed_members",
+      "tag_categories",
+      "tags",
+      "tasks",
+      "lists"
+    ],
+    "invariants": [
+      "Every session must pass callback role or active-whitelist verification before any member or admin route renders; unauthorized sessions are signed out immediately.",
+      "Home widget layouts and feature-scoped tag taxonomies persist in PostgreSQL under Row-Level Security rather than browser-only storage.",
+      "Shared shell stylesheets avoid backdrop-blur filters and apply theme changes inside radial View Transitions to maintain 60–120 FPS responsiveness."
+    ]
+  },
+  "product": {
+    "summary": "Provides the shared foundation of The Commons—gating entry via invite-only OAuth, landing members on a customizable task-reminder dashboard, and supplying universal tagging and day/night theming across all workspaces.",
+    "tagline": "Invite-only access control, profile-synced home widgets, and shared tagging and theming."
+  },
+  "stack": [
+    "Svelte 5",
+    "SvelteKit 2",
+    "TypeScript",
+    "View Transitions API",
+    "Supabase Auth",
+    "PostgreSQL"
+  ],
+  "links": {},
+  "images": [],
+  "visualAssets": {}
+}

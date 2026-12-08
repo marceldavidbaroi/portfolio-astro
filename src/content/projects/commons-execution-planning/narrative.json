@@ -1,0 +1,27 @@
+{
+  "problem": {
+    "statement": "Keeping daily checklists and multi-week goals in separate tools creates disconnect: everyday task lists lack milestone gates and Definition of Done criteria, while long-horizon goal trackers become cluttered when used as a daily inbox.",
+    "evidence": "internal-use",
+    "whoHurts": [
+      "Builders juggling daily operational tasks alongside multi-milestone projects",
+      "Planners who need both fast calendar triage and structured retrospective tracking"
+    ]
+  },
+  "keyDecisions": [
+    {
+      "challenge": "Supporting four distinct task sort orders (created, priority, due date, and manual drag order) without offset pagination slowdowns.",
+      "decision": "Created matching partial composite indexes and serialized keyset cursors for each sort mode, paired with trigger-maintained active/live task counts on lists.",
+      "outcome": "List headers and 20-item task pages load in constant time regardless of list depth or sort selection."
+    },
+    {
+      "challenge": "Deleting a parent task list safely without either losing nested tasks permanently or resurrecting previously deleted tasks on restore.",
+      "decision": "Tagged cascaded items with a distinct list-deleted trash reason during bundle trash so bundle restore only reactivates tasks trashed with that list.",
+      "outcome": "Users can delete and restore entire nested list trees without corrupting prior individual trash state."
+    },
+    {
+      "challenge": "Keeping long-horizon goals actionable instead of turning into vague wishlists.",
+      "decision": "Structured goals into ordered milestones with Definition of Done checklists, work modules, and database-enforced 15–240 minute time-boxed tasks.",
+      "outcome": "Every milestone has explicit pass criteria, estimated vs. actual time tracking, and a retrospective log."
+    }
+  ]
+}
