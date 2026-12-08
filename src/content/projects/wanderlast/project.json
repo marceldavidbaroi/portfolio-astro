@@ -1,0 +1,92 @@
+{
+  "id": "12",
+  "title": "WanderLast",
+  "subtitle": "Server-rendered Airbnb-style property listing and review application built with Node.js, Express, MongoDB, EJS, Passport.js, and Cloudinary.",
+  "description": "Built a full-stack MVC property listing and review app in October 2024 as part of the Apna College web development curriculum, featuring Passport.js session auth, Joi validation, and Cloudinary image uploads.",
+  "chip": "Learning Project · MVC Web App",
+  "order": 12,
+  "featured": false,
+  "role": "Learner & Sole Developer",
+  "timeline": "Oct 2024",
+  "lastUpdated": "2026-12-08",
+  "status": "Archived",
+  "classification": "Personal Learning Project",
+  "platformType": "desktop",
+  "ownership": "owned",
+  "contribution": {
+    "mode": "owner",
+    "startedFrom": "scratch",
+    "myShare": "lead",
+    "teamSize": 1,
+    "label": "Learner & Sole Developer",
+    "headline": "Built the full-stack Express + MongoDB application solo while completing the Apna College curriculum—implementing MVC routing, session authentication, schema validation, and cloud media storage.",
+    "scope": [
+      "Listing CRUD & Image Uploads: Create, browse, edit, and delete property listings with Multer + Cloudinary image storage and server-side thumbnail resizing",
+      "Authentication & Ownership Guards: Session-based signup, login, and logout via Passport Local Strategy with redirect preservation and owner/author authorization middleware",
+      "Ratings, Reviews & Validation: 1–5 star property reviews with cascading delete hooks, Joi request validation, flash messaging, and centralized Express error handling"
+    ]
+  },
+  "myImpact": [
+    {
+      "label": "Curriculum Milestone",
+      "value": "Full-Stack MVC",
+      "detail": "Completed in October 2024 as a guided Apna College capstone—connecting Express routers, Mongoose schemas, EJS templates, and cloud media uploads end to end.",
+      "attribution": "personal"
+    },
+    {
+      "label": "Core Domain Models",
+      "value": "3 MongoDB Models",
+      "detail": "Modeled Users (Passport-Local-Mongoose), Listings (with cascading review cleanup), and Reviews with ObjectId references and populated detail views.",
+      "attribution": "personal"
+    },
+    {
+      "label": "Architectural Stepping Stone",
+      "value": "MERN MVC → SPA & APIs",
+      "detail": "Practicing server-rendered Express MVC, middleware chains, and session state here laid the groundwork for later Vue/Quasar SPAs and FastAPI/PostgreSQL backends.",
+      "attribution": "personal"
+    }
+  ],
+  "product": {
+    "summary": "An early guided learning project modeled after Airbnb—allowing users to sign up, publish property listings with uploaded photos, browse category filters with tax-toggle previews, and leave star-rated reviews.",
+    "tagline": "An October 2024 Apna College MVC capstone that solidified Express routing, MongoDB modeling, and authentication fundamentals."
+  },
+  "stack": [
+    "Node.js",
+    "Express",
+    "MongoDB",
+    "Mongoose",
+    "EJS",
+    "Bootstrap 5",
+    "Passport.js",
+    "Cloudinary",
+    "Joi"
+  ],
+  "techStack": {
+    "frontend": [
+      "EJS",
+      "EJS-Mate",
+      "Bootstrap 5",
+      "JavaScript",
+      "Font Awesome"
+    ],
+    "backend": [
+      "Node.js",
+      "Express 4",
+      "Passport.js (Local)",
+      "Joi",
+      "Multer"
+    ],
+    "database": [
+      "MongoDB",
+      "Mongoose"
+    ],
+    "devops": [
+      "Cloudinary"
+    ],
+    "mobile_hardware": []
+  },
+  "links": {
+    "github": "https://github.com/marceldavidbaroi/WanderLast"
+  },
+  "images": []
+}

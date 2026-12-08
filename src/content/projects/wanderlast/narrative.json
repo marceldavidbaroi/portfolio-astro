@@ -1,0 +1,36 @@
+{
+  "problem": {
+    "statement": "Building a multi-user marketplace requires coordinating form validation, image uploads, session authentication, and relational cleanup across listings and reviews—often tripping up early full-stack learners when routes, models, and views are tightly coupled.",
+    "evidence": "internal-use",
+    "whoHurts": [
+      "Property hosts needing to publish, update, and remove listings with uploaded cover photos",
+      "Travelers browsing property details, tax-adjusted pricing, and verified user reviews",
+      "Early-stage developers learning how to structure Express routes, controllers, and authorization middleware cleanly"
+    ]
+  },
+  "keyDecisions": [
+    {
+      "challenge": "Keeping route files readable as listing, review, and user authentication endpoints grew.",
+      "decision": "Separated Express routes, controller handlers, Mongoose models, and reusable middleware into dedicated layers using EJS-Mate layouts for shared navigation and flash alerts.",
+      "outcome": "Established a clean MVC separation across 3 routers, 3 controllers, and 3 models with centralized async error wrapping."
+    },
+    {
+      "challenge": "Storing listing images reliably without bloating the local filesystem or database.",
+      "decision": "Configured Multer with Cloudinary storage so uploaded images persist in the cloud and edit views request resized 250px-wide thumbnails via URL transformation.",
+      "outcome": "Eliminated local upload storage while keeping listing edit previews lightweight."
+    },
+    {
+      "challenge": "Preventing orphaned review documents and unauthorized edits or deletions.",
+      "decision": "Added a Mongoose post-delete hook on listings to purge linked reviews, paired with Passport session checks, owner/author authorization middleware, and Joi payload validation.",
+      "outcome": "Protected edit/delete flows for listings and reviews while maintaining referential cleanup on deletion."
+    }
+  ],
+  "securityReliability": [
+    "Session-based authentication powered by Passport Local Strategy with HTTP-only session cookies and redirect-URL preservation after login.",
+    "Authorization middleware verifies listing ownership and review authorship before allowing updates or deletions; Joi schemas validate incoming listing and review payloads.",
+    "Learning-project limitations: no automated test suite, the listing creation endpoint lacks the login guard applied to other mutating routes, and listing creation assumes an uploaded image file is present."
+  ],
+  "futureRoadmap": [
+    "Archived as an October 2024 Apna College learning milestone; no further feature development planned."
+  ]
+}

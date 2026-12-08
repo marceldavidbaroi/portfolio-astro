@@ -1,6 +1,7 @@
 {
   "id": "commons-erd-studio",
   "title": "ERD Studio",
+  "lastUpdated": "2026-12-08",
   "subtitle": "Interactive entity-relationship diagramming and schema study canvas with SQL DDL parsing, hierarchical groups, and lazy-loaded foreign-key neighbors.",
   "description": "Built an interactive database schema studio on Svelte Flow supporting 100+ table schemas via group-scoped lazy loading, single-roundtrip PostgreSQL bundle RPCs, live SQL DDL/shorthand parsing, many-to-many table grouping, and sticky study notes.",
   "chip": "Spaced Repetition & Schema Study",

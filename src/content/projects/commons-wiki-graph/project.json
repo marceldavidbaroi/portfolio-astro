@@ -1,6 +1,7 @@
 {
   "id": "commons-wiki-graph",
   "title": "Wiki & Graph",
+  "lastUpdated": "2026-12-08",
   "subtitle": "Multi-tabbed rich-text knowledge base with `[[wiki-link]]` autocomplete, database-synced backlinks, and an interactive force-directed graph.",
   "description": "Built a networked knowledge workspace combining a recursive folder tree, multi-tab TipTap editor, and force-directed link graph—automatically extracting `[[wiki-link]]` edges in PostgreSQL and keeping backlinks consistent across edits, soft-deletes, and restores.",
   "chip": "Knowledge & Note-Taking",

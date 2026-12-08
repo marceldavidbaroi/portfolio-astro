@@ -1,6 +1,7 @@
 {
   "id": "commons-platform-core",
   "title": "Platform Shell & Core Systems",
+  "lastUpdated": "2026-12-08",
   "subtitle": "Governs invite-only authentication, profile-synced home widgets, universal tag taxonomy, and five-palette theming across the workspace.",
   "description": "Unifies dual-door Google OAuth access control, an isolated admin whitelist console, profile-persisted home dashboard widgets, and shared tagging and View Transition theming across every domain module.",
   "chip": "The Commons · Module",

@@ -1,6 +1,7 @@
 {
   "id": "commons-learning-architecture",
   "title": "Spaced Repetition & Schema Study",
+  "lastUpdated": "2026-12-08",
   "subtitle": "Pairs an SM-2 spaced-repetition flashcard engine with an interactive SQL-parsed ER diagramming and schema study studio.",
   "description": "Combines long-term memory retention via SM-2 spaced repetition, custom card schemas, and bulk spreadsheet import with interactive 100+ table ER diagramming, SQL DDL/shorthand parsing, and lazy-loaded foreign-key neighbor exploration.",
   "chip": "The Commons · Module",

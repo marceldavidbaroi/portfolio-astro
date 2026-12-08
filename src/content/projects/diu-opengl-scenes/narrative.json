@@ -1,0 +1,34 @@
+{
+  "problem": {
+    "statement": "Rendering recognizable architecture like DIU's Knowledge Tower and animated vehicles using only raw 2D OpenGL primitives requires translating real-world proportions into exact Cartesian coordinates, layered polygons, and continuous frame updates without visual editors or game engines.",
+    "evidence": "internal-use",
+    "whoHurts": [
+      "Undergraduate computer graphics students learning how coordinate projections, transformation matrices, and color channels produce real-time scenes",
+      "Reviewers evaluating whether an engineer understands rendering fundamentals beneath modern UI frameworks and AI-generated graphics"
+    ]
+  },
+  "keyDecisions": [
+    {
+      "challenge": "Modeling the multi-story facade, glass panels, and campus surroundings of the Daffodil Knowledge Tower cleanly in code.",
+      "decision": "Established a 150-unit 2D orthographic coordinate grid with anchor offsets and scale multipliers, plotting each architectural segment, road lane, bus, and tree by hand on graph paper before encoding.",
+      "outcome": "Produced a recognizable, proportional 1,121-line campus scene where related shapes scale and align consistently."
+    },
+    {
+      "challenge": "Animating vehicles, clouds, and sun elevation smoothly without distorting static buildings.",
+      "decision": "Isolated dynamic elements inside matrix push/pop translation scopes driven by a periodic timer callback, while binding keyboard arrow keys to sun height and global sky/building color channels.",
+      "outcome": "Delivered continuous traffic and cloud motion alongside responsive day-to-night transitions across sky, grass, glass, and road surfaces."
+    },
+    {
+      "challenge": "Rendering smooth wheels, sun discs, and rounded cloud clusters using only straight-edge primitives.",
+      "decision": "Implemented 360-degree trigonometric circle approximation loops using cosine and sine offsets around computed center points.",
+      "outcome": "Achieved clean circular geometry for vehicle wheels, sun rendering, and organic cloud silhouettes without external asset loaders."
+    }
+  ],
+  "securityReliability": [
+    "Academic lab scope: single-file C++ / GLUT executables targeting Windows OpenGL toolchains for local lab evaluation.",
+    "No external asset dependencies—all geometry, typography bitmaps, and color states are self-contained in source."
+  ],
+  "futureRoadmap": [
+    "Completed for CSE422 Computer Graphics Lab at Daffodil International University (Grade: A+); preserved as a foundational engineering artifact."
+  ]
+}

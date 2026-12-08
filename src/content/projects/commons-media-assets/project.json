@@ -1,6 +1,7 @@
 {
   "id": "commons-media-assets",
   "title": "Media Libraries & Personal Assets",
+  "lastUpdated": "2026-12-08",
   "subtitle": "Combines a persistent YouTube music player, TMDB-hydrated film and series tracking, and a personal hardware depreciation ledger.",
   "description": "Unifies high-density personal libraries across music playback, film/series tracking, and owned hardware accounting—backed by server-side facet RPCs, an authenticated TMDB Edge proxy, and keyset-paginated PostgreSQL tables.",
   "chip": "The Commons · Module",

@@ -3,7 +3,7 @@ import { site } from '../data/site';
 
 export const FOCUS_IDS = ['tradeflowbd', 'servicedesk-widget', '01-tradeflowbd', '02-service-desk'] as const;
 
-export type WorkCategory = 'all' | 'owned' | 'enterprise-saas' | 'fintech' | 'mobile-iot' | 'devtools-arch';
+export type WorkCategory = 'all' | 'owned' | 'enterprise-saas' | 'fintech' | 'mobile-iot' | 'devtools-arch' | 'academic-labs';
 
 export function shots(images?: string[]) {
 	return (images || []).filter((img) => img && !img.includes('thumb-') && !img.includes('dummy')).slice(0, 3);
@@ -11,6 +11,8 @@ export function shots(images?: string[]) {
 
 export function ipLabel(classification?: string) {
 	const cls = (classification || '').toLowerCase();
+	if (cls.includes('academic') || cls.includes('university') || cls.includes('coursework')) return 'Academic Lab';
+	if (cls.includes('personal learning')) return 'Learning Project';
 	if (cls.includes('open source')) return 'Open source';
 	if (cls.includes('independent')) return 'Independent';
 	return 'Proprietary';
@@ -28,16 +30,36 @@ export function isRealUrl(url?: string) {
 export function getProjectCategory(p: {
 	id: string;
 	catalogMeta?: { nodeKind: NodeKind };
-	data: { chip?: string; title?: string; platformType?: string; ownership?: 'owned' | 'contributed' };
+	data: {
+		chip?: string;
+		title?: string;
+		platformType?: string;
+		ownership?: 'owned' | 'contributed';
+		classification?: string;
+		academic?: { institution: string };
+	};
 }): WorkCategory[] {
 	const cats: WorkCategory[] = ['all'];
 	const chip = (p.data.chip || '').toLowerCase();
 	const title = (p.data.title || '').toLowerCase();
 	const id = (p.id || '').toLowerCase();
+	const cls = (p.data.classification || '').toLowerCase();
 	const pType = p.data.platformType;
 
 	if (p.data.ownership !== 'contributed') {
 		cats.push('owned');
+	}
+
+	const isAcademicLab =
+		Boolean(p.data.academic) ||
+		chip.includes('academic') ||
+		chip.includes('university lab') ||
+		cls.includes('academic') ||
+		cls.includes('university') ||
+		cls.includes('coursework');
+
+	if (isAcademicLab) {
+		cats.push('academic-labs');
 	}
 
 	const isToolsOrUi =

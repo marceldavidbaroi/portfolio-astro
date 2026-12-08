@@ -99,6 +99,20 @@ export const domainContextSchema = z.object({
 
 export type DomainContext = z.infer<typeof domainContextSchema>;
 
+/**
+ * Optional academic coursework metadata for university lab projects.
+ */
+export const academicSchema = z.object({
+	institution: z.string(),
+	institutionShort: z.string().optional(),
+	courseCode: z.string().optional(),
+	courseTitle: z.string().optional(),
+	semester: z.string().optional(),
+	grade: z.string().optional(),
+});
+
+export type AcademicContext = z.infer<typeof academicSchema>;
+
 const kebabId = z
 	.string()
 	.regex(/^[a-z0-9]+(?:-[a-z0-9]+)*$/, 'IDs in architecture.json must be lowercase kebab-case.');

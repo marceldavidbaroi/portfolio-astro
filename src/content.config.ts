@@ -1,6 +1,7 @@
 import { defineCollection, z } from 'astro:content';
 import { file, glob } from 'astro/loaders';
 import {
+	academicSchema,
 	benefitMatrixItemSchema,
 	domainContextSchema,
 	flowSchema,
@@ -131,6 +132,7 @@ const projects = defineCollection({
 		classification: z.string().optional().default('🔒 Proprietary Enterprise IP'),
 		platformType: z.enum(['desktop', 'mobile']).default('desktop'),
 		ownership: z.enum(['owned', 'contributed']).optional(),
+		academic: academicSchema.optional(),
 
 		/** What you owned vs product context (required shape; empty until content Phase 5–6). */
 		contribution: contributionSchema,

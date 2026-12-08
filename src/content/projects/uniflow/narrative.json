@@ -1,0 +1,36 @@
+{
+  "problem": {
+    "statement": "University coursework, lab groups, class sessions, and assignment deadlines often fragment across messaging apps, shared drives, and spreadsheets—leaving students and teachers without a single place to coordinate resources, track submissions, and monitor course activity.",
+    "evidence": "internal-use",
+    "whoHurts": [
+      "Students juggling lab group resources, session links, personal to-dos, and assignment deadlines across disconnected tools",
+      "Teachers managing class sessions, live participant questions, and multi-criteria grading rubrics",
+      "Department admins maintaining faculty, department, course, and user records without unified oversight"
+    ]
+  },
+  "keyDecisions": [
+    {
+      "challenge": "Needed a single backend capable of storing hierarchical university data, collaborative groups, and user-private lists without managing a custom server.",
+      "decision": "Modeled the domain in Cloud Firestore using a hybrid strategy: embedded course and member snapshots inside group documents for fast reads, paired with nested subcollections for group resources and per-user to-do items.",
+      "outcome": "Enabled fast single-document reads for group dashboards while keeping unbounded lists (resources, discussions, personal to-do items) isolated in subcollections."
+    },
+    {
+      "challenge": "Teachers and students needed short, human-readable codes to find and join active class sessions rather than copying raw Firestore document IDs.",
+      "decision": "Implemented a dedicated metadata counter document using atomic server-side increments to issue sequential session numbers alongside server timestamps and array-union participant tracking.",
+      "outcome": "Made live class sessions searchable by a simple session number while preventing duplicate participant entries during concurrent joins."
+    },
+    {
+      "challenge": "Needed rapid role-based prototyping for Student, Teacher, and Admin workflows before mastering Firebase Auth token claims and server-side security rules.",
+      "decision": "Stored user profiles and hashed passwords in a Firestore users collection with persisted client state and route-level role guards, then documented the full ER schema and store contracts.",
+      "outcome": "Delivered complete Student, Teacher, and Admin flows in 12 weeks, while exposing why production apps require token-verified auth and server-enforced access control."
+    }
+  ],
+  "securityReliability": [
+    "Route-level navigation guards enforce authentication and role checks across Student, Teacher, and Admin views.",
+    "Early prototype used client-side password hashing against a Firestore users collection rather than Firebase Auth ID tokens—a deliberate learning milestone later replaced by token verification in WildPlan.",
+    "No automated test suite; verified manually during development, with live screen-share left as an initialized stub before archiving."
+  ],
+  "futureRoadmap": [
+    "Archived as an early learning milestone; no further feature development planned."
+  ]
+}

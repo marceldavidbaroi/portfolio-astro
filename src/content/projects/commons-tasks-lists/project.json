@@ -1,6 +1,7 @@
 {
   "id": "commons-tasks-lists",
   "title": "Tasks & Lists",
+  "lastUpdated": "2026-12-08",
   "subtitle": "Nested task lists with multi-mode keyset pagination, calendar scheduling, live task-chip backlinks, and bundle trash recovery.",
   "description": "Built a hierarchical task manager supporting nested lists, trigger-maintained active task counts, four indexed sort modes (manual, priority, due date, created), inline task-reference chips with backlinks, and reason-aware list bundle restore.",
   "chip": "Tasks & Goal Execution",

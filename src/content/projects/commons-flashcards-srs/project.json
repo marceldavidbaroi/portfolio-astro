@@ -1,6 +1,7 @@
 {
   "id": "commons-flashcards-srs",
   "title": "Flashcards SRS",
+  "lastUpdated": "2026-12-08",
   "subtitle": "SM-2 spaced-repetition study engine with custom card-type schemas, reverse card generation, leech auto-suspension, and bulk spreadsheet import.",
   "description": "Built an Anki-inspired spaced-repetition system implementing an SM-2 scheduling state machine with exact client and PostgreSQL parity, custom field-schema card types, security-invoker deck statistics views, and bulk CSV/XLSX card import.",
   "chip": "Spaced Repetition & Schema Study",

@@ -1,6 +1,7 @@
 {
   "id": "commons-personal-assets",
   "title": "Personal Assets",
+  "lastUpdated": "2026-12-08",
   "subtitle": "Personal hardware and asset ledger tracking purchase cost, repair logs, warranty expiration, retirement/resale, and net daily depreciation.",
   "description": "Built a personal asset and depreciation tracker that calculates net cost per day across purchase price, repair logs, and resale recovery, with month-safe warranty tracking, retired-status lifecycle handling, and server-aggregated portfolio totals.",
   "chip": "Media Libraries & Personal Assets",

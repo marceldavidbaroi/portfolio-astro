@@ -1,0 +1,83 @@
+{
+  "id": "11",
+  "title": "UniFlow",
+  "subtitle": "Real-time university class, study group, session, and assignment platform built on Quasar, Vue 3, Pinia, and Cloud Firestore.",
+  "description": "Built a role-based university collaboration platform across 181 solo commits (Mar–Jun 2025) supporting students, teachers, and admins across 8 core workflows using Quasar, Vue 3, Pinia, and Cloud Firestore.",
+  "chip": "Early Prototype · Class Management",
+  "order": 11,
+  "featured": false,
+  "role": "Creator & Sole Engineer",
+  "timeline": "Mar 2025 — Jun 2025",
+  "lastUpdated": "2026-12-08",
+  "status": "Archived",
+  "classification": "Personal Learning Project",
+  "platformType": "desktop",
+  "ownership": "owned",
+  "contribution": {
+    "mode": "owner",
+    "startedFrom": "scratch",
+    "myShare": "lead",
+    "teamSize": 1,
+    "label": "Creator & Sole Engineer",
+    "headline": "Designed and built the entire application solo across 181 commits—modeling an academic hierarchy, role-gated dashboards, and real-time study workflows directly on Cloud Firestore.",
+    "scope": [
+      "Academic Hierarchy & Admin Console: Faculty, department, and course management with bulk deletion, search filters, user management, and activity logging",
+      "Groups, Sessions & Tasks: Study and lab group workspaces with nested resource subcollections, numbered class sessions with live question responses, and rubric-graded task submissions",
+      "Personal Productivity & Analytics: Per-user todo subcollections, tagged/shared notes, and role-specific dashboards with ApexCharts and Chart.js visualizations"
+    ]
+  },
+  "myImpact": [
+    {
+      "label": "Development Cadence",
+      "value": "181 Solo Commits",
+      "detail": "Built over 12 weeks (March 22 to June 14, 2025), establishing modular state management, Firestore data modeling, and schema documentation.",
+      "attribution": "personal"
+    },
+    {
+      "label": "Firestore Data Model",
+      "value": "11+ Collections",
+      "detail": "Modeled faculties, departments, courses, groups, nested group subcollections, numbered sessions, tasks with grading rubrics, submissions, notes, per-user todos, and audit logs.",
+      "attribution": "personal"
+    },
+    {
+      "label": "Architectural Stepping Stone",
+      "value": "Firestore → Relational",
+      "detail": "Hitting client-side query, custom-auth, and denormalization limits here directly shaped the Firebase token guards in WildPlan and strict PostgreSQL schemas in later platforms.",
+      "attribution": "personal"
+    }
+  ],
+  "product": {
+    "summary": "An early learning platform for university students, teachers, and administrators—unifying course-linked study groups, numbered class sessions, rubric-graded assignments, shared notes, and personal to-do lists on a Cloud Firestore backend.",
+    "tagline": "A 12-week Cloud Firestore deep dive that turned modular UI and NoSQL document modeling into a foundation for later full-stack systems."
+  },
+  "stack": [
+    "Quasar 2",
+    "Vue 3",
+    "Pinia",
+    "Firebase",
+    "Cloud Firestore",
+    "ApexCharts",
+    "Chart.js"
+  ],
+  "techStack": {
+    "frontend": [
+      "Quasar 2",
+      "Vue 3",
+      "JavaScript",
+      "Pinia",
+      "Vue Router",
+      "ApexCharts",
+      "Chart.js"
+    ],
+    "backend": [
+      "Firebase Hosting"
+    ],
+    "database": [
+      "Cloud Firestore"
+    ],
+    "devops": [],
+    "mobile_hardware": []
+  },
+  "links": {},
+  "images": []
+}

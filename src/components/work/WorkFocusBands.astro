@@ -86,6 +86,13 @@ for (const rootNode of rootNodes) {
 									{modules.length > 0 ? 'Root Suite' : 'Root · Standalone'}
 								</span>
 								{project.chip && <span class="label font-mono card-chip">{project.chip}</span>}
+								{project.academic && (
+									<span class="badge-status font-mono">
+										{project.academic.institutionShort || project.academic.institution}
+										{project.academic.courseCode ? ` · ${project.academic.courseCode}` : ''}
+										{project.academic.grade ? ` (${project.academic.grade})` : ''}
+									</span>
+								)}
 								{project.timeline && <span class="feature-meta font-mono">{project.timeline}</span>}
 								{rootUpdated && <span class="feature-meta font-mono">Updated {rootUpdated}</span>}
 								{project.status && <span class="badge-status font-mono">{project.status}</span>}

@@ -1,6 +1,7 @@
 {
   "id": "commons-goals-milestones",
   "title": "Goals & Milestones",
+  "lastUpdated": "2026-12-08",
   "subtitle": "Hierarchical goal execution ledger breaking north-star outcomes into gated milestones, Definition of Done criteria, modules, and time-boxed tasks.",
   "description": "Built a four-tier goal planning system linking north-star goals to ordered milestones, Definition of Done checklists, work modules, and 15–240 minute time-boxed tasks—backed by PostgreSQL summary views, composite keyset pagination, and unsaved-changes guards.",
   "chip": "Tasks & Goal Execution",

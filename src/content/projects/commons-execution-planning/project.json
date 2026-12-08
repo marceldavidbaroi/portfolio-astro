@@ -1,6 +1,7 @@
 {
   "id": "commons-execution-planning",
   "title": "Tasks & Goal Execution",
+  "lastUpdated": "2026-12-08",
   "subtitle": "Connects day-to-day nested task lists and calendar triage with long-horizon goals, gated milestones, and Definition of Done criteria.",
   "description": "Unifies everyday task execution—nested lists, four indexed sort modes, calendar views, cross-task backlinks, and bundle trash recovery—with four-tier goal planning backed by PostgreSQL summary views and trigger-maintained counts.",
   "chip": "The Commons · Module",

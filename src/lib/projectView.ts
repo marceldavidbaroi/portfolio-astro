@@ -1,4 +1,5 @@
 import { getProjectCategory, shots, stackNames } from './work';
+import type { AcademicContext } from './projectSchema';
 import type { BenefitMatrixItem, ImpactMetric, ImprovementItem, ProductContext } from '../types/project';
 import type { CollectionEntry } from 'astro:content';
 import type { Project } from './getProject';
@@ -23,6 +24,7 @@ export type ProjectListItem = {
 	lastUpdated?: string;
 	status?: string;
 	ownership: 'owned' | 'contributed';
+	academic?: AcademicContext;
 	contributionBadge: string;
 	listMetric: ImpactMetric | null;
 	listMetrics: ImpactMetric[];
@@ -104,6 +106,11 @@ function buildSearchString(
 		d.role,
 		d.timeline,
 		d.status,
+		d.classification,
+		d.academic?.institution,
+		d.academic?.institutionShort,
+		d.academic?.courseCode,
+		d.academic?.courseTitle,
 		c?.label,
 		c?.headline,
 		d.product?.summary,
@@ -261,6 +268,7 @@ export function toProjectListItem(entry: Project | CollectionEntry<'projects'>):
 		lastUpdated: data.lastUpdated,
 		status: data.status,
 		ownership: data.ownership === 'contributed' ? 'contributed' : 'owned',
+		academic: data.academic,
 		contributionBadge: (data.contribution?.label ?? '').trim(),
 		listMetric: pickListMetric(myImpact),
 		listMetrics: pickListMetrics(myImpact, 3),

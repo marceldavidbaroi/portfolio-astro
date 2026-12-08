@@ -11,6 +11,7 @@ interface Links {
 }
 
 import type { NodeKind } from '../../lib/catalog';
+import type { AcademicContext } from '../../lib/projectSchema';
 import { formatProjectDate } from '../../lib/projectView';
 
 interface Props {
@@ -39,6 +40,7 @@ interface Props {
 	nodeKind?: NodeKind;
 	parentTitle?: string;
 	moduleCount?: number;
+	academic?: AcademicContext;
 }
 
 const {
@@ -66,6 +68,7 @@ const {
 	nodeKind = 'standalone',
 	parentTitle,
 	moduleCount = 0,
+	academic,
 } = Astro.props;
 
 const visibleStack = stack.slice(0, 5);
@@ -116,6 +119,17 @@ const formattedLastUpdated = formatProjectDate(lastUpdated);
 			<div class="meta-pill">
 				<span class="meta-label">Updated:</span>
 				<span class="meta-val">{formattedLastUpdated}</span>
+			</div>
+		)}
+		{academic && (
+			<div class="meta-pill">
+				<span class="meta-label">Coursework:</span>
+				<span class="meta-val">
+					{academic.institutionShort || academic.institution}
+					{academic.courseCode ? ` · ${academic.courseCode}` : ''}
+					{academic.courseTitle ? ` (${academic.courseTitle})` : ''}
+					{academic.grade ? ` · Grade ${academic.grade}` : ''}
+				</span>
 			</div>
 		)}
 	</div>

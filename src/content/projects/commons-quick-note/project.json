@@ -1,6 +1,7 @@
 {
   "id": "commons-quick-note",
   "title": "Quick Note",
+  "lastUpdated": "2026-12-08",
   "subtitle": "Fast master-detail scratchpad with automatic title extraction, pinned sorting, passcode locking, and trash recovery.",
   "description": "Built a low-friction scratchpad with TipTap task-list editing, automatic first-line title and preview extraction, SHA-256 passcode locking, and keyset-paginated active and trashed note feeds backed by PostgreSQL Row-Level Security.",
   "chip": "Knowledge & Note-Taking",

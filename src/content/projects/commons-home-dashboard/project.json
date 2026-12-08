@@ -1,6 +1,7 @@
 {
   "id": "commons-home-dashboard",
   "title": "Home Dashboard",
+  "lastUpdated": "2026-12-08",
   "subtitle": "Profile-persisted modular widget dashboard featuring configurable task reminder boards scoped by due window and nested list.",
   "description": "Built a customizable home workspace that persists widget layouts and per-widget settings in the user's PostgreSQL profile, starting with a Task Reminders widget supporting week/month bounds, overdue toggles, and recursive list pinning.",
   "chip": "Platform Shell & Core Systems",

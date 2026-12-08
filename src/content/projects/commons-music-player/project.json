@@ -1,6 +1,7 @@
 {
   "id": "commons-music-player",
   "title": "Music Player",
+  "lastUpdated": "2026-12-08",
   "subtitle": "YouTube-backed personal music catalog with multi-facet array filtering, anti-repeat weighted shuffle, and persistent cross-route playback.",
   "description": "Built a persistent YouTube music player and catalog featuring PostgreSQL array-overlap filtering across language, genre, version, and vibe, a 12-hour anti-repeat weighted shuffle RPC with automatic cooldown fallback, and bulk spreadsheet import.",
   "chip": "Media Libraries & Personal Assets",

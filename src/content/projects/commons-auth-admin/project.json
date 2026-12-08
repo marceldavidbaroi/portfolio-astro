@@ -1,6 +1,7 @@
 {
   "id": "commons-auth-admin",
   "title": "Auth & Admin",
+  "lastUpdated": "2026-12-08",
   "subtitle": "Dual-door Google OAuth authentication with invite-only member whitelist verification and an isolated admin console.",
   "description": "Built a dual-surface Google OAuth authentication flow and invite-only whitelist gatekeeper separating member and admin login doors, verifying profile roles and active whitelist membership on callback, and isolating admin member management in a dedicated shell.",
   "chip": "Platform Shell & Core Systems",

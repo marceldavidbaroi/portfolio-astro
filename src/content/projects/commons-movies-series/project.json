@@ -1,6 +1,7 @@
 {
   "id": "commons-movies-series",
   "title": "Movies & Series",
+  "lastUpdated": "2026-12-08",
   "subtitle": "TMDB-hydrated film and TV series tracker with season/episode progress, multi-facet filtering, and server-aggregated recommendations.",
   "description": "Built a movies and TV series library powered by an authenticated Supabase Edge Function proxy for TMDB metadata hydration, GIN/composite-indexed multi-facet filtering, trigger-normalized tags and IMDb/Letterboxd links, and per-season episode progress tracking.",
   "chip": "Media Libraries & Personal Assets",

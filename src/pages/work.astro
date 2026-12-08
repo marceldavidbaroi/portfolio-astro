@@ -23,7 +23,8 @@ const counts = {
 	'enterprise-saas': projects.filter((p) => p.categories.includes('enterprise-saas')).length,
 	fintech: projects.filter((p) => p.categories.includes('fintech')).length,
 	'mobile-iot': projects.filter((p) => p.categories.includes('mobile-iot')).length,
-	'devtools-arch': projects.filter((p) => p.categories.includes('devtools-arch')).length
+	'devtools-arch': projects.filter((p) => p.categories.includes('devtools-arch')).length,
+	'academic-labs': projects.filter((p) => p.categories.includes('academic-labs')).length
 };
 
 const tabs = [
@@ -32,7 +33,8 @@ const tabs = [
 	{ id: 'enterprise-saas', label: 'Enterprise', count: counts['enterprise-saas'] },
 	{ id: 'fintech', label: 'FinTech', count: counts.fintech },
 	{ id: 'mobile-iot', label: 'Mobile', count: counts['mobile-iot'] },
-	{ id: 'devtools-arch', label: 'Tools & UI', count: counts['devtools-arch'] }
+	{ id: 'devtools-arch', label: 'Tools & UI', count: counts['devtools-arch'] },
+	{ id: 'academic-labs', label: 'Academic Labs', count: counts['academic-labs'] }
 ];
 
 const stackLinks = [

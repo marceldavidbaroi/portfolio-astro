@@ -1,6 +1,7 @@
 {
   "id": "commons-knowledge-notes",
   "title": "Knowledge & Note-Taking",
+  "lastUpdated": "2026-12-08",
   "subtitle": "Pairs a networked rich-text wiki and force-directed graph with a fast passcode-locked scratchpad.",
   "description": "Separates structured long-term knowledge—nested folders, `[[wiki-link]]` autocomplete, database-synced backlinks, and force-directed graph views—from instant scratchpad capture with pinning and SHA-256 passcode locking.",
   "chip": "The Commons · Module",

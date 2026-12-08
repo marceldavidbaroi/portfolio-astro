@@ -1,6 +1,7 @@
 {
   "id": "commons-tagging-theming",
   "title": "Tagging & Theming",
+  "lastUpdated": "2026-12-08",
   "subtitle": "Universal categorized tag taxonomy panels and a five-palette theme engine with radial View Transitions.",
   "description": "Built a shared tagging and theming layer across The Commons featuring feature-scoped tag categories, resizable management and selector drawers, and five curated color palettes with View Transitions API radial animations and zero-blur CSS tokens.",
   "chip": "Platform Shell & Core Systems",
