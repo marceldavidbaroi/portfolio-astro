@@ -1,0 +1,58 @@
+{
+  "id": "equities-oms-market-data",
+  "title": "Real-Time Market Data (ITCH)",
+  "lastUpdated": "2026-12-08",
+  "subtitle": "Low-latency market depth, time-and-sales, indices, sector heatmaps, movers, watchlists, and news over STOMP WebSockets.",
+  "description": "Built the market screener widget and filter dialog, fullscreen sector heatmap with empty/error states, market-depth dialog layouts, news section with EN/BN i18n, and ITCH protocol version exposure.",
+  "chip": "Equities OMS · Module",
+  "order": 2,
+  "featured": false,
+  "platformType": "desktop",
+  "ownership": "contributed",
+  "contribution": {
+    "mode": "contributor",
+    "startedFrom": "existing",
+    "myShare": "major",
+    "team": "Proficient Information Systems",
+    "label": "Frontend & Config Contributor",
+    "headline": "Built screener and fullscreen heatmap workflows while standardizing empty states, loading skeletons, and quote error handling across live widgets.",
+    "scope": [
+      "Added the market screener widget and filter dialog alongside fullscreen sector heatmap views with empty-state and error-display handling",
+      "Enhanced market-depth dialog layouts, time-and-sales custom headers and formatted execution timestamps, and index chart dialog headers",
+      "Built the news section with EN/BN localization and empty states, updated watchlist action labels, and restored up/down price colors in data tables",
+      "Improved focused-instrument quote fetching error handling and exposed the ITCH protocol version in market-service configuration"
+    ]
+  },
+  "improvements": [
+    {
+      "area": "Market widget empty & error feedback",
+      "before": "Blank panels or unclear failures on empty feeds and heatmap errors",
+      "after": "Unified empty-state and error-display components across depth, heatmap, news, and screener widgets",
+      "how": "Extracted shared empty-state components and localized EN/BN messages",
+      "measure": { "metric": "Widget fallback coverage", "from": "Ad-hoc", "to": "Standardized", "proof": "designed" },
+      "userBenefit": "Clear localized feedback when market data is empty or unavailable",
+      "attribution": "personal"
+    }
+  ],
+  "status": "Active Production",
+  "classification": "🔒 Proprietary Client IP (NDA)",
+  "domainContext": {
+    "scopes": ["market-feed", "trading-desk"],
+    "dataDomains": ["order-book", "ticks", "indices", "watchlists", "news"],
+    "invariants": [
+      "Live ITCH market feeds stream through the API gateway over STOMP/SockJS without blocking UI rendering.",
+      "Every market widget renders a localized empty or error state when feeds are unavailable or filtered out."
+    ]
+  },
+  "product": {
+    "summary": "Real-time market data ingestion and visualization suite powered by an ITCH feed service and TimescaleDB, delivering order book depth, charts, heatmaps, and news."
+  },
+  "stack": ["Vue 3", "ECharts", "Lightweight Charts", "TimescaleDB"],
+  "techStack": {
+    "frontend": ["Vue 3", "Quasar 2", "ECharts", "Lightweight Charts", "STOMP / SockJS"],
+    "backend": ["Java 21", "Spring Boot 3.3", "Nassau ITCH"],
+    "database": ["TimescaleDB", "Redis"],
+    "devops": [],
+    "mobile_hardware": []
+  }
+}

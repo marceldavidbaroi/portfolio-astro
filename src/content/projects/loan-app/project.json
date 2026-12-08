@@ -5,7 +5,7 @@
   "subtitle": "Android-first field loan collection and early settlement suite built as modular Vue 3 / Quasar 2 packages over a Capacitor 8 shell.",
   "description": "Delivered an Android field-collection suite (LoanCollect) from scratch across 4 modular packages, enabling branch-scoped daily queues, balance-capped repayments, paired savings, and clamped early settlements.",
   "chip": "Mobile Field App",
-  "order": 5,
+  "order": 6,
   "featured": false,
   "platformType": "mobile",
   "role": "Lead Mobile & Frontend Engineer",

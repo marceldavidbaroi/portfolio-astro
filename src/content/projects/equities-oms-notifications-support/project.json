@@ -1,0 +1,58 @@
+{
+  "id": "equities-oms-notifications-support",
+  "title": "Notifications & Client Support",
+  "lastUpdated": "2026-12-08",
+  "subtitle": "Real-time execution and price alerts, mobile push notifications, in-app AI chat assistant, and user help documentation.",
+  "description": "Polished the in-app AI chat widget styling and visibility management, fixed mobile and desktop notification panel theming, and enhanced circuit-breaker educational dialogs.",
+  "chip": "Equities OMS · Module",
+  "order": 6,
+  "featured": false,
+  "platformType": "desktop",
+  "ownership": "contributed",
+  "contribution": {
+    "mode": "contributor",
+    "startedFrom": "existing",
+    "myShare": "major",
+    "team": "Proficient Information Systems",
+    "label": "Frontend Contributor",
+    "headline": "Upgraded in-app AI chat UX, notification panel theming across desktop/mobile, and trader guidance dialogs.",
+    "scope": [
+      "Enhanced the AI chat widget header, visibility management, and CSS overrides while removing intrusive scroll-lock behavior",
+      "Fixed notification panel theme synchronization across both desktop and mobile views",
+      "Updated the circuit-breaker tips dialog and 404 error page styling for consistent workspace UX"
+    ]
+  },
+  "improvements": [
+    {
+      "area": "Chat widget & notification theming",
+      "before": "Chat scroll-lock interference and mismatched mobile notification themes",
+      "after": "Isolated chat styling without scroll-lock and theme-synced desktop/mobile notifications",
+      "how": "Scoped CSS overrides and wired notification panels to active theme tokens",
+      "measure": { "metric": "Theme & scroll consistency", "from": "Mismatched / locked", "to": "Theme-synced", "proof": "designed" },
+      "userBenefit": "Uninterrupted scrolling and readable notifications in light and dark modes",
+      "attribution": "personal"
+    }
+  ],
+  "status": "Active Production",
+  "classification": "🔒 Proprietary Client IP (NDA)",
+  "domainContext": {
+    "scopes": ["notifications", "client-support"],
+    "dataDomains": ["alerts", "push-tokens", "help-docs", "chat"],
+    "invariants": [
+      "In-app chat widget styles and overrides isolate cleanly from core trading workspace layouts.",
+      "Notification panels follow active light/dark theme tokens on both web and mobile.",
+      "Push notifications and execution alerts route asynchronously without blocking order processing."
+    ]
+  },
+  "product": {
+    "summary": "Event-driven notification delivery, Capacitor push integration, embedded AI chat support, and trader help documentation."
+  },
+  "stack": ["Vue 3", "Java 21", "RabbitMQ", "Capacitor Push"],
+  "techStack": {
+    "frontend": ["Vue 3", "Quasar 2"],
+    "backend": ["Java 21", "Spring Boot 3.3"],
+    "database": ["RabbitMQ", "PostgreSQL"],
+    "devops": [],
+    "mobile_hardware": ["Capacitor Push Notifications"]
+  }
+}

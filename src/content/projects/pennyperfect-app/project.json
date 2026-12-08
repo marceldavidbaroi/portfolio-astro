@@ -5,7 +5,7 @@
   "subtitle": "Cross-platform Flutter accounting client for multi-tenant transactions, financial statements, tax codes, branch settings, and PDF voucher reporting.",
   "description": "Built the complete PennyPerfect accounting domain in Flutter across 27 of 29 repository commits on an existing starter template, delivering multi-tenant ledger tracking, financial statements, tax configuration, and printable PDF reports.",
   "chip": "Mobile Accounting App",
-  "order": 6,
+  "order": 7,
   "featured": false,
   "platformType": "mobile",
   "role": "Lead Mobile Engineer · Proficient Information Systems",

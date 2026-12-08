@@ -1,0 +1,59 @@
+{
+  "id": "equities-oms-order-management",
+  "title": "Core Trading & Order Management",
+  "lastUpdated": "2026-12-08",
+  "subtitle": "Order ticket, blotter, execution tracking, and FIX exchange routing for equities buy/sell, amend, and cancel workflows.",
+  "description": "Prefilled buy/sell tickets from workspace panels, added buying-power usage bars, board chips, and bilingual fee disclaimers, and normalized remaining-quantity (leaves) to zero on terminal backend execution reports.",
+  "chip": "Equities OMS · Module",
+  "order": 1,
+  "featured": false,
+  "platformType": "desktop",
+  "ownership": "contributed",
+  "contribution": {
+    "mode": "contributor",
+    "startedFrom": "existing",
+    "myShare": "major",
+    "team": "Proficient Information Systems",
+    "label": "Frontend & Backend Contributor",
+    "headline": "Delivered end-to-end order-ticket UX, blotter visibility, and terminal execution-report leaves normalization.",
+    "scope": [
+      "Prefilled full buy/sell order tickets from the workspace advanced panel, reset quantity on focused symbol changes, and fixed buy/sell dialog height",
+      "Added buying-power usage bar, board-chip indicators, buy-in exclusion filters, client-slot integration, and localized order-review fee disclaimers (EN/BN)",
+      "Displayed client codes on executions and terminal blotters while hiding the Client A/C selector for retail investor users",
+      "Normalized remaining-quantity (leaves) to zero and updated order status on terminal backend execution reports with dedicated unit tests"
+    ]
+  },
+  "improvements": [
+    {
+      "area": "Terminal order remaining-quantity accuracy",
+      "before": "Terminal execution reports could retain stale non-zero leaves",
+      "after": "Leaves normalized to zero on terminal statuses with unit tests",
+      "how": "Added terminal-state normalization in the backend execution-report pipeline",
+      "measure": { "metric": "Terminal order leaves", "from": "Potential stale value", "to": "Zero-normalized", "proof": "measured" },
+      "userBenefit": "Prevents phantom open quantities in the dealer blotter",
+      "attribution": "personal"
+    }
+  ],
+  "status": "Active Production",
+  "classification": "🔒 Proprietary Client IP (NDA)",
+  "domainContext": {
+    "scopes": ["trading-desk", "investor-web"],
+    "dataDomains": ["orders", "executions", "blotter", "fix-messages"],
+    "invariants": [
+      "Terminal order execution reports normalize remaining quantity (leaves) to zero so closed orders never appear open in the blotter.",
+      "Order tickets enforce client-account scoping for dealers while hiding redundant account pickers for retail investors.",
+      "Order review screens display localized fee disclaimers and handle local snapshot errors before submission."
+    ]
+  },
+  "product": {
+    "summary": "End-to-end order management module covering order entry, order review, dealer blotter, trade executions, and QuickFIX/J exchange connectivity."
+  },
+  "stack": ["Vue 3", "Quasar 2", "Java 21", "QuickFIX/J"],
+  "techStack": {
+    "frontend": ["Vue 3", "Quasar 2", "Pinia", "Vue I18n"],
+    "backend": ["Java 21", "Spring Boot 3.3", "QuickFIX/J"],
+    "database": ["PostgreSQL", "Kafka", "RabbitMQ"],
+    "devops": [],
+    "mobile_hardware": []
+  }
+}
