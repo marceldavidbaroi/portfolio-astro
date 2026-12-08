@@ -1,0 +1,42 @@
+{
+  "problem": {
+    "statement": "Users had no self-service way to delete their profile from Settings, and deleting a user who still belonged to or owned active tenants risked breaking workspace integrity.",
+    "evidence": "internal-use",
+    "whoHurts": ["Workspace users", "Tenant admins"]
+  },
+  "benefitMatrix": [
+    {
+      "persona": "Workspace User & Tenant Admin",
+      "pain": "Profile deletion was unavailable in Settings and needed safeguards for active tenant memberships.",
+      "before": "No user profile delete operation in profile settings.",
+      "after": "Guarded profile deletion workflow with explicit confirmation and tenant-user alert checks.",
+      "measure": {
+        "metric": "Self-service profile deletion",
+        "from": "Unavailable in UI",
+        "to": "Guarded delete + tenant alert flow",
+        "proof": "designed"
+      },
+      "attribution": "personal",
+      "feature": ["User Profile Deletion", "Tenant Alert Safeguard"]
+    }
+  ],
+  "improvements": [
+    {
+      "area": "Guarded user profile deletion",
+      "before": "Profile settings offered no account deletion flow.",
+      "after": "Users can initiate profile deletion with a dedicated confirmation dialog and tenant-association alert check.",
+      "how": "Built the delete confirmation dialog, tenant-user alert dialog, and supporting user service/store actions.",
+      "attribution": "personal"
+    }
+  ],
+  "keyDecisions": [
+    {
+      "challenge": "Deleting a user account blindly in a multi-tenant platform could leave tenants orphaned or cause access errors.",
+      "decision": "Added a dedicated tenant-user alert dialog alongside the confirmation dialog before executing the delete request.",
+      "outcome": "Users receive clear warnings about tenant associations before any destructive profile removal."
+    }
+  ],
+  "securityReliability": [
+    "Requires an authenticated session, explicit delete confirmation, and tenant-association checks before removing a user profile."
+  ]
+}

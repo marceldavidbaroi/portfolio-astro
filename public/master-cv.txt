@@ -564,15 +564,37 @@ Tech Stack: Vue, Quasar, Laravel, MySQL, MongoDB
 
 ----------------------------------------------------------------------------
 
-[legacy-supercards] Legacy Supercards · Legacy SaaS Platform · Archived · Updated 2026-12-08
+[legacy-supercards] Legacy Supercards · Legacy SaaS Platform · Jan 29, 2025 — Jun 9, 2026 · Archived · Updated 2026-12-08
 Role: Software Engineer · Proficient Information Systems
-Subtitle: Legacy multi-module Quasar/Vue SaaS platform at Proficient Information Systems.
-Overview: Legacy multi-tenant SaaS platform built at Proficient Information Systems with Quasar/Vue modules spanning finance, workspace operations, and internal tooling.
-Contribution: Contributor | contributor
-  Built, refactored, and contributed to selected modules in the legacy Supercards platform at Proficient Information Systems (details to be added).
+Subtitle: Multi-tenant Quasar/Vue SaaS platform spanning microfinance lending, double-entry accounting, documentation, and workspace tools.
+Overview: Delivered 1,053 commits across 20 of 41 modules (Jan 29, 2025 — Jun 9, 2026) in Proficient Information Systems' Quasar/Vue SaaS platform, leading the 20-route Loan microfinance suite and PennyPerfect accounting while modernizing Quiz, DocStash, Bounty, and the workspace shell.
+Contribution: Major Contributor & Module Lead | contributor | existing | major
+  Contributed 1,053 commits from Jan 29, 2025 to Jun 9, 2026 across 20 modules—leading microfinance lending and double-entry accounting while hardening documentation, quizzing, recognition, and workspace navigation.
+  - Scope: Loan (474 commits, 20 routes): member/branch setup, loan origination, savings-offset final settlement, daily field collections, bulk imports, and branch reports
+  - Scope: PennyPerfect (241 commits): multi-line journals, inclusive/exclusive sales tax, cross-module ledger guards, and printable Balance Sheet & Income Statements
+  - Scope: Quiz (43 commits), DocStash, & Bounty: refactored Quiz Studio with image/multi-answer questions, redesigned DocStash slug routing & trees, and expanded Bounty leaderboards
+  - Scope: 15 Workspace Modules: Dashboard widgets (35 commits), Tags (23), Tasks (16), Klock-ins (12), Leave Records (9), Tracking Locations (6), Auth, Tenants, Settings, Meetings, Chats, Support, Products, Team App, and Shared Shell
+Problem: Teams and microfinance branches on Legacy Supercards needed production-hardened workflows across lending, double-entry accounting, documentation, and daily operations—replacing fragile early forms, unguarded ledger edits, and redundant shell API calls.
+Key Outcomes / Benefit Matrix:
+  - Branch Manager & Field Collector — Duplicate active loans and manual daily collection/payoff math: Four coordinated Loan submodules enforce eligibility guards, cap collection prefills, and print Monthly Summary and LLP reports. [Lending coverage: Fragmented forms -> 4 submodules · 20 routes (measured)]
+  - Accountant — General ledger edits corrupting loan-originated entries: Cross-module guards block loan/member ledger edits, tax codes compute net/tax/gross, and statements print cleanly. [Ledger protection: Unguarded ledger -> Cross-module edit guards (designed)]
+  - Knowledge & Training Author — Broken wide-screen quiz forms and flat documentation previews: Modular Quiz Studio supports image questions and multi-answer blanks; DocStash adds slug URLs, recursive trees, and On-This-Page outlines. [Authoring UX: Monolithic forms -> Modular Quiz + DocStash (measured)]
 Engineering Improvements:
-  - Module contributions (pending details): Specific built, refactored, and fixed modules to be documented
-Tech Stack: Vue, Quasar
+  - Loan Microfinance Suite (4 Submodules): 20-route lending workflow with eligibility guards, remaining-balance collection prefills, validated CSV/Excel imports, and printable branch reports (Lending workflow: Fragmented early forms -> 4 submodules · 20 routes)
+  - PennyPerfect Double-Entry Accounting: Cross-module edit guards, inclusive/exclusive tax calculation, and printable Balance Sheet & Income Statements (Accounting commits: Basic transaction list -> 241 commits · guarded ledger)
+  - Quiz Studio & DocStash Reader: Modular Quiz Studio (image & multi-answer questions) and DocStash slug routing with recursive trees and On-This-Page outlines
+  - Workspace Shell & Dashboard: Deduplicated shell fetches, persistent sidebar state, Starred/Followed task widgets, and live availability hours
+Impact:
+  - Microfinance Lending: 4-Stage Loan Workflow — Delivered borrower setup, pending-loan origination guards, savings-offset final settlement, daily collection sheets, and printable branch reports.
+  - Accounting Integrity: Guarded General Ledger — Blocked general-ledger edits on loan-originated entries and shipped inclusive/exclusive tax math plus Balance Sheet & Income Statement print views.
+  - Knowledge & Assessment: Modular Quiz & DocStash — Replaced monolithic quiz forms with image and multi-answer questions, and added slug routing, nested trees, and On-This-Page outlines to docs.
+  - Workspace Navigation: Deduplicated App Shell — Cut redundant login/navigation API calls, preserved mini-sidebar state across tenant switches, and surfaced Starred/Followed tasks and availability hours.
+  - Active Delivery Span: Jan 29, 2025 — Jun 9, 2026 — 16+ months of production delivery across 20 of the platform's 41 Quasar/Vue modules.
+Key Technical Decisions:
+  - Structured Loan into four operational stages—Setup, Origination & Settlement, Daily Collections, and Bulk Imports & Reporting—with shared eligibility and balance-cap guards.
+  - Added cross-module integrity guards that block edits or deletions on loan- and member-originated ledger rows.
+  - Split monolithic quiz forms across 43 commits and deduplicated login/navigation API calls while persisting mini-sidebar state across tenant switches.
+Tech Stack: Vue 3, Quasar 2, Pinia, Vue Router, Capacitor 7, Electron 34, ApexCharts, Laravel Echo
 
 ----------------------------------------------------------------------------
 

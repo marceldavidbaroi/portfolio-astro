@@ -1,0 +1,81 @@
+{
+  "problem": {
+    "statement": "Teams and microfinance branches on Legacy Supercards needed production-hardened workflows across lending, double-entry accounting, documentation, and daily operations—replacing fragile early forms, unguarded ledger edits, and redundant shell API calls.",
+    "evidence": "internal-use",
+    "whoHurts": [
+      "Microfinance branch managers & field collectors",
+      "Branch & workspace accountants",
+      "Internal documentation & training authors",
+      "Daily workspace members switching tenants"
+    ]
+  },
+  "benefitMatrix": [
+    {
+      "persona": "Branch Manager & Field Collector",
+      "pain": "Duplicate active loans and manual daily collection/payoff math",
+      "before": "Early forms lacked pending-loan checks, holiday schedules, and savings-offset payoff math.",
+      "after": "Four coordinated Loan submodules enforce eligibility guards, cap collection prefills, and print Monthly Summary and LLP reports.",
+      "measure": {
+        "metric": "Lending coverage",
+        "from": "Fragmented forms",
+        "to": "4 submodules · 20 routes",
+        "proof": "measured"
+      },
+      "attribution": "personal",
+      "feature": ["Loan Setup", "Loan Origination", "Daily Collections", "Loan Reporting"]
+    },
+    {
+      "persona": "Accountant",
+      "pain": "General ledger edits corrupting loan-originated entries",
+      "before": "Any ledger user could edit automated loan rows; tax math and branch statements were incomplete.",
+      "after": "Cross-module guards block loan/member ledger edits, tax codes compute net/tax/gross, and statements print cleanly.",
+      "measure": {
+        "metric": "Ledger protection",
+        "from": "Unguarded ledger",
+        "to": "Cross-module edit guards",
+        "proof": "designed"
+      },
+      "attribution": "personal",
+      "feature": ["PennyPerfect"]
+    },
+    {
+      "persona": "Knowledge & Training Author",
+      "pain": "Broken wide-screen quiz forms and flat documentation previews",
+      "before": "Monolithic quiz forms lacked image/multi-answer support; docs lacked slug routing and nested outlines.",
+      "after": "Modular Quiz Studio supports image questions and multi-answer blanks; DocStash adds slug URLs, recursive trees, and On-This-Page outlines.",
+      "measure": {
+        "metric": "Authoring UX",
+        "from": "Monolithic forms",
+        "to": "Modular Quiz + DocStash",
+        "proof": "measured"
+      },
+      "attribution": "personal",
+      "feature": ["Quiz", "DocStash"]
+    }
+  ],
+  "keyDecisions": [
+    {
+      "challenge": "Scaling the 20-route Loan module without tangling onboarding, collections, and reporting state.",
+      "decision": "Structured Loan into four operational stages—Setup, Origination & Settlement, Daily Collections, and Bulk Imports & Reporting—with shared eligibility and balance-cap guards.",
+      "outcome": "474 commits of cohesive lending workflows across field collections, holiday calendars, and branch statements."
+    },
+    {
+      "challenge": "Preventing general ledger users in PennyPerfect from breaking automated Loan subledger postings.",
+      "decision": "Added cross-module integrity guards that block edits or deletions on loan- and member-originated ledger rows.",
+      "outcome": "Preserved audit alignment between microfinance subledgers and double-entry financial statements."
+    },
+    {
+      "challenge": "Stabilizing an intern-built Quiz module and redundant workspace shell fetches.",
+      "decision": "Split monolithic quiz forms across 43 commits and deduplicated login/navigation API calls while persisting mini-sidebar state across tenant switches.",
+      "outcome": "Eliminated wide-screen layout breaks, preview bugs, and redundant network calls on navigation."
+    }
+  ],
+  "securityReliability": [
+    "Cross-module accounting guards block edits/deletes on loan- and member-originated transactions from the general ledger.",
+    "Guarded tenant and profile deletion dialogs verify active tenant associations before cleanup.",
+    "Pending-loan checks, closed-membership locks, and remaining-balance installment caps protect lending integrity."
+  ],
+  "futureRoadmap": [
+    "Archived platform: active work concluded June 9, 2026; architectural lessons carried into TradeFlow BD."
+  ]
+}

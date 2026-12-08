@@ -1,0 +1,39 @@
+{
+  "id": "legacy-supercards-chats",
+  "title": "Chats",
+  "subtitle": "Workspace messaging, direct chats, channels, and user presence indicators in Legacy Supercards.",
+  "description": "Contributed a targeted bugfix commit to Legacy Supercards' Chats module—resolving channel item UI layout issues, user dropdown rendering, and chat store state synchronization.",
+  "chip": "Legacy Supercards · Module",
+  "order": 18,
+  "featured": false,
+  "lastUpdated": "2026-12-08",
+  "role": "Software Engineer · Proficient Information Systems",
+  "timeline": "2025",
+  "status": "Archived",
+  "classification": "🔒 Proprietary Enterprise IP",
+  "platformType": "desktop",
+  "ownership": "contributed",
+  "contribution": {
+    "mode": "contributor",
+    "startedFrom": "existing",
+    "myShare": "minor",
+    "label": "Contributor (1 Commit)",
+    "team": "Proficient Information Systems",
+    "headline": "Contributed a targeted UI and state bugfix to Legacy Supercards' Chats module across channel item rendering, user dropdown display, and chat store synchronization.",
+    "scope": [
+      "Fixed channel list item layout and UI rendering issues on the chat page",
+      "Aligned user dropdown presentation and chat state synchronization alongside the chat UI fix"
+    ]
+  },
+  "product": {
+    "summary": "Real-time workspace messaging module in Legacy Supercards supporting channels, direct chats, favorite conversations, and message threads."
+  },
+  "stack": ["Vue 3", "Quasar 2", "Pinia", "Axios"],
+  "techStack": {
+    "frontend": ["Vue 3", "Quasar 2", "Pinia", "Axios"],
+    "backend": [],
+    "database": [],
+    "devops": [],
+    "mobile_hardware": []
+  }
+}

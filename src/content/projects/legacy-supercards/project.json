@@ -1,11 +1,12 @@
 {
   "id": "legacy-supercards",
   "title": "Legacy Supercards",
-  "subtitle": "Legacy multi-module Quasar/Vue SaaS platform at Proficient Information Systems.",
-  "description": "Legacy multi-tenant SaaS platform built at Proficient Information Systems with Quasar/Vue modules spanning finance, workspace operations, and internal tooling.",
+  "subtitle": "Multi-tenant Quasar/Vue SaaS platform spanning microfinance lending, double-entry accounting, documentation, and workspace tools.",
+  "description": "Delivered 1,053 commits across 20 of 41 modules (Jan 29, 2025 — Jun 9, 2026) in Proficient Information Systems' Quasar/Vue SaaS platform, leading the 20-route Loan microfinance suite and PennyPerfect accounting while modernizing Quiz, DocStash, Bounty, and the workspace shell.",
   "chip": "Legacy SaaS Platform",
   "order": 4,
   "featured": false,
+  "timeline": "Jan 29, 2025 — Jun 9, 2026",
   "lastUpdated": "2026-12-08",
   "role": "Software Engineer · Proficient Information Systems",
   "status": "Archived",
@@ -14,30 +15,146 @@
   "ownership": "contributed",
   "contribution": {
     "mode": "contributor",
-    "label": "Contributor",
+    "startedFrom": "existing",
+    "myShare": "major",
+    "label": "Major Contributor & Module Lead",
     "team": "Proficient Information Systems",
-    "headline": "Built, refactored, and contributed to selected modules in the legacy Supercards platform at Proficient Information Systems (details to be added).",
-    "scope": []
+    "headline": "Contributed 1,053 commits from Jan 29, 2025 to Jun 9, 2026 across 20 modules—leading microfinance lending and double-entry accounting while hardening documentation, quizzing, recognition, and workspace navigation.",
+    "scope": [
+      "Loan (474 commits, 20 routes): member/branch setup, loan origination, savings-offset final settlement, daily field collections, bulk imports, and branch reports",
+      "PennyPerfect (241 commits): multi-line journals, inclusive/exclusive sales tax, cross-module ledger guards, and printable Balance Sheet & Income Statements",
+      "Quiz (43 commits), DocStash, & Bounty: refactored Quiz Studio with image/multi-answer questions, redesigned DocStash slug routing & trees, and expanded Bounty leaderboards",
+      "15 Workspace Modules: Dashboard widgets (35 commits), Tags (23), Tasks (16), Klock-ins (12), Leave Records (9), Tracking Locations (6), Auth, Tenants, Settings, Meetings, Chats, Support, Products, Team App, and Shared Shell"
+    ]
   },
   "improvements": [
     {
-      "area": "Module contributions (pending details)",
-      "before": "Baseline legacy platform modules",
-      "after": "Specific built, refactored, and fixed modules to be documented",
-      "how": "To be detailed once module case studies are authored",
+      "area": "Loan Microfinance Suite (4 Submodules)",
+      "before": "Early forms lacked pending-loan guards, savings-offset payoff math, and live daily collection summaries",
+      "after": "20-route lending workflow with eligibility guards, remaining-balance collection prefills, validated CSV/Excel imports, and printable branch reports",
+      "how": "Led 474 commits across Setup, Origination & Settlement, Daily Collections, and Bulk Imports & Reporting",
+      "measure": {
+        "metric": "Lending workflow",
+        "from": "Fragmented early forms",
+        "to": "4 submodules · 20 routes",
+        "proof": "measured"
+      },
+      "attribution": "personal"
+    },
+    {
+      "area": "PennyPerfect Double-Entry Accounting",
+      "before": "General ledger allowed edits on loan-originated rows and lacked branch-level printable statements",
+      "after": "Cross-module edit guards, inclusive/exclusive tax calculation, and printable Balance Sheet & Income Statements",
+      "how": "Authored 241 commits across journals, tax codes, semantic ledger styling, and financial reports",
+      "measure": {
+        "metric": "Accounting commits",
+        "from": "Basic transaction list",
+        "to": "241 commits · guarded ledger",
+        "proof": "measured"
+      },
+      "attribution": "personal"
+    },
+    {
+      "area": "Quiz Studio & DocStash Reader",
+      "before": "Monolithic intern-built quiz forms broke on wide screens; doc previews lacked slug routing and nested outlines",
+      "after": "Modular Quiz Studio (image & multi-answer questions) and DocStash slug routing with recursive trees and On-This-Page outlines",
+      "how": "Refactored Quiz across 43 commits and redesigned DocStash navigation and Markdown media rendering",
+      "attribution": "personal"
+    },
+    {
+      "area": "Workspace Shell & Dashboard",
+      "before": "Redundant login/navigation API calls and lost mini-sidebar state on tenant switches",
+      "after": "Deduplicated shell fetches, persistent sidebar state, Starred/Followed task widgets, and live availability hours",
+      "how": "Shipped 35 Dashboard commits plus 70+ commits across Tags, Tasks, Klock-ins, and Shared Platform",
       "attribution": "personal"
     }
   ],
-  "myImpact": [],
+  "myImpact": [
+    {
+      "label": "Microfinance Lending",
+      "value": "4-Stage Loan Workflow",
+      "detail": "Delivered borrower setup, pending-loan origination guards, savings-offset final settlement, daily collection sheets, and printable branch reports.",
+      "attribution": "personal"
+    },
+    {
+      "label": "Accounting Integrity",
+      "value": "Guarded General Ledger",
+      "detail": "Blocked general-ledger edits on loan-originated entries and shipped inclusive/exclusive tax math plus Balance Sheet & Income Statement print views.",
+      "attribution": "personal"
+    },
+    {
+      "label": "Knowledge & Assessment",
+      "value": "Modular Quiz & DocStash",
+      "detail": "Replaced monolithic quiz forms with image and multi-answer questions, and added slug routing, nested trees, and On-This-Page outlines to docs.",
+      "attribution": "personal"
+    },
+    {
+      "label": "Workspace Navigation",
+      "value": "Deduplicated App Shell",
+      "detail": "Cut redundant login/navigation API calls, preserved mini-sidebar state across tenant switches, and surfaced Starred/Followed tasks and availability hours.",
+      "attribution": "personal"
+    },
+    {
+      "label": "Active Delivery Span",
+      "value": "Jan 29, 2025 — Jun 9, 2026",
+      "detail": "16+ months of production delivery across 20 of the platform's 41 Quasar/Vue modules.",
+      "attribution": "product"
+    }
+  ],
   "product": {
-    "summary": "Legacy Supercards is the predecessor Quasar/Vue multi-module SaaS platform developed at Proficient Information Systems."
+    "summary": "Legacy Supercards is the predecessor 41-module Quasar/Vue SaaS platform at Proficient Information Systems (active work span: Jan 29, 2025 — Jun 9, 2026), combining microfinance lending, double-entry accounting, documentation, quizzing, time tracking, and team collaboration.",
+    "tagline": "41-module Quasar/Vue SaaS platform for finance, lending, docs, and team ops.",
+    "problem": "Multi-tenant teams and microfinance branches needed production-hardened lending, guarded double-entry accounting, and cohesive internal tools instead of fragmented forms and manual spreadsheets."
   },
-  "stack": ["Vue", "Quasar"],
+  "stack": [
+    "Vue 3",
+    "Quasar 2",
+    "Pinia",
+    "Vue Router",
+    "Capacitor 7",
+    "Electron 34",
+    "ApexCharts",
+    "Laravel Echo"
+  ],
   "techStack": {
-    "frontend": ["Quasar", "Vue"],
-    "backend": [],
+    "frontend": [
+      "Vue 3",
+      "Quasar 2.17",
+      "Pinia",
+      "Vue Router 4",
+      "ApexCharts",
+      "CodeMirror 6 & TinyMCE"
+    ],
+    "mobile_hardware": [
+      "Capacitor 7 (Android & iOS)",
+      "Background Geolocation",
+      "Push Notifications"
+    ],
+    "backend": [
+      "REST APIs (Axios)",
+      "Laravel Echo & Pusher",
+      "Firebase Messaging"
+    ],
     "database": [],
-    "devops": [],
-    "mobile_hardware": []
+    "devops": [
+      "Vite & Quasar CLI",
+      "Electron 34",
+      "ESLint Standard",
+      "Private Git Packages"
+    ]
+  },
+  "links": {},
+  "images": [
+    "/images/projects/microfinance/web-collections.webp",
+    "/images/projects/microfinance/web-members.webp",
+    "/images/projects/pennyperfect/transactions.webp",
+    "/images/projects/pennyperfect/balance-sheet.webp",
+    "/images/projects/pennyperfect/income-statement.webp",
+    "/images/projects/docstach/preview.webp",
+    "/images/projects/quiz/challenge-cards-grid.webp",
+    "/images/projects/quiz/attend-quiz-active.webp"
+  ],
+  "visualAssets": {
+    "heroMockup": "/images/projects/microfinance/web-collections.webp"
   }
 }

@@ -1,0 +1,42 @@
+{
+  "problem": {
+    "statement": "Channel list items and user dropdown controls on the chat page suffered from layout and state synchronization glitches during active workspace messaging.",
+    "evidence": "internal-use",
+    "whoHurts": ["Workspace members"]
+  },
+  "benefitMatrix": [
+    {
+      "persona": "Workspace Member",
+      "pain": "Channel list items and user dropdown menus rendered inconsistently on the chat page.",
+      "before": "Misaligned channel item UI and out-of-sync chat state.",
+      "after": "Clean channel item layout, consistent user dropdown rendering, and synced chat state.",
+      "measure": {
+        "metric": "Chat page UI consistency",
+        "from": "Channel item & dropdown UI glitches",
+        "to": "Aligned layout & synced state",
+        "proof": "designed"
+      },
+      "attribution": "personal",
+      "feature": ["Channel List UI", "Chat State Sync"]
+    }
+  ],
+  "improvements": [
+    {
+      "area": "Chat channel item & user dropdown UI",
+      "before": "Channel list items and the shared user dropdown displayed layout issues on the chat page.",
+      "after": "Channel items, user dropdown controls, and chat state render cleanly together.",
+      "how": "Updated channel item markup, refined the shared user dropdown layout, and added the missing chat state action.",
+      "attribution": "personal"
+    }
+  ],
+  "keyDecisions": [
+    {
+      "challenge": "Chat page UI issues spanned both the channel list item and the shared user dropdown and store state.",
+      "decision": "Fixed the channel item, shared user dropdown, and chat state action together in a single coordinated change.",
+      "outcome": "Resolved the chat page visual glitch without regressing user dropdown behavior elsewhere."
+    }
+  ],
+  "securityReliability": [
+    "Requires an authenticated tenant session and scopes channels and direct messages to the active workspace."
+  ]
+}

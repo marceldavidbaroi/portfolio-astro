@@ -1,0 +1,39 @@
+{
+  "id": "legacy-supercards-products",
+  "title": "Products",
+  "subtitle": "Product catalog management, approval workflows, and public e-commerce storefront browsing in Legacy Supercards.",
+  "description": "Contributed 4 commits to Legacy Supercards' Products module—implementing lazy loading on the public product browse page and updating the public e-commerce storefront preview API integration.",
+  "chip": "Legacy Supercards · Module",
+  "order": 14,
+  "featured": false,
+  "lastUpdated": "2026-12-08",
+  "role": "Software Engineer · Proficient Information Systems",
+  "timeline": "2025",
+  "status": "Archived",
+  "classification": "🔒 Proprietary Enterprise IP",
+  "platformType": "desktop",
+  "ownership": "contributed",
+  "contribution": {
+    "mode": "contributor",
+    "startedFrom": "existing",
+    "myShare": "minor",
+    "label": "Contributor (4 Commits)",
+    "team": "Proficient Information Systems",
+    "headline": "Contributed 4 commits to Legacy Supercards' Products module across lazy-loaded public product browsing and the public e-commerce storefront preview API update.",
+    "scope": [
+      "Implemented incremental lazy loading for products on the public storefront browse page",
+      "Updated the public e-commerce storefront preview (`/store`) API integration for catalog browsing"
+    ]
+  },
+  "product": {
+    "summary": "Product catalog, approval, and public e-commerce storefront browsing module in Legacy Supercards."
+  },
+  "stack": ["Vue 3", "Quasar 2", "Pinia", "Axios"],
+  "techStack": {
+    "frontend": ["Vue 3", "Quasar 2", "Pinia", "Axios"],
+    "backend": [],
+    "database": [],
+    "devops": [],
+    "mobile_hardware": []
+  }
+}

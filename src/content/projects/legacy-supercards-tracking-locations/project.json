@@ -1,0 +1,40 @@
+{
+  "id": "legacy-supercards-tracking-locations",
+  "title": "Tracking Locations",
+  "subtitle": "Saved addresses, geolocation capture, and location management dialogs supporting member and loan workflows in Legacy Supercards.",
+  "description": "Contributed 6 commits to Legacy Supercards' Tracking Locations module—fixing address capture during loan application entry, resolving cooperative name disappearance in member details, and refining geolocation dialog UI controls.",
+  "chip": "Legacy Supercards · Module",
+  "order": 13,
+  "featured": false,
+  "lastUpdated": "2026-12-08",
+  "role": "Software Engineer · Proficient Information Systems",
+  "timeline": "2025",
+  "status": "Archived",
+  "classification": "🔒 Proprietary Enterprise IP",
+  "platformType": "desktop",
+  "ownership": "contributed",
+  "contribution": {
+    "mode": "contributor",
+    "startedFrom": "existing",
+    "myShare": "minor",
+    "label": "Contributor (6 Commits)",
+    "team": "Proficient Information Systems",
+    "headline": "Contributed 6 commits to Legacy Supercards' Tracking Locations module across loan-application address capture fixes, member-details cooperative name retention, and geolocation dialog UI polish.",
+    "scope": [
+      "Fixed address/location entry handling inside loan application workflows",
+      "Resolved cooperative name disappearance in the address dialog on member details pages",
+      "Improved geolocation dialog action button styling and visual clarity"
+    ]
+  },
+  "product": {
+    "summary": "Location tracking, saved address selection, and geolocation capture module in Legacy Supercards used across member profiles and loan applications."
+  },
+  "stack": ["Vue 3", "Quasar 2", "Pinia", "Axios"],
+  "techStack": {
+    "frontend": ["Vue 3", "Quasar 2", "Pinia", "Axios"],
+    "backend": [],
+    "database": [],
+    "devops": [],
+    "mobile_hardware": []
+  }
+}

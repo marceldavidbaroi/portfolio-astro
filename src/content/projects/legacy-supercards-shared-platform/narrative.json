@@ -1,0 +1,70 @@
+{
+  "problem": {
+    "statement": "Cross-cutting shell interactions—mini-sidebar state on tenant switches, live user availability status across headers and tenant changes, duplicate login/navigation API calls, global quick-add modals, and edge-case currency formatting—affected multiple modules simultaneously.",
+    "evidence": "internal-use",
+    "whoHurts": ["All workspace users", "Mobile & desktop operators"]
+  },
+  "benefitMatrix": [
+    {
+      "persona": "Workspace User",
+      "pain": "Switching tenants reset mini-sidebar preferences, availability status lagged or triggered duplicate API calls, and top-bar quick-add task modals stayed open after saving.",
+      "before": "Resetting sidebar state on tenant switch, duplicate status fetches, and sticky global modals.",
+      "after": "Restored mini-sidebar state, live availability status synced across login and tenant switches, and reliable global modals.",
+      "measure": {
+        "metric": "App shell reliability",
+        "from": "State resets & duplicate API calls",
+        "to": "Preserved shell preferences & single-fetch sync",
+        "proof": "designed"
+      },
+      "attribution": "personal",
+      "feature": ["Navigation & Shell State", "Availability Status", "Global Modals"]
+    },
+    {
+      "persona": "Finance & Operations User",
+      "pain": "Empty, null, or decimal currency values in shared price formatting produced display glitches across financial modules.",
+      "before": "Unchecked empty/null/decimal inputs in shared price formatting.",
+      "after": "Consistent decimal precision and safe empty/null handling across all modules.",
+      "measure": {
+        "metric": "Shared currency display safety",
+        "from": "Edge-case formatting errors",
+        "to": "Safe null/empty/decimal formatting",
+        "proof": "designed"
+      },
+      "attribution": "personal",
+      "feature": ["Shared Utilities"]
+    }
+  ],
+  "improvements": [
+    {
+      "area": "Navigation drawer & responsive shell",
+      "before": "Mini-sidebar mode collapsed or reset on dropdown hover and tenant switches, and mobile top headers had layout issues.",
+      "after": "Mini-mode preferences persist across dropdown interactions and tenant switches, with active sublink highlighting and fixed mobile headers.",
+      "how": "Added preference restoration guards in the navigation drawer, implemented web mini mode, and adjusted mobile header layout.",
+      "attribution": "personal"
+    },
+    {
+      "area": "Live availability status & API deduplication",
+      "before": "Users lacked self-managed availability status indicators, and login/navigation triggered redundant API calls.",
+      "after": "Users manage availability status with a live status dot synced on login, dashboard navigation, and tenant switches without duplicate requests.",
+      "how": "Built availability status controls in the layout and user dropdown, synced state on tenant changes, and deduplicated initial fetches.",
+      "attribution": "personal"
+    },
+    {
+      "area": "Global components, popups & utilities",
+      "before": "Top-bar task creation modals failed to close after saving, ticket details could disappear, and shared currency formatting mishandled null/empty/decimal values.",
+      "after": "Global modals close and persist reliably, popups follow the updated design, and shared price formatting handles all edge cases.",
+      "how": "Fixed global modal close/state handlers, redesigned boot popups, and hardened shared currency formatting.",
+      "attribution": "personal"
+    }
+  ],
+  "keyDecisions": [
+    {
+      "challenge": "Fixing navigation, availability status, and formatting inside individual modules would have created inconsistent behavior across 40+ platform modules.",
+      "decision": "Implemented fixes directly in the shared shell layouts, global components, state stores, API services, and formatting utilities.",
+      "outcome": "Every module in the platform inherited consistent sidebar state, availability sync, and safe price formatting."
+    }
+  ],
+  "securityReliability": [
+    "Re-syncs user availability and navigation state cleanly on every tenant switch and authenticated login."
+  ]
+}

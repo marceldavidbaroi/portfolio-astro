@@ -1,0 +1,42 @@
+{
+  "id": "legacy-supercards-shared-platform",
+  "title": "Shared Platform & App Shell",
+  "subtitle": "Cross-cutting navigation shell, availability status controls, shared state/API layers, global modals, and currency formatting in Legacy Supercards.",
+  "description": "Contributed across Legacy Supercards' shared app shell—fixing tenant-switch mini-sidebar state restoration, adding live user availability status controls across headers and drawers, deduplicating login/navigation API calls, and refining global modals and price formatting.",
+  "chip": "Legacy Supercards · App Shell",
+  "order": 21,
+  "featured": false,
+  "lastUpdated": "2026-12-08",
+  "role": "Software Engineer · Proficient Information Systems",
+  "timeline": "2025 — 2026",
+  "status": "Archived",
+  "classification": "🔒 Proprietary Enterprise IP",
+  "platformType": "desktop",
+  "ownership": "contributed",
+  "contribution": {
+    "mode": "contributor",
+    "startedFrom": "existing",
+    "myShare": "minor",
+    "label": "Contributor (Shell & Shared Layers)",
+    "team": "Proficient Information Systems",
+    "headline": "Contributed cross-cutting improvements to Legacy Supercards' shared app shell, navigation drawer, availability status, global modals, state/API layers, routing, and formatting utilities.",
+    "scope": [
+      "Preserved mini-sidebar drawer preferences across dropdown interactions and tenant switches, plus implemented Quasar web mini mode and mobile top-header fixes",
+      "Built user availability status controls and live status indicators across the top layout, user dropdown, and tenant-change lifecycle with login/navigation API deduplication",
+      "Fixed global top-bar quick-add task modal closing, ticket detail persistence, quiz preview delete controls, and member-details image preview sizing",
+      "Hardened shared currency formatting for empty, null, and decimal values, redesigned global popups, and registered new module navigation routes",
+      "Maintained shared Pinia state stores, API service clients, and platform assets backing modules across the workspace"
+    ]
+  },
+  "product": {
+    "summary": "Shared application shell, navigation layouts, global UI components, state stores, API service layer, and formatting utilities powering all Legacy Supercards modules."
+  },
+  "stack": ["Vue 3", "Quasar 2", "Pinia", "Axios"],
+  "techStack": {
+    "frontend": ["Vue 3", "Quasar 2", "Pinia", "Axios"],
+    "backend": [],
+    "database": [],
+    "devops": [],
+    "mobile_hardware": []
+  }
+}

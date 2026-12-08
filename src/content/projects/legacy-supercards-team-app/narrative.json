@@ -1,0 +1,49 @@
+{
+  "problem": {
+    "statement": "Team App navigation was fragmented, users could not filter the main app directory to their own apps, app creation relied on unpublished tags, and app cards lacked rating prompts and clean action gating.",
+    "evidence": "internal-use",
+    "whoHurts": ["Workspace members", "App creators"]
+  },
+  "benefitMatrix": [
+    {
+      "persona": "Workspace Member & App Creator",
+      "pain": "Finding user-owned apps required switching views, app creation used unpublished tags, and cards lacked rating prompts.",
+      "before": "Fragmented navigation, no user-owned filter in the directory, and unpublished-tag app creation.",
+      "after": "Streamlined navigation, inline user-owned filter, published-tag app creation, rating prompts, and cleaner card styling.",
+      "measure": {
+        "metric": "App discovery & creation",
+        "from": "Fragmented views & unpublished tags",
+        "to": "Filtered directory & published-tag creation",
+        "proof": "designed"
+      },
+      "attribution": "personal",
+      "feature": ["User-Owned Filtering", "Published-Tag App Creation"]
+    }
+  ],
+  "improvements": [
+    {
+      "area": "Navigation & user-owned filtering",
+      "before": "Redundant navigation links and no inline filter for user-owned apps in the directory.",
+      "after": "Simplified navigation and a checkbox filter to toggle user-owned apps directly in the directory.",
+      "how": "Refactored navigation links, added the user-owned filter control, and gated card actions to the active filter.",
+      "attribution": "personal"
+    },
+    {
+      "area": "Published-tag app creation & ratings",
+      "before": "App creation referenced unpublished tags and lacked an app rating prompt.",
+      "after": "App creation uses published tags, cards display refined styling, and users see an app rating prompt.",
+      "how": "Switched app creation tag source to published tags, added the rating prompt, and updated card layout styling.",
+      "attribution": "personal"
+    }
+  ],
+  "keyDecisions": [
+    {
+      "challenge": "Creating apps from unpublished tags caused inconsistencies when sharing apps across the workspace.",
+      "decision": "Restricted app creation to published tags and consolidated user-owned filtering into the main directory view.",
+      "outcome": "Cleaner navigation and consistent workspace-ready app creation."
+    }
+  ],
+  "securityReliability": [
+    "Requires an authenticated tenant session and gates app management actions based on user ownership and active filters."
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "id": "legacy-supercards-leave-records",
+  "title": "Leave Records",
+  "subtitle": "Employee leave tracking, holiday calendars, leave balances, and workspace announcements in Legacy Supercards.",
+  "description": "Contributed 9 commits to Legacy Supercards' Leave Records module—adding announcement type and image attachment support, integrating the platform media manager and file uploader, and fixing announcement dialog alignment.",
+  "chip": "Legacy Supercards · Module",
+  "order": 12,
+  "featured": false,
+  "lastUpdated": "2026-12-08",
+  "role": "Software Engineer · Proficient Information Systems",
+  "timeline": "2025",
+  "status": "Archived",
+  "classification": "🔒 Proprietary Enterprise IP",
+  "platformType": "desktop",
+  "ownership": "contributed",
+  "contribution": {
+    "mode": "contributor",
+    "startedFrom": "existing",
+    "myShare": "minor",
+    "label": "Contributor (9 Commits)",
+    "team": "Proficient Information Systems",
+    "headline": "Contributed 9 commits to Legacy Supercards' Leave Records module across announcement type and image support, media manager / file uploader integration, and dialog layout alignment.",
+    "scope": [
+      "Added announcement type selection and image attachment support to workspace announcements",
+      "Integrated the platform media manager and file uploader into the announcement creation and editing workflow",
+      "Fixed field labels and dialog alignment issues in the announcement form"
+    ]
+  },
+  "product": {
+    "summary": "HR leave management, holiday scheduling, leave-balance tracking, and company announcement module in Legacy Supercards."
+  },
+  "stack": ["Vue 3", "Quasar 2", "Pinia", "Axios"],
+  "techStack": {
+    "frontend": ["Vue 3", "Quasar 2", "Pinia", "Axios"],
+    "backend": [],
+    "database": [],
+    "devops": [],
+    "mobile_hardware": []
+  }
+}

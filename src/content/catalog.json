@@ -598,6 +598,66 @@
               "slug": "legacy-supercards-tasks",
               "showInWorkGrid": false,
               "children": []
+            },
+            {
+              "slug": "legacy-supercards-tags",
+              "showInWorkGrid": false,
+              "children": []
+            },
+            {
+              "slug": "legacy-supercards-klockins",
+              "showInWorkGrid": false,
+              "children": []
+            },
+            {
+              "slug": "legacy-supercards-leave-records",
+              "showInWorkGrid": false,
+              "children": []
+            },
+            {
+              "slug": "legacy-supercards-tracking-locations",
+              "showInWorkGrid": false,
+              "children": []
+            },
+            {
+              "slug": "legacy-supercards-products",
+              "showInWorkGrid": false,
+              "children": []
+            },
+            {
+              "slug": "legacy-supercards-team-app",
+              "showInWorkGrid": false,
+              "children": []
+            },
+            {
+              "slug": "legacy-supercards-auth",
+              "showInWorkGrid": false,
+              "children": []
+            },
+            {
+              "slug": "legacy-supercards-support",
+              "showInWorkGrid": false,
+              "children": []
+            },
+            {
+              "slug": "legacy-supercards-chats",
+              "showInWorkGrid": false,
+              "children": []
+            },
+            {
+              "slug": "legacy-supercards-settings",
+              "showInWorkGrid": false,
+              "children": []
+            },
+            {
+              "slug": "legacy-supercards-tenants",
+              "showInWorkGrid": false,
+              "children": []
+            },
+            {
+              "slug": "legacy-supercards-shared-platform",
+              "showInWorkGrid": false,
+              "children": []
             }
           ]
         },
@@ -606,21 +666,9 @@
           "items": [
             {
               "inline": true,
-              "id": "auth",
-              "title": "Auth",
-              "summary": "Authentication module (`auth`)."
-            },
-            {
-              "inline": true,
               "id": "register",
               "title": "Register",
               "summary": "User and workspace registration module (`register`)."
-            },
-            {
-              "inline": true,
-              "id": "tenants",
-              "title": "Tenants",
-              "summary": "Multi-tenant workspace management module (`tenants`)."
             },
             {
               "inline": true,
@@ -648,12 +696,6 @@
             },
             {
               "inline": true,
-              "id": "settings",
-              "title": "Settings",
-              "summary": "Application and tenant settings module (`settings`)."
-            },
-            {
-              "inline": true,
               "id": "crud-builder",
               "title": "CRUD Builder",
               "summary": "Dynamic CRUD scaffolding module (`crudBuilder`)."
@@ -669,12 +711,6 @@
               "id": "projects",
               "title": "Projects",
               "summary": "Project management module (`projects`)."
-            },
-            {
-              "inline": true,
-              "id": "chats",
-              "title": "Chats",
-              "summary": "Messaging and chat module (`chats`)."
             },
             {
               "inline": true,
@@ -708,36 +744,6 @@
             },
             {
               "inline": true,
-              "id": "tags",
-              "title": "Tags",
-              "summary": "Tagging and categorization module (`tags`)."
-            },
-            {
-              "inline": true,
-              "id": "team-app",
-              "title": "Team App",
-              "summary": "Team directory and collaboration module (`teamApp`)."
-            },
-            {
-              "inline": true,
-              "id": "klockins",
-              "title": "Klock-ins",
-              "summary": "Attendance and time-tracking module (`klockins`)."
-            },
-            {
-              "inline": true,
-              "id": "leave-records",
-              "title": "Leave Records",
-              "summary": "Employee leave tracking module (`leaveRecords`)."
-            },
-            {
-              "inline": true,
-              "id": "tracking-locations",
-              "title": "Tracking Locations",
-              "summary": "Location tracking module (`trackingLocations`)."
-            },
-            {
-              "inline": true,
               "id": "subscriptions",
               "title": "Subscriptions",
               "summary": "Subscription and billing plans module (`subscriptions`)."
@@ -747,12 +753,6 @@
               "id": "reports",
               "title": "Reports",
               "summary": "Reporting and analytics module (`reports`)."
-            },
-            {
-              "inline": true,
-              "id": "products",
-              "title": "Products",
-              "summary": "Product catalog module (`products`)."
             },
             {
               "inline": true,
@@ -783,12 +783,6 @@
               "id": "help-doc",
               "title": "HelpDoc",
               "summary": "Help documentation module (`HelpDoc`)."
-            },
-            {
-              "inline": true,
-              "id": "support",
-              "title": "Support",
-              "summary": "Customer support module (`support`)."
             },
             {
               "inline": true,

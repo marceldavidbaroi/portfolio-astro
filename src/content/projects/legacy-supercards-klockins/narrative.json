@@ -1,0 +1,75 @@
+{
+  "problem": {
+    "statement": "Managers could not see each team member's today and yesterday availability hours from the dashboard, monthly report filters reset on every visit, and time-entry forms still relied on legacy project lists instead of tag-based project categories.",
+    "evidence": "internal-use",
+    "whoHurts": ["Team leads", "Managers", "Team members"]
+  },
+  "benefitMatrix": [
+    {
+      "persona": "Team Lead & Manager",
+      "pain": "Checking who worked today or yesterday required opening individual timesheets, and monthly report filters had to be re-selected every session.",
+      "before": "No dashboard availability summary and non-persistent monthly report project/year/month filters.",
+      "after": "Dashboard availability panel showing today's and yesterday's hours per user, plus persistent monthly report preferences.",
+      "measure": {
+        "metric": "Availability & report readiness",
+        "from": "Manual per-user lookup and filter reset",
+        "to": "At-a-glance dashboard hours + saved report filters",
+        "proof": "designed"
+      },
+      "attribution": "personal",
+      "feature": ["Team Availability Dashboard", "Monthly Report Preferences"]
+    },
+    {
+      "persona": "Team Member",
+      "pain": "Time-entry forms and timesheets referenced legacy project lists that diverged from the workspace's tag-based project categories.",
+      "before": "Time entries and reports keyed by legacy project IDs.",
+      "after": "Unified tag-based project categories across entry forms, timesheets, and reports.",
+      "measure": {
+        "metric": "Project categorization consistency",
+        "from": "Split legacy project list",
+        "to": "Unified tag-category lookup",
+        "proof": "designed"
+      },
+      "attribution": "personal",
+      "feature": ["Tag-Based Project Categorization"]
+    }
+  ],
+  "improvements": [
+    {
+      "area": "Dashboard team availability hours",
+      "before": "No visibility into each team member's logged availability hours for today and yesterday from the dashboard.",
+      "after": "Dedicated dashboard availability view showing today's and yesterday's hours per user with reliable reload state.",
+      "how": "Built the dashboard availability component, wired it into the main dashboard, and fixed page-reload synchronization.",
+      "attribution": "personal"
+    },
+    {
+      "area": "Monthly report user preferences",
+      "before": "Monthly report project, year, and month selections reset when leaving the page.",
+      "after": "Selections initialize from saved user preferences (falling back to the current date) and stay synced on every change.",
+      "how": "Added preference persistence and refactored year, month, and project change handlers to update local and saved preference state.",
+      "attribution": "personal"
+    },
+    {
+      "area": "Tag-based project categories",
+      "before": "Time entries, timesheets, and reports pulled from legacy project store entries.",
+      "after": "All entry forms, timesheets, and reports use tag-based project categories and fetch full tag lists on load.",
+      "how": "Switched entry payloads and filters from legacy project identifiers to tag category identifiers across five time-tracking views.",
+      "attribution": "personal"
+    }
+  ],
+  "keyDecisions": [
+    {
+      "challenge": "Monthly report preferences could drift out of sync when users changed year, month, or project independently.",
+      "decision": "Centralized preference saving across project, year, and month handlers and initialized defaults from saved preferences or the current date.",
+      "outcome": "Returning to the monthly report restores the exact slice the user last inspected."
+    },
+    {
+      "challenge": "Time-tracking modules used legacy project lists while the rest of the workspace standardized on tag-based project categories.",
+      "decision": "Migrated time-entry forms, timesheets, and report filters to tag category identifiers and ensured tags load upfront.",
+      "outcome": "Time logs align cleanly with tag-driven project reporting."
+    }
+  ],
+  "securityReliability": [
+    "Requires an authenticated tenant session and scopes availability hours, time entries, and saved report preferences to the active workspace."
+  ]
+}

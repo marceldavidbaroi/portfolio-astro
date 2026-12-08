@@ -1,0 +1,49 @@
+{
+  "problem": {
+    "statement": "Users attempting password recovery hit a missing backend API call, and post-login workspace initialization needed to align with archived tag filtering.",
+    "evidence": "internal-use",
+    "whoHurts": ["Workspace users", "Tenant admins"]
+  },
+  "benefitMatrix": [
+    {
+      "persona": "Workspace User",
+      "pain": "Submitting the password recovery form did not trigger the expected backend request, and login initialization did not reflect archived tag separation.",
+      "before": "Broken password recovery API call and unaligned post-login tag bootstrap.",
+      "after": "Working password recovery submission and synchronized post-login tag state.",
+      "measure": {
+        "metric": "Auth recovery & bootstrap",
+        "from": "Silent recovery failure",
+        "to": "Reliable recovery & tag-aware login",
+        "proof": "designed"
+      },
+      "attribution": "personal",
+      "feature": ["Password Recovery", "Post-Login Bootstrap"]
+    }
+  ],
+  "improvements": [
+    {
+      "area": "Password recovery API flow",
+      "before": "The password recovery page missed the backend API invocation.",
+      "after": "Password recovery submits the reset request to the backend reliably.",
+      "how": "Added the missing API call in the password recovery submission flow.",
+      "attribution": "personal"
+    },
+    {
+      "area": "Post-login tag state bootstrap",
+      "before": "Login initialization did not account for active vs. archived tag separation.",
+      "after": "Post-login bootstrap loads tag categories aligned with the archive/unarchive lifecycle.",
+      "how": "Updated the post-login category fetch call to match archived tag state.",
+      "attribution": "personal"
+    }
+  ],
+  "keyDecisions": [
+    {
+      "challenge": "Workspace tag archiving changes affected what gets loaded immediately after sign-in.",
+      "decision": "Updated the login bootstrap call alongside the tag archive changes so newly signed-in sessions start with accurate active/archived tag state.",
+      "outcome": "Prevents stale or archived tags from appearing immediately after login."
+    }
+  ],
+  "securityReliability": [
+    "Supports password recovery, verification code confirmation, and tokenized login flows scoped to the tenant workspace."
+  ]
+}

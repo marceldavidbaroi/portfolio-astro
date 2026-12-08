@@ -1,0 +1,39 @@
+{
+  "id": "legacy-supercards-support",
+  "title": "Support",
+  "subtitle": "Customer support ticket submission, management dialogs, and project-scoped issue routing in Legacy Supercards.",
+  "description": "Contributed 2 commits to Legacy Supercards' Support module—adding configurable required project-selection enforcement to the support management dialog and ticket form so embedded workflows capture valid project context.",
+  "chip": "Legacy Supercards · Module",
+  "order": 17,
+  "featured": false,
+  "lastUpdated": "2026-12-08",
+  "role": "Software Engineer · Proficient Information Systems",
+  "timeline": "2025",
+  "status": "Archived",
+  "classification": "🔒 Proprietary Enterprise IP",
+  "platformType": "desktop",
+  "ownership": "contributed",
+  "contribution": {
+    "mode": "contributor",
+    "startedFrom": "existing",
+    "myShare": "minor",
+    "label": "Contributor (2 Commits)",
+    "team": "Proficient Information Systems",
+    "headline": "Contributed 2 commits to Legacy Supercards' Support module adding required project-selection enforcement across the support management dialog and ticket form.",
+    "scope": [
+      "Added configurable required project-selection enforcement to the support management dialog and ticket submission form",
+      "Wired project-required validation into embedded module workflows such as Quiz support requests"
+    ]
+  },
+  "product": {
+    "summary": "Customer support ticket listing, creation form, and support management dialog in Legacy Supercards."
+  },
+  "stack": ["Vue 3", "Quasar 2", "Pinia", "Axios"],
+  "techStack": {
+    "frontend": ["Vue 3", "Quasar 2", "Pinia", "Axios"],
+    "backend": [],
+    "database": [],
+    "devops": [],
+    "mobile_hardware": []
+  }
+}

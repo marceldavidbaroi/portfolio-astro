@@ -1,0 +1,39 @@
+{
+  "id": "legacy-supercards-auth",
+  "title": "Auth",
+  "subtitle": "User login, password recovery, verification, and session bootstrap in Legacy Supercards.",
+  "description": "Contributed 3 commits to Legacy Supercards' Auth module—fixing the password recovery API request flow and updating post-login initialization to reflect active and archived tag states.",
+  "chip": "Legacy Supercards · Module",
+  "order": 16,
+  "featured": false,
+  "lastUpdated": "2026-12-08",
+  "role": "Software Engineer · Proficient Information Systems",
+  "timeline": "2025",
+  "status": "Archived",
+  "classification": "🔒 Proprietary Enterprise IP",
+  "platformType": "desktop",
+  "ownership": "contributed",
+  "contribution": {
+    "mode": "contributor",
+    "startedFrom": "existing",
+    "myShare": "minor",
+    "label": "Contributor (3 Commits)",
+    "team": "Proficient Information Systems",
+    "headline": "Contributed 3 commits to Legacy Supercards' Auth module across password recovery API repair and post-login tag-state initialization.",
+    "scope": [
+      "Fixed the missing API request in the password recovery flow so reset requests reach the backend",
+      "Updated post-login workspace initialization to load active and archived tag state cleanly"
+    ]
+  },
+  "product": {
+    "summary": "Authentication, tokenized login, subscription auth, and password recovery module in Legacy Supercards."
+  },
+  "stack": ["Vue 3", "Quasar 2", "Pinia", "Axios"],
+  "techStack": {
+    "frontend": ["Vue 3", "Quasar 2", "Pinia", "Axios"],
+    "backend": [],
+    "database": [],
+    "devops": [],
+    "mobile_hardware": []
+  }
+}

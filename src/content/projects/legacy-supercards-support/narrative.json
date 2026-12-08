@@ -1,0 +1,42 @@
+{
+  "problem": {
+    "statement": "Support tickets submitted from embedded module dialogs could be created without selecting a project, causing unrouted tickets and missing context for triage teams.",
+    "evidence": "internal-use",
+    "whoHurts": ["Support agents", "Module users"]
+  },
+  "benefitMatrix": [
+    {
+      "persona": "Support Agent & Module User",
+      "pain": "Embedded support dialogs allowed ticket submission without specifying which project the issue belonged to.",
+      "before": "Optional project selection in embedded support dialogs led to uncategorized tickets.",
+      "after": "Configurable required project selection ensures embedded workflows always attach a project before submission.",
+      "measure": {
+        "metric": "Support ticket project context",
+        "from": "Unassigned tickets from embedded dialogs",
+        "to": "Required project selection when configured",
+        "proof": "designed"
+      },
+      "attribution": "personal",
+      "feature": ["Required Project Selection"]
+    }
+  ],
+  "improvements": [
+    {
+      "area": "Required project selection in support dialogs",
+      "before": "The support management dialog and form did not support requiring project selection per caller context.",
+      "after": "Callers can enforce project selection on both the support management dialog and its underlying ticket form.",
+      "how": "Added configurable project-requirement forwarding from the support management dialog into the ticket submission form.",
+      "attribution": "personal"
+    }
+  ],
+  "keyDecisions": [
+    {
+      "challenge": "Different callers of the shared support dialog have different requirements—some need project selection mandatory while standalone support views keep it optional.",
+      "decision": "Made project-selection enforcement configurable via a boolean option forwarded from the dialog to the form.",
+      "outcome": "Embedded workflows like Quiz enforce project selection without breaking existing standalone support flows."
+    }
+  ],
+  "securityReliability": [
+    "Requires an authenticated tenant session and validates required project selection before submitting support tickets."
+  ]
+}

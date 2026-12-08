@@ -1,0 +1,49 @@
+{
+  "problem": {
+    "statement": "Workspace announcements inside Leave Records only supported plain text without announcement types or image attachments, and the announcement dialog suffered from form alignment issues.",
+    "evidence": "internal-use",
+    "whoHurts": ["HR & Workspace Admins", "Team members"]
+  },
+  "benefitMatrix": [
+    {
+      "persona": "HR & Workspace Admin",
+      "pain": "Posting holiday or policy announcements lacked visual categorization and image attachments.",
+      "before": "Plain-text announcements with no type classification or image upload flow.",
+      "after": "Typed announcements with image attachments via the shared media manager and file uploader.",
+      "measure": {
+        "metric": "Announcement media & categorization",
+        "from": "Plain-text only",
+        "to": "Typed announcements with image upload",
+        "proof": "designed"
+      },
+      "attribution": "personal",
+      "feature": ["Announcement Types & Images", "Media Manager Integration"]
+    }
+  ],
+  "improvements": [
+    {
+      "area": "Announcement type & image support",
+      "before": "Announcements lacked type selection and image upload capability.",
+      "after": "Admins can classify announcements by type and attach images via the platform media manager and file uploader.",
+      "how": "Added announcement type controls, wired the media manager and file uploader into the announcement form, and updated the announcements index.",
+      "attribution": "personal"
+    },
+    {
+      "area": "Announcement dialog alignment & labels",
+      "before": "Misaligned fields and inconsistent labels inside the announcement dialog.",
+      "after": "Cleanly aligned dialog layout and corrected field labels.",
+      "how": "Adjusted form layout structure and label copy in the announcement dialog.",
+      "attribution": "personal"
+    }
+  ],
+  "keyDecisions": [
+    {
+      "challenge": "Uploading announcement images needed to reuse existing workspace storage rather than introducing a one-off uploader.",
+      "decision": "Connected the announcement form to the platform's shared media manager and file uploader.",
+      "outcome": "Admins pick or upload images through the same media workflow used across the rest of the platform."
+    }
+  ],
+  "securityReliability": [
+    "Requires an authenticated tenant session and restricts announcement publishing to authorized workspace roles."
+  ]
+}

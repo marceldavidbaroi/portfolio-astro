@@ -1,0 +1,42 @@
+{
+  "problem": {
+    "statement": "Tenant owners lacked a guarded deletion flow on the tenant directory, which was needed both for workspace lifecycle management and for clearing tenant ownership before user profile deletion.",
+    "evidence": "internal-use",
+    "whoHurts": ["Tenant owners", "Workspace admins"]
+  },
+  "benefitMatrix": [
+    {
+      "persona": "Tenant Owner",
+      "pain": "Removing an unused or blocking tenant workspace before deleting a user profile lacked a dedicated confirmation workflow.",
+      "before": "No guarded tenant deletion dialog on the tenant directory.",
+      "after": "Explicit confirmation dialog wired to tenant deletion service and store actions.",
+      "measure": {
+        "metric": "Tenant workspace deletion",
+        "from": "Unavailable in tenant directory",
+        "to": "Guarded delete confirmation flow",
+        "proof": "designed"
+      },
+      "attribution": "personal",
+      "feature": ["Guarded Tenant Deletion"]
+    }
+  ],
+  "improvements": [
+    {
+      "area": "Guarded tenant deletion workflow",
+      "before": "The tenant directory had no confirmation dialog or store action for deleting a tenant.",
+      "after": "Tenant owners can delete a workspace through a dedicated confirmation dialog backed by tenant service and store actions.",
+      "how": "Built the tenant delete dialog, integrated it into the tenant directory, and added the backend delete call and store action.",
+      "attribution": "personal"
+    }
+  ],
+  "keyDecisions": [
+    {
+      "challenge": "User profile deletion requires handling owned or associated tenants first so workspaces are not left in a broken state.",
+      "decision": "Implemented tenant deletion in the Tenants module alongside the Settings profile deletion workflow so owners can cleanly remove blocking tenants.",
+      "outcome": "Workspace removal and user profile deletion work together without orphaned tenant state."
+    }
+  ],
+  "securityReliability": [
+    "Requires an authenticated tenant-owner session and explicit confirmation before executing workspace deletion."
+  ]
+}

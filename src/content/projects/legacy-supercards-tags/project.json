@@ -1,0 +1,41 @@
+{
+  "id": "legacy-supercards-tags",
+  "title": "Tags",
+  "subtitle": "Tag-driven task boards, card tables, bulk import/export, and active/archived tag lifecycle management in Legacy Supercards.",
+  "description": "Contributed 23 commits to Legacy Supercards' Tags module—adding bulk spreadsheet import/export with sample templates, active/archived tag lifecycle controls with drag-and-drop reordering, starred-task table support, and table scroll stability.",
+  "chip": "Legacy Supercards · Module",
+  "order": 10,
+  "featured": false,
+  "lastUpdated": "2026-12-08",
+  "role": "Software Engineer · Proficient Information Systems",
+  "timeline": "2025",
+  "status": "Archived",
+  "classification": "🔒 Proprietary Enterprise IP",
+  "platformType": "desktop",
+  "ownership": "contributed",
+  "contribution": {
+    "mode": "contributor",
+    "startedFrom": "existing",
+    "myShare": "minor",
+    "label": "Contributor (23 Commits)",
+    "team": "Proficient Information Systems",
+    "headline": "Contributed 23 commits to Legacy Supercards' Tags module across bulk table import/export, active-to-archived tag management with drag-and-drop, starred-task table actions, and table scroll stability.",
+    "scope": [
+      "Built table-view export and bulk import dialog with sample template download and conditional visibility",
+      "Added archive/unarchive tag lifecycle controls and drag-and-drop movement between active and archived tag lists",
+      "Enabled starred-task visibility and unstar actions in the cards table alongside loading states and MMM DD date formatting",
+      "Fixed unexpected auto-scroll-to-top behavior in the cards table and adjusted tag selector sort ordering"
+    ]
+  },
+  "product": {
+    "summary": "Tagging, categorization, and card-table workspace in Legacy Supercards supporting tag-filtered task boards, structured card tables, bulk operations, and tag lifecycle settings."
+  },
+  "stack": ["Vue 3", "Quasar 2", "Pinia", "Axios"],
+  "techStack": {
+    "frontend": ["Vue 3", "Quasar 2", "Pinia", "Axios"],
+    "backend": [],
+    "database": [],
+    "devops": [],
+    "mobile_hardware": []
+  }
+}

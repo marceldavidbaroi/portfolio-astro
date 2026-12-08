@@ -1,0 +1,39 @@
+{
+  "id": "legacy-supercards-tenants",
+  "title": "Tenants",
+  "subtitle": "Multi-tenant workspace management, member invitations, and tenant deletion safeguards in Legacy Supercards.",
+  "description": "Contributed guarded tenant deletion to Legacy Supercards' Tenants module—building a dedicated deletion confirmation dialog on the tenant directory and wiring tenant service and store cleanup actions.",
+  "chip": "Legacy Supercards · Module",
+  "order": 20,
+  "featured": false,
+  "lastUpdated": "2026-12-08",
+  "role": "Software Engineer · Proficient Information Systems",
+  "timeline": "2025",
+  "status": "Archived",
+  "classification": "🔒 Proprietary Enterprise IP",
+  "platformType": "desktop",
+  "ownership": "contributed",
+  "contribution": {
+    "mode": "contributor",
+    "startedFrom": "existing",
+    "myShare": "minor",
+    "label": "Contributor (1 Commit)",
+    "team": "Proficient Information Systems",
+    "headline": "Contributed the guarded tenant deletion workflow to Legacy Supercards' Tenants module, including confirmation UI on the tenant directory and tenant service/store actions.",
+    "scope": [
+      "Built the tenant deletion confirmation dialog and integrated it into the tenant directory index",
+      "Wired tenant deletion service calls and store actions to support safe workspace removal alongside user profile cleanup"
+    ]
+  },
+  "product": {
+    "summary": "Multi-tenant workspace management module in Legacy Supercards covering tenant creation, member invitations, workspace switching, and tenant deletion."
+  },
+  "stack": ["Vue 3", "Quasar 2", "Pinia", "Axios"],
+  "techStack": {
+    "frontend": ["Vue 3", "Quasar 2", "Pinia", "Axios"],
+    "backend": [],
+    "database": [],
+    "devops": [],
+    "mobile_hardware": []
+  }
+}

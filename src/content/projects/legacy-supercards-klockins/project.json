@@ -1,0 +1,40 @@
+{
+  "id": "legacy-supercards-klockins",
+  "title": "Klock-ins",
+  "subtitle": "Time-tracking, timesheets, monthly reporting, and live team availability hours in Legacy Supercards.",
+  "description": "Contributed 12 commits to Legacy Supercards' Klock-ins module—building the team availability dashboard for today's and yesterday's hours, persisting monthly report filter preferences, and migrating time-entry categorization to tag-based project categories.",
+  "chip": "Legacy Supercards · Module",
+  "order": 11,
+  "featured": false,
+  "lastUpdated": "2026-12-08",
+  "role": "Software Engineer · Proficient Information Systems",
+  "timeline": "2025 — 2026",
+  "status": "Archived",
+  "classification": "🔒 Proprietary Enterprise IP",
+  "platformType": "desktop",
+  "ownership": "contributed",
+  "contribution": {
+    "mode": "contributor",
+    "startedFrom": "existing",
+    "myShare": "minor",
+    "label": "Contributor (12 Commits)",
+    "team": "Proficient Information Systems",
+    "headline": "Contributed 12 commits to Legacy Supercards' Klock-ins module across team availability hours on the dashboard, persistent monthly report preferences, and tag-based project categorization.",
+    "scope": [
+      "Built the dashboard team availability panel displaying each member's today's and yesterday's availability hours and fixed reload sync issues",
+      "Added and refactored persistent user preferences for monthly report project, year, and month filters",
+      "Migrated time-entry forms, timesheets, and report views from legacy project lookups to tag-based project categories"
+    ]
+  },
+  "product": {
+    "summary": "Attendance, time-tracking, weekly timesheet, and monthly reporting module in Legacy Supercards with team availability visibility on the workspace dashboard."
+  },
+  "stack": ["Vue 3", "Quasar 2", "Pinia", "Axios"],
+  "techStack": {
+    "frontend": ["Vue 3", "Quasar 2", "Pinia", "Axios"],
+    "backend": [],
+    "database": [],
+    "devops": [],
+    "mobile_hardware": []
+  }
+}

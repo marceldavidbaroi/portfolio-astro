@@ -1,0 +1,56 @@
+{
+  "thesis": "Legacy Supercards is an existing 41-module Quasar 2 / Vue 3 SaaS codebase targeting web, Electron desktop, and Capacitor mobile. Between Jan 29, 2025 and Jun 9, 2026, I contributed 1,053 commits across 20 modules—leading microfinance lending and double-entry accounting while modernizing documentation, quizzing, recognition, and the shared app shell.",
+  "productHeadline": "41 platform modules, 1,053 personal commits (Jan 29, 2025 — Jun 9, 2026), and 20 contributed domains.",
+  "productBullets": [
+    "Led the 20-route Loan suite (474 commits) across borrower setup, origination & settlement, daily field collections, and branch reporting.",
+    "Primary contributor on PennyPerfect accounting (241 commits) with multi-line journals, sales tax, ledger guards, and printable statements.",
+    "Modernized Quiz Studio (43 commits), DocStash documentation sites, and Bounty recognition leaderboards.",
+    "Hardened the shared app shell and 15 workspace modules including Dashboard, Tags, Tasks, Klock-ins, and Leave Records."
+  ],
+  "architectureSummary": "A modular Quasar 2 / Vue 3 single-page application using Pinia persisted state, REST API services, and Laravel Echo / Pusher real-time channels, compiled for web, Electron 34 desktop, and Capacitor 7 mobile. Each business module encapsulates its own routes, stores, and services inside a shared tenant-aware layout shell.",
+  "kernels": [],
+  "scopes": [
+    {
+      "id": "app",
+      "scope": "Authenticated Tenant Workspace",
+      "who": "Admins, Staff, Branch Managers & Accountants",
+      "does": "Operates lending, daily collections, double-entry accounting, tasks, time tracking, and team apps inside a tenant-scoped shell."
+    },
+    {
+      "id": "external-print",
+      "scope": "Public & Print Views",
+      "who": "External Readers, Borrowers & Meeting Guests",
+      "does": "Views published DocStash sites, unauthenticated Meet N Sync links, public store catalogs, and printable loan/accounting reports."
+    },
+    {
+      "id": "mobile-desktop",
+      "scope": "Capacitor Mobile & Electron Desktop",
+      "who": "Field & Desktop Operators",
+      "does": "Runs geolocation tracking, push notifications, and desktop packaging from the shared Quasar codebase."
+    }
+  ],
+  "dataDomains": [
+    "tenants & auth",
+    "loan_members, loans & collections",
+    "ledger_transactions & chart_of_accounts",
+    "bounty_awards, doc_stash_sites & quizzes",
+    "tasks, tags, klockins & leave_records"
+  ],
+  "diagrams": [
+    {
+      "id": "legacy-supercards-module-map",
+      "label": "App Shell → Major-Ownership & Contributed Modules",
+      "mermaid": "flowchart TD\n  S[\"<b>Shared App Shell & Access</b><br/>Auth · Tenants · Settings · Navigation\"] --> L[\"<b>Loan Suite (474 commits)</b><br/>Setup · Origination · Collections · Reporting\"]\n  S --> P[\"<b>PennyPerfect (241 commits)</b><br/>Journals · Tax · Statements · Ledger Guards\"]\n  S --> K[\"<b>Knowledge & Recognition</b><br/>Quiz Studio · DocStash · Bounty\"]\n  S --> W[\"<b>Workspace Modules (15)</b><br/>Dashboard · Tags · Tasks · Klock-ins · Leave\"]\n  L -.->|Cross-module ledger guard| P"
+    }
+  ],
+  "stackRationale": [
+    {
+      "tech": "Quasar 2 + Vue 3 + Pinia",
+      "reason": "Allowed 41 domain modules to share UI primitives, persisted state, and Web/Electron/Capacitor builds."
+    },
+    {
+      "tech": "Modular Directory & Private npm Packages",
+      "reason": "Isolated module routes, stores, and services while sharing reusable components across projects."
+    }
+  ]
+}

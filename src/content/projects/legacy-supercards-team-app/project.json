@@ -1,0 +1,40 @@
+{
+  "id": "legacy-supercards-team-app",
+  "title": "Team App",
+  "subtitle": "Internal workspace app directory, user-owned app filtering, published-tag app creation, and app ratings in Legacy Supercards.",
+  "description": "Contributed 3 commits to Legacy Supercards' Team App module—simplifying navigation, adding user-owned app filtering and app rating prompts, switching app creation to published tags, and refining app card layout.",
+  "chip": "Legacy Supercards · Module",
+  "order": 15,
+  "featured": false,
+  "lastUpdated": "2026-12-08",
+  "role": "Software Engineer · Proficient Information Systems",
+  "timeline": "2026",
+  "status": "Archived",
+  "classification": "🔒 Proprietary Enterprise IP",
+  "platformType": "desktop",
+  "ownership": "contributed",
+  "contribution": {
+    "mode": "contributor",
+    "startedFrom": "existing",
+    "myShare": "minor",
+    "label": "Contributor (3 Commits)",
+    "team": "Proficient Information Systems",
+    "headline": "Contributed 3 commits to Legacy Supercards' Team App module across simplified navigation, user-owned app filtering, published-tag app creation, app rating prompts, and card UI polish.",
+    "scope": [
+      "Simplified team app navigation structure and enhanced the main app directory with user-owned filtering",
+      "Updated app creation logic to use published tags instead of unpublished tags and added an app rating prompt",
+      "Refined action visibility by user filter and improved app card layout and styling"
+    ]
+  },
+  "product": {
+    "summary": "Internal team app directory and creation workspace in Legacy Supercards where workspace members browse, filter, create from published tags, and rate team apps."
+  },
+  "stack": ["Vue 3", "Quasar 2", "Pinia", "Axios"],
+  "techStack": {
+    "frontend": ["Vue 3", "Quasar 2", "Pinia", "Axios"],
+    "backend": [],
+    "database": [],
+    "devops": [],
+    "mobile_hardware": []
+  }
+}

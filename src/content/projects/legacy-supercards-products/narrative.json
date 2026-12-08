@@ -1,0 +1,49 @@
+{
+  "problem": {
+    "statement": "The public e-commerce product browse page loaded catalog items without incremental lazy loading and pointed to an outdated storefront preview endpoint.",
+    "evidence": "internal-use",
+    "whoHurts": ["Storefront visitors", "Merchants"]
+  },
+  "benefitMatrix": [
+    {
+      "persona": "Storefront Visitor & Merchant",
+      "pain": "Browsing large product catalogs on the public storefront preview loaded too much upfront and used an outdated API route.",
+      "before": "Full-list product fetch without lazy loading and legacy storefront preview endpoint.",
+      "after": "Incremental lazy-loaded product browsing wired to the updated public storefront preview endpoint.",
+      "measure": {
+        "metric": "Public catalog browsing",
+        "from": "Eager full-catalog load",
+        "to": "Incremental lazy loading on /store",
+        "proof": "designed"
+      },
+      "attribution": "personal",
+      "feature": ["Lazy Product Loading", "Storefront Preview API"]
+    }
+  ],
+  "improvements": [
+    {
+      "area": "Public product browse lazy loading",
+      "before": "Public product browse page fetched and rendered products without incremental lazy loading.",
+      "after": "Products append incrementally into the browse list as shoppers scroll.",
+      "how": "Added lazy-loading pagination state and incremental array appending on the public browse page.",
+      "attribution": "personal"
+    },
+    {
+      "area": "Public e-commerce storefront preview API",
+      "before": "The `/store` storefront preview used an older product fetch call.",
+      "after": "Storefront preview fetches catalog data from the updated public e-commerce endpoint.",
+      "how": "Updated the storefront API request parameters and response handling on the public browse page.",
+      "attribution": "personal"
+    }
+  ],
+  "keyDecisions": [
+    {
+      "challenge": "Public e-commerce previews needed to stay responsive even when a merchant's catalog grew large.",
+      "decision": "Introduced incremental lazy loading on the browse page and aligned it with the updated `/store` public API.",
+      "outcome": "Faster initial storefront render with seamless scroll-triggered loading."
+    }
+  ],
+  "securityReliability": [
+    "Separates public `/store` storefront browsing from authenticated merchant catalog management and approval workflows."
+  ]
+}

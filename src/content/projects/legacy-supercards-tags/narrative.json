@@ -1,0 +1,75 @@
+{
+  "problem": {
+    "statement": "Teams managing large tag-organized card tables lacked bulk import/export tooling, could not archive or drag-reorder obsolete tags cleanly, and hit auto-scroll resets while working in long tables.",
+    "evidence": "internal-use",
+    "whoHurts": ["Workspace admins", "Project leads", "Team members"]
+  },
+  "benefitMatrix": [
+    {
+      "persona": "Workspace Admin & Project Lead",
+      "pain": "Bulk-loading card data or retiring unused tags required manual one-by-one edits, and retiring tags risked losing clean separation between active and archived lists.",
+      "before": "No table import/export workflow and no drag-and-drop archive/unarchive management in tag settings.",
+      "after": "One-click table export, guided import dialog with a downloadable sample file, and drag-and-drop between active and archived tag lists.",
+      "measure": {
+        "metric": "Bulk table & tag lifecycle operations",
+        "from": "Manual item-by-item entry and cleanup",
+        "to": "Bulk import/export + drag-and-drop archiving",
+        "proof": "designed"
+      },
+      "attribution": "personal",
+      "feature": ["Bulk Import & Export", "Tag Archive Lifecycle"]
+    },
+    {
+      "persona": "Team Member",
+      "pain": "Viewing or unstarring starred tasks in card tables lacked proper loading feedback, and long tables jumped back to the top during updates.",
+      "before": "Missing loading states, no unstar action in table view, and jarring scroll-to-top resets.",
+      "after": "Consistent starred-task actions, clear loading indicators, readable MMM DD dates, and stable scroll position.",
+      "measure": {
+        "metric": "Card table interaction stability",
+        "from": "Scroll-to-top resets on table updates",
+        "to": "Preserved scroll position and loading feedback",
+        "proof": "designed"
+      },
+      "attribution": "personal",
+      "feature": ["Cards Table & Starred Tasks"]
+    }
+  ],
+  "improvements": [
+    {
+      "area": "Card table bulk import & export",
+      "before": "Users could not export filtered card tables or bulk-import records from the table toolbar.",
+      "after": "Added export and import toolbar actions backed by an import dialog with a downloadable sample template.",
+      "how": "Built the import dialog workflow, added conditional toolbar visibility, and wired export/import actions to the table filter bar.",
+      "attribution": "personal"
+    },
+    {
+      "area": "Active & archived tag lifecycle",
+      "before": "Tags could not be archived/unarchived or dragged between active and archived sections in tag settings.",
+      "after": "Full archive/unarchive controls plus drag-and-drop reordering between active and archived tag groups with synced category state.",
+      "how": "Added archive/unarchive actions in the tag editor and wired drag-and-drop payload updates with rollback safety.",
+      "attribution": "personal"
+    },
+    {
+      "area": "Cards table UX & scroll stability",
+      "before": "Card tables jumped back to the top on updates, lacked loading indicators, and missed unstar support for starred tasks.",
+      "after": "Preserved scroll position, added conditional loading indicators, formatted dates as MMM DD, and enabled starred-task unstar actions.",
+      "how": "Removed the scroll-reset trigger on table updates and added loading guards and starred-task controls.",
+      "attribution": "personal"
+    }
+  ],
+  "keyDecisions": [
+    {
+      "challenge": "Moving tags between active and archived lists via drag-and-drop risked partial state mismatches if an update payload failed.",
+      "decision": "Aligned the drag-and-drop update payload with category refresh and reverted newly created tags cleanly when needed.",
+      "outcome": "Active and archived tag lists stay synchronized after drag-and-drop or archive toggles."
+    },
+    {
+      "challenge": "Users importing data into card tables needed a clear format reference to avoid failed uploads.",
+      "decision": "Included a downloadable sample file directly inside the import dialog and gated toolbar buttons by context.",
+      "outcome": "Reduced formatting guesswork during bulk table imports."
+    }
+  ],
+  "securityReliability": [
+    "Requires an authenticated tenant session and respects role/context conditions on bulk import/export and tag archive actions."
+  ]
+}

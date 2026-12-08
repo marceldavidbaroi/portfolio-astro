@@ -1,0 +1,40 @@
+{
+  "id": "legacy-supercards-settings",
+  "title": "Settings",
+  "subtitle": "User profile, security, theme, localization, and account-deletion workflows in Legacy Supercards.",
+  "description": "Contributed user-profile deletion to Legacy Supercards' Settings module—building a guarded confirmation dialog, tenant-ownership alert checks, and backend service/store integration to safely remove user accounts.",
+  "chip": "Legacy Supercards · Module",
+  "order": 19,
+  "featured": false,
+  "lastUpdated": "2026-12-08",
+  "role": "Software Engineer · Proficient Information Systems",
+  "timeline": "2025",
+  "status": "Archived",
+  "classification": "🔒 Proprietary Enterprise IP",
+  "platformType": "desktop",
+  "ownership": "contributed",
+  "contribution": {
+    "mode": "contributor",
+    "startedFrom": "existing",
+    "myShare": "minor",
+    "label": "Contributor (1 Commit)",
+    "team": "Proficient Information Systems",
+    "headline": "Contributed the end-to-end user profile deletion workflow to Legacy Supercards' Settings module, including confirmation dialogs, tenant-user alert checks, and service/store actions.",
+    "scope": [
+      "Added user profile deletion trigger and confirmation dialog in profile settings",
+      "Built tenant-user alert dialog to warn or block when a user still has active tenant associations",
+      "Wired user deletion API service calls and store actions into the profile settings workflow"
+    ]
+  },
+  "product": {
+    "summary": "Application and user settings module in Legacy Supercards covering profile settings, security, theme configuration, locale switching, and account deletion."
+  },
+  "stack": ["Vue 3", "Quasar 2", "Pinia", "Axios"],
+  "techStack": {
+    "frontend": ["Vue 3", "Quasar 2", "Pinia", "Axios"],
+    "backend": [],
+    "database": [],
+    "devops": [],
+    "mobile_hardware": []
+  }
+}

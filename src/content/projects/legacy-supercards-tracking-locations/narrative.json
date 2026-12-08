@@ -1,0 +1,49 @@
+{
+  "problem": {
+    "statement": "Field and back-office operators hit address capture bugs during loan application entry, saw cooperative names disappear when editing member addresses, and faced low-contrast geolocation dialog controls.",
+    "evidence": "internal-use",
+    "whoHurts": ["Loan officers", "Field operators", "Workspace admins"]
+  },
+  "benefitMatrix": [
+    {
+      "persona": "Loan Officer & Field Operator",
+      "pain": "Entering member or loan-application locations could drop the cooperative name or fail to persist the selected address.",
+      "before": "Address dialog lost cooperative name state and broke during loan application entry.",
+      "after": "Reliable address capture during loan application entry with preserved cooperative name and clear geolocation button styling.",
+      "measure": {
+        "metric": "Address & geolocation reliability",
+        "from": "Dropped cooperative name & entry failure",
+        "to": "Consistent capture in member & loan flows",
+        "proof": "designed"
+      },
+      "attribution": "personal",
+      "feature": ["Address Capture", "Geolocation Dialog"]
+    }
+  ],
+  "improvements": [
+    {
+      "area": "Loan application location entry",
+      "before": "Address selection failed or behaved inconsistently during loan application entry.",
+      "after": "Address dialog captures and saves location data cleanly inside loan application workflows.",
+      "how": "Fixed address dialog state handling for loan-application entry.",
+      "attribution": "personal"
+    },
+    {
+      "area": "Member details address & geolocation UI",
+      "before": "Cooperative name disappeared on member details and the geolocation trigger button lacked clear emphasis.",
+      "after": "Cooperative name remains visible and the geolocation action button uses clear green styling.",
+      "how": "Fixed cooperative name binding in the address dialog and updated geolocation dialog button styling.",
+      "attribution": "personal"
+    }
+  ],
+  "keyDecisions": [
+    {
+      "challenge": "Shared address and geolocation dialogs serve both standalone member profiles and embedded loan application entry.",
+      "decision": "Fixed dialog state preservation at the shared address/geolocation dialog layer rather than duplicating forms per module.",
+      "outcome": "Both member details and loan application entry share consistent, reliable location capture."
+    }
+  ],
+  "securityReliability": [
+    "Requires an authenticated tenant session and scopes saved addresses and geolocation records to the active workspace."
+  ]
+}
