@@ -1,6 +1,7 @@
 {
   "id": "auth-scopes",
   "title": "Auth & Scopes",
+Music Player
   "lastUpdated": "2026-12-07",
   "subtitle": "Routes superadmins, tenant staff, B2B buyers, investors, and proxy members through five isolated login surfaces with pre-load tenant, group, and permission guards.",
   "description": "Manages scoped OAuth sign-in, three distinct member identity models, last-workspace restoration, multi-group buyer selection, native mobile app deep-link handoff, and route-level access guards across five login surfaces.",
@@ -10,8 +11,16 @@
   "platformType": "desktop",
   "ownership": "owned",
   "domainContext": {
-    "kernels": ["access"],
-    "scopes": ["platform", "app", "shop", "investor", "proxy"],
+    "kernels": [
+      "access"
+    ],
+    "scopes": [
+      "platform",
+      "app",
+      "shop",
+      "investor",
+      "proxy"
+    ],
     "dataDomains": [
       "auth_sessions",
       "tenants",

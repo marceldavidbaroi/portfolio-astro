@@ -1,0 +1,42 @@
+{
+  "id": "commons-erd-studio",
+  "title": "ERD Studio",
+  "subtitle": "Interactive entity-relationship diagramming and schema study canvas with SQL DDL parsing, hierarchical groups, and lazy-loaded foreign-key neighbors.",
+  "description": "Built an interactive database schema studio on Svelte Flow supporting 100+ table schemas via group-scoped lazy loading, single-roundtrip PostgreSQL bundle RPCs, live SQL DDL/shorthand parsing, many-to-many table grouping, and sticky study notes.",
+  "chip": "Spaced Repetition & Schema Study",
+  "order": 2,
+  "featured": false,
+  "platformType": "desktop",
+  "ownership": "owned",
+  "domainContext": {
+    "kernels": ["learning"],
+    "scopes": ["erd", "erd-diagram"],
+    "dataDomains": [
+      "er_diagrams",
+      "er_groups",
+      "er_tables",
+      "er_table_groups",
+      "er_notes"
+    ],
+    "invariants": [
+      "Diagram overviews, group bundles, and foreign-key neighbors load via single-roundtrip security-invoker PostgreSQL RPCs so large 100+ table schemas never trigger request waterfalls.",
+      "Tables can belong to multiple hierarchical groups simultaneously while preserving independent canvas coordinates per group.",
+      "Updating a diagram from SQL DDL reconciles columns and foreign-key relations in place without discarding existing table positions or study notes."
+    ]
+  },
+  "product": {
+    "summary": "A visual database architecture and study studio where engineers import PostgreSQL DDL or write shorthand table definitions, organize large schemas into nested domain groups, inspect incoming and outgoing foreign-key neighbors on demand, and attach study notes directly to tables, groups, or the canvas.",
+    "tagline": "SQL DDL parsing, hierarchical domain groups, and lazy-loaded schema exploration."
+  },
+  "stack": [
+    "Svelte 5",
+    "SvelteKit 2",
+    "TypeScript",
+    "Svelte Flow",
+    "Supabase",
+    "PostgreSQL"
+  ],
+  "links": {},
+  "images": [],
+  "visualAssets": {}
+}

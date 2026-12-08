@@ -1,0 +1,27 @@
+{
+  "problem": {
+    "statement": "A multi-tool personal workspace needs strict invite-only access control, a fast daily landing surface, and consistent tagging and theming without duplicating auth checks, layout shells, or preference logic inside every feature.",
+    "evidence": "internal-use",
+    "whoHurts": [
+      "Workspace members switching between knowledge, tasks, study, and media tools",
+      "Platform administrators managing approved member access"
+    ]
+  },
+  "keyDecisions": [
+    {
+      "challenge": "Separating private admin whitelist management from everyday member workflows without deploying two apps.",
+      "decision": "Split member and admin Google OAuth entry points through a shared callback verifier and mounted an isolated Admin Console layout with zero member navigation.",
+      "outcome": "Non-admin or non-whitelisted sessions are signed out on callback before any protected view loads, while admins manage approved emails in a clean dedicated shell."
+    },
+    {
+      "challenge": "Keeping home dashboard widgets synced across devices without storing database records in browser storage.",
+      "decision": "Persisted widget instances and per-widget configuration inside the user's database profile alongside a typed widget registry.",
+      "outcome": "Task reminder boards, due-window preferences, and pinned nested lists restore identically across sessions and devices."
+    },
+    {
+      "challenge": "Providing consistent tagging and five reading palettes across dense tables and editors without frame drops.",
+      "decision": "Centralized feature-scoped tag drawers and five CSS-variable palettes using radial View Transitions while prohibiting backdrop-blur filters.",
+      "outcome": "Every module shares one tagging taxonomy and smooth day/night theme switching at 60–120 FPS."
+    }
+  ]
+}

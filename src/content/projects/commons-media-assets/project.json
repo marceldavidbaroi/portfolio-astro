@@ -1,0 +1,37 @@
+{
+  "id": "commons-media-assets",
+  "title": "Media Libraries & Personal Assets",
+  "subtitle": "Combines a persistent YouTube music player, TMDB-hydrated film and series tracking, and a personal hardware depreciation ledger.",
+  "description": "Unifies high-density personal libraries across music playback, film/series tracking, and owned hardware accounting—backed by server-side facet RPCs, an authenticated TMDB Edge proxy, and keyset-paginated PostgreSQL tables.",
+  "chip": "The Commons · Module",
+  "order": 4,
+  "featured": false,
+  "platformType": "desktop",
+  "ownership": "owned",
+  "domainContext": {
+    "kernels": ["media"],
+    "scopes": ["music", "movies", "assets", "tmdb-proxy"],
+    "dataDomains": ["songs", "movies", "assets", "asset_repairs"],
+    "invariants": [
+      "Sidebar filter facets, shuffle queues, and asset portfolio totals are computed in PostgreSQL RPCs rather than fetching full libraries into the browser.",
+      "External media API credentials (TMDB) stay isolated inside an authenticated Supabase Edge Function proxy that returns lean cached metadata.",
+      "Every library uses composite keyset pagination and unique external IDs (YouTube video ID, TMDB ID) per user to prevent duplicate entries."
+    ]
+  },
+  "product": {
+    "summary": "Brings personal media curation and durable-goods tracking under one roof—streaming anti-repeat music queues across routes, tracking watched films and TV seasons with TMDB hydration, and calculating true daily ownership cost across hardware purchases, repairs, and resale.",
+    "tagline": "Server-faceted music, TMDB-hydrated cinema, and daily-cost hardware tracking."
+  },
+  "stack": [
+    "Svelte 5",
+    "SvelteKit 2",
+    "TypeScript",
+    "SheetJS",
+    "Supabase Edge Functions",
+    "Supabase",
+    "PostgreSQL"
+  ],
+  "links": {},
+  "images": [],
+  "visualAssets": {}
+}

@@ -1,0 +1,49 @@
+{
+  "labels": {
+    "title": "The Commons — Platform Value Proposition Canvas",
+    "valueProposition": "Five Integrated Modules on One Fast, Private PostgreSQL Core",
+    "customerSegment": "Builder, Systems Engineer & Private Curator"
+  },
+  "customerJobs": [
+    {
+      "title": "Capture, connect, and study technical knowledge",
+      "note": "Maintain a networked wiki, drill concepts with SM-2 flashcards, and explore 100+ table database schemas visually."
+    },
+    {
+      "title": "Turn multi-week goals into daily execution",
+      "note": "Break north-star outcomes into gated milestones and execute daily work via nested task lists and calendar triage."
+    },
+    {
+      "title": "Curate personal media and track gear value",
+      "note": "Stream anti-repeat music across routes, log films and TV seasons, and measure the true daily cost of owned hardware."
+    }
+  ],
+  "pains": [
+    {
+      "title": "Tool sprawl across a dozen disconnected apps",
+      "note": "Separate logins, conflicting keyboard shortcuts, and fragmented search slow down daily thinking and planning."
+    },
+    {
+      "title": "Sluggish UIs from offset pagination and full refetches",
+      "note": "Re-fetching entire lists after every edit or rendering 100+ table ERDs all at once causes spinner fatigue."
+    },
+    {
+      "title": "Third-party trackers and exposed credentials",
+      "note": "Relying on external SaaS for personal ratings, notes, or hardware costs compromises privacy and data ownership."
+    }
+  ],
+  "gains": [
+    {
+      "title": "Instant zero-refetch workspace",
+      "note": "Keyset-paginated queries, server-side aggregations, and in-place Runes store updates keep every interaction immediate."
+    },
+    {
+      "title": "100% owned PostgreSQL data model",
+      "note": "69 SQL migrations with strict Row-Level Security keep every note, task, card, diagram, and media log under your control."
+    },
+    {
+      "title": "Unified, calm reading and work ergonomics",
+      "note": "Five curated day/night palettes, shared tag drawers, and a persistent audio bar work seamlessly across every module."
+    }
+  ]
+}

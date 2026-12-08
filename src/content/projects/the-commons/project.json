@@ -1,0 +1,97 @@
+{
+  "id": "08",
+  "title": "The Commons",
+  "subtitle": "Invite-only personal operating system unifying networked knowledge, goal and task execution, SM-2 study, SQL ER diagramming, and media/asset tracking.",
+  "description": "Architected an invite-only personal operating system unifying five domain modules—knowledge, execution, learning, media/assets, and platform core—across 160 Svelte 5 components, 69 SQL migrations, keyset-paginated queries, and strict PostgreSQL Row-Level Security.",
+  "chip": "Personal OS & Workbench",
+  "order": 8,
+  "featured": false,
+  "role": "Creator & Sole Engineer",
+  "timeline": "2026 — Present",
+  "status": "Active Production",
+  "classification": "🔒 Owned Product",
+  "platformType": "desktop",
+  "ownership": "owned",
+  "contribution": {
+    "mode": "owner",
+    "startedFrom": "scratch",
+    "myShare": "lead",
+    "label": "Creator & Sole Engineer",
+    "headline": "Designed and built the entire platform end-to-end—from PostgreSQL Row-Level Security, keyset-paginated RPCs, and an authenticated TMDB Edge proxy to 160 Svelte 5 components.",
+    "scope": [
+      "Invite-only dual-door Google OAuth authentication with callback whitelist verification and an isolated Admin Console",
+      "Networked wiki with database-synced `[[wiki-link]]` graph edges alongside a passcode-locked scratchpad",
+      "Nested task lists with four indexed sort modes, calendar triage, and four-tier milestone-gated goal planning",
+      "SM-2 spaced-repetition flashcard engine and lazy-loaded SQL-parsed ER diagramming studio for 100+ table schemas",
+      "Anti-repeat weighted music player, TMDB-hydrated film/series tracker, and personal asset depreciation ledger"
+    ]
+  },
+  "myImpact": [
+    {
+      "label": "Platform Scale",
+      "value": "160 Components · 69 SQL Migrations",
+      "detail": "Pure SvelteKit 2 / Svelte 5 SPA spanning 5 domain modules, 12 submodules, and 16 automated test suites.",
+      "attribution": "personal"
+    },
+    {
+      "label": "Zero-Offset Query Discipline",
+      "value": "100% Keyset Pagination",
+      "detail": "Every list and feed uses composite-indexed cursor pagination with 20-record batches, explicit column projection, and zero post-mutation refetches.",
+      "attribution": "personal"
+    },
+    {
+      "label": "Data Isolation & Aggregation",
+      "value": "100% RLS + Server Views",
+      "detail": "All tables enforce per-user PostgreSQL Row-Level Security, while counts, facets, and shuffle queues compute in security-invoker views and RPCs.",
+      "attribution": "personal"
+    },
+    {
+      "label": "Large-Schema Study",
+      "value": "100+ Table Lazy ERDs",
+      "detail": "Single-roundtrip overview, group bundle, and foreign-key neighbor RPCs keep large SQL schemas interactive without full-graph fetches.",
+      "attribution": "personal"
+    }
+  ],
+  "product": {
+    "summary": "An invite-only personal operating system and engineering workbench built for deep focus—bringing together networked notes, task and goal execution, spaced-repetition study, SQL ER diagramming, and private media and asset tracking in one fast, themeable SPA.",
+    "tagline": "Five integrated modules, zero-refetch Svelte 5 state, and PostgreSQL-first data discipline."
+  },
+  "stack": [
+    "Svelte 5",
+    "SvelteKit 2",
+    "TypeScript",
+    "TipTap",
+    "Svelte Flow",
+    "Supabase",
+    "PostgreSQL",
+    "Cloudflare Pages"
+  ],
+  "techStack": {
+    "frontend": [
+      "Svelte 5 (Runes)",
+      "SvelteKit 2 (SPA)",
+      "TypeScript",
+      "TipTap",
+      "Svelte Flow",
+      "Mermaid & KaTeX",
+      "SheetJS"
+    ],
+    "mobile_hardware": [],
+    "backend": [
+      "Supabase Edge Functions (Deno)",
+      "PostgreSQL RPCs & Triggers"
+    ],
+    "database": [
+      "PostgreSQL",
+      "Supabase Row-Level Security",
+      "GIN & Partial Composite Indexes"
+    ],
+    "devops": [
+      "Cloudflare Pages",
+      "Vitest"
+    ]
+  },
+  "links": {},
+  "images": [],
+  "visualAssets": {}
+}

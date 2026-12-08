@@ -1,0 +1,42 @@
+{
+  "id": "commons-flashcards-srs",
+  "title": "Flashcards SRS",
+  "subtitle": "SM-2 spaced-repetition study engine with custom card-type schemas, reverse card generation, leech auto-suspension, and bulk spreadsheet import.",
+  "description": "Built an Anki-inspired spaced-repetition system implementing an SM-2 scheduling state machine with exact client and PostgreSQL parity, custom field-schema card types, security-invoker deck statistics views, and bulk CSV/XLSX card import.",
+  "chip": "Spaced Repetition & Schema Study",
+  "order": 1,
+  "featured": false,
+  "platformType": "desktop",
+  "ownership": "owned",
+  "domainContext": {
+    "kernels": ["learning"],
+    "scopes": ["flashcards", "flashcards-deck", "flashcards-card-types", "flashcards-notes"],
+    "dataDomains": [
+      "decks",
+      "card_types",
+      "flashcard_notes",
+      "cards",
+      "card_review_logs"
+    ],
+    "invariants": [
+      "Card ease factor never drops below 1.30, and graduated cards that reach the deck's leech threshold automatically transition to suspended state.",
+      "Every review writes an immutable log entry recording previous and new intervals, ease factors, and ratings.",
+      "Deck totals, new counts, and due counts are computed in a security-invoker PostgreSQL view rather than fetching raw card lists."
+    ]
+  },
+  "product": {
+    "summary": "A spaced-repetition learning workspace supporting nested decks, custom card-type field schemas with optional reverse cards, an intraday-to-long-term SM-2 review queue, deck performance reports, and bulk CSV/XLSX deck imports.",
+    "tagline": "Custom card schemas, SM-2 spaced repetition, and server-aggregated deck analytics."
+  },
+  "stack": [
+    "Svelte 5",
+    "SvelteKit 2",
+    "TypeScript",
+    "SheetJS",
+    "Supabase",
+    "PostgreSQL"
+  ],
+  "links": {},
+  "images": [],
+  "visualAssets": {}
+}

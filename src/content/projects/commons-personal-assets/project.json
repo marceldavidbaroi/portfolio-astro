@@ -1,0 +1,35 @@
+{
+  "id": "commons-personal-assets",
+  "title": "Personal Assets",
+  "subtitle": "Personal hardware and asset ledger tracking purchase cost, repair logs, warranty expiration, retirement/resale, and net daily depreciation.",
+  "description": "Built a personal asset and depreciation tracker that calculates net cost per day across purchase price, repair logs, and resale recovery, with month-safe warranty tracking, retired-status lifecycle handling, and server-aggregated portfolio totals.",
+  "chip": "Media Libraries & Personal Assets",
+  "order": 3,
+  "featured": false,
+  "platformType": "desktop",
+  "ownership": "owned",
+  "domainContext": {
+    "kernels": ["media"],
+    "scopes": ["assets"],
+    "dataDomains": ["assets", "asset_repairs"],
+    "invariants": [
+      "Net cost per day equals (purchase price + total repairs - resale amount) divided by days owned, freezing the day count at retirement when an asset is retired or sold.",
+      "Warranty expiration clamps calendar month-end dates accurately (e.g., Jan 31 + 1 month) to report active, expired, or none.",
+      "Portfolio totals (total/active counts, purchase spend, repair spend, and resale recovery) are aggregated in a PostgreSQL RPC rather than client-side list reduction."
+    ]
+  },
+  "product": {
+    "summary": "A personal asset and hardware registry that measures the true daily cost of owned gear—combining purchase price, ongoing repair entries, warranty countdowns, target lifespan, and resale proceeds on retirement.",
+    "tagline": "True cost-per-day tracking across purchase, repairs, warranty, and resale."
+  },
+  "stack": [
+    "Svelte 5",
+    "SvelteKit 2",
+    "TypeScript",
+    "Supabase",
+    "PostgreSQL"
+  ],
+  "links": {},
+  "images": [],
+  "visualAssets": {}
+}

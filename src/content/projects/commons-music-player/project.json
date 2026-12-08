@@ -1,0 +1,36 @@
+{
+  "id": "commons-music-player",
+  "title": "Music Player",
+  "subtitle": "YouTube-backed personal music catalog with multi-facet array filtering, anti-repeat weighted shuffle, and persistent cross-route playback.",
+  "description": "Built a persistent YouTube music player and catalog featuring PostgreSQL array-overlap filtering across language, genre, version, and vibe, a 12-hour anti-repeat weighted shuffle RPC with automatic cooldown fallback, and bulk spreadsheet import.",
+  "chip": "Media Libraries & Personal Assets",
+  "order": 1,
+  "featured": false,
+  "platformType": "desktop",
+  "ownership": "owned",
+  "domainContext": {
+    "kernels": ["media"],
+    "scopes": ["music", "global-player"],
+    "dataDomains": ["songs"],
+    "invariants": [
+      "Each user's library enforces a unique constraint on YouTube video ID so bulk imports and manual additions never create duplicate tracks.",
+      "Weighted shuffle excludes tracks played within the last 12 hours and automatically retries with zero cooldown if every matching song was recently played.",
+      "Filter facets (language, genre, version, vibe) are computed server-side from distinct active values via a dedicated PostgreSQL RPC."
+    ]
+  },
+  "product": {
+    "summary": "A distraction-free personal music library and persistent audio bar powered by YouTube playback, letting users filter by multi-value mood, genre, language, energy, and rating, stream smart anti-repeat queues across any page, and import playlists from spreadsheets.",
+    "tagline": "Multi-facet music catalog, anti-repeat weighted shuffle, and persistent playback."
+  },
+  "stack": [
+    "Svelte 5",
+    "SvelteKit 2",
+    "TypeScript",
+    "SheetJS",
+    "Supabase",
+    "PostgreSQL"
+  ],
+  "links": {},
+  "images": [],
+  "visualAssets": {}
+}

@@ -1,0 +1,27 @@
+{
+  "problem": {
+    "statement": "Dumping fleeting scratchpad thoughts into a structured wiki clutters folders and link graphs, while using a flat notes app for long-term knowledge loses folder hierarchy, backlinks, and visual concept mapping.",
+    "evidence": "internal-use",
+    "whoHurts": [
+      "Builders maintaining a growing technical wiki alongside quick daily scratchpad notes",
+      "Writers needing both multi-tabbed research views and private passcode-locked notes"
+    ]
+  },
+  "keyDecisions": [
+    {
+      "challenge": "Separating quick ephemeral capture from structured networked knowledge without forcing users into two unrelated editors.",
+      "decision": "Split storage into a folder-and-graph wiki model and a pinned-first quick-note scratchpad while sharing TipTap rich-text editing and zero-refetch state updates.",
+      "outcome": "Quick thoughts capture in one click with automatic title/preview extraction, while the wiki graph stays clean and intentional."
+    },
+    {
+      "challenge": "Keeping wiki backlinks accurate when notes are edited, renamed, soft-deleted, or restored out of order.",
+      "decision": "Parsed `[[Title]]` tokens inside a PostgreSQL trigger on save and reactivated both outgoing and incoming connections on restore only when both endpoints are active.",
+      "outcome": "Local context docks and the global force-directed graph never display broken links to trashed notes."
+    },
+    {
+      "challenge": "Protecting sensitive scratchpad notes without adding login friction to every note view.",
+      "decision": "Added per-user SHA-256 passcode locking for individual quick notes with in-session unlock and one-click re-lock.",
+      "outcome": "Sensitive notes stay hidden by default while unlocked scratchpad notes remain immediately editable."
+    }
+  ]
+}

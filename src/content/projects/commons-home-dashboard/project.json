@@ -1,0 +1,34 @@
+{
+  "id": "commons-home-dashboard",
+  "title": "Home Dashboard",
+  "subtitle": "Profile-persisted modular widget dashboard featuring configurable task reminder boards scoped by due window and nested list.",
+  "description": "Built a customizable home workspace that persists widget layouts and per-widget settings in the user's PostgreSQL profile, starting with a Task Reminders widget supporting week/month bounds, overdue toggles, and recursive list pinning.",
+  "chip": "Platform Shell & Core Systems",
+  "order": 1,
+  "featured": false,
+  "platformType": "desktop",
+  "ownership": "owned",
+  "domainContext": {
+    "kernels": ["platform"],
+    "scopes": ["home"],
+    "dataDomains": ["profiles", "tasks", "lists"],
+    "invariants": [
+      "Widget layouts and per-widget configurations persist in the user's database profile rather than browser-only storage so they sync across sessions.",
+      "Pinning a parent list in the Task Reminders widget automatically expands to include all nested child lists."
+    ]
+  },
+  "product": {
+    "summary": "The main landing dashboard inside The Commons, offering a configurable widget grid where users add, configure, and remove workspace widgets synced to their profile.",
+    "tagline": "Profile-synced modular widgets for daily task triage and quick navigation."
+  },
+  "stack": [
+    "Svelte 5",
+    "SvelteKit 2",
+    "TypeScript",
+    "Supabase",
+    "PostgreSQL"
+  ],
+  "links": {},
+  "images": [],
+  "visualAssets": {}
+}

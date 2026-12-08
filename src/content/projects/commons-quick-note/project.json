@@ -1,0 +1,36 @@
+{
+  "id": "commons-quick-note",
+  "title": "Quick Note",
+  "subtitle": "Fast master-detail scratchpad with automatic title extraction, pinned sorting, passcode locking, and trash recovery.",
+  "description": "Built a low-friction scratchpad with TipTap task-list editing, automatic first-line title and preview extraction, SHA-256 passcode locking, and keyset-paginated active and trashed note feeds backed by PostgreSQL Row-Level Security.",
+  "chip": "Knowledge & Note-Taking",
+  "order": 2,
+  "featured": false,
+  "platformType": "desktop",
+  "ownership": "owned",
+  "domainContext": {
+    "kernels": ["knowledge"],
+    "scopes": ["quick-note"],
+    "dataDomains": ["quick_notes", "quick_note_settings"],
+    "invariants": [
+      "Pinned notes always sort ahead of unpinned notes, backed by a partial composite index matching the keyset cursor.",
+      "Locked notes hide their body until the user's SHA-256 passcode is verified for the session, and can be re-locked immediately.",
+      "Soft-deleted notes move to a separate keyset-paginated trash feed and can be restored or permanently deleted."
+    ]
+  },
+  "product": {
+    "summary": "A lightweight capture scratchpad separate from the structured wiki, letting users jot down rich-text notes and checklists immediately, pin important items to the top, lock sensitive notes behind a passcode, and recover deleted drafts from trash.",
+    "tagline": "Instant capture scratchpad with pinning, passcode lock, and trash recovery."
+  },
+  "stack": [
+    "Svelte 5",
+    "SvelteKit 2",
+    "TypeScript",
+    "TipTap",
+    "Supabase",
+    "PostgreSQL"
+  ],
+  "links": {},
+  "images": [],
+  "visualAssets": {}
+}

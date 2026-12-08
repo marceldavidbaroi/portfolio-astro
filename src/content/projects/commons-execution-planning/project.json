@@ -1,0 +1,45 @@
+{
+  "id": "commons-execution-planning",
+  "title": "Tasks & Goal Execution",
+  "subtitle": "Connects day-to-day nested task lists and calendar triage with long-horizon goals, gated milestones, and Definition of Done criteria.",
+  "description": "Unifies everyday task execution—nested lists, four indexed sort modes, calendar views, cross-task backlinks, and bundle trash recovery—with four-tier goal planning backed by PostgreSQL summary views and trigger-maintained counts.",
+  "chip": "The Commons · Module",
+  "order": 2,
+  "featured": false,
+  "platformType": "desktop",
+  "ownership": "owned",
+  "domainContext": {
+    "kernels": ["execution"],
+    "scopes": ["tasks", "tasks-calendar", "tasks-trash", "goals", "milestone-execution"],
+    "dataDomains": [
+      "lists",
+      "tasks",
+      "task_links",
+      "goals",
+      "milestones",
+      "definition_of_done_items",
+      "goal_modules",
+      "goal_tasks"
+    ],
+    "invariants": [
+      "Task list counts and goal milestone pass totals are maintained in PostgreSQL triggers and security-invoker views rather than client-side list reductions.",
+      "List trashing tags cascaded tasks with a list-deleted reason so bundle restore never resurrects previously individually deleted tasks.",
+      "Goal tasks enforce 15–240 minute time boxes at the database level while everyday tasks use keyset pagination across four indexed sort modes."
+    ]
+  },
+  "product": {
+    "summary": "Covers both tactical and strategic execution inside The Commons—giving users nested task lists, due-date calendars, and cross-task backlinks for daily work alongside north-star goals, gated milestones, and Definition of Done checklists for multi-week initiatives.",
+    "tagline": "Nested daily task triage and milestone-gated long-horizon goal execution."
+  },
+  "stack": [
+    "Svelte 5",
+    "SvelteKit 2",
+    "TypeScript",
+    "TipTap",
+    "Supabase",
+    "PostgreSQL"
+  ],
+  "links": {},
+  "images": [],
+  "visualAssets": {}
+}

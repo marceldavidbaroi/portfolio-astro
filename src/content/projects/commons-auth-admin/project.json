@@ -1,0 +1,35 @@
+{
+  "id": "commons-auth-admin",
+  "title": "Auth & Admin",
+  "subtitle": "Dual-door Google OAuth authentication with invite-only member whitelist verification and an isolated admin console.",
+  "description": "Built a dual-surface Google OAuth authentication flow and invite-only whitelist gatekeeper separating member and admin login doors, verifying profile roles and active whitelist membership on callback, and isolating admin member management in a dedicated shell.",
+  "chip": "Platform Shell & Core Systems",
+  "order": 2,
+  "featured": false,
+  "platformType": "desktop",
+  "ownership": "owned",
+  "domainContext": {
+    "kernels": ["platform"],
+    "scopes": ["login", "admin-login", "auth-callback", "admin"],
+    "dataDomains": ["profiles", "allowed_members"],
+    "invariants": [
+      "Every Google OAuth callback verifies both a valid session and either admin role clearance or an active entry in the allowed-members whitelist before granting route access.",
+      "Unauthorized or non-whitelisted sessions are immediately signed out on callback rather than left authenticated in the browser.",
+      "The Admin Console renders in an isolated shell without member navigation, scoped to whitelist and member-access administration."
+    ]
+  },
+  "product": {
+    "summary": "The authentication and access-control layer for The Commons—providing separate member and admin Google OAuth entry points, post-callback whitelist/role enforcement, and an admin console to manage approved member emails.",
+    "tagline": "Role-gated OAuth entry points, invite-only whitelist checks, and an isolated admin console."
+  },
+  "stack": [
+    "Svelte 5",
+    "SvelteKit 2",
+    "TypeScript",
+    "Supabase Auth",
+    "PostgreSQL"
+  ],
+  "links": {},
+  "images": [],
+  "visualAssets": {}
+}
