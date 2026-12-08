@@ -138,10 +138,10 @@ Between 2020 and early 2025 (Q1), provided dedicated academic tutoring and STEM 
 ----------------------------------------------------------------------------
 
 ============================================================================
-PROJECTS & CASE STUDIES (93 TOTAL)
+PROJECTS & CASE STUDIES (112 TOTAL)
 ============================================================================
 
-[01] TradeFlow BD · Enterprise ERP & SaaS · 2025 — Present · Active Production · Updated 2026-12-07
+[01] TradeFlow BD · Enterprise ERP & SaaS · 2025 — Present · Active Production · Updated 2026-12-08
 Role: Product Owner & Lead Architect
 Subtitle: Multi-tenant wholesale, import, and multi-channel commerce ERP built on four shared kernels and scoped login surfaces.
 Overview: Architected a multi-tenant enterprise ERP enabling wholesale, dropship, pre-order, and specialized retail verticals to share one set of books and zero-oversell inventory across 11 domain modules and 5 scoped login surfaces, backed by 527 SQL migrations and database-enforced tenant isolation.
@@ -171,10 +171,45 @@ Tech Stack: Vue 3.5, Quasar 2, TypeScript, Pinia, TanStack Query, Supabase, Post
 
 ----------------------------------------------------------------------------
 
-[auth-scopes] Auth & Scopes · Workspace & Collaboration · Updated 2026-12-07
+[auth-scopes] Auth & Scopes · Workspace & Collaboration · Updated 2026-12-08
 Subtitle: Routes superadmins, tenant staff, B2B buyers, investors, and proxy members through five isolated login surfaces with pre-load tenant, group, and permission guards.
 Overview: Manages scoped OAuth sign-in, three distinct member identity models, last-workspace restoration, multi-group buyer selection, native mobile app deep-link handoff, and route-level access guards across five login surfaces.
 Tech Stack: Vue 3.5, Quasar 2, TypeScript, Pinia, Supabase, PostgreSQL
+
+----------------------------------------------------------------------------
+
+[commons-flashcards-srs] Flashcards SRS · Spaced Repetition & Schema Study · Updated 2026-12-08
+Subtitle: SM-2 spaced-repetition study engine with custom card-type schemas, reverse card generation, leech auto-suspension, and bulk spreadsheet import.
+Overview: Built an Anki-inspired spaced-repetition system implementing an SM-2 scheduling state machine with exact client and PostgreSQL parity, custom field-schema card types, security-invoker deck statistics views, and bulk CSV/XLSX card import.
+Tech Stack: Svelte 5, SvelteKit 2, TypeScript, SheetJS, Supabase, PostgreSQL
+
+----------------------------------------------------------------------------
+
+[commons-home-dashboard] Home Dashboard · Platform Shell & Core Systems · Updated 2026-12-08
+Subtitle: Profile-persisted modular widget dashboard featuring configurable task reminder boards scoped by due window and nested list.
+Overview: Built a customizable home workspace that persists widget layouts and per-widget settings in the user's PostgreSQL profile, starting with a Task Reminders widget supporting week/month bounds, overdue toggles, and recursive list pinning.
+Tech Stack: Svelte 5, SvelteKit 2, TypeScript, Supabase, PostgreSQL
+
+----------------------------------------------------------------------------
+
+[commons-music-player] Music Player · Media Libraries & Personal Assets · Updated 2026-12-08
+Subtitle: YouTube-backed personal music catalog with multi-facet array filtering, anti-repeat weighted shuffle, and persistent cross-route playback.
+Overview: Built a persistent YouTube music player and catalog featuring PostgreSQL array-overlap filtering across language, genre, version, and vibe, a 12-hour anti-repeat weighted shuffle RPC with automatic cooldown fallback, and bulk spreadsheet import.
+Tech Stack: Svelte 5, SvelteKit 2, TypeScript, SheetJS, Supabase, PostgreSQL
+
+----------------------------------------------------------------------------
+
+[commons-tasks-lists] Tasks & Lists · Tasks & Goal Execution · Updated 2026-12-08
+Subtitle: Nested task lists with multi-mode keyset pagination, calendar scheduling, live task-chip backlinks, and bundle trash recovery.
+Overview: Built a hierarchical task manager supporting nested lists, trigger-maintained active task counts, four indexed sort modes (manual, priority, due date, created), inline task-reference chips with backlinks, and reason-aware list bundle restore.
+Tech Stack: Svelte 5, SvelteKit 2, TypeScript, TipTap, Supabase, PostgreSQL
+
+----------------------------------------------------------------------------
+
+[commons-wiki-graph] Wiki & Graph · Knowledge & Note-Taking · Updated 2026-12-08
+Subtitle: Multi-tabbed rich-text knowledge base with [[wiki-link]] autocomplete, database-synced backlinks, and an interactive force-directed graph.
+Overview: Built a networked knowledge workspace combining a recursive folder tree, multi-tab TipTap editor, and force-directed link graph—automatically extracting [[wiki-link]] edges in PostgreSQL and keeping backlinks consistent across edits, soft-deletes, and restores.
+Tech Stack: Svelte 5, SvelteKit 2, TypeScript, TipTap, Supabase, PostgreSQL
 
 ----------------------------------------------------------------------------
 
@@ -224,6 +259,41 @@ Tech Stack: Vue 3.5, Quasar 2, TypeScript, Pinia, TanStack Query, Supabase, Post
 Subtitle: Weight-apportioned landed unit costing, multi-currency conversion, and retail ceiling pricing for inbound thrift shipments.
 Overview: Manages inbound thrift shipments independently from wholesale procurement, converting origin and cargo costs into local cost currency, apportioning freight by garment weight and operations by unit count, and computing retail prices rounded to psychological 50/90 endings.
 Tech Stack: Vue 3.5, Quasar 2, TypeScript, TanStack Query, Supabase, PostgreSQL
+
+----------------------------------------------------------------------------
+
+[commons-auth-admin] Auth & Admin · Platform Shell & Core Systems · Updated 2026-12-08
+Subtitle: Dual-door Google OAuth authentication with invite-only member whitelist verification and an isolated admin console.
+Overview: Built a dual-surface Google OAuth authentication flow and invite-only whitelist gatekeeper separating member and admin login doors, verifying profile roles and active whitelist membership on callback, and isolating admin member management in a dedicated shell.
+Tech Stack: Svelte 5, SvelteKit 2, TypeScript, Supabase Auth, PostgreSQL
+
+----------------------------------------------------------------------------
+
+[commons-erd-studio] ERD Studio · Spaced Repetition & Schema Study · Updated 2026-12-08
+Subtitle: Interactive entity-relationship diagramming and schema study canvas with SQL DDL parsing, hierarchical groups, and lazy-loaded foreign-key neighbors.
+Overview: Built an interactive database schema studio on Svelte Flow supporting 100+ table schemas via group-scoped lazy loading, single-roundtrip PostgreSQL bundle RPCs, live SQL DDL/shorthand parsing, many-to-many table grouping, and sticky study notes.
+Tech Stack: Svelte 5, SvelteKit 2, TypeScript, Svelte Flow, Supabase, PostgreSQL
+
+----------------------------------------------------------------------------
+
+[commons-goals-milestones] Goals & Milestones · Tasks & Goal Execution · Updated 2026-12-08
+Subtitle: Hierarchical goal execution ledger breaking north-star outcomes into gated milestones, Definition of Done criteria, modules, and time-boxed tasks.
+Overview: Built a four-tier goal planning system linking north-star goals to ordered milestones, Definition of Done checklists, work modules, and 15–240 minute time-boxed tasks—backed by PostgreSQL summary views, composite keyset pagination, and unsaved-changes guards.
+Tech Stack: Svelte 5, SvelteKit 2, TypeScript, TipTap, Supabase, PostgreSQL
+
+----------------------------------------------------------------------------
+
+[commons-movies-series] Movies & Series · Media Libraries & Personal Assets · Updated 2026-12-08
+Subtitle: TMDB-hydrated film and TV series tracker with season/episode progress, multi-facet filtering, and server-aggregated recommendations.
+Overview: Built a movies and TV series library powered by an authenticated Supabase Edge Function proxy for TMDB metadata hydration, GIN/composite-indexed multi-facet filtering, trigger-normalized tags and IMDb/Letterboxd links, and per-season episode progress tracking.
+Tech Stack: Svelte 5, SvelteKit 2, TypeScript, Supabase Edge Functions, Supabase, PostgreSQL
+
+----------------------------------------------------------------------------
+
+[commons-quick-note] Quick Note · Knowledge & Note-Taking · Updated 2026-12-08
+Subtitle: Fast master-detail scratchpad with automatic title extraction, pinned sorting, passcode locking, and trash recovery.
+Overview: Built a low-friction scratchpad with TipTap task-list editing, automatic first-line title and preview extraction, SHA-256 passcode locking, and keyset-paginated active and trashed note feeds backed by PostgreSQL Row-Level Security.
+Tech Stack: Svelte 5, SvelteKit 2, TypeScript, TipTap, Supabase, PostgreSQL
 
 ----------------------------------------------------------------------------
 
@@ -287,6 +357,20 @@ Tech Stack: Vue 3.5, Quasar 2, TypeScript, Pinia, TanStack Query, Supabase, Post
 Subtitle: Shipment-linked intake boxes, physical shelf locations, and hybrid global/tenant garment taxonomy.
 Overview: Structures inbound thrift intake before garment tagging by linking physical boxes with expected and received weights to shipments, organizing storage shelves by shelf code, and providing a read-only global catalog of garment categories and dress types alongside tenant-customizable entries.
 Tech Stack: Vue 3.5, Quasar 2, TypeScript, TanStack Query, Supabase, PostgreSQL
+
+----------------------------------------------------------------------------
+
+[commons-personal-assets] Personal Assets · Media Libraries & Personal Assets · Updated 2026-12-08
+Subtitle: Personal hardware and asset ledger tracking purchase cost, repair logs, warranty expiration, retirement/resale, and net daily depreciation.
+Overview: Built a personal asset and depreciation tracker that calculates net cost per day across purchase price, repair logs, and resale recovery, with month-safe warranty tracking, retired-status lifecycle handling, and server-aggregated portfolio totals.
+Tech Stack: Svelte 5, SvelteKit 2, TypeScript, Supabase, PostgreSQL
+
+----------------------------------------------------------------------------
+
+[commons-tagging-theming] Tagging & Theming · Platform Shell & Core Systems · Updated 2026-12-08
+Subtitle: Universal categorized tag taxonomy panels and a five-palette theme engine with radial View Transitions.
+Overview: Built a shared tagging and theming layer across The Commons featuring feature-scoped tag categories, resizable management and selector drawers, and five curated color palettes with View Transitions API radial animations and zero-blur CSS tokens.
+Tech Stack: Svelte 5, TypeScript, CSS Custom Properties, View Transitions API, Supabase, PostgreSQL
 
 ----------------------------------------------------------------------------
 
@@ -977,6 +1061,175 @@ Key Technical Decisions:
   - Built a dedicated thermal printing service that scans nearby Bluetooth printers with a bounded timeout, remembers the last paired printer address locally, and formats invoice line items for receipt widths.
   - Centralized all backend calls in a shared HTTP client enforcing a 15-second request timeout, abort-signal propagation, and a 1.8-second duplicate-toast suppression window.
 Tech Stack: Vue 3, Quasar 2, TypeScript, Pinia, Capacitor
+
+----------------------------------------------------------------------------
+
+[08] The Commons · Personal OS & Workbench · 2026 — Present · Active Production · Updated 2026-12-08
+Role: Creator & Sole Engineer
+Subtitle: Invite-only personal operating system unifying networked knowledge, goal and task execution, SM-2 study, SQL ER diagramming, and media/asset tracking.
+Overview: Architected an invite-only personal operating system unifying five domain modules—knowledge, execution, learning, media/assets, and platform core—across 160 Svelte 5 components, 69 SQL migrations, keyset-paginated queries, and strict PostgreSQL Row-Level Security.
+Contribution: Creator & Sole Engineer | owner | scratch | lead
+  Designed and built the entire platform end-to-end—from PostgreSQL Row-Level Security, keyset-paginated RPCs, and an authenticated TMDB Edge proxy to 160 Svelte 5 components.
+  - Scope: Invite-only dual-door Google OAuth authentication with callback whitelist verification and an isolated Admin Console
+  - Scope: Networked wiki with database-synced [[wiki-link]] graph edges alongside a passcode-locked scratchpad
+  - Scope: Nested task lists with four indexed sort modes, calendar triage, and four-tier milestone-gated goal planning
+  - Scope: SM-2 spaced-repetition flashcard engine and lazy-loaded SQL-parsed ER diagramming studio for 100+ table schemas
+  - Scope: Anti-repeat weighted music player, TMDB-hydrated film/series tracker, and personal asset depreciation ledger
+Problem: Knowledge workers and engineers scatter notes, tasks, long-term goals, flashcards, database diagrams, music playlists, watchlists, and hardware receipts across a dozen disconnected SaaS tools—each with separate logins, inconsistent UI, slow offset pagination, and fragmented search.
+Key Outcomes / Benefit Matrix:
+  - Systems Engineer & Learner — Disconnected study notes, flashcards, and database diagrams across separate apps: Database-synced [[wiki-link]] notes, SM-2 flashcards with bulk import, and lazy-loaded SQL ER diagrams in one workbench. [Schema study roundtrips: Full-schema client dumps -> Single-roundtrip group & FK RPCs (designed)]
+  - Daily Operator & Planner — Daily task lists disconnected from multi-week goals and calendar schedules: Nested task lists with four indexed sort modes, milestone-gated goals, and zero-refetch optimistic updates. [Post-mutation network fetches: Full list reload per edit -> Zero-refetch in-place updates (designed)]
+  - Private Media & Gear Curator — Repeated shuffle queues, exposed API keys, and unknown daily hardware costs: 12-hour anti-repeat weighted shuffle, authenticated TMDB Edge hydration, and net daily depreciation tracking. [Media facet & asset aggregation: Client-side full-list scans -> Server-side PostgreSQL RPCs (designed)]
+Impact:
+  - Platform Scale: 160 Components · 69 SQL Migrations — Pure SvelteKit 2 / Svelte 5 SPA spanning 5 domain modules, 12 submodules, and 16 automated test suites.
+  - Zero-Offset Query Discipline: 100% Keyset Pagination — Every list and feed uses composite-indexed cursor pagination with 20-record batches, explicit column projection, and zero post-mutation refetches.
+  - Data Isolation & Aggregation: 100% RLS + Server Views — All tables enforce per-user PostgreSQL Row-Level Security, while counts, facets, and shuffle queues compute in security-invoker views and RPCs.
+  - Large-Schema Study: 100+ Table Lazy ERDs — Single-roundtrip overview, group bundle, and foreign-key neighbor RPCs keep large SQL schemas interactive without full-graph fetches.
+Key Technical Decisions:
+  - Enforced a strict four-layer architecture (View, Runes Store, Typed Service, PostgreSQL) with a zero-refetch policy on CUD operations, explicit column selection, and zero backdrop-blur filters.
+  - Prohibited offset pagination across the entire codebase, requiring 20-record keyset/cursor pagination backed by matching partial composite indexes and PostgreSQL views/RPCs for all counts and facets.
+  - Built dual-door Google OAuth flows (member and admin) routed through a callback verifier checking profile roles and an active whitelist, backed by Row-Level Security on every table.
+Tech Stack: Svelte 5, SvelteKit 2, TypeScript, TipTap, Svelte Flow, Supabase, PostgreSQL, Cloudflare Pages
+
+----------------------------------------------------------------------------
+
+[09] MindVault · Full-Stack Finance App · Oct 2025 — Dec 2025 · Completed · Updated 2026-12-08
+Role: Creator & Sole Engineer
+Subtitle: Multi-user personal finance ledger and analytics workspace built with Next.js 15, NestJS 11, TypeORM, and PostgreSQL.
+Overview: Built a full-stack multi-user personal finance platform as measured by 89 REST endpoints, 24 PostgreSQL entities, and 32 Next.js App Router pages across 135 solo commits, using NestJS, TypeORM, arbitrary-precision decimal arithmetic, and Zustand.
+Contribution: Creator & Sole Engineer | owner | scratch | lead
+  Designed, architected, and implemented both the NestJS + PostgreSQL backend (73 main commits) and the Next.js 15 + Zustand frontend (62 commits) solo from scratch.
+  - Scope: Arbitrary-precision financial ledger with immutable audit entries and non-negative balance checks across multi-currency accounts
+  - Scope: Incremental summary pipeline maintaining daily, weekly, monthly, yearly, and category rollups on transaction mutations
+  - Scope: Multi-factor authentication (JWT cookies, passkey verification, security questions, active session tracking) and per-account RBAC (Owner, Admin, Editor, Viewer)
+  - Scope: Hierarchical tag groups with soft-delete recycle bin restoration, savings goals, and recurring transaction schedules
+  - Scope: Responsive Next.js 15 App Router client with 32 routes, 92 UI components, 11 domain Zustand stores, and Recharts/Chart.js cash-flow visualizations
+Problem: Personal finance tools often suffer from floating-point rounding drift in balance calculations, slow dashboard analytics when aggregating growing transaction histories on the fly, duplicate submissions on retries, and coarse global permissions that cannot distinguish between a personal account and a shared household account.
+Impact:
+  - Full-Stack Delivery: 135 Solo Commits — 100% solo-authored across MindVault Backend (73 main commits) and MindVault Frontend (62 commits) from October 17 to December 12, 2025.
+  - Backend API & Schema: 89 Endpoints · 24 Entities — 11 NestJS modules, 22 controllers, 28 services, 44 DTOs, and 81 automated test cases across 9 spec files.
+  - Frontend Footprint: 32 Routes · 92 Components — Next.js 15 App Router interface powered by 11 domain Zustand stores, 10 typed API service modules, and unified create/edit dialogs.
+  - Ledger & Analytics Design: 6 Pre-Aggregated Rollups — Arbitrary-precision decimal math eliminates floating-point balance drift, while pre-aggregated summary tables serve trend charts in constant time.
+Key Technical Decisions:
+  - Wrapped transaction mutations in PostgreSQL ACID transactions that verify external reference IDs for idempotency, compute balances with arbitrary-precision decimal arithmetic and non-negative guards, write immutable ledger entries, and update summary rollups atomically.
+  - Created six dedicated summary tables (daily, weekly, monthly, yearly, daily-category, and monthly-category) updated incrementally by a summary worker whenever transactions change, trading write-path work for fast reads.
+  - Decoupled global JWT/cookie authentication from per-account role assignments enforced by backend guards, and added passkey verification, security questions, active session tracking, and password-reset logging.
+  - Validated authentication cookies in the server-side protected layout prior to hydration, split client state into 11 domain Zustand stores, unified create/edit form dialogs with React Hook Form + Zod, and wired all 10 API services to a single root toast listener.
+Tech Stack: Next.js 15, React 19, TypeScript, NestJS 11, TypeORM, PostgreSQL, Zustand, TailwindCSS 4
+Links: github: https://github.com/marceldavidbaroi/MindVault_Frontend · docs: https://github.com/marceldavidbaroi/MindVault_Backend
+
+----------------------------------------------------------------------------
+
+[10] WildPlan · Early Prototype · Trip Planner · Jun 2025 — Aug 2025 · Archived · Updated 2026-12-08
+Role: Creator & Sole Engineer
+Subtitle: Early full-stack collaborative camping & trip planner built with Quasar, Vue 3, Firebase, Leaflet, and an experimental FastAPI + Ollama backend.
+Overview: Built a collaborative outdoor trip planner across 83 solo commits (Jun–Aug 2025) from Release 1.0.0 to an experimental local-LLM backend, using Quasar, Vue 3, Firebase, Leaflet, FastAPI, and PostgreSQL.
+Contribution: Creator & Sole Engineer | owner | scratch | lead
+  Designed and built the entire application solo across three commit phases—shipping Release 1.0.0 (trips & roles), Release 2.0.0 (planning suite), and an experimental FastAPI + Ollama travel assistant.
+  - Scope: Jun 14–23, 2025 (Release 1.0.0): Firebase authentication, paginated trip dashboard, interactive Leaflet map picker, role-based access, and member join-request approvals
+  - Scope: Jun 24–Jul 8, 2025 (Release 2.0.0): Day-by-day itinerary scheduler with admin guards, print-friendly trip previews, categorized packing checklists, and a trip task board
+  - Scope: Jul 9–Aug 15, 2025 (AI Backend): Split repository into frontend and FastAPI + async PostgreSQL backend with Firebase token verification, live weather lookup, and local Ollama streaming
+Problem: Group outdoor and camping trips often scatter across chat threads, spreadsheets, and separate map links—making it hard for organizers to coordinate member approvals, daily schedules, shared gear, and preparation tasks in one place.
+Impact:
+  - Development Cadence: 83 Solo Commits — Built across 9 weeks (June 14 to August 15, 2025), progressing through two tagged product releases and a Python AI backend prototype.
+  - Release 1.0.0 & 2.0.0: 7 App Modules — Shipped authentication, trip management, interactive mapping, day-by-day itinerary scheduling, packing lists, task tracking, and an experimental AI chat view.
+  - Architectural Stepping Stone: Firebase → PostgreSQL — Hitting client-query and test-coverage limits here directly motivated strict relational schemas, automated test suites, and server-enforced access control in MindVault and The Commons.
+Key Technical Decisions:
+  - Built Release 1.0.0 and Release 2.0.0 directly on Firebase Auth and Cloud Firestore with modular Pinia stores, role checks on trip actions, and Leaflet + OpenStreetMap for location picking.
+  - Introduced a dedicated FastAPI + async PostgreSQL backend (July 18–August 15, 2025) that verifies Firebase ID tokens, persists chat sessions and rolling message history, fetches live weather via Nominatim and Open-Meteo, and streams replies from local Ollama.
+  - Archived WildPlan after the August 2025 backend milestone rather than over-engineering a prototype, carrying those lessons forward into stricter backend architectures.
+Tech Stack: Quasar 2, Vue 3, TypeScript, Pinia, Firebase, Leaflet, FastAPI, PostgreSQL, Ollama
+
+----------------------------------------------------------------------------
+
+[11] UniFlow · Early Prototype · Class Management · Mar 2025 — Jun 2025 · Archived · Updated 2026-12-08
+Role: Creator & Sole Engineer
+Subtitle: Real-time university class, study group, session, and assignment platform built on Quasar, Vue 3, Pinia, and Cloud Firestore.
+Overview: Built a role-based university collaboration platform across 181 solo commits (Mar–Jun 2025) supporting students, teachers, and admins across 8 core workflows using Quasar, Vue 3, Pinia, and Cloud Firestore.
+Contribution: Creator & Sole Engineer | owner | scratch | lead
+  Designed and built the entire application solo across 181 commits—modeling an academic hierarchy, role-gated dashboards, and real-time study workflows directly on Cloud Firestore.
+  - Scope: Academic Hierarchy & Admin Console: Faculty, department, and course management with bulk deletion, search filters, user management, and activity logging
+  - Scope: Groups, Sessions & Tasks: Study and lab group workspaces with nested resource subcollections, numbered class sessions with live question responses, and rubric-graded task submissions
+  - Scope: Personal Productivity & Analytics: Per-user todo subcollections, tagged/shared notes, and role-specific dashboards with ApexCharts and Chart.js visualizations
+Problem: University coursework, lab groups, class sessions, and assignment deadlines often fragment across messaging apps, shared drives, and spreadsheets—leaving students and teachers without a single place to coordinate resources, track submissions, and monitor course activity.
+Impact:
+  - Development Cadence: 181 Solo Commits — Built over 12 weeks (March 22 to June 14, 2025), establishing modular state management, Firestore data modeling, and schema documentation.
+  - Firestore Data Model: 11+ Collections — Modeled faculties, departments, courses, groups, nested group subcollections, numbered sessions, tasks with grading rubrics, submissions, notes, per-user todos, and audit logs.
+  - Architectural Stepping Stone: Firestore → Relational — Hitting client-side query, custom-auth, and denormalization limits here directly shaped the Firebase token guards in WildPlan and strict PostgreSQL schemas in later platforms.
+Key Technical Decisions:
+  - Modeled the domain in Cloud Firestore using a hybrid strategy: embedded course and member snapshots inside group documents for fast reads, paired with nested subcollections for group resources and per-user to-do items.
+  - Implemented a dedicated metadata counter document using atomic server-side increments to issue sequential session numbers alongside server timestamps and array-union participant tracking.
+  - Stored user profiles and hashed passwords in a Firestore users collection with persisted client state and route-level role guards, then documented the full ER schema and store contracts.
+Tech Stack: Quasar 2, Vue 3, Pinia, Firebase, Cloud Firestore, ApexCharts, Chart.js
+
+----------------------------------------------------------------------------
+
+[12] WanderLast · Learning Project · MVC Web App · Oct 2024 · Archived · Updated 2026-12-08
+Role: Learner & Sole Developer
+Subtitle: Server-rendered Airbnb-style property listing and review application built with Node.js, Express, MongoDB, EJS, Passport.js, and Cloudinary.
+Overview: Built a full-stack MVC property listing and review app in October 2024 as part of the Apna College web development curriculum, featuring Passport.js session auth, Joi validation, and Cloudinary image uploads.
+Contribution: Learner & Sole Developer | owner | scratch | lead
+  Built the full-stack Express + MongoDB application solo while completing the Apna College curriculum—implementing MVC routing, session authentication, schema validation, and cloud media storage.
+  - Scope: Listing CRUD & Image Uploads: Create, browse, edit, and delete property listings with Multer + Cloudinary image storage and server-side thumbnail resizing
+  - Scope: Authentication & Ownership Guards: Session-based signup, login, and logout via Passport Local Strategy with redirect preservation and owner/author authorization middleware
+  - Scope: Ratings, Reviews & Validation: 1–5 star property reviews with cascading delete hooks, Joi request validation, flash messaging, and centralized Express error handling
+Problem: Building a multi-user marketplace requires coordinating form validation, image uploads, session authentication, and relational cleanup across listings and reviews—often tripping up early full-stack learners when routes, models, and views are tightly coupled.
+Impact:
+  - Curriculum Milestone: Full-Stack MVC — Completed in October 2024 as a guided Apna College capstone—connecting Express routers, Mongoose schemas, EJS templates, and cloud media uploads end to end.
+  - Core Domain Models: 3 MongoDB Models — Modeled Users (Passport-Local-Mongoose), Listings (with cascading review cleanup), and Reviews with ObjectId references and populated detail views.
+  - Architectural Stepping Stone: MERN MVC → SPA & APIs — Practicing server-rendered Express MVC, middleware chains, and session state here laid the groundwork for later Vue/Quasar SPAs and FastAPI/PostgreSQL backends.
+Key Technical Decisions:
+  - Separated Express routes, controller handlers, Mongoose models, and reusable middleware into dedicated layers using EJS-Mate layouts for shared navigation and flash alerts.
+  - Configured Multer with Cloudinary storage so uploaded images persist in the cloud and edit views request resized 250px-wide thumbnails via URL transformation.
+  - Added a Mongoose post-delete hook on listings to purge linked reviews, paired with Passport session checks, owner/author authorization middleware, and Joi payload validation.
+Tech Stack: Node.js, Express, MongoDB, Mongoose, EJS, Bootstrap 5, Passport.js, Cloudinary, Joi
+Links: github: https://github.com/marceldavidbaroi/WanderLast
+
+----------------------------------------------------------------------------
+
+[14] FilmFolio · Learning Project · React SPA · Apr 2024 · Archived · Updated 2026-12-08
+Role: Learner & Sole Developer
+Subtitle: Responsive TMDB movie discovery and detail web app built with React, React Router, Tailwind CSS, and Flowbite.
+Overview: Built a responsive TMDB movie discovery SPA across 7 solo commits (Apr 16–20, 2024) as an early React learning project, integrating live TMDB v3 feeds, URL-query search, and persisted dark mode.
+Contribution: Learner & Sole Developer | owner | scratch | lead
+  Built the React single-page application solo across 7 commits (Apr 16–20, 2024) to practice component composition, client-side routing, custom data-fetching hooks, and Tailwind CSS dark mode.
+  - Scope: Apr 16–17, 2024 (Base Layout & Routing): Bootstrapped with Create React App and Tailwind CSS, structuring client-side routes for Now Playing, Popular, Top Rated, Upcoming, Detail, and 404 views
+  - Scope: Apr 18, 2024 (Dark Mode): Implemented class-based light/dark theme switching in the header persisted across reloads via browser storage
+  - Scope: Apr 20, 2024 (TMDB API & Search): Built a reusable data-fetching hook for TMDB v3 endpoints, query-parameter search, and a movie detail view with genres, ratings, runtime, budget, revenue, and IMDb links
+Problem: Early React learners often struggle to connect multi-page client routing, external REST APIs, URL query parameters, and responsive dark-mode theming into a cohesive single-page application.
+Impact:
+  - React Fundamentals: 4 TMDB Feeds + Search — Implemented Now Playing, Popular, Top Rated, Upcoming, Search, and Detail routes backed by live TMDB v3 REST endpoints.
+  - Reusable Hook Pattern: Custom Fetch Hook — Extracted TMDB list and search requests into a parameterized data-fetching hook shared across category and search views.
+  - Architectural Stepping Stone: CRA SPA → Full-Stack — Practicing client-side routing, REST consumption, and Tailwind utility theming here preceded later production SPAs and full-stack platforms.
+Key Technical Decisions:
+  - Extracted TMDB list and search requests into a single parameterized data-fetching hook that accepts an endpoint path and optional search query.
+  - Wired the header search form to navigate using URL query parameters and paired it with a collapsible mobile navigation and search drawer.
+  - Synced Tailwind's class-based dark mode toggle with browser storage on mount and state change.
+Tech Stack: React, React Router, Tailwind CSS, Flowbite, TMDB API
+Links: github: https://github.com/marceldavidbaroi/FilmFolio
+
+----------------------------------------------------------------------------
+
+[13] DIU Campus & Windmill OpenGL Scenes · Academic Lab · Computer Graphics · 2023 · B.Sc. CSE · Completed · Updated 2026-12-08
+Role: Undergraduate Student & Sole Author
+Subtitle: Hand-plotted 2D computer graphics scenes depicting Daffodil International University's Knowledge Tower and a dynamic windmill landscape in raw C++ and OpenGL.
+Overview: Modeled Daffodil International University's Knowledge Tower and an animated windmill landscape across 1,646 lines of hand-plotted C++/OpenGL for CSE422 Computer Graphics Lab (A+), manually calculating every vertex, curve, and day/night cycle without engines, video tutorials, or AI codegen.
+Contribution: Sole Author · DIU CSE422 | owner | scratch | lead
+  Designed, plotted, and animated both 2D OpenGL scenes from scratch on graph paper and a 2D orthographic grid—earning an A+ in Computer Graphics Lab without tutorials or AI-assisted plotting.
+  - Scope: Daffodil Knowledge Tower Scene (1,121 lines): Architectural 2D facade of DIU's Knowledge Tower, campus road, animated DIU bus and cars, drifting clouds, and interactive day-to-night color transitions
+  - Scope: Windmill Scenery (525 lines): Multi-layered 2D countryside landscape with detailed windmills, moving clouds, animated vehicles, and keyboard-controlled sun elevation
+  - Scope: Manual Geometry & Animation Loop: Hand-computed polygon coordinates, trigonometric circle segments for wheels and sun, and timed translation updates
+Problem: Rendering recognizable architecture like DIU's Knowledge Tower and animated vehicles using only raw 2D OpenGL primitives requires translating real-world proportions into exact Cartesian coordinates, layered polygons, and continuous frame updates without visual editors or game engines.
+Impact:
+  - Coursework Outcome: A+ (4.00 / 4.00) — Earned top marks in CSE422 Computer Graphics Lab at Daffodil International University, paired with an A in CSE421 Computer Graphics.
+  - Hand-Plotted Geometry: 1,646 Lines C++ — 1,121 lines for the DIU Knowledge Tower cityscape and 525 lines for the Windmill landscape—every polygon vertex and color value authored manually.
+  - First-Principles Craft: Zero AI / Engines — Built directly on raw OpenGL and GLUT primitives using manual graph plotting and trigonometry before modern AI code generation was accessible.
+Key Technical Decisions:
+  - Established a 150-unit 2D orthographic coordinate grid with anchor offsets and scale multipliers, plotting each architectural segment, road lane, bus, and tree by hand on graph paper before encoding.
+  - Isolated dynamic elements inside matrix push/pop translation scopes driven by a periodic timer callback, while binding keyboard arrow keys to sun height and global sky/building color channels.
+  - Implemented 360-degree trigonometric circle approximation loops using cosine and sine offsets around computed center points.
+Tech Stack: C++, OpenGL, GLUT, 2D Geometry, Trigonometry
+Links: github: https://github.com/marceldavidbaroi/OpenGL_Projects
 
 ----------------------------------------------------------------------------
 

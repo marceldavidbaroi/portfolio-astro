@@ -1,0 +1,36 @@
+{
+  "problem": {
+    "statement": "Early React learners often struggle to connect multi-page client routing, external REST APIs, URL query parameters, and responsive dark-mode theming into a cohesive single-page application.",
+    "evidence": "internal-use",
+    "whoHurts": [
+      "Visitors looking to browse trending, top-rated, and upcoming films in a clean responsive layout",
+      "Movie fans checking ratings, genres, runtime, budget, and IMDb references before watching",
+      "Early-stage frontend learners practicing custom hooks, React Router navigation, and Tailwind utility styling"
+    ]
+  },
+  "keyDecisions": [
+    {
+      "challenge": "Avoiding duplicated fetch logic across Now Playing, Popular, Top Rated, Upcoming, and Search views.",
+      "decision": "Extracted TMDB list and search requests into a single parameterized data-fetching hook that accepts an endpoint path and optional search query.",
+      "outcome": "Kept category and search pages concise while sharing one consistent fetch lifecycle."
+    },
+    {
+      "challenge": "Preserving search queries in shareable URLs and keeping navigation responsive across mobile and desktop.",
+      "decision": "Wired the header search form to navigate using URL query parameters and paired it with a collapsible mobile navigation and search drawer.",
+      "outcome": "Enabled bookmarkable search results and responsive filtering without extra global state."
+    },
+    {
+      "challenge": "Persisting light/dark theme preferences across page reloads without a backend.",
+      "decision": "Synced Tailwind's class-based dark mode toggle with browser storage on mount and state change.",
+      "outcome": "Maintained the user's chosen theme across refreshes and route transitions."
+    }
+  ],
+  "securityReliability": [
+    "TMDB API key is injected via environment configuration rather than hardcoded in source files.",
+    "Fallback poster imagery is bundled locally so movies without a TMDB poster path still render cleanly.",
+    "Learning-project limitations: no automated test suite, no loading or error boundary states if the TMDB key is missing or a request fails, and the movie detail view lacks a dependency array on its fetch effect."
+  ],
+  "futureRoadmap": [
+    "Archived as an April 2024 React learning milestone; no further feature development planned."
+  ]
+}

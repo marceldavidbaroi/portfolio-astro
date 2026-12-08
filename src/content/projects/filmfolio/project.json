@@ -1,0 +1,79 @@
+{
+  "id": "14",
+  "title": "FilmFolio",
+  "subtitle": "Responsive TMDB movie discovery and detail web app built with React, React Router, Tailwind CSS, and Flowbite.",
+  "description": "Built a responsive TMDB movie discovery SPA across 7 solo commits (Apr 16–20, 2024) as an early React learning project, integrating live TMDB v3 feeds, URL-query search, and persisted dark mode.",
+  "chip": "Learning Project · React SPA",
+  "order": 13,
+  "featured": false,
+  "role": "Learner & Sole Developer",
+  "timeline": "Apr 2024",
+  "lastUpdated": "2026-12-08",
+  "status": "Archived",
+  "classification": "Personal Learning Project",
+  "platformType": "desktop",
+  "ownership": "owned",
+  "contribution": {
+    "mode": "owner",
+    "startedFrom": "scratch",
+    "myShare": "lead",
+    "teamSize": 1,
+    "label": "Learner & Sole Developer",
+    "headline": "Built the React single-page application solo across 7 commits (Apr 16–20, 2024) to practice component composition, client-side routing, custom data-fetching hooks, and Tailwind CSS dark mode.",
+    "scope": [
+      "Apr 16–17, 2024 (Base Layout & Routing): Bootstrapped with Create React App and Tailwind CSS, structuring client-side routes for Now Playing, Popular, Top Rated, Upcoming, Detail, and 404 views",
+      "Apr 18, 2024 (Dark Mode): Implemented class-based light/dark theme switching in the header persisted across reloads via browser storage",
+      "Apr 20, 2024 (TMDB API & Search): Built a reusable data-fetching hook for TMDB v3 endpoints, query-parameter search, and a movie detail view with genres, ratings, runtime, budget, revenue, and IMDb links"
+    ]
+  },
+  "myImpact": [
+    {
+      "label": "React Fundamentals",
+      "value": "4 TMDB Feeds + Search",
+      "detail": "Implemented Now Playing, Popular, Top Rated, Upcoming, Search, and Detail routes backed by live TMDB v3 REST endpoints.",
+      "attribution": "personal"
+    },
+    {
+      "label": "Reusable Hook Pattern",
+      "value": "Custom Fetch Hook",
+      "detail": "Extracted TMDB list and search requests into a parameterized data-fetching hook shared across category and search views.",
+      "attribution": "personal"
+    },
+    {
+      "label": "Architectural Stepping Stone",
+      "value": "CRA SPA → Full-Stack",
+      "detail": "Practicing client-side routing, REST consumption, and Tailwind utility theming here preceded later production SPAs and full-stack platforms.",
+      "attribution": "personal"
+    }
+  ],
+  "product": {
+    "summary": "An early React learning project for browsing movies—allowing visitors to switch between Now Playing, Popular, Top Rated, and Upcoming feeds, search titles by keyword, inspect full movie metadata, and toggle dark mode.",
+    "tagline": "An April 2024 React and Tailwind CSS learning project that solidified client-side routing, REST API integration, and dark-mode theming."
+  },
+  "stack": [
+    "React",
+    "React Router",
+    "Tailwind CSS",
+    "Flowbite",
+    "TMDB API"
+  ],
+  "techStack": {
+    "frontend": [
+      "React 18",
+      "React Router 6",
+      "Tailwind CSS 3",
+      "Flowbite",
+      "Create React App"
+    ],
+    "backend": [
+      "TMDB v3 REST API"
+    ],
+    "database": [],
+    "devops": [],
+    "mobile_hardware": []
+  },
+  "links": {
+    "github": "https://github.com/marceldavidbaroi/FilmFolio"
+  },
+  "images": []
+}
