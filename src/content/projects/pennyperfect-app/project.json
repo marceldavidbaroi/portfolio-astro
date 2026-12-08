@@ -1,0 +1,62 @@
+{
+  "id": "pennyperfect-app",
+  "title": "PennyPerfect Mobile (Flutter)",
+  "lastUpdated": "2026-12-08",
+  "subtitle": "Cross-platform Flutter accounting client for multi-tenant transactions, financial statements, tax codes, branch settings, and PDF voucher reporting.",
+  "description": "Built the complete PennyPerfect accounting domain in Flutter across 27 of 29 repository commits on an existing starter template, delivering multi-tenant ledger tracking, financial statements, tax configuration, and printable PDF reports.",
+  "chip": "Mobile Accounting App",
+  "order": 6,
+  "featured": false,
+  "platformType": "mobile",
+  "role": "Lead Mobile Engineer · Proficient Information Systems",
+  "timeline": "Jan 2026 — Mar 2026",
+  "status": "Completed",
+  "classification": "🔒 Proprietary Enterprise IP",
+  "ownership": "contributed",
+  "contribution": {
+    "mode": "contributor",
+    "startedFrom": "existing",
+    "myShare": "lead",
+    "team": "Proficient Information Systems",
+    "label": "Lead Mobile Engineer · PennyPerfect Domain",
+    "headline": "Delivered 100% of the PennyPerfect accounting, reporting, tax, and branch-settings features (27 of 29 commits) on top of an initial 2-commit Flutter starter template.",
+    "scope": [
+      "Multi-Tenant Navigation & Auth: Persistent session storage, company switcher drawer, registration and email verification flows, and hub-based navigation",
+      "Transactions & Chart of Accounts: Branch-scoped account statements, general ledger drill-downs, transaction previews, and paginated account charts",
+      "Financial Statements & Reports: Fiscal-year Balance Sheet, Income Statement, daily/monthly reports, and client-side PDF generation for vouchers and statements",
+      "Tax & Organization Settings: Sales tax code management, default branch preferences, cooperatives, agents, off-days, and user profile controls"
+    ]
+  },
+  "improvements": [
+    {
+      "area": "Multi-tenant accounting domain on Flutter starter template",
+      "before": "2-commit starter shell with basic login screen, static configuration, and placeholder home view",
+      "after": "Full cross-platform accounting client with 7 integrated feature domains, tenant-scoped HTTP headers, and printable PDF reports",
+      "how": "Authored 27 commits (+20,017 / -3,743 lines) implementing tenant-aware API networking, reactive state controllers, financial views, and PDF voucher rendering",
+      "measure": {
+        "metric": "Repository delivery share",
+        "from": "2 starter-kit commits",
+        "to": "27 feature commits (93.1%)",
+        "proof": "measured"
+      },
+      "attribution": "personal"
+    }
+  ],
+  "product": {
+    "summary": "Cross-platform Flutter client for Proficient Information Systems' Supercards PennyPerfect accounting suite, enabling multi-tenant companies to manage chart of accounts, daily transactions, balance sheets, income statements, sales tax codes, branch settings, and printable PDF vouchers from mobile and desktop devices."
+  },
+  "stack": [
+    "Flutter",
+    "Dart",
+    "GetX",
+    "REST API",
+    "PDF Generation"
+  ],
+  "techStack": {
+    "frontend": ["Flutter (Dart 3.8)", "GetX State & Routing", "Material 3 Theme"],
+    "mobile_hardware": ["Android", "iOS", "macOS", "Web", "Windows", "Linux"],
+    "backend": ["Supercards Multi-Tenant REST API"],
+    "database": ["GetStorage Local Session Persistence"],
+    "devops": ["Flutter Lints", "Client-Side PDF & Printing Pipeline"]
+  }
+}

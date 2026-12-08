@@ -1,0 +1,83 @@
+{
+  "id": "ecom-inventory",
+  "title": "Warehouse & Order Inventory Suite",
+  "lastUpdated": "2026-12-08",
+  "subtitle": "Cross-platform web and Android inventory, order, BIN, and BLE thermal-receipt invoicing suite.",
+  "description": "Architected and led frontend and Android delivery for an ecommerce warehouse and POS suite across 67 of 142 commits, unifying catalog, BIN stock, orders, returns, and Bluetooth thermal receipt printing.",
+  "chip": "Inventory & POS App",
+  "order": 7,
+  "featured": false,
+  "platformType": "desktop",
+  "role": "Lead Frontend Engineer · Proficient Information Systems",
+  "timeline": "Mar 2026 — May 2026",
+  "status": "Completed",
+  "classification": "🔒 Proprietary Enterprise IP",
+  "ownership": "contributed",
+  "contribution": {
+    "mode": "contributor",
+    "startedFrom": "scratch",
+    "myShare": "lead",
+    "teamSize": 3,
+    "team": "Proficient Information Systems",
+    "label": "Lead Frontend & Mobile Contributor",
+    "headline": "Bootstrapped the modular Quasar 2 / Capacitor 7 client from scratch and delivered 67 of 142 repository commits (+17,202 net source lines) across 12 feature domains and Android thermal printing.",
+    "scope": [
+      "Core Architecture & Auth: Bootstrapped the modular Vue 3 / Pinia / TypeScript workspace, centralized timeout-guarded API client, and session-backed login flow",
+      "Catalog, Vendors & BIN Stock: Built product management, vendor and product-type modules, image uploaders, CSV import/export routing, and BIN box/quantity workflows",
+      "Orders, Invoices & Returns: Delivered purchase order creation and details, invoice management with skeleton loading and delete confirmations, and item return workflows",
+      "Android & BLE Thermal Printing: Configured Capacitor 7 Android packaging, app icon branding scripts, and Bluetooth Low Energy thermal receipt printing with printer discovery and saved MAC pairing"
+    ]
+  },
+  "improvements": [
+    {
+      "area": "Modular warehouse, POS, and Android thermal-printing client",
+      "before": "Warehouse teams lacked a unified mobile and desktop interface for BIN stock tracking, vendor orders, returns, and on-site receipt printing",
+      "after": "Unified web and Android application spanning 12+ feature domains with Bluetooth thermal receipt printing and resilient API error handling",
+      "how": "Authored 67 commits (+20,945 / -3,743 source lines) establishing the modular architecture, core CRUD/order/return flows, and Capacitor Android thermal-printer integration",
+      "measure": {
+        "metric": "Repository delivery share",
+        "from": "0 commits (greenfield)",
+        "to": "67 of 142 commits (47.2%)",
+        "proof": "measured"
+      },
+      "attribution": "personal"
+    }
+  ],
+  "myImpact": [
+    {
+      "label": "Repository Ownership",
+      "value": "67 / 142 Commits",
+      "detail": "Founding author and lead contributor (+17,202 net source lines) across 12 of 13 application modules on a 3-engineer team.",
+      "attribution": "personal"
+    },
+    {
+      "label": "Hardware Integration",
+      "value": "BLE Thermal Print",
+      "detail": "Added Android Bluetooth printer scanning, remembered MAC pairing, and direct invoice receipt formatting.",
+      "attribution": "personal"
+    },
+    {
+      "label": "Cross-Platform Delivery",
+      "value": "Web + Android APK",
+      "detail": "Configured Capacitor 7 native Android builds, release signing docs, and automated icon generation alongside the web client.",
+      "attribution": "personal"
+    }
+  ],
+  "product": {
+    "summary": "Cross-platform web and Android inventory operations suite enabling warehouse staff and store operators to manage product catalogs, vendors, BIN box allocations, purchase orders, customer invoices, item returns, and Bluetooth thermal receipt printing against an AWS-backed REST API."
+  },
+  "stack": [
+    "Vue 3",
+    "Quasar 2",
+    "TypeScript",
+    "Pinia",
+    "Capacitor"
+  ],
+  "techStack": {
+    "frontend": ["Vue 3.5", "Quasar 2", "Pinia 3", "Vue Router 5", "TypeScript"],
+    "mobile_hardware": ["Capacitor 7", "Android APK", "BLE Thermal Printer"],
+    "backend": ["AWS REST API", "S3 Media Storage"],
+    "database": [],
+    "devops": ["Vite", "ESLint", "Prettier", "Automated Icon Pipeline"]
+  }
+}

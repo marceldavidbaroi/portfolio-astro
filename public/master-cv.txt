@@ -138,7 +138,7 @@ Between 2020 and early 2025 (Q1), provided dedicated academic tutoring and STEM 
 ----------------------------------------------------------------------------
 
 ============================================================================
-PROJECTS & CASE STUDIES (91 TOTAL)
+PROJECTS & CASE STUDIES (93 TOTAL)
 ============================================================================
 
 [01] TradeFlow BD · Enterprise ERP & SaaS · 2025 — Present · Active Production · Updated 2026-12-07
@@ -911,6 +911,30 @@ Tech Stack: Vue 3, Quasar 2, Pinia, Vue Router, TypeScript, Axios
 
 ----------------------------------------------------------------------------
 
+[pennyperfect-app] PennyPerfect Mobile (Flutter) · Mobile Accounting App · Jan 2026 — Mar 2026 · Completed · Updated 2026-12-08
+Role: Lead Mobile Engineer · Proficient Information Systems
+Subtitle: Cross-platform Flutter accounting client for multi-tenant transactions, financial statements, tax codes, branch settings, and PDF voucher reporting.
+Overview: Built the complete PennyPerfect accounting domain in Flutter across 27 of 29 repository commits on an existing starter template, delivering multi-tenant ledger tracking, financial statements, tax configuration, and printable PDF reports.
+Contribution: Lead Mobile Engineer · PennyPerfect Domain | contributor | existing | lead
+  Delivered 100% of the PennyPerfect accounting, reporting, tax, and branch-settings features (27 of 29 commits) on top of an initial 2-commit Flutter starter template.
+  - Scope: Multi-Tenant Navigation & Auth: Persistent session storage, company switcher drawer, registration and email verification flows, and hub-based navigation
+  - Scope: Transactions & Chart of Accounts: Branch-scoped account statements, general ledger drill-downs, transaction previews, and paginated account charts
+  - Scope: Financial Statements & Reports: Fiscal-year Balance Sheet, Income Statement, daily/monthly reports, and client-side PDF generation for vouchers and statements
+  - Scope: Tax & Organization Settings: Sales tax code management, default branch preferences, cooperatives, agents, off-days, and user profile controls
+Problem: Business owners and branch accountants using PennyPerfect on the Supercards web platform needed a dedicated cross-platform mobile and desktop client to review ledgers, approve vouchers, check financial statements, and manage branch preferences without relying on a desktop browser.
+Key Outcomes / Benefit Matrix:
+  - Branch Accountant — Reviewing daily transactions, general ledger entries, and voucher details away from a desk required navigating wide web tables on mobile browsers.: Dedicated mobile transactions hub with branch-scoped filters, transaction previews, and one-tap PDF voucher generation and printing. [Mobile voucher & ledger access: Desktop web browser only -> Native Flutter app with PDF export (designed)]
+  - Multi-Tenant Business Owner — Switching between companies or branches risked mixing financial context or retaining stale user preferences.: Persistent company switcher in the navigation drawer that injects the active tenant header on every API request and loads branch defaults automatically. [Tenant & branch isolation: Manual tab switching -> Header-scoped multi-tenant client (designed)]
+Engineering Improvements:
+  - Multi-tenant accounting domain on Flutter starter template: Full cross-platform accounting client with 7 integrated feature domains, tenant-scoped HTTP headers, and printable PDF reports (Repository delivery share: 2 starter-kit commits -> 27 feature commits (93.1%))
+Key Technical Decisions:
+  - Centralized all authenticated requests in a single tenant-aware HTTP client that reads active token and company callbacks and surfaces non-success responses through a unified warning dialog.
+  - Built client-side PDF document generation and print preview pipelines for reports and debit/credit vouchers instead of waiting on server-rendered PDF endpoints.
+  - Added infinite-scrolling pagination for the chart of accounts and suppressed redundant inline error text on 403 permission responses where the API warning dialog already informs the user.
+Tech Stack: Flutter, Dart, GetX, REST API, PDF Generation
+
+----------------------------------------------------------------------------
+
 [supercards-pennyperfect-transactions] Pennyperfect Transactions · Supercards · Built / Primary Author · 2025 — 2026 · Active Production · Updated 2026-12-08
 Role: Software Engineer · Proficient Information Systems
 Subtitle: Multi-tenant accounting transactions and journal-entry workspace with net/gross tax modes, bulk import/export, and printable previews.
@@ -925,6 +949,34 @@ Contribution: Top Contributor (61 Commits) | contributor | existing | lead
 Engineering Improvements:
   - Tax pricing modes, journal editing, bulk import/export, and ledger error recovery: Net/gross tax pricing support, full journal editing with attachments, Excel/CSV import-export, and automatic ledger clearing on errors
 Tech Stack: Vue 3, Quasar 2, Pinia, Vue Router, TypeScript, Axios
+
+----------------------------------------------------------------------------
+
+[ecom-inventory] Warehouse & Order Inventory Suite · Inventory & POS App · Mar 2026 — May 2026 · Completed · Updated 2026-12-08
+Role: Lead Frontend Engineer · Proficient Information Systems
+Subtitle: Cross-platform web and Android inventory, order, BIN, and BLE thermal-receipt invoicing suite.
+Overview: Architected and led frontend and Android delivery for an ecommerce warehouse and POS suite across 67 of 142 commits, unifying catalog, BIN stock, orders, returns, and Bluetooth thermal receipt printing.
+Contribution: Lead Frontend & Mobile Contributor | contributor | scratch | lead
+  Bootstrapped the modular Quasar 2 / Capacitor 7 client from scratch and delivered 67 of 142 repository commits (+17,202 net source lines) across 12 feature domains and Android thermal printing.
+  - Scope: Core Architecture & Auth: Bootstrapped the modular Vue 3 / Pinia / TypeScript workspace, centralized timeout-guarded API client, and session-backed login flow
+  - Scope: Catalog, Vendors & BIN Stock: Built product management, vendor and product-type modules, image uploaders, CSV import/export routing, and BIN box/quantity workflows
+  - Scope: Orders, Invoices & Returns: Delivered purchase order creation and details, invoice management with skeleton loading and delete confirmations, and item return workflows
+  - Scope: Android & BLE Thermal Printing: Configured Capacitor 7 Android packaging, app icon branding scripts, and Bluetooth Low Energy thermal receipt printing with printer discovery and saved MAC pairing
+Problem: Warehouse operators and store staff needed a single desktop and Android tool to look up SKUs and BIN boxes, receive vendor orders, process customer invoices and returns, and print receipts on portable Bluetooth thermal printers without juggling disconnected spreadsheets.
+Key Outcomes / Benefit Matrix:
+  - Warehouse & BIN Operator — Locating items across storage boxes and updating quantities during intake or returns required manual tracking.: Unified BIN management, SKU/BIN search, box previews, and automatic quantity recalculation across orders and returns. [Stock & BIN workflow coverage: Fragmented manual lookups -> Single SKU, BIN, and return workflow (designed)]
+  - Dispatch & Billing Staff — Printing customer invoices on the warehouse floor required exporting to a desktop printer.: One-tap Bluetooth thermal receipt printing from Android devices with automatic printer discovery and saved device pairing. [On-floor receipt printing: Desktop browser only -> Android BLE thermal printing (designed)]
+Engineering Improvements:
+  - Modular warehouse, POS, and Android thermal-printing client: Unified web and Android application spanning 12+ feature domains with Bluetooth thermal receipt printing and resilient API error handling (Repository delivery share: 0 commits (greenfield) -> 67 of 142 commits (47.2%))
+Impact:
+  - Repository Ownership: 67 / 142 Commits — Founding author and lead contributor (+17,202 net source lines) across 12 of 13 application modules on a 3-engineer team.
+  - Hardware Integration: BLE Thermal Print — Added Android Bluetooth printer scanning, remembered MAC pairing, and direct invoice receipt formatting.
+  - Cross-Platform Delivery: Web + Android APK — Configured Capacitor 7 native Android builds, release signing docs, and automated icon generation alongside the web client.
+Key Technical Decisions:
+  - Structured the application into self-contained feature modules (routes, stores, services, types) inside a Quasar 2 workspace wrapped with Capacitor 7 for Android.
+  - Built a dedicated thermal printing service that scans nearby Bluetooth printers with a bounded timeout, remembers the last paired printer address locally, and formats invoice line items for receipt widths.
+  - Centralized all backend calls in a shared HTTP client enforcing a 15-second request timeout, abort-signal propagation, and a 1.8-second duplicate-toast suppression window.
+Tech Stack: Vue 3, Quasar 2, TypeScript, Pinia, Capacitor
 
 ----------------------------------------------------------------------------
 

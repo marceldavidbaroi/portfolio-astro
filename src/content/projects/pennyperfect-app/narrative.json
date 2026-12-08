@@ -1,0 +1,60 @@
+{
+  "problem": {
+    "statement": "Business owners and branch accountants using PennyPerfect on the Supercards web platform needed a dedicated cross-platform mobile and desktop client to review ledgers, approve vouchers, check financial statements, and manage branch preferences without relying on a desktop browser.",
+    "evidence": "observed",
+    "whoHurts": ["Business owners", "Branch accountants", "Finance administrators"]
+  },
+  "benefitMatrix": [
+    {
+      "persona": "Branch Accountant",
+      "pain": "Reviewing daily transactions, general ledger entries, and voucher details away from a desk required navigating wide web tables on mobile browsers.",
+      "before": "Desktop web views on small screens with no native PDF voucher preview or mobile-friendly filters.",
+      "after": "Dedicated mobile transactions hub with branch-scoped filters, transaction previews, and one-tap PDF voucher generation and printing.",
+      "measure": {
+        "metric": "Mobile voucher & ledger access",
+        "from": "Desktop web browser only",
+        "to": "Native Flutter app with PDF export",
+        "proof": "designed"
+      },
+      "attribution": "personal",
+      "feature": ["Transactions & Chart of Accounts", "Financial Statements & Reports"]
+    },
+    {
+      "persona": "Multi-Tenant Business Owner",
+      "pain": "Switching between companies or branches risked mixing financial context or retaining stale user preferences.",
+      "before": "Manual re-navigation across separate web tabs to check each company's statements and settings.",
+      "after": "Persistent company switcher in the navigation drawer that injects the active tenant header on every API request and loads branch defaults automatically.",
+      "measure": {
+        "metric": "Tenant & branch isolation",
+        "from": "Manual tab switching",
+        "to": "Header-scoped multi-tenant client",
+        "proof": "designed"
+      },
+      "attribution": "personal",
+      "feature": ["Multi-Tenant Navigation & Auth", "Tax & Organization Settings"]
+    }
+  ],
+  "keyDecisions": [
+    {
+      "challenge": "Every accounting request had to carry both the user's bearer token and the currently selected company ID without duplicating header logic across seven feature modules.",
+      "decision": "Centralized all authenticated requests in a single tenant-aware HTTP client that reads active token and company callbacks and surfaces non-success responses through a unified warning dialog.",
+      "outcome": "Switching companies in the drawer immediately scopes subsequent ledger, statement, report, and settings requests to the selected tenant."
+    },
+    {
+      "challenge": "Financial statements and daily debit/credit vouchers needed to be shareable and printable directly from mobile devices.",
+      "decision": "Built client-side PDF document generation and print preview pipelines for reports and debit/credit vouchers instead of waiting on server-rendered PDF endpoints.",
+      "outcome": "Users can preview, print, and export formatted financial reports and vouchers directly from the app."
+    },
+    {
+      "challenge": "Large charts of accounts and permission-restricted views could overwhelm mobile layouts or show misleading error banners to non-admin staff.",
+      "decision": "Added infinite-scrolling pagination for the chart of accounts and suppressed redundant inline error text on 403 permission responses where the API warning dialog already informs the user.",
+      "outcome": "Smooth scrolling across large account trees and cleaner empty-state handling for role-restricted accounts."
+    }
+  ],
+  "securityReliability": [
+    "Every accounting API call attaches both the bearer token and the active tenant identifier header automatically.",
+    "Persisted sessions survive app restarts and clear cleanly on logout, returning the user directly to the login screen.",
+    "Non-2xx API responses trigger a centralized warning dialog while permission-restricted views avoid noisy error state leaks.",
+    "User branch preferences load automatically on navigation entry so reports and transactions default to the user's assigned branch."
+  ]
+}

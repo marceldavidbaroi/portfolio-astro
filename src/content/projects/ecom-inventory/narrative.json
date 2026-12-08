@@ -1,0 +1,60 @@
+{
+  "problem": {
+    "statement": "Warehouse operators and store staff needed a single desktop and Android tool to look up SKUs and BIN boxes, receive vendor orders, process customer invoices and returns, and print receipts on portable Bluetooth thermal printers without juggling disconnected spreadsheets.",
+    "evidence": "observed",
+    "whoHurts": ["Warehouse operators", "Inventory managers", "Dispatch & billing staff"]
+  },
+  "benefitMatrix": [
+    {
+      "persona": "Warehouse & BIN Operator",
+      "pain": "Locating items across storage boxes and updating quantities during intake or returns required manual tracking.",
+      "before": "Disconnected SKU lookups and manual box quantity adjustments.",
+      "after": "Unified BIN management, SKU/BIN search, box previews, and automatic quantity recalculation across orders and returns.",
+      "measure": {
+        "metric": "Stock & BIN workflow coverage",
+        "from": "Fragmented manual lookups",
+        "to": "Single SKU, BIN, and return workflow",
+        "proof": "designed"
+      },
+      "attribution": "personal",
+      "feature": ["Catalog, Vendors & BIN Stock", "Orders, Invoices & Returns"]
+    },
+    {
+      "persona": "Dispatch & Billing Staff",
+      "pain": "Printing customer invoices on the warehouse floor required exporting to a desktop printer.",
+      "before": "Desktop-only browser printing with no portable receipt support.",
+      "after": "One-tap Bluetooth thermal receipt printing from Android devices with automatic printer discovery and saved device pairing.",
+      "measure": {
+        "metric": "On-floor receipt printing",
+        "from": "Desktop browser only",
+        "to": "Android BLE thermal printing",
+        "proof": "designed"
+      },
+      "attribution": "personal",
+      "feature": ["Android & BLE Thermal Printing", "Orders, Invoices & Returns"]
+    }
+  ],
+  "keyDecisions": [
+    {
+      "challenge": "Shipping both a responsive web dashboard and an Android warehouse app without maintaining two separate codebases.",
+      "decision": "Structured the application into self-contained feature modules (routes, stores, services, types) inside a Quasar 2 workspace wrapped with Capacitor 7 for Android.",
+      "outcome": "Web and Android builds share 100% of business logic while isolating native capabilities like Bluetooth thermal printing behind platform checks."
+    },
+    {
+      "challenge": "Warehouse staff needed reliable Bluetooth thermal printing without re-entering printer MAC addresses on every invoice.",
+      "decision": "Built a dedicated thermal printing service that scans nearby Bluetooth printers with a bounded timeout, remembers the last paired printer address locally, and formats invoice line items for receipt widths.",
+      "outcome": "Operators pair a printer once and print subsequent invoices in a single tap from the invoice preview."
+    },
+    {
+      "challenge": "Unreliable warehouse Wi-Fi could cause hanging requests or flood the screen with duplicate error notifications.",
+      "decision": "Centralized all backend calls in a shared HTTP client enforcing a 15-second request timeout, abort-signal propagation, and a 1.8-second duplicate-toast suppression window.",
+      "outcome": "Network drops fail predictably with a single clear notification instead of locking UI state or spamming alerts."
+    }
+  ],
+  "securityReliability": [
+    "All authenticated requests run through a centralized HTTP client with 15-second timeouts, abort support, and deduplicated error notifications.",
+    "Destructive actions across invoices, returns, products, and storage boxes are guarded by explicit confirmation dialogs.",
+    "Native Android hardware calls (Bluetooth thermal printing and status bar styling) are isolated behind native-platform guards so web builds remain unaffected.",
+    "Environment configuration enforces explicit API base URL validation at startup and supports automated syncing across companion web tooling."
+  ]
+}

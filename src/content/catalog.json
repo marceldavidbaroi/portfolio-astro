@@ -1377,6 +1377,18 @@
           ]
         }
       ]
+    },
+    {
+      "slug": "pennyperfect-app",
+      "featured": false,
+      "showInWorkGrid": true,
+      "children": []
+    },
+    {
+      "slug": "ecom-inventory",
+      "featured": false,
+      "showInWorkGrid": true,
+      "children": []
     }
   ]
 }
