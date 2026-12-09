@@ -266,18 +266,24 @@ function loadCatalogCvRules() {
       order: top.cv?.order ?? seq++,
       parentSlug: null,
     });
-    const groups = Array.isArray(top.children) ? top.children : [];
-    for (const grp of groups) {
-      const items = Array.isArray(grp.items) ? grp.items : [];
-      for (const item of items) {
-        if (item.inline) continue;
-        rules.set(item.slug, {
-          mode: item.cv?.mode ?? 'rollup',
-          order: item.cv?.order ?? seq++,
-          parentSlug: top.slug,
-        });
+    const walkChildren = (node) => {
+      const groups = Array.isArray(node.children) ? node.children : [];
+      for (const grp of groups) {
+        const items = Array.isArray(grp.items) ? grp.items : [];
+        for (const item of items) {
+          if (item.inline) continue;
+          if (!rules.has(item.slug)) {
+            rules.set(item.slug, {
+              mode: item.cv?.mode ?? 'rollup',
+              order: item.cv?.order ?? seq++,
+              parentSlug: top.slug,
+            });
+          }
+          walkChildren(item);
+        }
       }
-    }
+    };
+    walkChildren(top);
   }
   return rules;
 }
@@ -306,19 +312,26 @@ function formatProjects() {
       slug: p.slug,
       ...base,
       ...narrative,
-      _cvMode: rule?.mode ?? 'primary',
+      _cvMode: rule?.mode ?? 'exclude',
       _cvOrder: rule?.order ?? base.order ?? 999,
       _parentSlug: rule?.parentSlug ?? null,
     };
   });
 
-  // Roll up myImpact from 'rollup' modules into their parent suite
+  // Roll up myImpact from 'rollup' modules/submodules into their root suite (deduplicated)
   const bySlug = new Map(rawProjects.map((p) => [p.slug, p]));
   for (const p of rawProjects) {
     if (p._cvMode === 'rollup' && p._parentSlug) {
       const parent = bySlug.get(p._parentSlug);
       if (parent && Array.isArray(p.myImpact) && p.myImpact.length) {
-        parent.myImpact = [...(parent.myImpact || []), ...p.myImpact];
+        const merged = [...(parent.myImpact || []), ...p.myImpact];
+        const seen = new Set();
+        parent.myImpact = merged.filter((item) => {
+          const key = typeof item === 'string' ? item : JSON.stringify(item);
+          if (seen.has(key)) return false;
+          seen.add(key);
+          return true;
+        });
       }
     }
   }
@@ -334,9 +347,11 @@ function formatProjects() {
     return lines.join('\n');
   }
 
-  for (const p of projects) {
+  for (let idx = 0; idx < projects.length; idx++) {
+    const p = projects[idx];
+    const num = String(idx + 1).padStart(2, '0');
     const headerParts = [
-      `[${p.id ?? p.slug}] ${p.title}`,
+      `[${num}] ${p.title}`,
       p.chip,
       p.timeline,
       p.status,

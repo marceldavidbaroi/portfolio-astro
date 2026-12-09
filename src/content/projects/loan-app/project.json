@@ -56,10 +56,25 @@
     "Capacitor"
   ],
   "techStack": {
-    "frontend": ["Vue 3.5", "Quasar 2", "Pinia 3", "TypeScript", "Axios"],
-    "mobile_hardware": ["Capacitor 8", "Android Status Bar"],
-    "backend": ["Shared Multi-Tenant REST API"],
+    "frontend": [
+      "Vue 3.5",
+      "Quasar 2",
+      "Pinia 3",
+      "TypeScript",
+      "Axios"
+    ],
+    "mobile_hardware": [
+      "Capacitor 8",
+      "Android Status Bar"
+    ],
+    "backend": [
+      "Shared Multi-Tenant REST API"
+    ],
     "database": [],
-    "devops": ["Vite", "ESLint", "Dual Local/Registry Package Sync"]
+    "devops": [
+      "Vite",
+      "ESLint",
+      "Dual Local/Registry Package Sync"
+    ]
   }
 }

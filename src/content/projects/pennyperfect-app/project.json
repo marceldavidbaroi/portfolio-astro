@@ -53,10 +53,28 @@
     "PDF Generation"
   ],
   "techStack": {
-    "frontend": ["Flutter (Dart 3.8)", "GetX State & Routing", "Material 3 Theme"],
-    "mobile_hardware": ["Android", "iOS", "macOS", "Web", "Windows", "Linux"],
-    "backend": ["Supercards Multi-Tenant REST API"],
-    "database": ["GetStorage Local Session Persistence"],
-    "devops": ["Flutter Lints", "Client-Side PDF & Printing Pipeline"]
+    "frontend": [
+      "Flutter (Dart 3.8)",
+      "GetX State & Routing",
+      "Material 3 Theme"
+    ],
+    "mobile_hardware": [
+      "Android",
+      "iOS",
+      "macOS",
+      "Web",
+      "Windows",
+      "Linux"
+    ],
+    "backend": [
+      "Supercards Multi-Tenant REST API"
+    ],
+    "database": [
+      "GetStorage Local Session Persistence"
+    ],
+    "devops": [
+      "Flutter Lints",
+      "Client-Side PDF & Printing Pipeline"
+    ]
   }
 }

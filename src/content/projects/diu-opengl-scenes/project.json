@@ -4,7 +4,7 @@
   "subtitle": "Hand-plotted 2D computer graphics scenes depicting Daffodil International University's Knowledge Tower and a dynamic windmill landscape in raw C++ and OpenGL.",
   "description": "Modeled Daffodil International University's Knowledge Tower and an animated windmill landscape across 1,646 lines of hand-plotted C++/OpenGL for CSE422 Computer Graphics Lab (A+), manually calculating every vertex, curve, and day/night cycle without engines, video tutorials, or AI codegen.",
   "chip": "Academic Lab · Computer Graphics",
-  "order": 14,
+  "order": 10,
   "featured": false,
   "role": "Undergraduate Student & Sole Author",
   "timeline": "2023 · B.Sc. CSE",

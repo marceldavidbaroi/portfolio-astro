@@ -4,7 +4,7 @@
   "subtitle": "Responsive TMDB movie discovery and detail web app built with React, React Router, Tailwind CSS, and Flowbite.",
   "description": "Built a responsive TMDB movie discovery SPA across 7 solo commits (Apr 16–20, 2024) as an early React learning project, integrating live TMDB v3 feeds, URL-query search, and persisted dark mode.",
   "chip": "Learning Project · React SPA",
-  "order": 13,
+  "order": 15,
   "featured": false,
   "role": "Learner & Sole Developer",
   "timeline": "Apr 2024",

@@ -4,7 +4,7 @@
   "subtitle": "Early full-stack collaborative camping & trip planner built with Quasar, Vue 3, Firebase, Leaflet, and an experimental FastAPI + Ollama backend.",
   "description": "Built a collaborative outdoor trip planner across 83 solo commits (Jun–Aug 2025) from Release 1.0.0 to an experimental local-LLM backend, using Quasar, Vue 3, Firebase, Leaflet, FastAPI, and PostgreSQL.",
   "chip": "Early Prototype · Trip Planner",
-  "order": 10,
+  "order": 13,
   "featured": false,
   "role": "Creator & Sole Engineer",
   "timeline": "Jun 2025 — Aug 2025",

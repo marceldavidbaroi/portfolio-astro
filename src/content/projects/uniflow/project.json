@@ -4,7 +4,7 @@
   "subtitle": "Real-time university class, study group, session, and assignment platform built on Quasar, Vue 3, Pinia, and Cloud Firestore.",
   "description": "Built a role-based university collaboration platform across 181 solo commits (Mar–Jun 2025) supporting students, teachers, and admins across 8 core workflows using Quasar, Vue 3, Pinia, and Cloud Firestore.",
   "chip": "Early Prototype · Class Management",
-  "order": 11,
+  "order": 12,
   "featured": false,
   "role": "Creator & Sole Engineer",
   "timeline": "Mar 2025 — Jun 2025",

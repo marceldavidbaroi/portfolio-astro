@@ -4,7 +4,7 @@
   "subtitle": "Invite-only personal operating system unifying networked knowledge, goal and task execution, SM-2 study, SQL ER diagramming, and media/asset tracking.",
   "description": "Architected an invite-only personal operating system unifying five domain modules—knowledge, execution, learning, media/assets, and platform core—across 160 Svelte 5 components, 69 SQL migrations, keyset-paginated queries, and strict PostgreSQL Row-Level Security.",
   "chip": "Personal OS & Workbench",
-  "order": 8,
+  "order": 4,
   "featured": false,
   "role": "Creator & Sole Engineer",
   "timeline": "2026 — Present",

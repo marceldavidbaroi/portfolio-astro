@@ -15,9 +15,9 @@ Product-minded full stack engineer with a 3.91/4.00 B.Sc. in Computer Science & 
 TECHNICAL SKILLS
 ============================================================================
 
-- Frontend: Vue 3, Quasar Framework, TypeScript, JavaScript (ES6+), Pinia, TanStack Query, Next.js, Tailwind CSS, HTML5/CSS3
+- Frontend: Vue 3, Quasar Framework, TypeScript, JavaScript (ES6+), Pinia, TanStack Query, Next.js, React, Tailwind CSS, HTML5/CSS3
 - Mobile: Flutter (frontend), Capacitor, Android builds, Google ML Kit
-- Backend & APIs: TypeScript, Node.js, NestJS, PHP, Laravel, REST API design
+- Backend & APIs: TypeScript, Node.js, NestJS, Spring Boot (microservices), PHP, Laravel, REST API design
 - Databases: PostgreSQL / Supabase (schema design, RLS, PL/pgSQL RPCs), MySQL, MongoDB, TypeORM
 - Testing & CI/CD: PHPUnit / Laravel test cases, Vitest, Jest / integration tests, GitHub Actions, Vercel, Cloudflare Pages, Sentry
 - Tooling & Infrastructure: Git, Docker / Docker Compose, Vite, pnpm / npm private registries, Modular SemVer packages, Linux
@@ -138,7 +138,7 @@ Between 2020 and early 2025 (Q1), provided dedicated academic tutoring and STEM 
 ----------------------------------------------------------------------------
 
 ============================================================================
-PROJECTS & CASE STUDIES (113 TOTAL)
+PROJECTS & CASE STUDIES (15 TOTAL)
 ============================================================================
 
 [01] TradeFlow BD · Enterprise ERP & SaaS · 2025 — Present · Active Production · Updated 2026-12-08
@@ -171,517 +171,7 @@ Tech Stack: Vue 3.5, Quasar 2, TypeScript, Pinia, TanStack Query, Supabase, Post
 
 ----------------------------------------------------------------------------
 
-[auth-scopes] Auth & Scopes · Workspace & Collaboration · Updated 2026-12-08
-Subtitle: Routes superadmins, tenant staff, B2B buyers, investors, and proxy members through five isolated login surfaces with pre-load tenant, group, and permission guards.
-Overview: Manages scoped OAuth sign-in, three distinct member identity models, last-workspace restoration, multi-group buyer selection, native mobile app deep-link handoff, and route-level access guards across five login surfaces.
-Tech Stack: Vue 3.5, Quasar 2, TypeScript, Pinia, Supabase, PostgreSQL
-
-----------------------------------------------------------------------------
-
-[commons-flashcards-srs] Flashcards SRS · Spaced Repetition & Schema Study · Updated 2026-12-08
-Subtitle: SM-2 spaced-repetition study engine with custom card-type schemas, reverse card generation, leech auto-suspension, and bulk spreadsheet import.
-Overview: Built an Anki-inspired spaced-repetition system implementing an SM-2 scheduling state machine with exact client and PostgreSQL parity, custom field-schema card types, security-invoker deck statistics views, and bulk CSV/XLSX card import.
-Tech Stack: Svelte 5, SvelteKit 2, TypeScript, SheetJS, Supabase, PostgreSQL
-
-----------------------------------------------------------------------------
-
-[commons-home-dashboard] Home Dashboard · Platform Shell & Core Systems · Updated 2026-12-08
-Subtitle: Profile-persisted modular widget dashboard featuring configurable task reminder boards scoped by due window and nested list.
-Overview: Built a customizable home workspace that persists widget layouts and per-widget settings in the user's PostgreSQL profile, starting with a Task Reminders widget supporting week/month bounds, overdue toggles, and recursive list pinning.
-Tech Stack: Svelte 5, SvelteKit 2, TypeScript, Supabase, PostgreSQL
-
-----------------------------------------------------------------------------
-
-[commons-music-player] Music Player · Media Libraries & Personal Assets · Updated 2026-12-08
-Subtitle: YouTube-backed personal music catalog with multi-facet array filtering, anti-repeat weighted shuffle, and persistent cross-route playback.
-Overview: Built a persistent YouTube music player and catalog featuring PostgreSQL array-overlap filtering across language, genre, version, and vibe, a 12-hour anti-repeat weighted shuffle RPC with automatic cooldown fallback, and bulk spreadsheet import.
-Tech Stack: Svelte 5, SvelteKit 2, TypeScript, SheetJS, Supabase, PostgreSQL
-
-----------------------------------------------------------------------------
-
-[commons-tasks-lists] Tasks & Lists · Tasks & Goal Execution · Updated 2026-12-08
-Subtitle: Nested task lists with multi-mode keyset pagination, calendar scheduling, live task-chip backlinks, and bundle trash recovery.
-Overview: Built a hierarchical task manager supporting nested lists, trigger-maintained active task counts, four indexed sort modes (manual, priority, due date, created), inline task-reference chips with backlinks, and reason-aware list bundle restore.
-Tech Stack: Svelte 5, SvelteKit 2, TypeScript, TipTap, Supabase, PostgreSQL
-
-----------------------------------------------------------------------------
-
-[commons-wiki-graph] Wiki & Graph · Knowledge & Note-Taking · Updated 2026-12-08
-Subtitle: Multi-tabbed rich-text knowledge base with [[wiki-link]] autocomplete, database-synced backlinks, and an interactive force-directed graph.
-Overview: Built a networked knowledge workspace combining a recursive folder tree, multi-tab TipTap editor, and force-directed link graph—automatically extracting [[wiki-link]] edges in PostgreSQL and keeping backlinks consistent across edits, soft-deletes, and restores.
-Tech Stack: Svelte 5, SvelteKit 2, TypeScript, TipTap, Supabase, PostgreSQL
-
-----------------------------------------------------------------------------
-
-[elf-uploader] ELF Uploader · Catalog Scrapers & Uploaders · Updated 2026-12-07
-Subtitle: Validates UK supplier stock spreadsheets and runs update-only price, availability, and pack-size syncs without altering core catalog identities.
-Overview: Lets operations staff drop a UK supplier stock spreadsheet, verify required column headers before execution, and sync GBP prices, stock availability, and minimum order quantities into the UK catalog. Uses update-only matching by normalized barcode or prefix-stripped model code so core product records stay intact and missing items are automatically marked unavailable.
-Tech Stack: Python, Streamlit, OpenPyXL, Supabase, PostgreSQL
-
-----------------------------------------------------------------------------
-
-[koba-catalog-sync] Koba Catalog & Scraper Sync · K-Beauty (Koba) · Updated 2026-12-07
-Subtitle: Automated K-Beauty supplier catalog ingestion, brand and category normalization, and dual-scope product browsing.
-Overview: Synchronizes K-Beauty retail and wholesale supplier catalogs into tenant-scoped catalog tables with automated brand/category extraction, batch upserts, refresh logging, and paginated product browsing.
-Tech Stack: Vue 3.5, Quasar 2, TypeScript, Pinia, Python, Supabase, PostgreSQL
-
-----------------------------------------------------------------------------
-
-[legacy-supercards-loan-setup] Members, Branches & Settings · Loan · Submodule · Updated 2026-12-08
-Subtitle: Borrower onboarding with NID search, branch/cooperative/agent hierarchy, holiday calendars, sales tax, and payment-day configuration.
-Overview: Manages borrower registration and profile validation, cooperative and agent assignments, All Branch filtering, non-collection holiday calendars, delete-protected sales tax codes, and payment-day change requests.
-Tech Stack: Vue 3, Quasar 2, Pinia, Axios
-
-----------------------------------------------------------------------------
-
-[loan-app-entry-loan] Loan Repayments · Collection Entry · Submodule · Completed · Updated 2026-12-08
-Subtitle: Mobile installment repayment entry with balance-capped prefill math, paired regular savings deposits, and last-installment editing.
-Overview: Streamlined field installment collection by computing balance-capped repayment prefills, pairing regular savings deposits on matching dates, and gating edits to the latest installment.
-Tech Stack: Vue 3, Quasar 2, Pinia, Capacitor
-
-----------------------------------------------------------------------------
-
-[proxy-people-access] Proxy Profiles & Portal Access · Proxy Purchase · Updated 2026-12-07
-Subtitle: Manages proxy-purchase customer, supplier, and cargo profiles alongside email-based external portal access.
-Overview: Separates external proxy-purchase counterparties into Customer, Supplier, and Cargo groups with distinct billing, margin, and login rules. Issues scoped portal access to invited customer and supplier members while keeping cargo partners as bills-only freight parties without portal logins.
-Tech Stack: Vue 3.5, Quasar 2, TypeScript, Pinia, TanStack Query, Supabase, PostgreSQL
-
-----------------------------------------------------------------------------
-
-[tenant-members] Tenant Members · People · Updated 2026-12-07
-Subtitle: Manages each company's internal team roster, role assignments, investor-profile links, and active workspace access.
-Overview: Governs company-level user memberships and role-tier guardrails across internal operators and linked capital partners. Maps every member to a base membership tier or custom workspace role, links investor accounts to capital profiles, and protects owner and manager memberships from unauthorized removal.
-Tech Stack: Vue 3.5, Quasar 2, TypeScript, Pinia, TanStack Query, Supabase, PostgreSQL
-
-----------------------------------------------------------------------------
-
-[thrift-shipments] Thrift Shipments & Costing · Thrift Vertical · Updated 2026-12-07
-Subtitle: Weight-apportioned landed unit costing, multi-currency conversion, and retail ceiling pricing for inbound thrift shipments.
-Overview: Manages inbound thrift shipments independently from wholesale procurement, converting origin and cargo costs into local cost currency, apportioning freight by garment weight and operations by unit count, and computing retail prices rounded to psychological 50/90 endings.
-Tech Stack: Vue 3.5, Quasar 2, TypeScript, TanStack Query, Supabase, PostgreSQL
-
-----------------------------------------------------------------------------
-
-[commons-auth-admin] Auth & Admin · Platform Shell & Core Systems · Updated 2026-12-08
-Subtitle: Dual-door Google OAuth authentication with invite-only member whitelist verification and an isolated admin console.
-Overview: Built a dual-surface Google OAuth authentication flow and invite-only whitelist gatekeeper separating member and admin login doors, verifying profile roles and active whitelist membership on callback, and isolating admin member management in a dedicated shell.
-Tech Stack: Svelte 5, SvelteKit 2, TypeScript, Supabase Auth, PostgreSQL
-
-----------------------------------------------------------------------------
-
-[commons-erd-studio] ERD Studio · Spaced Repetition & Schema Study · Updated 2026-12-08
-Subtitle: Interactive entity-relationship diagramming and schema study canvas with SQL DDL parsing, hierarchical groups, and lazy-loaded foreign-key neighbors.
-Overview: Built an interactive database schema studio on Svelte Flow supporting 100+ table schemas via group-scoped lazy loading, single-roundtrip PostgreSQL bundle RPCs, live SQL DDL/shorthand parsing, many-to-many table grouping, and sticky study notes.
-Tech Stack: Svelte 5, SvelteKit 2, TypeScript, Svelte Flow, Supabase, PostgreSQL
-
-----------------------------------------------------------------------------
-
-[commons-goals-milestones] Goals & Milestones · Tasks & Goal Execution · Updated 2026-12-08
-Subtitle: Hierarchical goal execution ledger breaking north-star outcomes into gated milestones, Definition of Done criteria, modules, and time-boxed tasks.
-Overview: Built a four-tier goal planning system linking north-star goals to ordered milestones, Definition of Done checklists, work modules, and 15–240 minute time-boxed tasks—backed by PostgreSQL summary views, composite keyset pagination, and unsaved-changes guards.
-Tech Stack: Svelte 5, SvelteKit 2, TypeScript, TipTap, Supabase, PostgreSQL
-
-----------------------------------------------------------------------------
-
-[commons-movies-series] Movies & Series · Media Libraries & Personal Assets · Updated 2026-12-08
-Subtitle: TMDB-hydrated film and TV series tracker with season/episode progress, multi-facet filtering, and server-aggregated recommendations.
-Overview: Built a movies and TV series library powered by an authenticated Supabase Edge Function proxy for TMDB metadata hydration, GIN/composite-indexed multi-facet filtering, trigger-normalized tags and IMDb/Letterboxd links, and per-season episode progress tracking.
-Tech Stack: Svelte 5, SvelteKit 2, TypeScript, Supabase Edge Functions, Supabase, PostgreSQL
-
-----------------------------------------------------------------------------
-
-[commons-quick-note] Quick Note · Knowledge & Note-Taking · Updated 2026-12-08
-Subtitle: Fast master-detail scratchpad with automatic title extraction, pinned sorting, passcode locking, and trash recovery.
-Overview: Built a low-friction scratchpad with TipTap task-list editing, automatic first-line title and preview extraction, SHA-256 passcode locking, and keyset-paginated active and trashed note feeds backed by PostgreSQL Row-Level Security.
-Tech Stack: Svelte 5, SvelteKit 2, TypeScript, TipTap, Supabase, PostgreSQL
-
-----------------------------------------------------------------------------
-
-[customers] Customers · People · Updated 2026-12-07
-Subtitle: Manages B2B customer groups, storefront member logins, financial billing profiles, and customer cashbook wallets.
-Overview: Unifies wholesale buyer identity, multi-user storefront access, and accounts-receivable tracking under customer group profiles. Links each buyer organization to its own storefront member roster, cashbook wallet, open invoices, and cash locations while keeping group definitions governed at the parent-tenant level.
-Tech Stack: Vue 3.5, Quasar 2, TypeScript, Pinia, TanStack Query, Supabase, PostgreSQL
-
-----------------------------------------------------------------------------
-
-[dashboard-navigation] Dashboard & Navigation · Workspace & Collaboration · Updated 2026-12-07
-Subtitle: Powers the Today's Plan shift board, role-specific home dashboards, and permission-filtered hub navigation across platform, app, and shop scopes.
-Overview: Delivers prioritized daily work queues and parent/child operational runways on the staff home screen alongside a weighted, grant-filtered hub navigation system that enforces tenant hierarchy and module activation rules.
-Tech Stack: Vue 3.5, Quasar 2, TypeScript, Pinia, TanStack Query, Supabase, PostgreSQL
-
-----------------------------------------------------------------------------
-
-[koba-retail-cart-orders] Koba Retail Cart & Orders · K-Beauty (Koba) · Updated 2026-12-07
-Subtitle: Dual-scope K-Beauty cart, custom-price commission checkout, atomic order placement, and fulfillment quantity tracking.
-Overview: Manages tenant- and customer-group-scoped K-Beauty carts, computes delivery, COD, packing, and profit-split charges at checkout, places orders atomically via PostgreSQL RPC, and tracks line-level confirmed and delivered quantities.
-Tech Stack: Vue 3.5, Quasar 2, TypeScript, Pinia, Supabase, PostgreSQL
-
-----------------------------------------------------------------------------
-
-[legacy-supercards-loan-origination] Loans & Final Settlement · Loan · Submodule · Updated 2026-12-08
-Subtitle: Loan origination with pending-loan guards, status-filtered portfolios, printable agreements, and savings-offset final settlement.
-Overview: Manages loan creation with active/pending-loan eligibility checks, completed-loan status filtering, printable external loan forms, and early/final settlement calculating net cash payoff after rebates and applied savings.
-Tech Stack: Vue 3, Quasar 2, Pinia, Axios
-
-----------------------------------------------------------------------------
-
-[loan-app-entry-saving] Savings Deposits · Collection Entry · Submodule · Completed · Updated 2026-12-08
-Subtitle: Mobile member savings deposit and withdrawal entry with regular/term classification, balance-capped withdrawals, and live ledger summaries.
-Overview: Enabled field officers to record regular or term savings deposits and balance-capped withdrawals on mobile by syncing default dates with active loan schedules and enforcing withdrawal limits against net savings.
-Tech Stack: Vue 3, Quasar 2, Pinia, Capacitor
-
-----------------------------------------------------------------------------
-
-[pc-uploader] PC Uploader · Catalog Scrapers & Uploaders · Updated 2026-12-07
-Subtitle: Validates UK supplier Excel catalogs, extracts embedded product images, normalizes naming and pack rules, and upserts full product records into the catalog.
-Overview: Lets operations staff drop a UK wholesale supplier's Excel catalog, verify all 14 required column headers before execution, and run a full catalog upsert. Extracts embedded spreadsheet images to cloud storage, normalizes product names and pack quantities, flags hazardous items, and logs every upload.
-Tech Stack: Python, Streamlit, OpenPyXL, Supabase, PostgreSQL
-
-----------------------------------------------------------------------------
-
-[proxy-customer-portal] Customer Requests & Portal · Proxy Purchase · Updated 2026-12-07
-Subtitle: Self-service portal where proxy-purchase clients submit product link requests, track fulfillment lines, and view packed bundles and bills.
-Overview: Gives external buying clients a dedicated portal to draft product-link purchase requests with store-specific instructions, lock and submit them for operator review, and track every item through fulfillment, packed bundles, and AR invoices.
-Tech Stack: Vue 3.5, Quasar 2, TypeScript, Pinia, TanStack Query, Supabase, PostgreSQL
-
-----------------------------------------------------------------------------
-
-[tenant] Tenants · Multi-Tenancy & Access · Updated 2026-12-07
-Subtitle: Gives every company its own isolated workspace, custom web address, and feature switches on one shared platform.
-Overview: Manages company workspaces across the platform—including parent holding companies and their sister businesses. Each company gets its own isolated inventory and accounting, its own storefront web link or custom domain, and controls to turn on only the features it uses.
-Tech Stack: Vue 3.5, Quasar 2, TypeScript, Pinia, TanStack Query, Supabase, PostgreSQL
-
-----------------------------------------------------------------------------
-
-[thrift-intake] Intake, Boxes & Shelves · Thrift Vertical · Updated 2026-12-07
-Subtitle: Shipment-linked intake boxes, physical shelf locations, and hybrid global/tenant garment taxonomy.
-Overview: Structures inbound thrift intake before garment tagging by linking physical boxes with expected and received weights to shipments, organizing storage shelves by shelf code, and providing a read-only global catalog of garment categories and dress types alongside tenant-customizable entries.
-Tech Stack: Vue 3.5, Quasar 2, TypeScript, TanStack Query, Supabase, PostgreSQL
-
-----------------------------------------------------------------------------
-
-[commons-personal-assets] Personal Assets · Media Libraries & Personal Assets · Updated 2026-12-08
-Subtitle: Personal hardware and asset ledger tracking purchase cost, repair logs, warranty expiration, retirement/resale, and net daily depreciation.
-Overview: Built a personal asset and depreciation tracker that calculates net cost per day across purchase price, repair logs, and resale recovery, with month-safe warranty tracking, retired-status lifecycle handling, and server-aggregated portfolio totals.
-Tech Stack: Svelte 5, SvelteKit 2, TypeScript, Supabase, PostgreSQL
-
-----------------------------------------------------------------------------
-
-[commons-tagging-theming] Tagging & Theming · Platform Shell & Core Systems · Updated 2026-12-08
-Subtitle: Universal categorized tag taxonomy panels and a five-palette theme engine with radial View Transitions.
-Overview: Built a shared tagging and theming layer across The Commons featuring feature-scoped tag categories, resizable management and selector drawers, and five curated color palettes with View Transitions API radial animations and zero-blur CSS tokens.
-Tech Stack: Svelte 5, TypeScript, CSS Custom Properties, View Transitions API, Supabase, PostgreSQL
-
-----------------------------------------------------------------------------
-
-[curia-couriers] Curia / Couriers · People · Updated 2026-12-07
-Subtitle: Manages last-mile courier partners, their operating cashbook accounts, COD remittance balances, and cash locations.
-Overview: Tracks last-mile courier partners (Curia) as financial counterparties inside the People hub. Surfaces each courier's net cashbook balance, open settlement activity, deposit/withdrawal actions, and cash locations so COD remittances and courier fee deductions reconcile cleanly.
-Tech Stack: Vue 3.5, Quasar 2, TypeScript, Pinia, TanStack Query, Supabase, PostgreSQL
-
-----------------------------------------------------------------------------
-
-[feature-catalog] Feature Catalog · Multi-Tenancy & Access · Updated 2026-12-07
-Subtitle: Defines the master list of modules and sub-features available across the platform.
-Overview: Manages the central directory of features—such as Thrift, Wholesale, or Procurement—and the smaller tools nested inside each one. Platform admins can add custom modules or turn features on and off, while built-in core features stay protected from accidental deletion.
-Tech Stack: Vue 3.5, Quasar 2, TypeScript, Pinia, Supabase, PostgreSQL
-
-----------------------------------------------------------------------------
-
-[koba-retail-customers] Koba Customer Analytics · K-Beauty (Koba) · Updated 2026-12-07
-Subtitle: Phone-keyed customer directory, repeat-order frequency classification, and brand/product demand analytics.
-Overview: Aggregates K-Beauty retail order history by customer phone number via PostgreSQL RPCs to surface total spend, repeat-purchase cadence, brand affinity, and top-purchased SKUs for internal staff.
-Tech Stack: Vue 3.5, Quasar 2, TypeScript, Supabase, PostgreSQL
-
-----------------------------------------------------------------------------
-
-[legacy-supercards-loan-collections] Daily Collections & Entry · Loan · Submodule · Updated 2026-12-08
-Subtitle: Daily collection sheets, live summary totals, combined loan + savings entry, and remaining-balance-capped installment prefill.
-Overview: Powers daily field collection sheets with live due/collected/remaining summary bars, debounced member search, status-gated Collect actions, unified loan/savings/transaction tabs, and overdue-aware installment prefill math.
-Tech Stack: Vue 3, Quasar 2, Pinia, Axios
-
-----------------------------------------------------------------------------
-
-[loan-app-entry-transaction] Transaction History & Edits · Collection Entry · Submodule · Completed · Updated 2026-12-08
-Subtitle: Mobile member transaction ledger with deposit/withdrawal totals, time-windowed edit permissions, and disbursement protection.
-Overview: Protected member ledger integrity on mobile by enforcing time-windowed edit permissions, locking disbursed principal and dues rows, and normalizing transaction edits across loan, savings, and fee entries.
-Tech Stack: Vue 3, Quasar 2, Pinia, Capacitor
-
-----------------------------------------------------------------------------
-
-[notifications] Notifications · Workspace & Collaboration · Updated 2026-12-07
-Subtitle: Delivers tenant-scoped in-app inbox alerts, real-time unread badges, tenant-prefixed deep links, and per-user browser push preferences across app and shop scopes.
-Overview: Provides a feature-gated notification pipeline with an 8-item header bell preview, paginated inbox, debounced real-time and focus-stale refreshes, atomic mark-read RPCs, and Firebase web push opt-in preferences.
-Tech Stack: Vue 3.5, Quasar 2, TypeScript, Pinia, Supabase, Firebase Cloud Messaging, PostgreSQL
-
-----------------------------------------------------------------------------
-
-[proxy-order-placement] Cart Prep & Supplier Placement · Proxy Purchase · Updated 2026-12-07
-Subtitle: Routes submitted customer product links through cart preparation, supplier assignment, and split-batch order placement.
-Overview: Coordinates internal operators and external UK suppliers from request intake through checkout. Supports Excel line import, cart-ready staging, same-store bulk order placement, split purchase batches with quantity conservation, and per-batch tracking numbers.
-Tech Stack: Vue 3.5, Quasar 2, TypeScript, Pinia, TanStack Query, Supabase, PostgreSQL
-
-----------------------------------------------------------------------------
-
-[thrift-stock-barcodes] Thrift Stock, Barcodes & Hang-Tags · Thrift Vertical · Updated 2026-12-07
-Subtitle: Sequential barcode pool generation, one-off garment catalog with measurements and holds, and configurable hang-tag printing.
-Overview: Manages the full lifecycle of individual thrift garments from sequential bulk barcode generation and garment registration with inch measurements and fabric stretch, through inline pricing, hold/release reservations, CSV export, and per-shipment marketing hang-tag printing.
-Tech Stack: Vue 3.5, Quasar 2, TypeScript, TanStack Query, JsBarcode, Supabase, PostgreSQL
-
-----------------------------------------------------------------------------
-
-[wts-uploader] WTS Uploader · Catalog Scrapers & Uploaders · Updated 2026-12-07
-Subtitle: Validates UK supplier stock spreadsheets, converts pack counts into sellable units, filters out zero-stock rows, and syncs availability and GBP pricing.
-Overview: Lets operations staff drop a UK wholesale supplier's Excel stock list, verify all six required headers before execution, and sync GBP unit prices, case-based minimum order quantities, and available unit counts into the catalog. Automatically filters out zero-stock rows, cleans product titles, and marks missing items unavailable.
-Tech Stack: Python, Streamlit, OpenPyXL, Supabase, PostgreSQL
-
-----------------------------------------------------------------------------
-
-[cargo-companies] Cargo Companies · People · Updated 2026-12-07
-Subtitle: Manages international freight and cargo partners, freight accounts payable, and landed-cost payment settlements.
-Overview: Tracks freight forwarders and cargo companies as accounts-payable counterparties inside the People hub. Connects each cargo partner to its freight bills and multi-currency AP payouts from the company's cashbook so landed-cost freight charges reconcile cleanly without creating cargo wallets.
-Tech Stack: Vue 3.5, Quasar 2, TypeScript, Pinia, TanStack Query, Supabase, PostgreSQL
-
-----------------------------------------------------------------------------
-
-[comments] Comments · Workspace & Collaboration · Updated 2026-12-07
-Subtitle: Embeds plain-text, tenant-isolated team notes onto any operational record without foreign-key coupling to host domain tables.
-Overview: Provides a reusable polymorphic commenting kernel keyed by tenant, entity type, and text entity ID, with RPC-only writes, chronological partial-indexed reads, and author-only soft deletion.
-Tech Stack: Vue 3.5, Quasar 2, TypeScript, TanStack Query, Supabase, PostgreSQL
-
-----------------------------------------------------------------------------
-
-[freshness-check] Freshness Check · Catalog Scrapers & Uploaders · Updated 2026-12-07
-Subtitle: Tracks every supplier spreadsheet upload and web scrape in an append-only refresh log and surfaces per-vendor currency directly on admin shop cards.
-Overview: Gives operations teams instant visibility into how current each supplier catalog is before orders are taken. Records every spreadsheet upload and web scrape with its filename or source, updated product count, and run duration, then resolves the latest refresh date per vendor onto the storefront management screen.
-Tech Stack: Vue 3.5, Quasar 2, TypeScript, TanStack Query, Python, Supabase, PostgreSQL
-
-----------------------------------------------------------------------------
-
-[koba-commission-settings] Koba Commission & Charge Settings · K-Beauty (Koba) · Updated 2026-12-07
-Subtitle: Per-tenant commission rules, operational fee deductions, extra-profit split ratios, and district delivery rate tables.
-Overview: Configures per-tenant K-Beauty retail economics—COD percentage, flat gateway, packing, and invoice deductions, user/company extra-profit split percentages, and district-mapped delivery charges—used at checkout.
-Tech Stack: Vue 3.5, Quasar 2, TypeScript, Pinia, Supabase, PostgreSQL
-
-----------------------------------------------------------------------------
-
-[legacy-supercards-loan-reporting] Bulk Imports & Financial Reporting · Loan · Submodule · Updated 2026-12-08
-Subtitle: Validated spreadsheet imports with audit logs plus Monthly Summary, Collection Sheet, Account Statement, and LLP reports.
-Overview: Handles bulk CSV/Excel imports for members, transactions, collections, savings, and holidays alongside Monthly Summary, Collection Sheet, Member Account Statement, and Loan Loss Provisioning (LLP) reports with print previews.
-Tech Stack: Vue 3, Quasar 2, Pinia, Axios
-
-----------------------------------------------------------------------------
-
-[loan-app-entry-settlement] Final Settlement & Member Search · Collection Entry · Submodule · Completed · Updated 2026-12-08
-Subtitle: Mobile early loan payoff calculator with rebate, advance, and savings-offset clamping alongside debounced member ID lookup.
-Overview: Enabled one-step early loan closure and borrower switching on mobile by computing live payoff breakdowns with clamped rebate, advance, and savings offsets alongside debounced member ID search.
-Tech Stack: Vue 3, Quasar 2, Pinia, Capacitor
-
-----------------------------------------------------------------------------
-
-[membership-rbac] Membership & Access Control (RBAC) · Multi-Tenancy & Access · Updated 2026-12-07
-Subtitle: Controls who can sign into each company workspace, what role they hold, and which exact actions they can perform.
-Overview: Manages staff memberships, custom role templates, and per-user permission overrides across both internal operations and B2B customer portals. Company admins can allow a sales clerk to create orders while hiding landed costs or blocking payment voids—without creating separate accounts.
-Tech Stack: Vue 3.5, Quasar 2, TypeScript, Pinia, TanStack Query, Supabase, PostgreSQL
-
-----------------------------------------------------------------------------
-
-[money-profiles] Money Profiles · Money & Treasury · Updated 2026-12-07
-Subtitle: Maps every People role to a unified money profile and governs which counterparties receive a cashbook versus bills-only settlement.
-Overview: Serves as the identity bridge between People and Money & Treasury. Uniquely keys every financial party by tenant, party type, and subject ID, auto-provisioning cashbooks only for cashbook-enabled roles while keeping vendors, cargo partners, and delivery recipients cleanly separated.
-Tech Stack: Vue 3.5, Quasar 2, TypeScript, Pinia, TanStack Query, Supabase, PostgreSQL
-
-----------------------------------------------------------------------------
-
-[proxy-uk-parcels-complaints] UK Parcels & Complaint Resolution · Proxy Purchase · Updated 2026-12-07
-Subtitle: Tracks incoming UK courier parcels from batch tracking IDs, verifies good-condition quantities, and resolves missing, damaged, or wrong-item claims.
-Overview: Bridges supplier checkout and international freight by turning batch tracking numbers into receivable UK origin parcels. Verifies good-condition units per purchase batch, logs five discrepancy types with return tracking, and routes refunds or write-offs to Store AP credit notes.
-Tech Stack: Vue 3.5, Quasar 2, TypeScript, Pinia, TanStack Query, Supabase, PostgreSQL
-
-----------------------------------------------------------------------------
-
-[thrift-mobile-warehouse] Mobile Warehouse & Audit App · Thrift Vertical · Updated 2026-12-07
-Subtitle: Capacitor 8 Android warehouse app for ML Kit barcode scanning, camera garment intake, and shelf/box physical stock audits.
-Overview: Extends the Thrift vertical to warehouse floor operators via a Quasar + Capacitor 8 Android app sharing the live Supabase backend. Supports continuous shipment-and-box garment registration with ML Kit barcode scanning and Cloudinary camera uploads, single/continuous barcode lookup, shelf-level physical stock auditing, native Google Sign-In, and English/Bengali localization.
-Tech Stack: Vue 3.5, Quasar 2, Capacitor 8, TypeScript, Pinia, TanStack Query, ML Kit, Cloudinary, Supabase
-
-----------------------------------------------------------------------------
-
-[bills-pays] Bills & Pays · Money & Treasury · Updated 2026-12-07
-Subtitle: Unifies accounts receivable, accounts payable, and multi-bill cash settlements on one auditable money-bill bridge.
-Overview: Manages the full obligation-to-settlement lifecycle across customer invoices, vendor bills, and multi-bill payments. Links every cash receipt or payout to exact bill allocations with frozen issued line items, same-currency payment enforcement, and atomic payment reversals.
-Tech Stack: Vue 3.5, Quasar 2, TypeScript, Pinia, TanStack Query, Supabase, PostgreSQL
-
-----------------------------------------------------------------------------
-
-[docs-operating-manual] Docs & Operating Manual · Workspace & Collaboration · Updated 2026-12-07
-Subtitle: Powers a multi-site markdown knowledge base—uniting the Platform Guide, Operating Manual SOPs, and public/in-app Help—with Mermaid diagrams and interactive VPC charts.
-Overview: Delivers a shared multi-site documentation engine with static markdown registries, auto-generated tables of contents, previous/next pagers, Mermaid flowcharts, Value Proposition Canvas charts, and both public and authenticated help routes.
-Tech Stack: Vue 3.5, Quasar 2, TypeScript, Markdown, Mermaid
-
-----------------------------------------------------------------------------
-
-[global-reference-settings] Global Reference & Settings · Multi-Tenancy & Access · Updated 2026-12-07
-Subtitle: Maintains shared currencies, country markets, payment methods, and units of measure across all companies.
-Overview: Provides one platform-wide set of reference lists—such as currencies (BDT, USD, KRW), sourcing markets, Bangladesh and international payment methods, and measurement units—managed by platform admins and shared read-only with every company workspace.
-Tech Stack: Vue 3.5, Quasar 2, TypeScript, Pinia, TanStack Query, Supabase, PostgreSQL
-
-----------------------------------------------------------------------------
-
-[proxy-cargo-fulfillment] Cargo Flights & Bundle Packing · Proxy Purchase · Updated 2026-12-07
-Subtitle: Groups UK-received items into air-cargo shipments, reconciles BD warehouse arrival, and packs weighed customer delivery bundles.
-Overview: Manages the international freight and Bangladesh warehouse leg of Proxy Purchase. Allocates verified UK units onto cargo flights, records BD arrival and transit losses, and packs arrived stock into weighed customer bundles with strict quantity-conservation and AR-billing guards.
-Tech Stack: Vue 3.5, Quasar 2, TypeScript, Pinia, TanStack Query, Supabase, PostgreSQL
-
-----------------------------------------------------------------------------
-
-[thrift-pos-sales] POS & Sales · Thrift Vertical · Updated 2026-12-07
-Subtitle: Barcode-scan POS checkout, courier COD risk screening, invoice lifecycle tracking, and post-pay returns.
-Overview: Powers in-store POS and online courier COD sales for unique thrift garments. Features atomic barcode-scan invoice creation, unsaved online draft recovery, phone-based customer delivery risk checks, dual payment/delivery status tracking, customer profile auto-upserts, and post-pay returns.
-Tech Stack: Vue 3.5, Quasar 2, TypeScript, TanStack Query, Supabase, PostgreSQL
-
-----------------------------------------------------------------------------
-
-[vendors] Vendors · People · Updated 2026-12-07
-Subtitle: Manages upstream suppliers, sourcing contacts, accounts-payable bills, and multi-currency supplier settlements.
-Overview: Centralizes supplier profiles, sourcing details, and accounts-payable money profiles for procurement operations. Connects vendor records to inbound shipment purchase bills, settlement exchange-rate locking, and company-funded AP payouts without creating unbacked vendor cashbooks.
-Tech Stack: Vue 3.5, Quasar 2, TypeScript, Pinia, TanStack Query, Supabase, PostgreSQL
-
-----------------------------------------------------------------------------
-
-[cashbook] Cashbook · Money & Treasury · Updated 2026-12-07
-Subtitle: Tracks real-money balances across company tills, bank locations, and party accounts with multi-currency FX lots.
-Overview: Manages cashbooks, physical or logical cash locations, and currency bundles for the company, customers, couriers, suppliers, and investors. Records deposits, withdrawals, and point-to-point or cross-currency transfers with server-resolved books exchange rates and an immutable movement ledger.
-Tech Stack: Vue 3.5, Quasar 2, TypeScript, Pinia, TanStack Query, Supabase, PostgreSQL
-
-----------------------------------------------------------------------------
-
-[investor-capital-portal] Investor Capital & Portal · People · Updated 2026-12-07
-Subtitle: Tracks capital partners, deposits and withdrawals, shipment cost-share allocations, and a scoped external investor portal.
-Overview: Pairs internal capital-partner administration with a read-only external Investor Portal. Records investor capital ledger transactions, assigns per-shipment cost-share percentages, calculates realized shipment profit shares, and lets linked investor logins view their portfolio, allocations, and activity without accessing internal operations.
-Tech Stack: Vue 3.5, Quasar 2, TypeScript, Pinia, TanStack Query, Supabase, PostgreSQL
-
-----------------------------------------------------------------------------
-
-[proxy-billing-settlement] Proxy Billing & Profit-Share · Proxy Purchase · Updated 2026-12-07
-Subtitle: Reconciles multi-currency Store AP, Cargo AP, customer AR invoices in BDT with profit-rate markup, and profit-share reporting.
-Overview: Closes the financial loop across Proxy Purchase on the shared money kernel. Tracks Store AP bills and store extras in origin currency, Cargo AP bills per flight, BDT customer AR and cargo bills with profit-rate markup and remainder tracking, AR credit notes, and stale-aware billing/profit snapshots.
-Tech Stack: Vue 3.5, Quasar 2, TypeScript, Pinia, TanStack Query, Supabase, PostgreSQL
-
-----------------------------------------------------------------------------
-
-[thrift-courier-ledger] Courier & Ledger · Thrift Vertical · Updated 2026-12-07
-Subtitle: System and tenant-custom courier providers for online COD orders alongside a read-only thrift accounting ledger.
-Overview: Manages thrift-specific courier providers (read-only system defaults plus custom tenant couriers) for online COD fulfillment, paired with a read-only, date- and type-filterable thrift financial ledger isolated from the wholesale cashbook.
-Tech Stack: Vue 3.5, Quasar 2, TypeScript, TanStack Query, Supabase, PostgreSQL
-
-----------------------------------------------------------------------------
-
-[end-customers] End Customers · People · Updated 2026-12-07
-Subtitle: Manages saved delivery recipient profiles—names, primary and secondary phones, districts, and street addresses—for retail and dropship orders.
-Overview: Maintains reusable end-customer delivery profiles separate from B2B accounts-receivable customer groups. Supports fast search by name, phone, district, or address, parent-tenant filtering across child brands, and one-click phone copy in a read-only detail drawer.
-Tech Stack: Vue 3.5, Quasar 2, TypeScript, Pinia, TanStack Query, Supabase, PostgreSQL
-
-----------------------------------------------------------------------------
-
-[reporting-treasury] Reports & Treasury · Money & Treasury · Updated 2026-12-07
-Subtitle: Reconciles shipment profitability, sales invoices, customer dues, and cash-in across the entire company.
-Overview: Provides executive and finance reporting desks covering shipment-level revenue and profit, the issued invoice book, customer dues and payment history, actual cash-in by method, and monthly owner snapshots.
-Tech Stack: Vue 3.5, Quasar 2, TypeScript, Pinia, TanStack Query, Supabase, PostgreSQL
-
-----------------------------------------------------------------------------
-
-[thrift-reports-settings] Thrift Reports & Settings · Thrift Vertical · Updated 2026-12-07
-Subtitle: Question-driven earnings, COD receivable, and per-shipment P&L reports paired with thrift costing and return defaults.
-Overview: Provides thrift-specific financial visibility and configuration outside the wholesale P&L kernel. Includes a question-driven reports hub (period earnings, open COD receivables, and per-shipment profitability), a live shop-glance strip, tenant-level registration/return defaults, per-unit hand-tag and sticker cost settings, and reference currencies.
-Tech Stack: Vue 3.5, Quasar 2, TypeScript, TanStack Query, Supabase, PostgreSQL
-
-----------------------------------------------------------------------------
-
-[inbound-shipments] Inbound Shipments · Procurement & Stock · Updated 2026-12-07
-Subtitle: Manages import shipments from vendor order manifest and transit tracking to warehouse receiving, outcome splits, and vendor returns.
-Overview: Runs the full inbound procurement lifecycle from ordered manifests and multi-stage transit tracking to warehouse put-away. Enforces exact quantity reconciliation on arrival by splitting ordered lines into sellable stock, damaged goods, missing units, or vendor discounts before posting lots into warehouse bins.
-Tech Stack: Vue 3.5, Quasar 2, TypeScript, Pinia, TanStack Query, Supabase, PostgreSQL
-
-----------------------------------------------------------------------------
-
-[landed-cost-fx] Landed Cost & FX · Procurement & Stock · Updated 2026-12-07
-Subtitle: Derives weighted foreign exchange rates from settled payables and stamps true BDT unit costs across six cost buckets.
-Overview: Calculates defensible BDT unit costs on every imported SKU by pooling capitalizable costs across material, freight, customs, handling, finance, and other buckets. Derives weighted FX rates directly from settled accounts-payable payments, locks cost inputs on issue, and restamps warehouse lots whenever payments or credit notes settle.
-Tech Stack: Vue 3.5, Quasar 2, TypeScript, Pinia, TanStack Query, Supabase, PostgreSQL
-
-----------------------------------------------------------------------------
-
-[global-stock-atp] Global Stock & ATP · Procurement & Stock · Updated 2026-12-07
-Subtitle: Maintains a single parent-owned warehouse inventory pool across hierarchical bins with audited stock movements and zero-overselling availability checks.
-Overview: Unifies warehouse inventory, bin locations, and Available-to-Promise (ATP) stock checks across wholesale and dropship sales channels. Tracks every lot from inbound put-away through bin transfers, grade changes, physical cycle counts, and FIFO bill deductions on one append-only movement ledger.
-Tech Stack: Vue 3.5, Quasar 2, TypeScript, Pinia, TanStack Query, Supabase, PostgreSQL
-
-----------------------------------------------------------------------------
-
-[supercards-card-comments] Card Comments · Supercards · Built / Primary Author · 2026 · Active Production · Updated 2026-12-08
-Role: Software Engineer · Proficient Information Systems
-Subtitle: Polymorphic comment threads with rich text, file attachments, public/private customer notifications, and ownership-gated editing across Supercards.
-Overview: Extended Supercards' polymorphic commenting system across frontend and backend (9 frontend and 2 backend commits) by adding attachment uploads with media previews, email-ticket customer notification controls, chronological sort ordering, and author avatar resolution.
-Contribution: Built / Primary Author | contributor | existing | major
-  Built the legacy foundation and contributed 11 commits across the extracted frontend and backend Card Comments packages—delivering comment attachments, Service Desk customer notification controls, sort ordering, and avatar resolution.
-  - Scope: Added end-to-end comment attachment support: upload, normalization, media serialization, and inline preview/management in comment threads and edit dialogs
-  - Scope: Implemented public/private comment defaults and a Notify Customer toggle for email-origin Service Desk tickets
-  - Scope: Added ascending/descending chronological sort-order support across the comment API and frontend list caching
-  - Scope: Built author avatar URL resolution and fixed comment edit validation in ticket detail views
-Engineering Improvements:
-  - Comment attachments and customer notification controls: Attachment uploads with media-library previews, asc/desc sort ordering, and Notify Customer toggles on public replies
-Tech Stack: Vue 3, Quasar 2, TypeScript, Laravel, MongoDB
-
-----------------------------------------------------------------------------
-
-[tags] Tags · Procurement & Stock · Updated 2026-12-07
-Subtitle: Provides a category-scoped taxonomy for warehouse stock grades, lot condition labels, and operational classifications.
-Overview: Manages structured tag categories and reusable labels scoped by module and domain code. Powers warehouse stock grading, grade-change stock movements, and return disposition workflows from a single database-backed taxonomy with deduplicated client caching.
-Tech Stack: Vue 3.5, Quasar 2, TypeScript, Pinia, Supabase, PostgreSQL
-
-----------------------------------------------------------------------------
-
-[portfolio-astro] Portfolio Astro · Web Architecture & UI · 2026 — Present · Active Production · Updated 2026-12-07
-Role: Sole Author & Architect
-Subtitle: Multi-perspective personal portfolio and structured case-study platform built with static Astro and build-time schema validation.
-Overview: Designed and built a fast static portfolio serving four distinct audience modes (Developer, Educator, Researcher, Stories) and 64+ project case studies from one codebase, using Astro 7, Zod content validation, and automated master-CV export scripts.
-Contribution: Sole Author & Architect | owner | scratch | lead
-  Designed and built the entire site from scratch—from the design tokens and four-mode homepage to the case-study engine and automated CV export.
-  - Scope: Warm paper-and-ink design system with Light/Dark themes and four URL-synced homepage modes
-  - Scope: Unified case-study layout supporting both standalone apps and multi-tier module trees
-  - Scope: Keyboard-first command palette, work category filters, and lazy-loaded Mermaid diagrams
-  - Scope: Automated build scripts to export the plain-text master CV and sync image aspect ratios
-Problem: One static homepage cannot speak clearly to an engineering hiring manager, a graduate research lab, and a STEM teaching coordinator at the same time—and maintaining separate resume text alongside web pages inevitably causes dates, counts, and descriptions to drift.
-Impact:
-  - Site Footprint: 20 Routes · 68 Components — Covers work case studies, career timeline, academic transcripts, ML thesis benchmarks, photo galleries, and civic archive.
-  - Audience Framing: 4 Shareable Modes — URL query modes (?mode=developer, educator, researcher, stories) tailor the hero, palette wash, and visible sections on load.
-  - Content Integrity: 7 Typed Collections — Build-time Zod schemas catch missing fields, broken catalog links, or invalid dates before deployment.
-  - CV Parity: 1-Command Export — Compiles all verified projects, roles, degrees, and research entries into a plain-text master CV automatically.
-Key Technical Decisions:
-  - Built on static Astro 7 with scoped CSS custom properties and small progressive-enhancement scripts, lazy-loading Mermaid only on pages that actually contain diagrams.
-  - Separated project hierarchy into a central catalog file and made sidecar files modular—so standalone builds use only metadata, lean decisions, and markdown prose, while multi-module suites opt into architecture and value-canvas layers.
-  - Wrote build-time Node and Python scripts that compile the master CV directly from the content collections and update image dimensions before build.
-Tech Stack: Astro 7, TypeScript, Zod, CSS Custom Properties, Cloudflare Pages, Wrangler
-Links: liveDemo: https://marceldavidbaroi.pages.dev · github: https://github.com/marceldavidbaroi/portfolio-astro
-
-----------------------------------------------------------------------------
-
-[wholesale] Wholesale · Shop & Order · Updated 2026-12-07
-Subtitle: Composes and issues B2B and walk-in wholesale bills from parent warehouse stock with take, condition, and FIFO fulfillment.
-Overview: Powers in-hand B2B trade and counter sales on top of the shared warehouse and money engines. Supports take (credit), condition (consignment), and walk-in billing, converts storefront catalog orders into issued bills with FIFO lot deduction, and keeps unpaid condition stock separate from recognized sales.
-Tech Stack: Vue 3.5, Quasar 2, TypeScript, Pinia, TanStack Query, Supabase, PostgreSQL
-
-----------------------------------------------------------------------------
-
-[dropship-settlement] Dropship & Settlement · Shop & Order · Updated 2026-12-07
-Subtitle: Coordinates dropshipper ordering, supplier fulfillment, end-customer COD delivery, and courier remittance settlement without mixing COD face into B2B sales.
-Overview: Connects four distinct parties—dropshipper, supplier, end customer, and courier—across one fulfillment and settlement pipeline. Enforces recipient phone verification before stock picking, separates the dropshipper's wholesale bill from the end customer's COD face, and routes net courier remittances into B2B bill settlement and dropshipper profit payouts.
-Tech Stack: Vue 3.5, Quasar 2, TypeScript, Pinia, TanStack Query, Supabase, PostgreSQL
-
-----------------------------------------------------------------------------
-
-[supercards] Supercards · Multi-Tenant SaaS Suite · 2025 — 2026 · Active Production · Updated 2026-12-08
+[02] Supercards · Multi-Tenant SaaS Suite · 2025 — 2026 · Active Production · Updated 2026-12-08
 Role: Senior Software Engineer
 Subtitle: Dual-mode modular SaaS platform orchestrating 180 independently versioned frontend and backend packages with live workspace/registry switching.
 Overview: Core tester, improver, and top root-repository contributor (590 commits) on Supercards' dual-mode 180-package architecture—eliminating MR dependencies so multiple developers ship reusable modules in parallel—while authoring flagship domains across Service Desk, Tasks & Cards, and PennyPerfect accounting.
@@ -716,114 +206,7 @@ Tech Stack: Vue 3, Quasar 2, TypeScript, Vite, Laravel, MySQL, MongoDB, Capacito
 
 ----------------------------------------------------------------------------
 
-[supercards-card-editor] Card Editor · Supercards · Built / Primary Author · 2026 · Active Production · Updated 2026-12-08
-Role: Software Engineer · Proficient Information Systems
-Subtitle: Split-pane card editor and preview shell embedding task details, configurable sections, and floating-window handoff.
-Overview: Enabled inline task inspection and editing inside Supercards task lists by building a split-pane card editor shell with configurable detail sections, floating-window handoff, and host-forwarded lifecycle events.
-Contribution: Built / Primary Author | owner | scratch | lead
-  Created the Card Editor package from scratch (4 original author commits) to provide a split-pane card preview and editing shell for Supercards task lists.
-  - Scope: Built the split-pane preview shell with header controls to close the side pane or pop the card out into a floating window
-  - Scope: Embedded the full card-details experience with sensible default visibility for child cards, assignees, tags, custom fields, dates, attachments, estimated hours, and owner/watcher captions
-  - Scope: Forwarded card lifecycle events (edit, delete, duplicate, back-to-parent, and loaded card state) and bridged card-form dialog context from the host
-  - Scope: Resolved TypeScript declaration build issues and added creator/owner detail display support
-Tech Stack: Vue 3, Quasar 2, TypeScript, Vite
-
-----------------------------------------------------------------------------
-
-[product-catalog] Product Catalog · Shop & Order · Updated 2026-12-07
-Subtitle: Maintains a parent-scoped master SKU, brand, and category catalog shared across wholesale, procurement, and storefront channels.
-Overview: Centralizes master product records, barcodes, brand and category taxonomies, package weights, and currency-paired reference pricing at the parent company level. Supports cursor-paginated catalog search, bulk CSV/Excel sheet imports, and shared visibility across child brands and sales desks without duplicating SKUs or mixing catalog metadata with live warehouse stock.
-Tech Stack: Vue 3.5, Quasar 2, TypeScript, Pinia, TanStack Query, Supabase, PostgreSQL
-
-----------------------------------------------------------------------------
-
-[supercards-card-preview] Card Preview · Supercards · Built / Primary Author · 2026 · Active Production · Updated 2026-12-08
-Role: Software Engineer · Proficient Information Systems
-Subtitle: Domain-agnostic preview pane shell with a sticky action header, close control, and scrollable body for embedded detail views.
-Overview: Eliminated duplicate side-pane chrome across Supercards workspaces by building a reusable preview shell package with a sticky right-aligned action header, optional header toggle, and flex-safe scrollable body.
-Contribution: Built / Primary Author | owner | scratch | lead
-  Created the Card Preview package from scratch (5 original author commits) to standardize side-pane preview chrome across Card Editor, Cards Tree View, and Service Desk.
-  - Scope: Built the reusable preview shell with a sticky right-aligned toolbar grouping host actions beside an accessible close button
-  - Scope: Designed a flex-column scrollable body container so nested task and ticket detail views scroll cleanly without layout clipping
-  - Scope: Added an optional header visibility toggle to support Service Desk SLA and embedded inbox layouts
-  - Scope: Fixed Service Desk preview scroll and stylesheet bundling behavior for consistent production rendering
-Tech Stack: Vue 3, Quasar 2, TypeScript, Vite
-
-----------------------------------------------------------------------------
-
-[product-based-costing] Product-Based Costing (PBC) · Shop & Order · Updated 2026-12-07
-Subtitle: Quotes and costs pre-order catalog SKUs before inventory arrives, handing confirmed demand to procurement and tracking shortfalls in a backlog.
-Overview: Builds pre-order costing files linked directly to master catalog SKUs with multi-currency FX rates, package-weight cargo math, and configurable offer formulas. Locks confirmed demand onto the procurement desk without creating sellable warehouse stock until inbound shipments arrive, and captures unfulfilled shortfalls into a reusable backlog.
-Tech Stack: Vue 3.5, Quasar 2, TypeScript, Pinia, TanStack Query, Supabase, PostgreSQL
-
-----------------------------------------------------------------------------
-
-[supercards-cards-tree-view] Cards Tree View · Supercards · Built / Primary Author · 2026 · Active Production · Updated 2026-12-08
-Role: Software Engineer · Proficient Information Systems
-Subtitle: Hierarchical task tree workspace with paginated root/child expansion, tag-filtered subtree hydration, and split-pane card editing.
-Overview: Transformed Supercards' hierarchical task tree across 28 commits by integrating split-pane card editing, on-demand child pagination, tag-filtered subtree hydration with muted non-match rows, and stable filter preference persistence.
-Contribution: Built / Primary Author | contributor | existing | major
-  Contributed 28 commits to Cards Tree View—delivering split-pane card editing, paginated child expansion, tag-filtered subtree hydration, skeleton loading, and filter-preference stability.
-  - Scope: Integrated the split-pane card editor alongside the hierarchical tree so users inspect and edit tasks without losing tree context
-  - Scope: Implemented on-demand pagination for child nodes on tree expand and tag-filtered subtree hydration with muted styling for non-matching ancestor rows
-  - Scope: Added skeleton loaders, contextual due-date indicators, and auto-closing date pickers to improve task-list responsiveness
-  - Scope: Fixed list-filter preference persistence without duplicate saves, view-configuration dialog loops, first-click board selection, and inline title typing bugs
-Engineering Improvements:
-  - Hierarchical tree performance, tag filtering, and split-pane editing: On-demand child pagination, tag-filtered subtree hydration with muted non-match rows, and inline split-pane card editing
-Tech Stack: Vue 3, Quasar 2, Pinia, TypeScript, Axios
-
-----------------------------------------------------------------------------
-
-[preorder-costing] Pre-Order Costing File · Shop & Order · Updated 2026-12-07
-Subtitle: Prepares URL-sourced pre-order costing sheets across Admin, Staff, Viewer, and Customer roles with tiered cargo rates and customer-facing offer views.
-Overview: Manages standalone pre-order costing files for custom or website-sourced items outside the master SKU catalog. Supports 1kg/2kg tiered cargo rates, FX conversion, admin and customer profit margins, per-file viewer access grants, and dedicated storefront offer previews for customers.
-Tech Stack: Vue 3.5, Quasar 2, TypeScript, Pinia, TanStack Query, Supabase, PostgreSQL
-
-----------------------------------------------------------------------------
-
-[supercards-core-card-details] Core Card Details · Supercards · Built / Primary Author · 2026 · Active Production · Updated 2026-12-08
-Role: Software Engineer · Proficient Information Systems
-Subtitle: Floating-window and embedded card detail workspace managing task editing, custom fields, watchers, child tasks, comments, and attachments.
-Overview: Architected Supercards' central card-details engine across 40 commits—unifying floating detail windows, rich-text editing, child-task trees, watcher and assignee controls, non-image attachment previews, and anchored date validation across task and Service Desk views.
-Contribution: Creator (40 Commits) | owner | scratch | lead
-  Created and led the Core Card Details package (40/172 commits)—powering floating card windows, synchronized task state, and every detail-panel workflow across Supercards.
-  - Scope: Built floating window management, URL sharing, watcher assignment, child-task hierarchies, and comment integration inside card details
-  - Scope: Added non-image attachment previews, restored assignee/profile avatars, and displayed task numbers ahead of titles
-  - Scope: Preserved rich-text color formatting in description previews, fixed rich-text save behavior, and restored date validation with anchored pickers
-  - Scope: Implemented tag-chooser category nesting, creator/owner detail captions, comment sort ordering, and cross-view task store synchronization
-Tech Stack: Vue 3, Quasar 2, Pinia, TypeScript, Axios
-
-----------------------------------------------------------------------------
-
-[supercards-core-cards-views] Multi-View Workspace & Bulk Tagging · Tasks & Cards · Submodule · 2026 · Active Production · Updated 2026-12-08
-Role: Software Engineer · Proficient Information Systems
-Subtitle: List, board, grouped table, and release views with persisted user filter/layout preferences, table pagination, and single-select bulk tag replacement.
-Overview: Built the multi-view workspace and bulk-tagging workflows inside Tasks & Cards—persisting per-user filter and layout preferences across reloads, wiring grouped table pagination and menu-only assignee pickers, and enforcing atomic single-select tag replacement on bulk updates.
-Contribution: Top Contributor | contributor | existing | major
-  Drove multi-view workspace parity, persisted filter and layout preferences, grouped table pagination, star/watcher filters, and bulk single-select tag replacement.
-  - Scope: Unified list, board, grouped table, and release views with persisted per-user filter, tree, and layout preferences without redundant saves
-  - Scope: Aligned grouped table UX with list view, wired table pagination page sizes, and added a menu-only assignee picker and skeleton loaders
-  - Scope: Implemented single-select tag replacement on bulk tag updates alongside searchable view filters, column selectors, and star/watcher-me filters
-Engineering Improvements:
-  - Multi-view workspace preferences, grouped table pagination, and bulk tagging: Persisted per-user filter and layout preferences, grouped table pagination with menu-only assignee picker, star/watcher filters, and atomic single-select bulk tag replacement
-Tech Stack: Vue 3, Quasar 2, Pinia, TypeScript, Laravel, MongoDB
-
-----------------------------------------------------------------------------
-
-[supercards-card-collaboration] Card Collaboration (Comments, Editor & Preview) · Tasks & Cards · Submodule · 2026 · Active Production · Updated 2026-12-08
-Role: Software Engineer · Proficient Information Systems
-Subtitle: Polymorphic comment threads with attachments and customer notifications, paired with split-pane card editor and preview shells.
-Overview: Consolidated card collaboration across polymorphic comments (9 frontend and 2 backend commits), split-pane card editor (4 commits), and reusable card preview shell (5 commits)—supporting comment attachments, Service Desk customer notification controls, and pop-out floating windows.
-Contribution: Creator & Primary Author | owner | scratch | lead
-  Created the split-pane Card Editor and Card Preview shells from scratch and extended polymorphic Card Comments with attachments, customer notification controls, and chronological sorting.
-  - Scope: Added comment attachment uploads, media previews, chronological sort ordering, author avatar resolution, and public/private customer notification controls for email-origin tickets
-  - Scope: Created the split-pane card editor shell with configurable detail sections, host lifecycle event forwarding, and pop-out floating-window handoff
-  - Scope: Built the domain-agnostic side-pane preview shell with a sticky action toolbar, optional header toggle, and flex-safe scrollable body
-Tech Stack: Vue 3, Quasar 2, TypeScript, Laravel, MongoDB
-
-----------------------------------------------------------------------------
-
-[equities-oms] Equities OMS · FinTech & Trading OMS · Nov 2026 — Present · Active Production · Updated 2026-12-08
+[03] Equities OMS · FinTech & Trading OMS · Nov 2026 — Present · Active Production · Updated 2026-12-08
 Role: Software Engineer · Proficient Information Systems
 Subtitle: Multi-platform stock brokerage order management and real-time market data suite built on Spring Boot microservices and a Vue 3 / Quasar workspace.
 Overview: Contributed across 136 commits to an enterprise Equities OMS for Proficient Information Systems, spanning order-ticket workflows, live ITCH market widgets, terminal-order execution fixes, Microsoft Graph profile photos, and bilingual EN/BN localization.
@@ -854,7 +237,189 @@ Tech Stack: Vue 3, Quasar 2, Java 21, Spring Boot 3
 
 ----------------------------------------------------------------------------
 
-[legacy-supercards] Legacy Supercards · Legacy SaaS Platform · Jan 29, 2025 — Jun 9, 2026 · Archived · Updated 2026-12-08
+[04] The Commons · Personal OS & Workbench · 2026 — Present · Active Production · Updated 2026-12-08
+Role: Creator & Sole Engineer
+Subtitle: Invite-only personal operating system unifying networked knowledge, goal and task execution, SM-2 study, SQL ER diagramming, and media/asset tracking.
+Overview: Architected an invite-only personal operating system unifying five domain modules—knowledge, execution, learning, media/assets, and platform core—across 160 Svelte 5 components, 69 SQL migrations, keyset-paginated queries, and strict PostgreSQL Row-Level Security.
+Contribution: Creator & Sole Engineer | owner | scratch | lead
+  Designed and built the entire platform end-to-end—from PostgreSQL Row-Level Security, keyset-paginated RPCs, and an authenticated TMDB Edge proxy to 160 Svelte 5 components.
+  - Scope: Invite-only dual-door Google OAuth authentication with callback whitelist verification and an isolated Admin Console
+  - Scope: Networked wiki with database-synced [[wiki-link]] graph edges alongside a passcode-locked scratchpad
+  - Scope: Nested task lists with four indexed sort modes, calendar triage, and four-tier milestone-gated goal planning
+  - Scope: SM-2 spaced-repetition flashcard engine and lazy-loaded SQL-parsed ER diagramming studio for 100+ table schemas
+  - Scope: Anti-repeat weighted music player, TMDB-hydrated film/series tracker, and personal asset depreciation ledger
+Problem: Knowledge workers and engineers scatter notes, tasks, long-term goals, flashcards, database diagrams, music playlists, watchlists, and hardware receipts across a dozen disconnected SaaS tools—each with separate logins, inconsistent UI, slow offset pagination, and fragmented search.
+Key Outcomes / Benefit Matrix:
+  - Systems Engineer & Learner — Disconnected study notes, flashcards, and database diagrams across separate apps: Database-synced [[wiki-link]] notes, SM-2 flashcards with bulk import, and lazy-loaded SQL ER diagrams in one workbench. [Schema study roundtrips: Full-schema client dumps -> Single-roundtrip group & FK RPCs (designed)]
+  - Daily Operator & Planner — Daily task lists disconnected from multi-week goals and calendar schedules: Nested task lists with four indexed sort modes, milestone-gated goals, and zero-refetch optimistic updates. [Post-mutation network fetches: Full list reload per edit -> Zero-refetch in-place updates (designed)]
+  - Private Media & Gear Curator — Repeated shuffle queues, exposed API keys, and unknown daily hardware costs: 12-hour anti-repeat weighted shuffle, authenticated TMDB Edge hydration, and net daily depreciation tracking. [Media facet & asset aggregation: Client-side full-list scans -> Server-side PostgreSQL RPCs (designed)]
+Impact:
+  - Platform Scale: 160 Components · 69 SQL Migrations — Pure SvelteKit 2 / Svelte 5 SPA spanning 5 domain modules, 12 submodules, and 16 automated test suites.
+  - Zero-Offset Query Discipline: 100% Keyset Pagination — Every list and feed uses composite-indexed cursor pagination with 20-record batches, explicit column projection, and zero post-mutation refetches.
+  - Data Isolation & Aggregation: 100% RLS + Server Views — All tables enforce per-user PostgreSQL Row-Level Security, while counts, facets, and shuffle queues compute in security-invoker views and RPCs.
+  - Large-Schema Study: 100+ Table Lazy ERDs — Single-roundtrip overview, group bundle, and foreign-key neighbor RPCs keep large SQL schemas interactive without full-graph fetches.
+Key Technical Decisions:
+  - Enforced a strict four-layer architecture (View, Runes Store, Typed Service, PostgreSQL) with a zero-refetch policy on CUD operations, explicit column selection, and zero backdrop-blur filters.
+  - Prohibited offset pagination across the entire codebase, requiring 20-record keyset/cursor pagination backed by matching partial composite indexes and PostgreSQL views/RPCs for all counts and facets.
+  - Built dual-door Google OAuth flows (member and admin) routed through a callback verifier checking profile roles and an active whitelist, backed by Row-Level Security on every table.
+Tech Stack: Svelte 5, SvelteKit 2, TypeScript, TipTap, Svelte Flow, Supabase, PostgreSQL, Cloudflare Pages
+
+----------------------------------------------------------------------------
+
+[05] Portfolio Astro · Web Architecture & UI · 2026 — Present · Active Production · Updated 2026-12-08
+Role: Sole Author & Architect
+Subtitle: Multi-perspective personal portfolio and structured case-study platform built with static Astro and build-time schema validation.
+Overview: Designed and built a fast static portfolio serving four distinct audience modes (Developer, Educator, Researcher, Stories) and 64+ project case studies from one codebase, using Astro 7, Zod content validation, and automated master-CV export scripts.
+Contribution: Sole Author & Architect | owner | scratch | lead
+  Designed and built the entire site from scratch—from the design tokens and four-mode homepage to the case-study engine and automated CV export.
+  - Scope: Warm paper-and-ink design system with Light/Dark themes and four URL-synced homepage modes
+  - Scope: Unified case-study layout supporting both standalone apps and multi-tier module trees
+  - Scope: Keyboard-first command palette, work category filters, and lazy-loaded Mermaid diagrams
+  - Scope: Automated build scripts to export the plain-text master CV and sync image aspect ratios
+Problem: One static homepage cannot speak clearly to an engineering hiring manager, a graduate research lab, and a STEM teaching coordinator at the same time—and maintaining separate resume text alongside web pages inevitably causes dates, counts, and descriptions to drift.
+Impact:
+  - Site Footprint: 20 Routes · 68 Components — Covers work case studies, career timeline, academic transcripts, ML thesis benchmarks, photo galleries, and civic archive.
+  - Audience Framing: 4 Shareable Modes — URL query modes (?mode=developer, educator, researcher, stories) tailor the hero, palette wash, and visible sections on load.
+  - Content Integrity: 7 Typed Collections — Build-time Zod schemas catch missing fields, broken catalog links, or invalid dates before deployment.
+  - CV Parity: 1-Command Export — Compiles all verified projects, roles, degrees, and research entries into a plain-text master CV automatically.
+Key Technical Decisions:
+  - Built on static Astro 7 with scoped CSS custom properties and small progressive-enhancement scripts, lazy-loading Mermaid only on pages that actually contain diagrams.
+  - Separated project hierarchy into a central catalog file and made sidecar files modular—so standalone builds use only metadata, lean decisions, and markdown prose, while multi-module suites opt into architecture and value-canvas layers.
+  - Wrote build-time Node and Python scripts that compile the master CV directly from the content collections and update image dimensions before build.
+Tech Stack: Astro 7, TypeScript, Zod, CSS Custom Properties, Cloudflare Pages, Wrangler
+Links: liveDemo: https://marceldavidbaroi.pages.dev · github: https://github.com/marceldavidbaroi/portfolio-astro
+
+----------------------------------------------------------------------------
+
+[06] LoanCollect · Mobile Field App · May 2026 — Sep 2026 · Completed · Updated 2026-12-08
+Role: Lead Mobile & Frontend Engineer
+Subtitle: Android-first field loan collection and early settlement suite built as modular Vue 3 / Quasar 2 packages over a Capacitor 8 shell.
+Overview: Delivered an Android field-collection suite (LoanCollect) from scratch across 4 modular packages, enabling branch-scoped daily queues, balance-capped repayments, paired savings, and clamped early settlements.
+Contribution: Lead Architect & Sole Builder | owner | scratch | lead
+  Designed and built the standalone LoanCollect Android/mobile app from scratch, extracting 4 modular packages and integrating shared multi-tenant authentication.
+  - Scope: Mobile Host Shell & Auth Integration: Capacitor 8 Android shell, token-validated route guards, Pinia runtime deduplication, and safe-area status-bar boot
+  - Scope: Tenant & Branch Context: Persistent organization and branch selector with cascading branch reload and fail-safe stale-state clearing
+  - Scope: Field Collections List: Mobile card queue with live branch summary bar, day-by-day date navigation, multi-mode borrower search, and status-gated actions
+  - Scope: Collection Entry & Settlement: Multi-tab borrower workspace covering Loan Repayments, Savings Deposits, Transaction History & Edits, and Final Settlement & Member Search
+Problem: Microfinance field officers working outside the branch needed a dedicated mobile application instead of navigating desktop-oriented web tables on phones, while still enforcing the same tenant isolation, branch scoping, paired savings rules, and settlement math.
+Key Outcomes / Benefit Matrix:
+  - Field Collection Officer — Desktop-sized lending tables, manual branch tracking, and multi-screen navigation slowed down daily doorstep collections.: Dedicated Android mobile app with branch-scoped card queues, one-tap +88 calling, prefilled repayments, and single-dialog final settlement. [Field workflow ergonomics: Desktop web on mobile -> Purpose-built Capacitor Android app (designed)]
+  - Branch Supervisor — Unreliable cellular connectivity or stale cached sessions could risk collections being entered against the wrong branch or expired schedules.: Token-validated route guards, forced post-login branch confirmation, status-gated Collect buttons, and automatic stale-state clearing on API errors. [Branch & schedule guardrails: Manual operator checks -> Client-enforced state & math guards (designed)]
+Impact:
+  - Modular Architecture: 4 Modules · 4 Submodules — Decomposed field lending into independently versioned packages sharing one Capacitor 8 host shell.
+  - Delivery Span: May — Sep 2026 — 23 repository commits from initial Capacitor bootstrap through Android safe-area, Pinia chunking, and search polish.
+  - Field Safety Guards: 4 Financial Invariants — Enforces branch scoping, balance-capped installments, withdrawal limits, and clamped final-settlement deductions.
+Key Technical Decisions:
+  - Packaged Tenant & Branch Context, Field Collections List, and Collection Entry & Settlement as modular TypeScript libraries wired into a thin Capacitor 8 host shell with dual local/registry dependency syncing.
+  - Deduplicated Pinia into a dedicated vendor chunk in the bundler config and added an Android safe-area boot step disabling status-bar WebView overlay.
+  - Enforced token presence in the global router guard and routed every fresh login through Tenant & Branch Context before opening the collections queue.
+Tech Stack: Vue 3, Quasar 2, Pinia, Capacitor
+
+----------------------------------------------------------------------------
+
+[07] PennyPerfect Mobile (Flutter) · Mobile Accounting App · Jan 2026 — Mar 2026 · Completed · Updated 2026-12-08
+Role: Lead Mobile Engineer · Proficient Information Systems
+Subtitle: Cross-platform Flutter accounting client for multi-tenant transactions, financial statements, tax codes, branch settings, and PDF voucher reporting.
+Overview: Built the complete PennyPerfect accounting domain in Flutter across 27 of 29 repository commits on an existing starter template, delivering multi-tenant ledger tracking, financial statements, tax configuration, and printable PDF reports.
+Contribution: Lead Mobile Engineer · PennyPerfect Domain | contributor | existing | lead
+  Delivered 100% of the PennyPerfect accounting, reporting, tax, and branch-settings features (27 of 29 commits) on top of an initial 2-commit Flutter starter template.
+  - Scope: Multi-Tenant Navigation & Auth: Persistent session storage, company switcher drawer, registration and email verification flows, and hub-based navigation
+  - Scope: Transactions & Chart of Accounts: Branch-scoped account statements, general ledger drill-downs, transaction previews, and paginated account charts
+  - Scope: Financial Statements & Reports: Fiscal-year Balance Sheet, Income Statement, daily/monthly reports, and client-side PDF generation for vouchers and statements
+  - Scope: Tax & Organization Settings: Sales tax code management, default branch preferences, cooperatives, agents, off-days, and user profile controls
+Problem: Business owners and branch accountants using PennyPerfect on the Supercards web platform needed a dedicated cross-platform mobile and desktop client to review ledgers, approve vouchers, check financial statements, and manage branch preferences without relying on a desktop browser.
+Key Outcomes / Benefit Matrix:
+  - Branch Accountant — Reviewing daily transactions, general ledger entries, and voucher details away from a desk required navigating wide web tables on mobile browsers.: Dedicated mobile transactions hub with branch-scoped filters, transaction previews, and one-tap PDF voucher generation and printing. [Mobile voucher & ledger access: Desktop web browser only -> Native Flutter app with PDF export (designed)]
+  - Multi-Tenant Business Owner — Switching between companies or branches risked mixing financial context or retaining stale user preferences.: Persistent company switcher in the navigation drawer that injects the active tenant header on every API request and loads branch defaults automatically. [Tenant & branch isolation: Manual tab switching -> Header-scoped multi-tenant client (designed)]
+Engineering Improvements:
+  - Multi-tenant accounting domain on Flutter starter template: Full cross-platform accounting client with 7 integrated feature domains, tenant-scoped HTTP headers, and printable PDF reports (Repository delivery share: 2 starter-kit commits -> 27 feature commits (93.1%))
+Key Technical Decisions:
+  - Centralized all authenticated requests in a single tenant-aware HTTP client that reads active token and company callbacks and surfaces non-success responses through a unified warning dialog.
+  - Built client-side PDF document generation and print preview pipelines for reports and debit/credit vouchers instead of waiting on server-rendered PDF endpoints.
+  - Added infinite-scrolling pagination for the chart of accounts and suppressed redundant inline error text on 403 permission responses where the API warning dialog already informs the user.
+Tech Stack: Flutter, Dart, GetX, REST API, PDF Generation
+
+----------------------------------------------------------------------------
+
+[08] Warehouse & Order Inventory Suite · Inventory & POS App · Mar 2026 — May 2026 · Completed · Updated 2026-12-08
+Role: Lead Frontend Engineer · Proficient Information Systems
+Subtitle: Cross-platform web and Android inventory, order, BIN, and BLE thermal-receipt invoicing suite.
+Overview: Architected and led frontend and Android delivery for an ecommerce warehouse and POS suite across 67 of 142 commits, unifying catalog, BIN stock, orders, returns, and Bluetooth thermal receipt printing.
+Contribution: Lead Frontend & Mobile Contributor | contributor | scratch | lead
+  Bootstrapped the modular Quasar 2 / Capacitor 7 client from scratch and delivered 67 of 142 repository commits (+17,202 net source lines) across 12 feature domains and Android thermal printing.
+  - Scope: Core Architecture & Auth: Bootstrapped the modular Vue 3 / Pinia / TypeScript workspace, centralized timeout-guarded API client, and session-backed login flow
+  - Scope: Catalog, Vendors & BIN Stock: Built product management, vendor and product-type modules, image uploaders, CSV import/export routing, and BIN box/quantity workflows
+  - Scope: Orders, Invoices & Returns: Delivered purchase order creation and details, invoice management with skeleton loading and delete confirmations, and item return workflows
+  - Scope: Android & BLE Thermal Printing: Configured Capacitor 7 Android packaging, app icon branding scripts, and Bluetooth Low Energy thermal receipt printing with printer discovery and saved MAC pairing
+Problem: Warehouse operators and store staff needed a single desktop and Android tool to look up SKUs and BIN boxes, receive vendor orders, process customer invoices and returns, and print receipts on portable Bluetooth thermal printers without juggling disconnected spreadsheets.
+Key Outcomes / Benefit Matrix:
+  - Warehouse & BIN Operator — Locating items across storage boxes and updating quantities during intake or returns required manual tracking.: Unified BIN management, SKU/BIN search, box previews, and automatic quantity recalculation across orders and returns. [Stock & BIN workflow coverage: Fragmented manual lookups -> Single SKU, BIN, and return workflow (designed)]
+  - Dispatch & Billing Staff — Printing customer invoices on the warehouse floor required exporting to a desktop printer.: One-tap Bluetooth thermal receipt printing from Android devices with automatic printer discovery and saved device pairing. [On-floor receipt printing: Desktop browser only -> Android BLE thermal printing (designed)]
+Engineering Improvements:
+  - Modular warehouse, POS, and Android thermal-printing client: Unified web and Android application spanning 12+ feature domains with Bluetooth thermal receipt printing and resilient API error handling (Repository delivery share: 0 commits (greenfield) -> 67 of 142 commits (47.2%))
+Impact:
+  - Repository Ownership: 67 / 142 Commits — Founding author and lead contributor (+17,202 net source lines) across 12 of 13 application modules on a 3-engineer team.
+  - Hardware Integration: BLE Thermal Print — Added Android Bluetooth printer scanning, remembered MAC pairing, and direct invoice receipt formatting.
+  - Cross-Platform Delivery: Web + Android APK — Configured Capacitor 7 native Android builds, release signing docs, and automated icon generation alongside the web client.
+Key Technical Decisions:
+  - Structured the application into self-contained feature modules (routes, stores, services, types) inside a Quasar 2 workspace wrapped with Capacitor 7 for Android.
+  - Built a dedicated thermal printing service that scans nearby Bluetooth printers with a bounded timeout, remembers the last paired printer address locally, and formats invoice line items for receipt widths.
+  - Centralized all backend calls in a shared HTTP client enforcing a 15-second request timeout, abort-signal propagation, and a 1.8-second duplicate-toast suppression window.
+Tech Stack: Vue 3, Quasar 2, TypeScript, Pinia, Capacitor
+
+----------------------------------------------------------------------------
+
+[09] MindVault · Full-Stack Finance App · Oct 2025 — Dec 2025 · Completed · Updated 2026-12-08
+Role: Creator & Sole Engineer
+Subtitle: Multi-user personal finance ledger and analytics workspace built with Next.js 15, NestJS 11, TypeORM, and PostgreSQL.
+Overview: Built a full-stack multi-user personal finance platform as measured by 89 REST endpoints, 24 PostgreSQL entities, and 32 Next.js App Router pages across 135 solo commits, using NestJS, TypeORM, arbitrary-precision decimal arithmetic, and Zustand.
+Contribution: Creator & Sole Engineer | owner | scratch | lead
+  Designed, architected, and implemented both the NestJS + PostgreSQL backend (73 main commits) and the Next.js 15 + Zustand frontend (62 commits) solo from scratch.
+  - Scope: Arbitrary-precision financial ledger with immutable audit entries and non-negative balance checks across multi-currency accounts
+  - Scope: Incremental summary pipeline maintaining daily, weekly, monthly, yearly, and category rollups on transaction mutations
+  - Scope: Multi-factor authentication (JWT cookies, passkey verification, security questions, active session tracking) and per-account RBAC (Owner, Admin, Editor, Viewer)
+  - Scope: Hierarchical tag groups with soft-delete recycle bin restoration, savings goals, and recurring transaction schedules
+  - Scope: Responsive Next.js 15 App Router client with 32 routes, 92 UI components, 11 domain Zustand stores, and Recharts/Chart.js cash-flow visualizations
+Problem: Personal finance tools often suffer from floating-point rounding drift in balance calculations, slow dashboard analytics when aggregating growing transaction histories on the fly, duplicate submissions on retries, and coarse global permissions that cannot distinguish between a personal account and a shared household account.
+Impact:
+  - Full-Stack Delivery: 135 Solo Commits — 100% solo-authored across MindVault Backend (73 main commits) and MindVault Frontend (62 commits) from October 17 to December 12, 2025.
+  - Backend API & Schema: 89 Endpoints · 24 Entities — 11 NestJS modules, 22 controllers, 28 services, 44 DTOs, and 81 automated test cases across 9 spec files.
+  - Frontend Footprint: 32 Routes · 92 Components — Next.js 15 App Router interface powered by 11 domain Zustand stores, 10 typed API service modules, and unified create/edit dialogs.
+  - Ledger & Analytics Design: 6 Pre-Aggregated Rollups — Arbitrary-precision decimal math eliminates floating-point balance drift, while pre-aggregated summary tables serve trend charts in constant time.
+Key Technical Decisions:
+  - Wrapped transaction mutations in PostgreSQL ACID transactions that verify external reference IDs for idempotency, compute balances with arbitrary-precision decimal arithmetic and non-negative guards, write immutable ledger entries, and update summary rollups atomically.
+  - Created six dedicated summary tables (daily, weekly, monthly, yearly, daily-category, and monthly-category) updated incrementally by a summary worker whenever transactions change, trading write-path work for fast reads.
+  - Decoupled global JWT/cookie authentication from per-account role assignments enforced by backend guards, and added passkey verification, security questions, active session tracking, and password-reset logging.
+  - Validated authentication cookies in the server-side protected layout prior to hydration, split client state into 11 domain Zustand stores, unified create/edit form dialogs with React Hook Form + Zod, and wired all 10 API services to a single root toast listener.
+Tech Stack: Next.js 15, React 19, TypeScript, NestJS 11, TypeORM, PostgreSQL, Zustand, TailwindCSS 4
+Links: github: https://github.com/marceldavidbaroi/MindVault_Frontend · docs: https://github.com/marceldavidbaroi/MindVault_Backend
+
+----------------------------------------------------------------------------
+
+[10] DIU Campus & Windmill OpenGL Scenes · Academic Lab · Computer Graphics · 2023 · B.Sc. CSE · Completed · Updated 2026-12-08
+Role: Undergraduate Student & Sole Author
+Subtitle: Hand-plotted 2D computer graphics scenes depicting Daffodil International University's Knowledge Tower and a dynamic windmill landscape in raw C++ and OpenGL.
+Overview: Modeled Daffodil International University's Knowledge Tower and an animated windmill landscape across 1,646 lines of hand-plotted C++/OpenGL for CSE422 Computer Graphics Lab (A+), manually calculating every vertex, curve, and day/night cycle without engines, video tutorials, or AI codegen.
+Contribution: Sole Author · DIU CSE422 | owner | scratch | lead
+  Designed, plotted, and animated both 2D OpenGL scenes from scratch on graph paper and a 2D orthographic grid—earning an A+ in Computer Graphics Lab without tutorials or AI-assisted plotting.
+  - Scope: Daffodil Knowledge Tower Scene (1,121 lines): Architectural 2D facade of DIU's Knowledge Tower, campus road, animated DIU bus and cars, drifting clouds, and interactive day-to-night color transitions
+  - Scope: Windmill Scenery (525 lines): Multi-layered 2D countryside landscape with detailed windmills, moving clouds, animated vehicles, and keyboard-controlled sun elevation
+  - Scope: Manual Geometry & Animation Loop: Hand-computed polygon coordinates, trigonometric circle segments for wheels and sun, and timed translation updates
+Problem: Rendering recognizable architecture like DIU's Knowledge Tower and animated vehicles using only raw 2D OpenGL primitives requires translating real-world proportions into exact Cartesian coordinates, layered polygons, and continuous frame updates without visual editors or game engines.
+Impact:
+  - Coursework Outcome: A+ (4.00 / 4.00) — Earned top marks in CSE422 Computer Graphics Lab at Daffodil International University, paired with an A in CSE421 Computer Graphics.
+  - Hand-Plotted Geometry: 1,646 Lines C++ — 1,121 lines for the DIU Knowledge Tower cityscape and 525 lines for the Windmill landscape—every polygon vertex and color value authored manually.
+  - First-Principles Craft: Zero AI / Engines — Built directly on raw OpenGL and GLUT primitives using manual graph plotting and trigonometry before modern AI code generation was accessible.
+Key Technical Decisions:
+  - Established a 150-unit 2D orthographic coordinate grid with anchor offsets and scale multipliers, plotting each architectural segment, road lane, bus, and tree by hand on graph paper before encoding.
+  - Isolated dynamic elements inside matrix push/pop translation scopes driven by a periodic timer callback, while binding keyboard arrow keys to sun height and global sky/building color channels.
+  - Implemented 360-degree trigonometric circle approximation loops using cosine and sine offsets around computed center points.
+Tech Stack: C++, OpenGL, GLUT, 2D Geometry, Trigonometry
+Links: github: https://github.com/marceldavidbaroi/OpenGL_Projects
+
+----------------------------------------------------------------------------
+
+[11] Legacy Supercards · Legacy SaaS Platform · Jan 29, 2025 — Jun 9, 2026 · Completed · Updated 2026-12-08
 Role: Software Engineer · Proficient Information Systems
 Subtitle: Multi-tenant Quasar/Vue SaaS platform spanning microfinance lending, double-entry accounting, documentation, and workspace tools.
 Overview: Delivered 1,053 commits across 20 of 41 modules (Jan 29, 2025 — Jun 9, 2026) in Proficient Information Systems' Quasar/Vue SaaS platform, leading the 20-route Loan microfinance suite and PennyPerfect accounting while modernizing Quiz, DocStash, Bounty, and the workspace shell.
@@ -888,345 +453,7 @@ Tech Stack: Vue 3, Quasar 2, Pinia, Vue Router, Capacitor 7, Electron 34, ApexCh
 
 ----------------------------------------------------------------------------
 
-[supercards-pennyperfect-balancesheet] PennyPerfect Balance Sheet · Supercards · Built / Primary Author · 2026 · Active Production · Updated 2026-12-08
-Role: Software Engineer · Proficient Information Systems
-Subtitle: Multi-tenant Balance Sheet reporting UI with branch filtering, as-of date selection, grouped accounts, and file export.
-Overview: Prevented stale cross-tenant financial figures in PennyPerfect's Balance Sheet module across 4 commits by adding reactive tenant-switch refetching, error-state balance resets, and host plugin discovery wiring.
-Contribution: Built / Primary Author | contributor | existing | minor
-  Contributed 4 commits to PennyPerfect Balance Sheet—adding tenant-change data refetching with error resets, host plugin registration, and Vite build wiring.
-  - Scope: Added reactive tenant-switch watching to automatically refetch balance sheet reports when users change workspaces
-  - Scope: Implemented error recovery that resets stale financial figures if a balance sheet request fails
-  - Scope: Configured application plugin metadata and Vite library build scripts for PennyPerfect host menu discovery
-Engineering Improvements:
-  - Cross-tenant Balance Sheet data freshness and error recovery: Automatic report refetch on tenant switch and immediate financial data reset on errors
-Tech Stack: Vue 3, Quasar 2, Pinia, TypeScript, Vite
-
-----------------------------------------------------------------------------
-
-[supercards-pennyperfect-chartofaccounts] PennyPerfect Chart of Accounts · Supercards · Built / Primary Author · 2026 · Active Production · Updated 2026-12-08
-Role: Software Engineer · Proficient Information Systems
-Subtitle: Multi-tenant general-ledger account management with branch filtering, account-number uniqueness checks, and system-account safeguards.
-Overview: Kept PennyPerfect's Chart of Accounts accurate across tenant switches and updated API pagination across 6 commits by adding reactive account-type and branch refetching, updated paginator support, and host plugin registration.
-Contribution: Built / Primary Author | contributor | existing | minor
-  Contributed 6 commits to PennyPerfect Chart of Accounts—adding tenant-change refetching for account types and branches, updated paginator integration, and host plugin configuration.
-  - Scope: Refactored the Chart of Accounts table to support updated backend pagination structures and refined table styling
-  - Scope: Added reactive tenant-change watching to automatically refetch account types and branch lists on workspace switch
-  - Scope: Configured application plugin metadata for PennyPerfect host menu discovery and updated module documentation
-Engineering Improvements:
-  - Tenant-reactive account metadata and updated pagination: Automatic refetch of account types and branches on tenant switch with updated table pagination
-Tech Stack: Vue 3, Quasar 2, Pinia, TypeScript, Vite
-
-----------------------------------------------------------------------------
-
-[supercards-pennyperfect-dashboard] Pennyperfect Dashboard · Supercards · Built / Primary Author · 2025 — 2026 · Active Production · Updated 2026-12-08
-Role: Software Engineer · Proficient Information Systems
-Subtitle: Financial overview dashboard for the PennyPerfect multi-tenant accounting suite.
-Overview: Designed and built the PennyPerfect accounting dashboard in Legacy Supercards to give tenant finance teams an at-a-glance view of cashflow, account balances, and quick-access reporting.
-Contribution: Built / Primary Author | owner | scratch | lead
-  Built the PennyPerfect Dashboard module in Legacy Supercards as the central financial summary landing view for tenant accounting workspaces.
-  - Scope: Built tenant-scoped financial summary widgets surfacing key accounting metrics and recent activity
-  - Scope: Connected dashboard drill-downs to transactions, chart of accounts, income statements, and balance sheet reports
-  - Scope: Integrated tenant-switching reactivity so financial figures refresh cleanly when changing active organizations
-Tech Stack: Vue 3, Quasar 2, TypeScript
-
-----------------------------------------------------------------------------
-
-[supercards-pennyperfect-general-ledger] PennyPerfect General Ledger · Supercards · Built / Primary Author · 2025 — 2026 · Active Production · Updated 2026-12-08
-Role: Software Engineer · Proficient Information Systems
-Subtitle: Account-level general ledger view with debit/credit journal entries, running balances, and date-range filtering.
-Overview: Built the PennyPerfect General Ledger module in Legacy Supercards (later extracted into a standalone package) to let accountants inspect account-by-account journal entries, running balances, and date-filtered audit trails.
-Contribution: Built / Primary Author | owner | scratch | lead
-  Built the original General Ledger module in Legacy Supercards prior to its extraction into the standalone @itc/pennyperfect-general-ledger package.
-  - Scope: Built account-level general ledger views displaying debit, credit, and running balance columns
-  - Scope: Implemented date-range, account, and tenant-scoped filtering for audit and reconciliation workflows
-  - Scope: Connected general ledger drill-downs with PennyPerfect transactions and financial statement reports
-Tech Stack: Vue 3, Quasar 2, TypeScript, Vite
-
-----------------------------------------------------------------------------
-
-[supercards-pennyperfect-generalledger] PennyPerfect General Ledger (Legacy) · Supercards · Built / Primary Author · 2025 — 2026 · Archived · Updated 2026-12-08
-Role: Software Engineer · Proficient Information Systems
-Subtitle: Earlier workspace package variant of the PennyPerfect General Ledger module during Legacy-to-Supercards extraction.
-Overview: Original Legacy Supercards General Ledger implementation retained alongside the standardized hyphenated package during the modularization of the PennyPerfect accounting suite.
-Contribution: Built / Primary Author | owner | scratch | lead
-  Authored the original General Ledger UI in Legacy Supercards before package naming was standardized to pennyperfect-general-ledger.
-  - Scope: Built the initial General Ledger table, account filter, and running balance views in Legacy Supercards
-  - Scope: Transitioned consumers to the standardized hyphenated General Ledger package during monorepo extraction
-Tech Stack: Vue 3, Quasar 2, TypeScript
-
-----------------------------------------------------------------------------
-
-[supercards-pennyperfect-incomestatement] PennyPerfect Income Statement · Supercards · Built / Primary Author · 2026 · Active Production · Updated 2026-12-08
-Role: Software Engineer · Proficient Information Systems
-Subtitle: Multi-tenant Income Statement reporting UI with branch and date-range filters, revenue/expense breakdowns, and default-branch preferences.
-Overview: Created PennyPerfect's standalone Income Statement module from scratch (11 commits), delivering branch and date-range filtering, formatted income/expense breakdowns, loading skeletons, tenant-aware API interceptors, and saved default-branch preferences.
-Contribution: Built / Primary Author | owner | scratch | lead
-  Created the PennyPerfect Income Statement package from scratch (11 commits)—building the reporting UI, Pinia store, tenant-scoped API service, loading skeletons, and default-branch preference handling.
-  - Scope: Built the Income Statement reporting page with branch and date-range filters, income and expense account breakdowns, and formatted currency totals
-  - Scope: Implemented the Pinia store and API service with authentication and tenant-ID request interceptors plus structured error handling
-  - Scope: Added user-preference persistence for default branch selection and built skeleton loading wrappers for report fetches
-  - Scope: Configured application plugin routing and menu discovery under the PennyPerfect accounting navigation
-Tech Stack: Vue 3, Quasar 2, Pinia, TypeScript, Axios, Vite
-
-----------------------------------------------------------------------------
-
-[supercards-pennyperfect-reports] Pennyperfect Reports · Supercards · Built / Primary Author · 2026 · Active Production · Updated 2026-12-08
-Role: Software Engineer · Proficient Information Systems
-Subtitle: Multi-tenant financial reporting suite with monthly/daily account summaries, debit/credit voucher previews, and chrome-free print routes.
-Overview: Created PennyPerfect's financial reports module from scratch (13 commits), delivering monthly and daily account summaries, debit/credit voucher previews, responsive external print routes, and tenant-switch data refetching.
-Contribution: Built / Primary Author | owner | scratch | lead
-  Created the PennyPerfect Reports package from scratch (13 commits)—building monthly/daily summaries, debit and credit voucher print previews, external print routes, and tenant-reactive data fetching.
-  - Scope: Built the financial reporting workspace from scratch with multi-account selectors, flexible date controllers, monthly summaries, and daily summaries
-  - Scope: Implemented debit and credit voucher previews with dedicated chrome-free external print routes and responsive print-preview layouts
-  - Scope: Built the Pinia store and Axios API service with tenant-scoped branch, account, and summary endpoints
-  - Scope: Added reactive tenant-change watching across report and external voucher views to prevent stale data and handle errors cleanly
-Tech Stack: Vue 3, Quasar 2, Pinia, Vue Router, TypeScript, Axios
-
-----------------------------------------------------------------------------
-
-[supercards-pennyperfect-settings] Pennyperfect Settings · Supercards · Built / Primary Author · 2026 · Active Production · Updated 2026-12-08
-Role: Software Engineer · Proficient Information Systems
-Subtitle: Accounting configuration hub for legal entities, branches, sales tax codes, holiday calendars, and user preferences.
-Overview: Expanded PennyPerfect's accounting configuration suite across 13 commits by building the end-to-end Sales Tax code management UI, standardizing delete confirmation dialogs, and adding reactive tenant-switch refetching across all settings pages.
-Contribution: Built / Primary Author | contributor | existing | major
-  Contributed 13 commits to PennyPerfect Settings—delivering Sales Tax code management, standardized delete confirmations, and tenant-change data refetching across accounting configuration pages.
-  - Scope: Built the Sales Tax management page, tax-code table, and creation/editing dialog alongside store actions and API endpoints
-  - Scope: Standardized modal styling and added delete confirmation dialogs across agents, branches, cooperatives, and off-days settings
-  - Scope: Implemented reactive tenant-change watching across all six settings views so switching workspaces refetches configuration data and clears stale state
-  - Scope: Updated fallback API URL resolution and package documentation for host integration
-Engineering Improvements:
-  - Sales Tax management and tenant-reactive settings: Complete Sales Tax code table/dialog, unified delete confirmations, and automatic refetch across all six settings views
-Tech Stack: Vue 3, Quasar 2, Pinia, Vue Router, TypeScript, Axios
-
-----------------------------------------------------------------------------
-
-[supercards-pennyperfect-transactions] Pennyperfect Transactions · Supercards · Built / Primary Author · 2025 — 2026 · Active Production · Updated 2026-12-08
-Role: Software Engineer · Proficient Information Systems
-Subtitle: Multi-tenant accounting transactions and journal-entry workspace with net/gross tax modes, bulk import/export, and printable previews.
-Overview: Led development of PennyPerfect's core Transactions module (61/117 commits, top contributor)—delivering net/gross tax pricing modes, journal entry editing with attachments, Excel/CSV import-export, opening/closing balance summaries, and tenant-safe error recovery.
-Contribution: Top Contributor (61 Commits) | contributor | existing | lead
-  Top contributor on PennyPerfect Transactions (61/117 commits)—driving tax pricing modes, journal editing, bulk import/export, print previews, and tenant-safe state recovery.
-  - Scope: Implemented net and gross amount calculations driven by sales tax pricing modes across transaction creation and ledger views
-  - Scope: Built full journal-entry editing with prefilled data, attachment management, delete confirmation dialogs, and persisted default-branch preferences
-  - Scope: Added Excel and CSV bulk import/export dialogs with downloadable sample templates and opening/closing balance summaries
-  - Scope: Built print-ready transaction preview pages with account-based debit/credit color coding, dynamic tenant/branch headers, and loading skeletons
-  - Scope: Added tenant-ID API interceptors, reactive tenant-switch refetching, and statement/general-ledger clearing on load errors
-Engineering Improvements:
-  - Tax pricing modes, journal editing, bulk import/export, and ledger error recovery: Net/gross tax pricing support, full journal editing with attachments, Excel/CSV import-export, and automatic ledger clearing on errors
-Tech Stack: Vue 3, Quasar 2, Pinia, Vue Router, TypeScript, Axios
-
-----------------------------------------------------------------------------
-
-[loan-app] LoanCollect · Mobile Field App · May 2026 — Sep 2026 · Completed · Updated 2026-12-08
-Role: Lead Mobile & Frontend Engineer
-Subtitle: Android-first field loan collection and early settlement suite built as modular Vue 3 / Quasar 2 packages over a Capacitor 8 shell.
-Overview: Delivered an Android field-collection suite (LoanCollect) from scratch across 4 modular packages, enabling branch-scoped daily queues, balance-capped repayments, paired savings, and clamped early settlements.
-Contribution: Lead Architect & Sole Builder | owner | scratch | lead
-  Designed and built the standalone LoanCollect Android/mobile app from scratch, extracting 4 modular packages and integrating shared multi-tenant authentication.
-  - Scope: Mobile Host Shell & Auth Integration: Capacitor 8 Android shell, token-validated route guards, Pinia runtime deduplication, and safe-area status-bar boot
-  - Scope: Tenant & Branch Context: Persistent organization and branch selector with cascading branch reload and fail-safe stale-state clearing
-  - Scope: Field Collections List: Mobile card queue with live branch summary bar, day-by-day date navigation, multi-mode borrower search, and status-gated actions
-  - Scope: Collection Entry & Settlement: Multi-tab borrower workspace covering Loan Repayments, Savings Deposits, Transaction History & Edits, and Final Settlement & Member Search
-Problem: Microfinance field officers working outside the branch needed a dedicated mobile application instead of navigating desktop-oriented web tables on phones, while still enforcing the same tenant isolation, branch scoping, paired savings rules, and settlement math.
-Key Outcomes / Benefit Matrix:
-  - Field Collection Officer — Desktop-sized lending tables, manual branch tracking, and multi-screen navigation slowed down daily doorstep collections.: Dedicated Android mobile app with branch-scoped card queues, one-tap +88 calling, prefilled repayments, and single-dialog final settlement. [Field workflow ergonomics: Desktop web on mobile -> Purpose-built Capacitor Android app (designed)]
-  - Branch Supervisor — Unreliable cellular connectivity or stale cached sessions could risk collections being entered against the wrong branch or expired schedules.: Token-validated route guards, forced post-login branch confirmation, status-gated Collect buttons, and automatic stale-state clearing on API errors. [Branch & schedule guardrails: Manual operator checks -> Client-enforced state & math guards (designed)]
-Impact:
-  - Modular Architecture: 4 Modules · 4 Submodules — Decomposed field lending into independently versioned packages sharing one Capacitor 8 host shell.
-  - Delivery Span: May — Sep 2026 — 23 repository commits from initial Capacitor bootstrap through Android safe-area, Pinia chunking, and search polish.
-  - Field Safety Guards: 4 Financial Invariants — Enforces branch scoping, balance-capped installments, withdrawal limits, and clamped final-settlement deductions.
-Key Technical Decisions:
-  - Packaged Tenant & Branch Context, Field Collections List, and Collection Entry & Settlement as modular TypeScript libraries wired into a thin Capacitor 8 host shell with dual local/registry dependency syncing.
-  - Deduplicated Pinia into a dedicated vendor chunk in the bundler config and added an Android safe-area boot step disabling status-bar WebView overlay.
-  - Enforced token presence in the global router guard and routed every fresh login through Tenant & Branch Context before opening the collections queue.
-Tech Stack: Vue 3, Quasar 2, Pinia, Capacitor
-
-----------------------------------------------------------------------------
-
-[pennyperfect-app] PennyPerfect Mobile (Flutter) · Mobile Accounting App · Jan 2026 — Mar 2026 · Completed · Updated 2026-12-08
-Role: Lead Mobile Engineer · Proficient Information Systems
-Subtitle: Cross-platform Flutter accounting client for multi-tenant transactions, financial statements, tax codes, branch settings, and PDF voucher reporting.
-Overview: Built the complete PennyPerfect accounting domain in Flutter across 27 of 29 repository commits on an existing starter template, delivering multi-tenant ledger tracking, financial statements, tax configuration, and printable PDF reports.
-Contribution: Lead Mobile Engineer · PennyPerfect Domain | contributor | existing | lead
-  Delivered 100% of the PennyPerfect accounting, reporting, tax, and branch-settings features (27 of 29 commits) on top of an initial 2-commit Flutter starter template.
-  - Scope: Multi-Tenant Navigation & Auth: Persistent session storage, company switcher drawer, registration and email verification flows, and hub-based navigation
-  - Scope: Transactions & Chart of Accounts: Branch-scoped account statements, general ledger drill-downs, transaction previews, and paginated account charts
-  - Scope: Financial Statements & Reports: Fiscal-year Balance Sheet, Income Statement, daily/monthly reports, and client-side PDF generation for vouchers and statements
-  - Scope: Tax & Organization Settings: Sales tax code management, default branch preferences, cooperatives, agents, off-days, and user profile controls
-Problem: Business owners and branch accountants using PennyPerfect on the Supercards web platform needed a dedicated cross-platform mobile and desktop client to review ledgers, approve vouchers, check financial statements, and manage branch preferences without relying on a desktop browser.
-Key Outcomes / Benefit Matrix:
-  - Branch Accountant — Reviewing daily transactions, general ledger entries, and voucher details away from a desk required navigating wide web tables on mobile browsers.: Dedicated mobile transactions hub with branch-scoped filters, transaction previews, and one-tap PDF voucher generation and printing. [Mobile voucher & ledger access: Desktop web browser only -> Native Flutter app with PDF export (designed)]
-  - Multi-Tenant Business Owner — Switching between companies or branches risked mixing financial context or retaining stale user preferences.: Persistent company switcher in the navigation drawer that injects the active tenant header on every API request and loads branch defaults automatically. [Tenant & branch isolation: Manual tab switching -> Header-scoped multi-tenant client (designed)]
-Engineering Improvements:
-  - Multi-tenant accounting domain on Flutter starter template: Full cross-platform accounting client with 7 integrated feature domains, tenant-scoped HTTP headers, and printable PDF reports (Repository delivery share: 2 starter-kit commits -> 27 feature commits (93.1%))
-Key Technical Decisions:
-  - Centralized all authenticated requests in a single tenant-aware HTTP client that reads active token and company callbacks and surfaces non-success responses through a unified warning dialog.
-  - Built client-side PDF document generation and print preview pipelines for reports and debit/credit vouchers instead of waiting on server-rendered PDF endpoints.
-  - Added infinite-scrolling pagination for the chart of accounts and suppressed redundant inline error text on 403 permission responses where the API warning dialog already informs the user.
-Tech Stack: Flutter, Dart, GetX, REST API, PDF Generation
-
-----------------------------------------------------------------------------
-
-[ecom-inventory] Warehouse & Order Inventory Suite · Inventory & POS App · Mar 2026 — May 2026 · Completed · Updated 2026-12-08
-Role: Lead Frontend Engineer · Proficient Information Systems
-Subtitle: Cross-platform web and Android inventory, order, BIN, and BLE thermal-receipt invoicing suite.
-Overview: Architected and led frontend and Android delivery for an ecommerce warehouse and POS suite across 67 of 142 commits, unifying catalog, BIN stock, orders, returns, and Bluetooth thermal receipt printing.
-Contribution: Lead Frontend & Mobile Contributor | contributor | scratch | lead
-  Bootstrapped the modular Quasar 2 / Capacitor 7 client from scratch and delivered 67 of 142 repository commits (+17,202 net source lines) across 12 feature domains and Android thermal printing.
-  - Scope: Core Architecture & Auth: Bootstrapped the modular Vue 3 / Pinia / TypeScript workspace, centralized timeout-guarded API client, and session-backed login flow
-  - Scope: Catalog, Vendors & BIN Stock: Built product management, vendor and product-type modules, image uploaders, CSV import/export routing, and BIN box/quantity workflows
-  - Scope: Orders, Invoices & Returns: Delivered purchase order creation and details, invoice management with skeleton loading and delete confirmations, and item return workflows
-  - Scope: Android & BLE Thermal Printing: Configured Capacitor 7 Android packaging, app icon branding scripts, and Bluetooth Low Energy thermal receipt printing with printer discovery and saved MAC pairing
-Problem: Warehouse operators and store staff needed a single desktop and Android tool to look up SKUs and BIN boxes, receive vendor orders, process customer invoices and returns, and print receipts on portable Bluetooth thermal printers without juggling disconnected spreadsheets.
-Key Outcomes / Benefit Matrix:
-  - Warehouse & BIN Operator — Locating items across storage boxes and updating quantities during intake or returns required manual tracking.: Unified BIN management, SKU/BIN search, box previews, and automatic quantity recalculation across orders and returns. [Stock & BIN workflow coverage: Fragmented manual lookups -> Single SKU, BIN, and return workflow (designed)]
-  - Dispatch & Billing Staff — Printing customer invoices on the warehouse floor required exporting to a desktop printer.: One-tap Bluetooth thermal receipt printing from Android devices with automatic printer discovery and saved device pairing. [On-floor receipt printing: Desktop browser only -> Android BLE thermal printing (designed)]
-Engineering Improvements:
-  - Modular warehouse, POS, and Android thermal-printing client: Unified web and Android application spanning 12+ feature domains with Bluetooth thermal receipt printing and resilient API error handling (Repository delivery share: 0 commits (greenfield) -> 67 of 142 commits (47.2%))
-Impact:
-  - Repository Ownership: 67 / 142 Commits — Founding author and lead contributor (+17,202 net source lines) across 12 of 13 application modules on a 3-engineer team.
-  - Hardware Integration: BLE Thermal Print — Added Android Bluetooth printer scanning, remembered MAC pairing, and direct invoice receipt formatting.
-  - Cross-Platform Delivery: Web + Android APK — Configured Capacitor 7 native Android builds, release signing docs, and automated icon generation alongside the web client.
-Key Technical Decisions:
-  - Structured the application into self-contained feature modules (routes, stores, services, types) inside a Quasar 2 workspace wrapped with Capacitor 7 for Android.
-  - Built a dedicated thermal printing service that scans nearby Bluetooth printers with a bounded timeout, remembers the last paired printer address locally, and formats invoice line items for receipt widths.
-  - Centralized all backend calls in a shared HTTP client enforcing a 15-second request timeout, abort-signal propagation, and a 1.8-second duplicate-toast suppression window.
-Tech Stack: Vue 3, Quasar 2, TypeScript, Pinia, Capacitor
-
-----------------------------------------------------------------------------
-
-[08] The Commons · Personal OS & Workbench · 2026 — Present · Active Production · Updated 2026-12-08
-Role: Creator & Sole Engineer
-Subtitle: Invite-only personal operating system unifying networked knowledge, goal and task execution, SM-2 study, SQL ER diagramming, and media/asset tracking.
-Overview: Architected an invite-only personal operating system unifying five domain modules—knowledge, execution, learning, media/assets, and platform core—across 160 Svelte 5 components, 69 SQL migrations, keyset-paginated queries, and strict PostgreSQL Row-Level Security.
-Contribution: Creator & Sole Engineer | owner | scratch | lead
-  Designed and built the entire platform end-to-end—from PostgreSQL Row-Level Security, keyset-paginated RPCs, and an authenticated TMDB Edge proxy to 160 Svelte 5 components.
-  - Scope: Invite-only dual-door Google OAuth authentication with callback whitelist verification and an isolated Admin Console
-  - Scope: Networked wiki with database-synced [[wiki-link]] graph edges alongside a passcode-locked scratchpad
-  - Scope: Nested task lists with four indexed sort modes, calendar triage, and four-tier milestone-gated goal planning
-  - Scope: SM-2 spaced-repetition flashcard engine and lazy-loaded SQL-parsed ER diagramming studio for 100+ table schemas
-  - Scope: Anti-repeat weighted music player, TMDB-hydrated film/series tracker, and personal asset depreciation ledger
-Problem: Knowledge workers and engineers scatter notes, tasks, long-term goals, flashcards, database diagrams, music playlists, watchlists, and hardware receipts across a dozen disconnected SaaS tools—each with separate logins, inconsistent UI, slow offset pagination, and fragmented search.
-Key Outcomes / Benefit Matrix:
-  - Systems Engineer & Learner — Disconnected study notes, flashcards, and database diagrams across separate apps: Database-synced [[wiki-link]] notes, SM-2 flashcards with bulk import, and lazy-loaded SQL ER diagrams in one workbench. [Schema study roundtrips: Full-schema client dumps -> Single-roundtrip group & FK RPCs (designed)]
-  - Daily Operator & Planner — Daily task lists disconnected from multi-week goals and calendar schedules: Nested task lists with four indexed sort modes, milestone-gated goals, and zero-refetch optimistic updates. [Post-mutation network fetches: Full list reload per edit -> Zero-refetch in-place updates (designed)]
-  - Private Media & Gear Curator — Repeated shuffle queues, exposed API keys, and unknown daily hardware costs: 12-hour anti-repeat weighted shuffle, authenticated TMDB Edge hydration, and net daily depreciation tracking. [Media facet & asset aggregation: Client-side full-list scans -> Server-side PostgreSQL RPCs (designed)]
-Impact:
-  - Platform Scale: 160 Components · 69 SQL Migrations — Pure SvelteKit 2 / Svelte 5 SPA spanning 5 domain modules, 12 submodules, and 16 automated test suites.
-  - Zero-Offset Query Discipline: 100% Keyset Pagination — Every list and feed uses composite-indexed cursor pagination with 20-record batches, explicit column projection, and zero post-mutation refetches.
-  - Data Isolation & Aggregation: 100% RLS + Server Views — All tables enforce per-user PostgreSQL Row-Level Security, while counts, facets, and shuffle queues compute in security-invoker views and RPCs.
-  - Large-Schema Study: 100+ Table Lazy ERDs — Single-roundtrip overview, group bundle, and foreign-key neighbor RPCs keep large SQL schemas interactive without full-graph fetches.
-Key Technical Decisions:
-  - Enforced a strict four-layer architecture (View, Runes Store, Typed Service, PostgreSQL) with a zero-refetch policy on CUD operations, explicit column selection, and zero backdrop-blur filters.
-  - Prohibited offset pagination across the entire codebase, requiring 20-record keyset/cursor pagination backed by matching partial composite indexes and PostgreSQL views/RPCs for all counts and facets.
-  - Built dual-door Google OAuth flows (member and admin) routed through a callback verifier checking profile roles and an active whitelist, backed by Row-Level Security on every table.
-Tech Stack: Svelte 5, SvelteKit 2, TypeScript, TipTap, Svelte Flow, Supabase, PostgreSQL, Cloudflare Pages
-
-----------------------------------------------------------------------------
-
-[09] MindVault · Full-Stack Finance App · Oct 2025 — Dec 2025 · Completed · Updated 2026-12-08
-Role: Creator & Sole Engineer
-Subtitle: Multi-user personal finance ledger and analytics workspace built with Next.js 15, NestJS 11, TypeORM, and PostgreSQL.
-Overview: Built a full-stack multi-user personal finance platform as measured by 89 REST endpoints, 24 PostgreSQL entities, and 32 Next.js App Router pages across 135 solo commits, using NestJS, TypeORM, arbitrary-precision decimal arithmetic, and Zustand.
-Contribution: Creator & Sole Engineer | owner | scratch | lead
-  Designed, architected, and implemented both the NestJS + PostgreSQL backend (73 main commits) and the Next.js 15 + Zustand frontend (62 commits) solo from scratch.
-  - Scope: Arbitrary-precision financial ledger with immutable audit entries and non-negative balance checks across multi-currency accounts
-  - Scope: Incremental summary pipeline maintaining daily, weekly, monthly, yearly, and category rollups on transaction mutations
-  - Scope: Multi-factor authentication (JWT cookies, passkey verification, security questions, active session tracking) and per-account RBAC (Owner, Admin, Editor, Viewer)
-  - Scope: Hierarchical tag groups with soft-delete recycle bin restoration, savings goals, and recurring transaction schedules
-  - Scope: Responsive Next.js 15 App Router client with 32 routes, 92 UI components, 11 domain Zustand stores, and Recharts/Chart.js cash-flow visualizations
-Problem: Personal finance tools often suffer from floating-point rounding drift in balance calculations, slow dashboard analytics when aggregating growing transaction histories on the fly, duplicate submissions on retries, and coarse global permissions that cannot distinguish between a personal account and a shared household account.
-Impact:
-  - Full-Stack Delivery: 135 Solo Commits — 100% solo-authored across MindVault Backend (73 main commits) and MindVault Frontend (62 commits) from October 17 to December 12, 2025.
-  - Backend API & Schema: 89 Endpoints · 24 Entities — 11 NestJS modules, 22 controllers, 28 services, 44 DTOs, and 81 automated test cases across 9 spec files.
-  - Frontend Footprint: 32 Routes · 92 Components — Next.js 15 App Router interface powered by 11 domain Zustand stores, 10 typed API service modules, and unified create/edit dialogs.
-  - Ledger & Analytics Design: 6 Pre-Aggregated Rollups — Arbitrary-precision decimal math eliminates floating-point balance drift, while pre-aggregated summary tables serve trend charts in constant time.
-Key Technical Decisions:
-  - Wrapped transaction mutations in PostgreSQL ACID transactions that verify external reference IDs for idempotency, compute balances with arbitrary-precision decimal arithmetic and non-negative guards, write immutable ledger entries, and update summary rollups atomically.
-  - Created six dedicated summary tables (daily, weekly, monthly, yearly, daily-category, and monthly-category) updated incrementally by a summary worker whenever transactions change, trading write-path work for fast reads.
-  - Decoupled global JWT/cookie authentication from per-account role assignments enforced by backend guards, and added passkey verification, security questions, active session tracking, and password-reset logging.
-  - Validated authentication cookies in the server-side protected layout prior to hydration, split client state into 11 domain Zustand stores, unified create/edit form dialogs with React Hook Form + Zod, and wired all 10 API services to a single root toast listener.
-Tech Stack: Next.js 15, React 19, TypeScript, NestJS 11, TypeORM, PostgreSQL, Zustand, TailwindCSS 4
-Links: github: https://github.com/marceldavidbaroi/MindVault_Frontend · docs: https://github.com/marceldavidbaroi/MindVault_Backend
-
-----------------------------------------------------------------------------
-
-[supercards-service-desk-inbox] Ticket Inbox, Triage & Floating Windows · Service Desk · Submodule · 2026 · Active Production · Updated 2026-12-08
-Role: Software Engineer · Proficient Information Systems
-Subtitle: Agent ticket queue with saved multi-criteria filters, floating detail windows, inline editing, bulk actions, and SLA tracking.
-Overview: Built the Service Desk agent inbox and floating ticket detail workspace—enabling support teams to triage queues with saved filter presets, edit ticket references and titles inline, execute bulk assignments or closures, transfer tickets, and monitor SLA deadlines.
-Contribution: Creator & Primary Author | owner | scratch | lead
-  Designed and built the Service Desk agent ticket inbox, saved filter preferences, floating detail windows, and bulk triage workflows.
-  - Scope: Built the agent ticket queue with persisted multi-criteria filter preferences across streams, statuses, priorities, and assignees
-  - Scope: Created floating ticket detail windows and inline ticket reference and title editing so agents triage without losing queue context
-  - Scope: Implemented bulk assign, close, and delete actions alongside cross-stream ticket transfers and SLA deadline tracking
-Tech Stack: Vue 3, Quasar 2, TypeScript, Laravel, MongoDB
-
-----------------------------------------------------------------------------
-
-[supercards-service-desk-streams] Streams, Setup Wizard & Configuration Shell · Service Desk · Submodule · 2026 · Active Production · Updated 2026-12-08
-Role: Software Engineer · Proficient Information Systems
-Subtitle: Full-width configuration shell with guided multi-step stream wizard, tags, categories, sender policies, and RBAC sync.
-Overview: Created the Service Desk configuration shell and guided stream setup wizard—allowing tenant admins to provision support streams, configure ticket categories and stream tags, enforce sender policies, and synchronize role-based permissions.
-Contribution: Creator & Primary Author | owner | scratch | lead
-  Built the full-width Service Desk configuration shell, multi-step stream creation wizard, and RBAC permission synchronization.
-  - Scope: Built the full-width configuration shell organizing streams, categories, tags, sender policies, and response settings in one workspace
-  - Scope: Created the guided multi-step stream creation wizard to onboard new support channels without misconfigured defaults
-  - Scope: Connected stream configuration with tenant RBAC permission synchronization so only authorized agents access restricted streams
-Tech Stack: Vue 3, Quasar 2, TypeScript, Laravel, MySQL
-
-----------------------------------------------------------------------------
-
-[supercards-service-desk-widget] Service Desk Widget · Supercards · Built / Primary Author · 2026 · Active Production · Updated 2026-12-08
-Role: Software Engineer · Proficient Information Systems
-Subtitle: Embeddable in-app Help lifebuoy, slide-out support ticket drawer with diagnostics capture, and member Support portal.
-Overview: Created Supercards' embeddable Service Desk Widget from scratch (54/64 commits)—delivering a header lifebuoy trigger, slide-out ticket panel with screenshot/diagnostics capture, member self-service portal, and cross-environment ticket routing.
-Contribution: Creator & Primary Author (54 Commits) | owner | scratch | lead
-  Created and led the Service Desk Widget package (54/64 commits)—enabling any Quasar host app to embed in-app support filing, diagnostics capture, and a member ticket portal.
-  - Scope: Built the global header lifebuoy trigger and slide-out in-app ticket panel with draft persistence, attachments, and annotated screenshot/diagnostics capture
-  - Scope: Created the member self-service Support portal with personal ticket list, comment threads, and embedded operating manual access
-  - Scope: Implemented cross-environment support ticket destination selection and attachment proxying for external and internal host apps
-  - Scope: Authored complete host integration documentation covering registry setup, origin allowlists, request headers, and layout mounts
-Tech Stack: Vue 3, Quasar 2, Vue Router, TypeScript, Axios
-
-----------------------------------------------------------------------------
-
-[10] WildPlan · Early Prototype · Trip Planner · Jun 2025 — Aug 2025 · Archived · Updated 2026-12-08
-Role: Creator & Sole Engineer
-Subtitle: Early full-stack collaborative camping & trip planner built with Quasar, Vue 3, Firebase, Leaflet, and an experimental FastAPI + Ollama backend.
-Overview: Built a collaborative outdoor trip planner across 83 solo commits (Jun–Aug 2025) from Release 1.0.0 to an experimental local-LLM backend, using Quasar, Vue 3, Firebase, Leaflet, FastAPI, and PostgreSQL.
-Contribution: Creator & Sole Engineer | owner | scratch | lead
-  Designed and built the entire application solo across three commit phases—shipping Release 1.0.0 (trips & roles), Release 2.0.0 (planning suite), and an experimental FastAPI + Ollama travel assistant.
-  - Scope: Jun 14–23, 2025 (Release 1.0.0): Firebase authentication, paginated trip dashboard, interactive Leaflet map picker, role-based access, and member join-request approvals
-  - Scope: Jun 24–Jul 8, 2025 (Release 2.0.0): Day-by-day itinerary scheduler with admin guards, print-friendly trip previews, categorized packing checklists, and a trip task board
-  - Scope: Jul 9–Aug 15, 2025 (AI Backend): Split repository into frontend and FastAPI + async PostgreSQL backend with Firebase token verification, live weather lookup, and local Ollama streaming
-Problem: Group outdoor and camping trips often scatter across chat threads, spreadsheets, and separate map links—making it hard for organizers to coordinate member approvals, daily schedules, shared gear, and preparation tasks in one place.
-Impact:
-  - Development Cadence: 83 Solo Commits — Built across 9 weeks (June 14 to August 15, 2025), progressing through two tagged product releases and a Python AI backend prototype.
-  - Release 1.0.0 & 2.0.0: 7 App Modules — Shipped authentication, trip management, interactive mapping, day-by-day itinerary scheduling, packing lists, task tracking, and an experimental AI chat view.
-  - Architectural Stepping Stone: Firebase → PostgreSQL — Hitting client-query and test-coverage limits here directly motivated strict relational schemas, automated test suites, and server-enforced access control in MindVault and The Commons.
-Key Technical Decisions:
-  - Built Release 1.0.0 and Release 2.0.0 directly on Firebase Auth and Cloud Firestore with modular Pinia stores, role checks on trip actions, and Leaflet + OpenStreetMap for location picking.
-  - Introduced a dedicated FastAPI + async PostgreSQL backend (July 18–August 15, 2025) that verifies Firebase ID tokens, persists chat sessions and rolling message history, fetches live weather via Nominatim and Open-Meteo, and streams replies from local Ollama.
-  - Archived WildPlan after the August 2025 backend milestone rather than over-engineering a prototype, carrying those lessons forward into stricter backend architectures.
-Tech Stack: Quasar 2, Vue 3, TypeScript, Pinia, Firebase, Leaflet, FastAPI, PostgreSQL, Ollama
-
-----------------------------------------------------------------------------
-
-[supercards-service-desk-email] IMAP Email Sync & Outbound Communications · Service Desk · Submodule · 2026 · Active Production · Updated 2026-12-08
-Role: Software Engineer · Proficient Information Systems
-Subtitle: Mailbox sync health monitor, scheduled IMAP polling, thread matching, auto-acknowledgements, templates, and canned responses.
-Overview: Engineered Service Desk's bidirectional email pipeline—combining a mailbox sync health monitor, scheduled IMAP polling with thread matching, automated customer acknowledgements, outbound reply mailers, and shared email templates and canned responses.
-Contribution: Creator & Primary Author | owner | scratch | lead
-  Delivered the IMAP mailbox ingestion pipeline, sync health monitor, thread-matching logic, and outbound template and canned-response workflows.
-  - Scope: Built the mailbox sync health monitor and scheduled IMAP polling pipeline to ingest customer emails into support streams
-  - Scope: Implemented thread matching so customer replies attach to existing tickets instead of creating duplicate requests
-  - Scope: Connected auto-acknowledgement and outbound reply mailers with reusable email templates and a unified canned-responses workspace
-Tech Stack: Vue 3, Quasar 2, Laravel, IMAP, MySQL, MongoDB
-
-----------------------------------------------------------------------------
-
-[11] UniFlow · Early Prototype · Class Management · Mar 2025 — Jun 2025 · Archived · Updated 2026-12-08
+[12] UniFlow · Early Prototype · Class Management · Mar 2025 — Jun 2025 · Archived · Updated 2026-12-08
 Role: Creator & Sole Engineer
 Subtitle: Real-time university class, study group, session, and assignment platform built on Quasar, Vue 3, Pinia, and Cloud Firestore.
 Overview: Built a role-based university collaboration platform across 181 solo commits (Mar–Jun 2025) supporting students, teachers, and admins across 8 core workflows using Quasar, Vue 3, Pinia, and Cloud Firestore.
@@ -1248,21 +475,29 @@ Tech Stack: Quasar 2, Vue 3, Pinia, Firebase, Cloud Firestore, ApexCharts, Chart
 
 ----------------------------------------------------------------------------
 
-[supercards-service-desk-intake] Public Intake Forms & Embeddable Support Widget · Service Desk · Submodule · 2026 · Active Production · Updated 2026-12-08
-Role: Software Engineer · Proficient Information Systems
-Subtitle: reCAPTCHA-protected public form builder, embeddable in-app lifebuoy widget, host diagnostics, cross-env proxy, and operating manual.
-Overview: Created Service Desk's public form builder and embeddable support widget (54/64 widget commits)—delivering themed reCAPTCHA intake forms, an in-app lifebuoy drawer with host diagnostics, server-to-server cross-environment ticket routing, and an in-app operating manual.
-Contribution: Creator & Primary Author (54+ Widget Commits) | owner | scratch | lead
-  Created the embeddable Service Desk support widget, public form builder, cross-environment ticket routing proxy, and in-app operating manual.
-  - Scope: Built the public intake form builder supporting custom themes, banners, and reCAPTCHA verification
-  - Scope: Created the embeddable in-app lifebuoy support widget with slide-out ticket composer, draft persistence, annotated screenshots, and host diagnostics snapshot
-  - Scope: Implemented cross-environment server-to-server ticket and attachment proxying for external and sister host applications
-  - Scope: Authored the member self-service Support portal, in-app operating manual, and host integration guides
-Tech Stack: Vue 3, Quasar 2, Vue Router, TypeScript, Axios, Laravel
+[13] WildPlan · Early Prototype · Trip Planner · Jun 2025 — Aug 2025 · Archived · Updated 2026-12-08
+Role: Creator & Sole Engineer
+Subtitle: Early full-stack collaborative camping & trip planner built with Quasar, Vue 3, Firebase, Leaflet, and an experimental FastAPI + Ollama backend.
+Overview: Built a collaborative outdoor trip planner across 83 solo commits (Jun–Aug 2025) from Release 1.0.0 to an experimental local-LLM backend, using Quasar, Vue 3, Firebase, Leaflet, FastAPI, and PostgreSQL.
+Contribution: Creator & Sole Engineer | owner | scratch | lead
+  Designed and built the entire application solo across three commit phases—shipping Release 1.0.0 (trips & roles), Release 2.0.0 (planning suite), and an experimental FastAPI + Ollama travel assistant.
+  - Scope: Jun 14–23, 2025 (Release 1.0.0): Firebase authentication, paginated trip dashboard, interactive Leaflet map picker, role-based access, and member join-request approvals
+  - Scope: Jun 24–Jul 8, 2025 (Release 2.0.0): Day-by-day itinerary scheduler with admin guards, print-friendly trip previews, categorized packing checklists, and a trip task board
+  - Scope: Jul 9–Aug 15, 2025 (AI Backend): Split repository into frontend and FastAPI + async PostgreSQL backend with Firebase token verification, live weather lookup, and local Ollama streaming
+Problem: Group outdoor and camping trips often scatter across chat threads, spreadsheets, and separate map links—making it hard for organizers to coordinate member approvals, daily schedules, shared gear, and preparation tasks in one place.
+Impact:
+  - Development Cadence: 83 Solo Commits — Built across 9 weeks (June 14 to August 15, 2025), progressing through two tagged product releases and a Python AI backend prototype.
+  - Release 1.0.0 & 2.0.0: 7 App Modules — Shipped authentication, trip management, interactive mapping, day-by-day itinerary scheduling, packing lists, task tracking, and an experimental AI chat view.
+  - Architectural Stepping Stone: Firebase → PostgreSQL — Hitting client-query and test-coverage limits here directly motivated strict relational schemas, automated test suites, and server-enforced access control in MindVault and The Commons.
+Key Technical Decisions:
+  - Built Release 1.0.0 and Release 2.0.0 directly on Firebase Auth and Cloud Firestore with modular Pinia stores, role checks on trip actions, and Leaflet + OpenStreetMap for location picking.
+  - Introduced a dedicated FastAPI + async PostgreSQL backend (July 18–August 15, 2025) that verifies Firebase ID tokens, persists chat sessions and rolling message history, fetches live weather via Nominatim and Open-Meteo, and streams replies from local Ollama.
+  - Archived WildPlan after the August 2025 backend milestone rather than over-engineering a prototype, carrying those lessons forward into stricter backend architectures.
+Tech Stack: Quasar 2, Vue 3, TypeScript, Pinia, Firebase, Leaflet, FastAPI, PostgreSQL, Ollama
 
 ----------------------------------------------------------------------------
 
-[12] WanderLast · Learning Project · MVC Web App · Oct 2024 · Archived · Updated 2026-12-08
+[14] WanderLast · Learning Project · MVC Web App · Oct 2024 · Archived · Updated 2026-12-08
 Role: Learner & Sole Developer
 Subtitle: Server-rendered Airbnb-style property listing and review application built with Node.js, Express, MongoDB, EJS, Passport.js, and Cloudinary.
 Overview: Built a full-stack MVC property listing and review app in October 2024 as part of the Apna College web development curriculum, featuring Passport.js session auth, Joi validation, and Cloudinary image uploads.
@@ -1285,7 +520,7 @@ Links: github: https://github.com/marceldavidbaroi/WanderLast
 
 ----------------------------------------------------------------------------
 
-[14] FilmFolio · Learning Project · React SPA · Apr 2024 · Archived · Updated 2026-12-08
+[15] FilmFolio · Learning Project · React SPA · Apr 2024 · Archived · Updated 2026-12-08
 Role: Learner & Sole Developer
 Subtitle: Responsive TMDB movie discovery and detail web app built with React, React Router, Tailwind CSS, and Flowbite.
 Overview: Built a responsive TMDB movie discovery SPA across 7 solo commits (Apr 16–20, 2024) as an early React learning project, integrating live TMDB v3 feeds, URL-query search, and persisted dark mode.
@@ -1305,124 +540,6 @@ Key Technical Decisions:
   - Synced Tailwind's class-based dark mode toggle with browser storage on mount and state change.
 Tech Stack: React, React Router, Tailwind CSS, Flowbite, TMDB API
 Links: github: https://github.com/marceldavidbaroi/FilmFolio
-
-----------------------------------------------------------------------------
-
-[13] DIU Campus & Windmill OpenGL Scenes · Academic Lab · Computer Graphics · 2023 · B.Sc. CSE · Completed · Updated 2026-12-08
-Role: Undergraduate Student & Sole Author
-Subtitle: Hand-plotted 2D computer graphics scenes depicting Daffodil International University's Knowledge Tower and a dynamic windmill landscape in raw C++ and OpenGL.
-Overview: Modeled Daffodil International University's Knowledge Tower and an animated windmill landscape across 1,646 lines of hand-plotted C++/OpenGL for CSE422 Computer Graphics Lab (A+), manually calculating every vertex, curve, and day/night cycle without engines, video tutorials, or AI codegen.
-Contribution: Sole Author · DIU CSE422 | owner | scratch | lead
-  Designed, plotted, and animated both 2D OpenGL scenes from scratch on graph paper and a 2D orthographic grid—earning an A+ in Computer Graphics Lab without tutorials or AI-assisted plotting.
-  - Scope: Daffodil Knowledge Tower Scene (1,121 lines): Architectural 2D facade of DIU's Knowledge Tower, campus road, animated DIU bus and cars, drifting clouds, and interactive day-to-night color transitions
-  - Scope: Windmill Scenery (525 lines): Multi-layered 2D countryside landscape with detailed windmills, moving clouds, animated vehicles, and keyboard-controlled sun elevation
-  - Scope: Manual Geometry & Animation Loop: Hand-computed polygon coordinates, trigonometric circle segments for wheels and sun, and timed translation updates
-Problem: Rendering recognizable architecture like DIU's Knowledge Tower and animated vehicles using only raw 2D OpenGL primitives requires translating real-world proportions into exact Cartesian coordinates, layered polygons, and continuous frame updates without visual editors or game engines.
-Impact:
-  - Coursework Outcome: A+ (4.00 / 4.00) — Earned top marks in CSE422 Computer Graphics Lab at Daffodil International University, paired with an A in CSE421 Computer Graphics.
-  - Hand-Plotted Geometry: 1,646 Lines C++ — 1,121 lines for the DIU Knowledge Tower cityscape and 525 lines for the Windmill landscape—every polygon vertex and color value authored manually.
-  - First-Principles Craft: Zero AI / Engines — Built directly on raw OpenGL and GLUT primitives using manual graph plotting and trigonometry before modern AI code generation was accessible.
-Key Technical Decisions:
-  - Established a 150-unit 2D orthographic coordinate grid with anchor offsets and scale multipliers, plotting each architectural segment, road lane, bus, and tree by hand on graph paper before encoding.
-  - Isolated dynamic elements inside matrix push/pop translation scopes driven by a periodic timer callback, while binding keyboard arrow keys to sun height and global sky/building color channels.
-  - Implemented 360-degree trigonometric circle approximation loops using cosine and sine offsets around computed center points.
-Tech Stack: C++, OpenGL, GLUT, 2D Geometry, Trigonometry
-Links: github: https://github.com/marceldavidbaroi/OpenGL_Projects
-
-----------------------------------------------------------------------------
-
-[supercards-tag-assignment] Tag Assignment · Supercards · Built / Primary Author · 2025 — 2026 · Active Production · Updated 2026-12-08
-Role: Software Engineer · Proficient Information Systems
-Subtitle: Permissioned user-to-tag access control and assignment management across Supercards.
-Overview: Built the permissioned Tag Assignment module in Legacy Supercards (later extracted into standalone frontend and backend packages) to let workspace admins grant and audit user access per tag and category.
-Contribution: Built / Primary Author | owner | scratch | lead
-  Built the original Tag Assignment permissions system in Legacy Supercards prior to its extraction into standalone frontend and backend packages.
-  - Scope: Built user-to-tag permission assignment workflows so workspace admins can control which team members access specific tags
-  - Scope: Integrated user selection and tag category lookups for bulk and individual permission updates
-  - Scope: Connected frontend assignment UI with backend permission persistence scoped per tenant
-Tech Stack: Vue 3, Quasar 2, TypeScript, Laravel
-
-----------------------------------------------------------------------------
-
-[supercards-tag-chip] Tag Chip · Supercards · Built / Primary Author · 2025 — 2026 · Active Production · Updated 2026-12-08
-Role: Software Engineer · Proficient Information Systems
-Subtitle: Colored tag chip component with optional dropdown selection menu, remove affordance, and click-propagation control.
-Overview: Created Supercards' reusable Tag Chip package from scratch (5 author commits)—delivering color-coded tag pills with optional selection menus, removable controls, and shared tag TypeScript types across Service Desk, DocStash, and card views.
-Contribution: Built / Primary Author | owner | scratch | lead
-  Created the Tag Chip package from scratch (5 commits)—standardizing color-coded tag pills, optional swap menus, and shared tag types across Supercards.
-  - Scope: Created the Tag Chip component rendering tag-defined primary and text colors with optional remove controls
-  - Scope: Added optional dropdown menu support so users can swap tags inline and emit selection events to parent workflows
-  - Scope: Defined shared TypeScript models for tags, tag categories, tag metadata, media, and custom fields
-  - Scope: Updated build configuration, preview assets, and documentation for package-gallery and monorepo consumption
-Tech Stack: Vue 3, Quasar 2, TypeScript, Vite
-
-----------------------------------------------------------------------------
-
-[supercards-tag-chooser-menu] Tag Chooser Menu · Supercards · Built / Primary Author · 2026 · Active Production · Updated 2026-12-08
-Role: Software Engineer · Proficient Information Systems
-Subtitle: Inline popup-edit tag picker with selected tag chips, searchable option list, and custom key/label mappers.
-Overview: Created Supercards' lightweight Tag Chooser Menu package from scratch (6 author commits)—delivering an inline popup-edit tag selector with removable chips, duplicate-filtering options, and flexible data mappers for forms and tables.
-Contribution: Built / Primary Author | owner | scratch | lead
-  Created the Tag Chooser Menu package from scratch (6 commits)—giving forms and tables a compact inline tag-selection popup without requiring a full modal dialog.
-  - Scope: Built the inline popup-edit tag selector displaying selected tag chips above a searchable option list
-  - Scope: Added configurable key and label mappers plus an option to hide already-selected tags from the dropdown list
-  - Scope: Refactored the popup-edit architecture, resolved selection-event edge cases, and authored usage documentation
-Tech Stack: Vue 3, Quasar 2, TypeScript, Vite
-
-----------------------------------------------------------------------------
-
-[supercards-tag-chooser-popup] Tag Chooser Popup · Supercards · Built / Primary Author · 2026 · Active Production · Updated 2026-12-08
-Role: Software Engineer · Proficient Information Systems
-Subtitle: Multi-category tag assignment dialog with category search, nested related categories, and on-demand API category fetching.
-Overview: Created and led Supercards' Tag Chooser Popup package (24/69 commits, top contributor)—delivering multi-category tag selection with nested related categories, slug-filtered API fetching, bulk-tag support, and scrollable tag-filter dropdowns across Service Desk and card views.
-Contribution: Creator & Top Contributor (24 Commits) | owner | scratch | lead
-  Created and led the Tag Chooser Popup package (24/69 commits)—powering multi-category tag assignment, nested related categories, and tag filtering across Service Desk, DocStash, and card editors.
-  - Scope: Built the multi-category tag chooser dialog supporting single- and multi-select modes, category search, and customizable save/delete footer actions
-  - Scope: Added nested related-category rendering and slug-allowlist API fetching that automatically expands dependent categories on dialog open
-  - Scope: Implemented dropdown filtering, bulk-tag assignment fixes, and scrollable menu support inside Filter by Tags
-  - Scope: Removed redundant action-button dependencies and resolved dropdown visibility, global-search overlap, and Service Desk stream-filter issues
-Tech Stack: Vue 3, Quasar 2, TypeScript, Axios, Vite
-
-----------------------------------------------------------------------------
-
-[supercards-tag-chooser-rich-dropdown] Tag Chooser Rich Dropdown · Supercards · Built / Primary Author · 2026 · Active Production · Updated 2026-12-08
-Role: Software Engineer · Proficient Information Systems
-Subtitle: Rich tag-selection dropdown with colored chips, tag media avatars, archive filtering, and stable sorting.
-Overview: Created Supercards' Tag Chooser Rich Dropdown package from scratch (5 author commits)—delivering single- and multi-select tag dropdowns with colored chips, media avatars, archived-tag filtering, and stable option sorting.
-Contribution: Built / Primary Author | owner | scratch | lead
-  Created the Tag Chooser Rich Dropdown package from scratch (5 commits)—giving DocStash, marketplace, and form hosts a visual chip-and-avatar tag dropdown.
-  - Scope: Built the rich tag dropdown supporting single- and multi-select modes, colored tag chips, and optional avatars from tag media
-  - Scope: Added automatic archived-tag filtering, optional stable sorting, and customizable avatar/color resolver hooks
-  - Scope: Exposed full select passthrough options, required-field validation, and select/clear event payloads alongside package documentation
-Tech Stack: Vue 3, Quasar 2, TypeScript, Vite
-
-----------------------------------------------------------------------------
-
-[supercards-task-list] Reusable Task & Ticket List Composites · Supercards · Built / Primary Author · 2026 · Active Production · Updated 2026-12-08
-Role: Software Engineer · Proficient Information Systems
-Subtitle: Domain-free grouped task and Gmail-style ticket rows with collapsible sections, leading avatars, star toggles, inline chip dropdowns, time-estimate editing, and skeleton states.
-Overview: Created and led Supercards' reusable Task List (30/59 commits) and Ticket List (10/19 commits) composites—delivering domain-free grouped sections, responsive desktop/mobile rows, bulk selection, per-row star toggles, inline chip dropdowns, time-estimate editing, and skeleton loading.
-Contribution: Creator & Top Contributor (30 Commits) | owner | scratch | lead
-  Created and led the Task List package (30/59 commits)—delivering a reusable, presentational task-row composite with grouped sections, star toggles, chip dropdowns, time estimates, and skeleton states.
-  - Scope: Initialized the Task List package and refactored it into a reusable, presentational composite decoupled from backend APIs and stores
-  - Scope: Added collapsible grouped sections, creator/assignee leading avatars, per-row star toggles, configurable row dividers, and bright/dark-mode tag colors
-  - Scope: Implemented inline time-estimate display with an editing dialog alongside skeleton loading states and dynamic row styling
-  - Scope: Resolved TypeScript and library build issues for downstream card and ticket consumers
-Tech Stack: Vue 3, Quasar 2, TypeScript, Vite
-
-----------------------------------------------------------------------------
-
-[supercards-ticket-list] Ticket List · Supercards · Built / Primary Author · 2026 · Active Production · Updated 2026-12-08
-Role: Software Engineer · Proficient Information Systems
-Subtitle: Gmail-style ticket inbox list with desktop/mobile row layouts, bulk selection, star toggles, and pinned tag overflow.
-Overview: Created and led Supercards' Gmail-style Ticket List package (10/19 commits, top contributor)—delivering responsive desktop and mobile inbox rows, bulk selection for ticket assignment, star toggles, and hover-aware tag pinning.
-Contribution: Creator & Top Contributor (10 Commits) | owner | scratch | lead
-  Created and led the Ticket List package (10/19 commits)—powering Service Desk's Gmail-style ticket inbox across desktop and mobile viewports.
-  - Scope: Created the presentational Gmail-style ticket list with master/detail selection highlighting, star toggles, row overflow menus, and configurable dividers
-  - Scope: Built a dedicated mobile row layout for extra-small viewports alongside responsive CSS fixes
-  - Scope: Added multi-row checkbox selection and bulk-assign support across both desktop and mobile ticket rows
-  - Scope: Implemented pinned tag counts and hover-revealed tag display to keep dense inbox rows scannable
-Tech Stack: Vue 3, Quasar 2, TypeScript, Vite
 
 ----------------------------------------------------------------------------
 

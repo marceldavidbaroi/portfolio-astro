@@ -74,10 +74,28 @@
     "Capacitor"
   ],
   "techStack": {
-    "frontend": ["Vue 3.5", "Quasar 2", "Pinia 3", "Vue Router 5", "TypeScript"],
-    "mobile_hardware": ["Capacitor 7", "Android APK", "BLE Thermal Printer"],
-    "backend": ["AWS REST API", "S3 Media Storage"],
+    "frontend": [
+      "Vue 3.5",
+      "Quasar 2",
+      "Pinia 3",
+      "Vue Router 5",
+      "TypeScript"
+    ],
+    "mobile_hardware": [
+      "Capacitor 7",
+      "Android APK",
+      "BLE Thermal Printer"
+    ],
+    "backend": [
+      "AWS REST API",
+      "S3 Media Storage"
+    ],
     "database": [],
-    "devops": ["Vite", "ESLint", "Prettier", "Automated Icon Pipeline"]
+    "devops": [
+      "Vite",
+      "ESLint",
+      "Prettier",
+      "Automated Icon Pipeline"
+    ]
   }
 }

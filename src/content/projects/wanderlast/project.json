@@ -4,7 +4,7 @@
   "subtitle": "Server-rendered Airbnb-style property listing and review application built with Node.js, Express, MongoDB, EJS, Passport.js, and Cloudinary.",
   "description": "Built a full-stack MVC property listing and review app in October 2024 as part of the Apna College web development curriculum, featuring Passport.js session auth, Joi validation, and Cloudinary image uploads.",
   "chip": "Learning Project · MVC Web App",
-  "order": 12,
+  "order": 14,
   "featured": false,
   "role": "Learner & Sole Developer",
   "timeline": "Oct 2024",
