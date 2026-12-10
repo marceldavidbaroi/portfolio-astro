@@ -1,7 +1,7 @@
 {
   "id": "pennyperfect-app",
   "title": "PennyPerfect Mobile (Flutter)",
-  "lastUpdated": "2026-12-08",
+  "lastUpdated": "2026-12-09",
   "subtitle": "Cross-platform Flutter accounting client for multi-tenant transactions, financial statements, tax codes, branch settings, and PDF voucher reporting.",
   "description": "Built the complete PennyPerfect accounting domain in Flutter across 27 of 29 repository commits on an existing starter template, delivering multi-tenant ledger tracking, financial statements, tax configuration, and printable PDF reports.",
   "chip": "Mobile Accounting App",

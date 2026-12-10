@@ -1,7 +1,7 @@
 {
   "id": "equities-oms",
   "title": "Equities OMS",
-  "lastUpdated": "2026-12-08",
+  "lastUpdated": "2026-12-09",
   "subtitle": "Multi-platform stock brokerage order management and real-time market data suite built on Spring Boot microservices and a Vue 3 / Quasar workspace.",
   "description": "Contributed across 136 commits to an enterprise Equities OMS for Proficient Information Systems, spanning order-ticket workflows, live ITCH market widgets, terminal-order execution fixes, Microsoft Graph profile photos, and bilingual EN/BN localization.",
   "chip": "FinTech & Trading OMS",
