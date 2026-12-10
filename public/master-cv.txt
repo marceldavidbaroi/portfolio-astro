@@ -138,7 +138,7 @@ Between 2020 and early 2025 (Q1), provided dedicated academic tutoring and STEM 
 ----------------------------------------------------------------------------
 
 ============================================================================
-PROJECTS & CASE STUDIES (15 TOTAL)
+PROJECTS & CASE STUDIES (16 TOTAL)
 ============================================================================
 
 [01] TradeFlow BD · Enterprise ERP & SaaS · 2025 — Present · Active Production · Updated 2026-12-08
@@ -171,7 +171,7 @@ Tech Stack: Vue 3.5, Quasar 2, TypeScript, Pinia, TanStack Query, Supabase, Post
 
 ----------------------------------------------------------------------------
 
-[02] Supercards · Multi-Tenant SaaS Suite · 2025 — 2026 · Active Production · Updated 2026-12-08
+[02] Supercards · Multi-Tenant SaaS Suite · 2025 — 2026 · Active Production · Updated 2026-12-10
 Role: Senior Software Engineer
 Subtitle: Dual-mode modular SaaS platform orchestrating 180 independently versioned frontend and backend packages with live workspace/registry switching.
 Overview: Core tester, improver, and top root-repository contributor (590 commits) on Supercards' dual-mode 180-package architecture—eliminating MR dependencies so multiple developers ship reusable modules in parallel—while authoring flagship domains across Service Desk, Tasks & Cards, and PennyPerfect accounting.
@@ -206,7 +206,7 @@ Tech Stack: Vue 3, Quasar 2, TypeScript, Vite, Laravel, MySQL, MongoDB, Capacito
 
 ----------------------------------------------------------------------------
 
-[03] Equities OMS · FinTech & Trading OMS · Nov 2026 — Present · Active Production · Updated 2026-12-08
+[03] Equities OMS · FinTech & Trading OMS · Nov 2026 — Present · Active Production · Updated 2026-12-10
 Role: Software Engineer · Proficient Information Systems
 Subtitle: Multi-platform stock brokerage order management and real-time market data suite built on Spring Boot microservices and a Vue 3 / Quasar workspace.
 Overview: Contributed across 136 commits to an enterprise Equities OMS for Proficient Information Systems, spanning order-ticket workflows, live ITCH market widgets, terminal-order execution fixes, Microsoft Graph profile photos, and bilingual EN/BN localization.
@@ -237,7 +237,7 @@ Tech Stack: Vue 3, Quasar 2, Java 21, Spring Boot 3
 
 ----------------------------------------------------------------------------
 
-[04] The Commons · Personal OS & Workbench · 2026 — Present · Active Production · Updated 2026-12-08
+[04] The Commons · Personal OS & Workbench · 2026 — Present · Active Production · Updated 2026-12-10
 Role: Creator & Sole Engineer
 Subtitle: Invite-only personal operating system unifying networked knowledge, goal and task execution, SM-2 study, SQL ER diagramming, and media/asset tracking.
 Overview: Architected an invite-only personal operating system unifying five domain modules—knowledge, execution, learning, media/assets, and platform core—across 160 Svelte 5 components, 69 SQL migrations, keyset-paginated queries, and strict PostgreSQL Row-Level Security.
@@ -266,7 +266,7 @@ Tech Stack: Svelte 5, SvelteKit 2, TypeScript, TipTap, Svelte Flow, Supabase, Po
 
 ----------------------------------------------------------------------------
 
-[05] Portfolio Astro · Web Architecture & UI · 2026 — Present · Active Production · Updated 2026-12-08
+[05] Portfolio Astro · Web Architecture & UI · 2026 — Present · Active Production · Updated 2026-12-10
 Role: Sole Author & Architect
 Subtitle: Multi-perspective personal portfolio and structured case-study platform built with static Astro and build-time schema validation.
 Overview: Designed and built a fast static portfolio serving four distinct audience modes (Developer, Educator, Researcher, Stories) and 64+ project case studies from one codebase, using Astro 7, Zod content validation, and automated master-CV export scripts.
@@ -291,11 +291,37 @@ Links: liveDemo: https://marceldavidbaroi.pages.dev · github: https://github.co
 
 ----------------------------------------------------------------------------
 
-[06] LoanCollect · Mobile Field App · May 2026 — Sep 2026 · Completed · Updated 2026-12-08
-Role: Lead Mobile & Frontend Engineer
+[06] Smart Hisab — Canteen POS & Meal Ledger · POS & Accounting Concept · Jul 2026 — Nov 2026 · Concept & Prototype · Updated 2026-12-10
+Role: Product Architect & Sole Developer
+Subtitle: Multi-tenant canteen POS, Baki credit ledger, and shift reconciliation platform evolved from Expo and Flutter into a Next.js web terminal.
+Overview: Designed a multi-tenant canteen POS and meal-credit platform across 6 accounting domains, evolving a declarative PostgreSQL backend and Flutter mobile client into a Next.js web terminal.
+Contribution: Product Architect & Sole Developer | owner | scratch | lead
+  Architected the 6-domain canteen accounting model, atomic PostgreSQL RPC layer, and three client iterations from Expo and Flutter to a Next.js 16 web POS and admin console.
+  - Scope: Jul 2026 (Expo & Mobile Foundation): Bootstrapped initial canteen flows, internationalization, and an Expo / React Native workspace with NativeWind and Zustand
+  - Scope: Aug 2026 (Flutter POS & 6-Domain Supabase): Built the Android Flutter + Riverpod + Hive client through v1/v2 and authored a 6-domain declarative PostgreSQL schema with RLS and atomic RPCs
+  - Scope: Sep – Nov 2026 (Next.js 16 Web Terminal & Admin): Rebuilt the full counter POS, 6-tab management hub, customer/staff detail ledgers, canteen reports, and SaaS super-admin console
+  - Scope: Current Boundary: Interactive Next.js frontend prototype with Supabase Auth login and full domain blueprints preserved in git history
+Problem: Campus and factory canteens in Bangladesh rely on paper notebooks to track daily meal punches, customer credit (Baki), Bazar supplier bills, and cash drawers—leading to uncollected credit, arithmetic errors at shift close, and zero visibility across cash and mobile wallets.
+Key Outcomes / Benefit Matrix:
+  - Counter Manager — Punching fast meal orders and tracking daily breakfast, lunch, and dinner attendance on paper slows down peak service.: One-tap POS counter punching and a daily meal-attendance grid that batch-debits member wallets in one action. [Meal punch & Baki accuracy: Manual paper tallies -> Atomic wallet debit & ledger (designed)]
+  - Canteen Owner — Cash drawer discrepancies, untracked Bazar supplier credit, and staff salary advances blur daily profitability.: Shift close compares expected cash against actual drawer counts while linking Bazar payables, staff advances, and multi-wallet balances. [End-of-shift cash visibility: End-of-month guesswork -> Per-shift expected vs. actual drawer check (designed)]
+Impact:
+  - Domain Architecture: 6 Core Domains — Partitioned canteen operations into Auth & Tenancy, Shifts, Customers & Meal AR, Cashbook & Wallets, Vendors & AP, and Staff Payroll.
+  - Cross-Platform Iteration: Expo → Flutter → Next.js — Validated mobile POS ergonomics in Expo and Flutter with Hive caching before consolidating into a Next.js 16 web terminal.
+  - Transactional Integrity: Atomic DB Functions — Designed single-round-trip PostgreSQL stored procedures and row-level security policies to prevent split-state ledger drift over cellular links.
+Key Technical Decisions:
+  - Encapsulated multi-table financial writes inside single-round-trip PostgreSQL stored procedures with strict row-level tenant isolation instead of chaining client queries.
+  - Prototyped the mobile workflow in Expo and Flutter (with Hive local caching and bottom-sheet flows), then consolidated the full POS, 6-tab management hub, and SaaS admin console into Next.js 16.
+  - Organized the PostgreSQL schema declaratively by domain—separating custom types, tables, stored procedures, and row-level security policies per module.
+Tech Stack: Next.js 16, React 19, Flutter, Supabase, PostgreSQL, Tailwind CSS
+
+----------------------------------------------------------------------------
+
+[07] LoanCollect · Mobile Field App · May 2026 — Sep 2026 · Completed · Updated 2026-12-10
+Role: Lead Mobile & Frontend Engineer · Proficient Information Systems
 Subtitle: Android-first field loan collection and early settlement suite built as modular Vue 3 / Quasar 2 packages over a Capacitor 8 shell.
 Overview: Delivered an Android field-collection suite (LoanCollect) from scratch across 4 modular packages, enabling branch-scoped daily queues, balance-capped repayments, paired savings, and clamped early settlements.
-Contribution: Lead Architect & Sole Builder | owner | scratch | lead
+Contribution: Lead Mobile & Frontend Engineer | contributor | scratch | lead
   Designed and built the standalone LoanCollect Android/mobile app from scratch, extracting 4 modular packages and integrating shared multi-tenant authentication.
   - Scope: Mobile Host Shell & Auth Integration: Capacitor 8 Android shell, token-validated route guards, Pinia runtime deduplication, and safe-area status-bar boot
   - Scope: Tenant & Branch Context: Persistent organization and branch selector with cascading branch reload and fail-safe stale-state clearing
@@ -305,6 +331,10 @@ Problem: Microfinance field officers working outside the branch needed a dedicat
 Key Outcomes / Benefit Matrix:
   - Field Collection Officer — Desktop-sized lending tables, manual branch tracking, and multi-screen navigation slowed down daily doorstep collections.: Dedicated Android mobile app with branch-scoped card queues, one-tap +88 calling, prefilled repayments, and single-dialog final settlement. [Field workflow ergonomics: Desktop web on mobile -> Purpose-built Capacitor Android app (designed)]
   - Branch Supervisor — Unreliable cellular connectivity or stale cached sessions could risk collections being entered against the wrong branch or expired schedules.: Token-validated route guards, forced post-login branch confirmation, status-gated Collect buttons, and automatic stale-state clearing on API errors. [Branch & schedule guardrails: Manual operator checks -> Client-enforced state & math guards (designed)]
+Engineering Improvements:
+  - Modular mobile lending packages: 4 independently versioned Vue 3 / Quasar 2 domain packages sharing one Capacitor 8 Android host shell.
+  - Capacitor 8 production runtime & Android safe-area layout: Consistent reactive store hydration across packages and clean, non-overlapping mobile headers on Android devices.
+  - Session, branch-context, and field math guardrails: Token-validated route guards, mandatory post-login branch confirmation, and 4 client-enforced financial invariants.
 Impact:
   - Modular Architecture: 4 Modules · 4 Submodules — Decomposed field lending into independently versioned packages sharing one Capacitor 8 host shell.
   - Delivery Span: May — Sep 2026 — 23 repository commits from initial Capacitor bootstrap through Android safe-area, Pinia chunking, and search polish.
@@ -317,7 +347,7 @@ Tech Stack: Vue 3, Quasar 2, Pinia, Capacitor
 
 ----------------------------------------------------------------------------
 
-[07] PennyPerfect Mobile (Flutter) · Mobile Accounting App · Jan 2026 — Mar 2026 · Completed · Updated 2026-12-08
+[08] PennyPerfect Mobile (Flutter) · Mobile Accounting App · Jan 2026 — Mar 2026 · Completed · Updated 2026-12-10
 Role: Lead Mobile Engineer · Proficient Information Systems
 Subtitle: Cross-platform Flutter accounting client for multi-tenant transactions, financial statements, tax codes, branch settings, and PDF voucher reporting.
 Overview: Built the complete PennyPerfect accounting domain in Flutter across 27 of 29 repository commits on an existing starter template, delivering multi-tenant ledger tracking, financial statements, tax configuration, and printable PDF reports.
@@ -341,7 +371,7 @@ Tech Stack: Flutter, Dart, GetX, REST API, PDF Generation
 
 ----------------------------------------------------------------------------
 
-[08] Warehouse & Order Inventory Suite · Inventory & POS App · Mar 2026 — May 2026 · Completed · Updated 2026-12-08
+[09] Warehouse & Order Inventory Suite · Inventory & POS App · Mar 2026 — May 2026 · Completed · Updated 2026-12-10
 Role: Lead Frontend Engineer · Proficient Information Systems
 Subtitle: Cross-platform web and Android inventory, order, BIN, and BLE thermal-receipt invoicing suite.
 Overview: Architected and led frontend and Android delivery for an ecommerce warehouse and POS suite across 67 of 142 commits, unifying catalog, BIN stock, orders, returns, and Bluetooth thermal receipt printing.
@@ -369,7 +399,7 @@ Tech Stack: Vue 3, Quasar 2, TypeScript, Pinia, Capacitor
 
 ----------------------------------------------------------------------------
 
-[09] MindVault · Full-Stack Finance App · Oct 2025 — Dec 2025 · Completed · Updated 2026-12-08
+[10] MindVault · Full-Stack Finance App · Oct 2025 — Dec 2025 · Completed · Updated 2026-12-08
 Role: Creator & Sole Engineer
 Subtitle: Multi-user personal finance ledger and analytics workspace built with Next.js 15, NestJS 11, TypeORM, and PostgreSQL.
 Overview: Built a full-stack multi-user personal finance platform as measured by 89 REST endpoints, 24 PostgreSQL entities, and 32 Next.js App Router pages across 135 solo commits, using NestJS, TypeORM, arbitrary-precision decimal arithmetic, and Zustand.
@@ -396,7 +426,7 @@ Links: github: https://github.com/marceldavidbaroi/MindVault_Frontend · docs: h
 
 ----------------------------------------------------------------------------
 
-[10] DIU Campus & Windmill OpenGL Scenes · Academic Lab · Computer Graphics · 2023 · B.Sc. CSE · Completed · Updated 2026-12-08
+[11] DIU Campus & Windmill OpenGL Scenes · Academic Lab · Computer Graphics · 2023 · B.Sc. CSE · Completed · Updated 2026-12-10
 Role: Undergraduate Student & Sole Author
 Subtitle: Hand-plotted 2D computer graphics scenes depicting Daffodil International University's Knowledge Tower and a dynamic windmill landscape in raw C++ and OpenGL.
 Overview: Modeled Daffodil International University's Knowledge Tower and an animated windmill landscape across 1,646 lines of hand-plotted C++/OpenGL for CSE422 Computer Graphics Lab (A+), manually calculating every vertex, curve, and day/night cycle without engines, video tutorials, or AI codegen.
@@ -419,7 +449,7 @@ Links: github: https://github.com/marceldavidbaroi/OpenGL_Projects
 
 ----------------------------------------------------------------------------
 
-[11] Legacy Supercards · Legacy SaaS Platform · Jan 29, 2025 — Jun 9, 2026 · Completed · Updated 2026-12-08
+[12] Legacy Supercards · Legacy SaaS Platform · Jan 29, 2025 — Jun 9, 2026 · Completed · Updated 2026-12-10
 Role: Software Engineer · Proficient Information Systems
 Subtitle: Multi-tenant Quasar/Vue SaaS platform spanning microfinance lending, double-entry accounting, documentation, and workspace tools.
 Overview: Delivered 1,053 commits across 20 of 41 modules (Jan 29, 2025 — Jun 9, 2026) in Proficient Information Systems' Quasar/Vue SaaS platform, leading the 20-route Loan microfinance suite and PennyPerfect accounting while modernizing Quiz, DocStash, Bounty, and the workspace shell.
@@ -453,7 +483,7 @@ Tech Stack: Vue 3, Quasar 2, Pinia, Vue Router, Capacitor 7, Electron 34, ApexCh
 
 ----------------------------------------------------------------------------
 
-[12] UniFlow · Early Prototype · Class Management · Mar 2025 — Jun 2025 · Archived · Updated 2026-12-08
+[13] UniFlow · Early Prototype · Class Management · Mar 2025 — Jun 2025 · Archived · Updated 2026-12-10
 Role: Creator & Sole Engineer
 Subtitle: Real-time university class, study group, session, and assignment platform built on Quasar, Vue 3, Pinia, and Cloud Firestore.
 Overview: Built a role-based university collaboration platform across 181 solo commits (Mar–Jun 2025) supporting students, teachers, and admins across 8 core workflows using Quasar, Vue 3, Pinia, and Cloud Firestore.
@@ -475,7 +505,7 @@ Tech Stack: Quasar 2, Vue 3, Pinia, Firebase, Cloud Firestore, ApexCharts, Chart
 
 ----------------------------------------------------------------------------
 
-[13] WildPlan · Early Prototype · Trip Planner · Jun 2025 — Aug 2025 · Archived · Updated 2026-12-08
+[14] WildPlan · Early Prototype · Trip Planner · Jun 2025 — Aug 2025 · Archived · Updated 2026-12-10
 Role: Creator & Sole Engineer
 Subtitle: Early full-stack collaborative camping & trip planner built with Quasar, Vue 3, Firebase, Leaflet, and an experimental FastAPI + Ollama backend.
 Overview: Built a collaborative outdoor trip planner across 83 solo commits (Jun–Aug 2025) from Release 1.0.0 to an experimental local-LLM backend, using Quasar, Vue 3, Firebase, Leaflet, FastAPI, and PostgreSQL.
@@ -497,7 +527,7 @@ Tech Stack: Quasar 2, Vue 3, TypeScript, Pinia, Firebase, Leaflet, FastAPI, Post
 
 ----------------------------------------------------------------------------
 
-[14] WanderLast · Learning Project · MVC Web App · Oct 2024 · Archived · Updated 2026-12-08
+[15] WanderLast · Learning Project · MVC Web App · Oct 2024 · Archived · Updated 2026-12-10
 Role: Learner & Sole Developer
 Subtitle: Server-rendered Airbnb-style property listing and review application built with Node.js, Express, MongoDB, EJS, Passport.js, and Cloudinary.
 Overview: Built a full-stack MVC property listing and review app in October 2024 as part of the Apna College web development curriculum, featuring Passport.js session auth, Joi validation, and Cloudinary image uploads.
@@ -520,7 +550,7 @@ Links: github: https://github.com/marceldavidbaroi/WanderLast
 
 ----------------------------------------------------------------------------
 
-[15] FilmFolio · Learning Project · React SPA · Apr 2024 · Archived · Updated 2026-12-08
+[16] FilmFolio · Learning Project · React SPA · Apr 2024 · Archived · Updated 2026-12-10
 Role: Learner & Sole Developer
 Subtitle: Responsive TMDB movie discovery and detail web app built with React, React Router, Tailwind CSS, and Flowbite.
 Overview: Built a responsive TMDB movie discovery SPA across 7 solo commits (Apr 16–20, 2024) as an early React learning project, integrating live TMDB v3 feeds, URL-query search, and persisted dark mode.

@@ -1,7 +1,7 @@
 {
   "id": "loan-app-host-shell",
   "title": "Mobile Host Shell & Auth Integration",
-  "lastUpdated": "2026-12-08",
+  "lastUpdated": "2026-12-10",
   "subtitle": "Android Capacitor host shell unifying authentication, token-validated routing, safe-area layout, and modular lending packages.",
   "description": "Unified modular lending packages into a single Android mobile shell by enforcing token-validated navigation, shared state deduplication, and edge-to-edge safe-area handling across Capacitor WebViews.",
   "chip": "LoanCollect · Module",

@@ -1,7 +1,7 @@
 {
   "id": "loan-app-entry-settlement",
   "title": "Final Settlement & Member Search",
-  "lastUpdated": "2026-12-08",
+  "lastUpdated": "2026-12-10",
   "subtitle": "Mobile early loan payoff calculator with rebate, advance, and savings-offset clamping alongside debounced member ID lookup.",
   "description": "Enabled one-step early loan closure and borrower switching on mobile by computing live payoff breakdowns with clamped rebate, advance, and savings offsets alongside debounced member ID search.",
   "chip": "Collection Entry · Submodule",

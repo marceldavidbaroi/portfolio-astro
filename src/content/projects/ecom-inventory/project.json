@@ -1,7 +1,7 @@
 {
   "id": "ecom-inventory",
   "title": "Warehouse & Order Inventory Suite",
-  "lastUpdated": "2026-12-09",
+  "lastUpdated": "2026-12-10",
   "subtitle": "Cross-platform web and Android inventory, order, BIN, and BLE thermal-receipt invoicing suite.",
   "description": "Architected and led frontend and Android delivery for an ecommerce warehouse and POS suite across 67 of 142 commits, unifying catalog, BIN stock, orders, returns, and Bluetooth thermal receipt printing.",
   "chip": "Inventory & POS App",

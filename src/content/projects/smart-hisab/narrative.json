@@ -1,0 +1,59 @@
+{
+  "problem": {
+    "statement": "Campus and factory canteens in Bangladesh rely on paper notebooks to track daily meal punches, customer credit (Baki), Bazar supplier bills, and cash drawers—leading to uncollected credit, arithmetic errors at shift close, and zero visibility across cash and mobile wallets.",
+    "evidence": "observed",
+    "whoHurts": ["Canteen owners", "Counter managers", "Campus & factory meal members"]
+  },
+  "benefitMatrix": [
+    {
+      "persona": "Counter Manager",
+      "pain": "Punching fast meal orders and tracking daily breakfast, lunch, and dinner attendance on paper slows down peak service.",
+      "before": "Handwritten tally sheets and manual Baki notebooks that require end-of-month arithmetic.",
+      "after": "One-tap POS counter punching and a daily meal-attendance grid that batch-debits member wallets in one action.",
+      "measure": {
+        "metric": "Meal punch & Baki accuracy",
+        "from": "Manual paper tallies",
+        "to": "Atomic wallet debit & ledger",
+        "proof": "designed"
+      },
+      "attribution": "personal",
+      "feature": ["POS & Meal Attendance"]
+    },
+    {
+      "persona": "Canteen Owner",
+      "pain": "Cash drawer discrepancies, untracked Bazar supplier credit, and staff salary advances blur daily profitability.",
+      "before": "Disconnected cash counts and supplier receipts with no shift-level reconciliation.",
+      "after": "Shift close compares expected cash against actual drawer counts while linking Bazar payables, staff advances, and multi-wallet balances.",
+      "measure": {
+        "metric": "End-of-shift cash visibility",
+        "from": "End-of-month guesswork",
+        "to": "Per-shift expected vs. actual drawer check",
+        "proof": "designed"
+      },
+      "attribution": "personal",
+      "feature": ["Multi-Tenant & Shift Controls", "Cashbook, Vendors & Staff"]
+    }
+  ],
+  "keyDecisions": [
+    {
+      "challenge": "Running multi-step accounting mutations (such as recording a meal punch, debiting a member wallet, and logging an audit entry) from a mobile client over unreliable cellular connections.",
+      "decision": "Encapsulated multi-table financial writes inside single-round-trip PostgreSQL stored procedures with strict row-level tenant isolation instead of chaining client queries.",
+      "outcome": "Eliminated partial-write ledger drift and kept client requests to one atomic network call."
+    },
+    {
+      "challenge": "Finding the right client ergonomics for both arm's-length counter POS speed and rich back-office management tables.",
+      "decision": "Prototyped the mobile workflow in Expo and Flutter (with Hive local caching and bottom-sheet flows), then consolidated the full POS, 6-tab management hub, and SaaS admin console into Next.js 16.",
+      "outcome": "Preserved fast counter-first workflows while gaining full desktop/tablet reporting and multi-terminal administration."
+    },
+    {
+      "challenge": "Keeping a growing 6-domain database schema maintainable as features evolved across rapid client pivots.",
+      "decision": "Organized the PostgreSQL schema declaratively by domain—separating custom types, tables, stored procedures, and row-level security policies per module.",
+      "outcome": "Allowed schema reviews and domain blueprints to stay aligned even as the frontend pivoted from mobile to web."
+    }
+  ],
+  "securityReliability": [
+    "Enforces canteen-level tenant isolation via PostgreSQL Row-Level Security policies across all 6 business domains.",
+    "Protects counter terminals with 4-digit staff POS PIN validation and role-scoped permissions (owner, manager, staff).",
+    "Uses atomic database transactions for Baki collections, vendor bill settlements, and shift cash-drawer reconciliation."
+  ]
+}

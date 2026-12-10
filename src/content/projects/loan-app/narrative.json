@@ -34,6 +34,29 @@
       "feature": ["Tenant & Branch Context", "Mobile Host Shell & Auth Integration"]
     }
   ],
+  "improvements": [
+    {
+      "area": "Modular mobile lending packages",
+      "before": "Desktop-oriented web tables on small phone screens without dedicated mobile package boundaries.",
+      "after": "4 independently versioned Vue 3 / Quasar 2 domain packages sharing one Capacitor 8 Android host shell.",
+      "how": "Extracted Tenant & Branch Context, Field Collections List, Collection Entry & Settlement, and Mobile Host Shell with configure-once API clients.",
+      "attribution": "personal"
+    },
+    {
+      "area": "Capacitor 8 production runtime & Android safe-area layout",
+      "before": "Linked workspace packages risked bundling duplicate Pinia instances and edge-to-edge WebViews overlapped Android status bars.",
+      "after": "Consistent reactive store hydration across packages and clean, non-overlapping mobile headers on Android devices.",
+      "how": "Deduplicated Pinia into a dedicated vendor chunk and added an Android safe-area boot step disabling status-bar WebView overlay.",
+      "attribution": "personal"
+    },
+    {
+      "area": "Session, branch-context, and field math guardrails",
+      "before": "Risk of stale cached sessions, unconfirmed branch context, or over-collection past remaining loan and savings limits.",
+      "after": "Token-validated route guards, mandatory post-login branch confirmation, and 4 client-enforced financial invariants.",
+      "how": "Enforced API token checks in global router guards, cleared cached state on failed API calls, and capped/clamped repayment, withdrawal, and settlement inputs.",
+      "attribution": "personal"
+    }
+  ],
   "keyDecisions": [
     {
       "challenge": "Building a dedicated mobile field app without duplicating core lending, savings, and authentication business logic across separate codebases.",

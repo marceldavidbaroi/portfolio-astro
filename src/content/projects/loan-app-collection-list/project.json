@@ -1,7 +1,7 @@
 {
   "id": "loan-app-collection-list",
   "title": "Field Collections List",
-  "lastUpdated": "2026-12-08",
+  "lastUpdated": "2026-12-10",
   "subtitle": "Mobile daily collection queue with live branch totals, cooperative and borrower search, status-gated actions, and one-tap member calling.",
   "description": "Accelerated daily field collection triage by building a branch-scoped mobile queue with live due, collected, and remaining totals, multi-mode borrower search, and status-gated repayment handoffs.",
   "chip": "LoanCollect · Module",

@@ -1,7 +1,7 @@
 {
   "id": "loan-app-collection-entry",
   "title": "Collection Entry & Settlement",
-  "lastUpdated": "2026-12-08",
+  "lastUpdated": "2026-12-10",
   "subtitle": "Unified mobile borrower workspace coordinating loan repayments, savings deposits, transaction history, and early final settlement.",
   "description": "Consolidated field repayment, savings, ledger review, and early loan closure into a single mobile workspace by resolving branch and payment-account context and routing collectors directly to the right tab.",
   "chip": "LoanCollect · Module",

@@ -1,0 +1,89 @@
+{
+  "id": "16",
+  "title": "Smart Hisab — Canteen POS & Meal Ledger",
+  "subtitle": "Multi-tenant canteen POS, Baki credit ledger, and shift reconciliation platform evolved from Expo and Flutter into a Next.js web terminal.",
+  "description": "Designed a multi-tenant canteen POS and meal-credit platform across 6 accounting domains, evolving a declarative PostgreSQL backend and Flutter mobile client into a Next.js web terminal.",
+  "chip": "POS & Accounting Concept",
+  "order": 6,
+  "featured": false,
+  "role": "Product Architect & Sole Developer",
+  "timeline": "Jul 2026 — Nov 2026",
+  "lastUpdated": "2026-12-10",
+  "status": "Concept & Prototype",
+  "classification": "Personal Product Concept",
+  "platformType": "desktop",
+  "ownership": "owned",
+  "contribution": {
+    "mode": "owner",
+    "startedFrom": "scratch",
+    "myShare": "lead",
+    "teamSize": 1,
+    "label": "Product Architect & Sole Developer",
+    "headline": "Architected the 6-domain canteen accounting model, atomic PostgreSQL RPC layer, and three client iterations from Expo and Flutter to a Next.js 16 web POS and admin console.",
+    "scope": [
+      "Jul 2026 (Expo & Mobile Foundation): Bootstrapped initial canteen flows, internationalization, and an Expo / React Native workspace with NativeWind and Zustand",
+      "Aug 2026 (Flutter POS & 6-Domain Supabase): Built the Android Flutter + Riverpod + Hive client through v1/v2 and authored a 6-domain declarative PostgreSQL schema with RLS and atomic RPCs",
+      "Sep – Nov 2026 (Next.js 16 Web Terminal & Admin): Rebuilt the full counter POS, 6-tab management hub, customer/staff detail ledgers, canteen reports, and SaaS super-admin console",
+      "Current Boundary: Interactive Next.js frontend prototype with Supabase Auth login and full domain blueprints preserved in git history"
+    ]
+  },
+  "myImpact": [
+    {
+      "label": "Domain Architecture",
+      "value": "6 Core Domains",
+      "detail": "Partitioned canteen operations into Auth & Tenancy, Shifts, Customers & Meal AR, Cashbook & Wallets, Vendors & AP, and Staff Payroll.",
+      "attribution": "personal"
+    },
+    {
+      "label": "Cross-Platform Iteration",
+      "value": "Expo → Flutter → Next.js",
+      "detail": "Validated mobile POS ergonomics in Expo and Flutter with Hive caching before consolidating into a Next.js 16 web terminal.",
+      "attribution": "personal"
+    },
+    {
+      "label": "Transactional Integrity",
+      "value": "Atomic DB Functions",
+      "detail": "Designed single-round-trip PostgreSQL stored procedures and row-level security policies to prevent split-state ledger drift over cellular links.",
+      "attribution": "personal"
+    }
+  ],
+  "product": {
+    "summary": "A multi-tenant POS and accounting platform tailored for campus and factory canteens—unifying counter sales, daily meal attendance punches, customer Baki credit ledgers, Bazar supplier payables, multi-wallet cashbooks, and shift cash-drawer reconciliation.",
+    "tagline": "From mobile-first POS ergonomics to a unified web terminal for campus canteen accounting."
+  },
+  "stack": [
+    "Next.js 16",
+    "React 19",
+    "Flutter",
+    "Supabase",
+    "PostgreSQL",
+    "Tailwind CSS"
+  ],
+  "techStack": {
+    "frontend": [
+      "Next.js 16",
+      "React 19",
+      "Tailwind CSS 4",
+      "Base UI / shadcn"
+    ],
+    "mobile_hardware": [
+      "Flutter (Dart)",
+      "Riverpod & Hive",
+      "Expo / React Native (v0)"
+    ],
+    "backend": [
+      "Supabase Auth",
+      "PL/pgSQL Stored Procedures",
+      "Row-Level Security"
+    ],
+    "database": [
+      "PostgreSQL (Declarative Multi-Domain Schema)"
+    ],
+    "devops": [
+      "pnpm Workspace",
+      "Supabase CLI"
+    ]
+  },
+  "links": {},
+  "images": []
+}

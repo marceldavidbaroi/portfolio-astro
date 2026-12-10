@@ -1,7 +1,7 @@
 {
   "id": "loan-app-entry-saving",
   "title": "Savings Deposits",
-  "lastUpdated": "2026-12-08",
+  "lastUpdated": "2026-12-10",
   "subtitle": "Mobile member savings deposit and withdrawal entry with regular/term classification, balance-capped withdrawals, and live ledger summaries.",
   "description": "Enabled field officers to record regular or term savings deposits and balance-capped withdrawals on mobile by syncing default dates with active loan schedules and enforcing withdrawal limits against net savings.",
   "chip": "Collection Entry · Submodule",

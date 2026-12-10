@@ -1,7 +1,7 @@
 {
   "id": "loan-app-entry-transaction",
   "title": "Transaction History & Edits",
-  "lastUpdated": "2026-12-08",
+  "lastUpdated": "2026-12-10",
   "subtitle": "Mobile member transaction ledger with deposit/withdrawal totals, time-windowed edit permissions, and disbursement protection.",
   "description": "Protected member ledger integrity on mobile by enforcing time-windowed edit permissions, locking disbursed principal and dues rows, and normalizing transaction edits across loan, savings, and fee entries.",
   "chip": "Collection Entry · Submodule",

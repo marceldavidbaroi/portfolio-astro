@@ -1352,6 +1352,12 @@
       "children": []
     },
     {
+      "slug": "smart-hisab",
+      "featured": false,
+      "showInWorkGrid": true,
+      "children": []
+    },
+    {
       "slug": "loan-app",
       "featured": false,
       "showInWorkGrid": true,

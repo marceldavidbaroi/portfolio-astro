@@ -1,7 +1,7 @@
 {
   "id": "loan-app-setting",
   "title": "Tenant & Branch Context",
-  "lastUpdated": "2026-12-08",
+  "lastUpdated": "2026-12-10",
   "subtitle": "Mobile tenant and branch context switcher that scopes lending workflows and prevents stale branch submissions across organization switches.",
   "description": "Scoped field lending workflows to the right organization and branch by building a persistent tenant-and-branch selector that auto-refreshes branch lists on tenant switch and clears stale selections on API failure.",
   "chip": "LoanCollect · Module",
