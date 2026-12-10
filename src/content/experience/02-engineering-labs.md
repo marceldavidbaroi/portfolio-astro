@@ -37,12 +37,8 @@ responsibilities:
   - "Deliver custom software solutions directly to commercial clients with end-to-end support"
 
 relatedProjects:
-  - slug: "01-tradeflowbd"
-    label: "TradeflowBD Multi-Tenant ERP"
-  - slug: "15-canteen-app"
-    label: "Smart Hisab Canteen ERP (Flutter)"
-  - slug: "13-kbeauty-dropship"
-    label: "BrandWala Retail Platform"
+  - slug: "tradeflowbd"
+    label: "TradeFlow BD Multi-Tenant ERP"
 
 stack:
   - "Vue 3"

@@ -45,12 +45,20 @@ responsibilities:
   - "Participate in agile sprint rituals, architecture reviews, hackathons, and client-facing tech expos"
 
 relatedProjects:
-  - slug: "01-tradeflowbd"
-    label: "TradeflowBD Multi-Tenant ERP"
-  - slug: "02-service-desk"
+  - slug: "supercards"
+    label: "Supercards Modular SaaS"
+  - slug: "equities-oms"
+    label: "Equities OMS"
+  - slug: "supercards-service-desk"
     label: "Enterprise Service Desk"
-  - slug: "05-modular-packaging"
-    label: "Modular Packaging Infrastructure"
+  - slug: "ecom-inventory"
+    label: "Warehouse & Order Inventory Suite"
+  - slug: "pennyperfect-app"
+    label: "PennyPerfect Mobile (Flutter)"
+  - slug: "legacy-supercards"
+    label: "Legacy Supercards"
+  - slug: "loan-app"
+    label: "LoanCollect (Field App)"
 
 stack:
   - "PHP (Core/Laravel)"
