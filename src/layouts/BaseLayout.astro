@@ -1,8 +1,10 @@
 ---
 import CommandMenu from '../components/CommandMenu.astro';
+import SocialBanner from '../components/SocialBanner.astro';
 import ThemeToggle from '../components/ThemeToggle.astro';
 import { ClientRouter } from 'astro:transitions';
 import { site } from '../data/site';
+import { onlineProfiles } from '../data/aboutData';
 import '../styles/tokens.css';
 import '../styles/chrome.css';
 import '../styles/ui.css';
@@ -10,13 +12,17 @@ import '../styles/ui.css';
 interface Props {
 	title?: string;
 	description?: string;
+	ogImage?: string;
+	ogType?: 'website' | 'article' | 'profile';
 	isWide?: boolean;
 	alignStart?: boolean;
 }
 
 const {
-	title = `${site.name} | Software Engineer`,
-	description = `Portfolio & Case Studies of ${site.name}, Software Engineer specializing in Next.js, Vue/Quasar, NestJS, Flutter, PostgreSQL, and architecture-first systems.`,
+	title = `${site.name} | Full-Stack Software Engineer`,
+	description = `Portfolio & Case Studies of ${site.name}, Full-Stack Software Engineer specializing in Next.js, Vue/Quasar, NestJS, Flutter, PostgreSQL, and architecture-first systems.`,
+	ogImage = '/og-preview.png',
+	ogType = 'website',
 	isWide = false,
 	alignStart = false,
 } = Astro.props;
@@ -31,16 +37,24 @@ const isAbout =
 	['/experience', '/skills', '/credentials', '/philosophy', '/archive', '/education', '/research', '/memories', '/gallery'].some(
 		(root) => currentPath === root || currentPath.startsWith(`${root}/`)
 	);
-const canonicalUrl = new URL(Astro.url.pathname, Astro.site ?? Astro.url.origin).href;
-const ogImageUrl = new URL('/og-preview.png', Astro.site ?? Astro.url.origin).href;
+const siteOrigin = Astro.site ?? Astro.url.origin;
+const siteRootUrl = new URL('/', siteOrigin).href;
+const canonicalUrl = new URL(Astro.url.pathname, siteOrigin).href;
+const ogImageUrl = new URL(ogImage, siteOrigin).href;
+const isDefaultOgImage = ogImage === '/og-preview.png';
+
+const sameAsUrls = Array.from(
+	new Set([site.github, site.linkedin, ...onlineProfiles.map((p) => p.url)])
+);
 
 const personJsonLd = {
 	'@context': 'https://schema.org',
 	'@type': 'Person',
 	name: site.name,
-	jobTitle: 'Software Engineer',
+	jobTitle: 'Full-Stack Software Engineer',
 	email: `mailto:${site.email}`,
-	url: canonicalUrl,
+	url: siteRootUrl,
+	image: new URL('/og-preview.png', siteOrigin).href,
 	address: {
 		'@type': 'PostalAddress',
 		addressLocality: 'Dhaka',
@@ -50,7 +64,14 @@ const personJsonLd = {
 		'@type': 'CollegeOrUniversity',
 		name: 'Daffodil International University',
 	},
-	sameAs: [site.github, site.linkedin],
+	sameAs: sameAsUrls,
+};
+
+const websiteJsonLd = {
+	'@context': 'https://schema.org',
+	'@type': 'WebSite',
+	name: `${site.name} — Portfolio`,
+	url: siteRootUrl,
 };
 ---
 
@@ -60,6 +81,8 @@ const personJsonLd = {
 		<meta charset="UTF-8" />
 		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
 		<meta name="description" content={description} />
+		<meta name="author" content={site.name} />
+		<meta name="robots" content="index, follow" />
 		<link rel="canonical" href={canonicalUrl} />
 		<link rel="icon" type="image/svg+xml" href="/favicon.svg" />
 		<link rel="icon" href="/favicon.ico" sizes="any" />
@@ -94,21 +117,29 @@ const personJsonLd = {
 		</script>
 
 		<!-- Open Graph -->
-		<meta property="og:type" content="website" />
+		<meta property="og:site_name" content={site.name} />
+		<meta property="og:type" content={ogType} />
 		<meta property="og:title" content={title} />
 		<meta property="og:description" content={description} />
 		<meta property="og:url" content={canonicalUrl} />
 		<meta property="og:image" content={ogImageUrl} />
-		<meta property="og:image:width" content="1200" />
-		<meta property="og:image:height" content="630" />
+		<meta property="og:image:alt" content={`${site.name} — Portfolio`} />
+		{isDefaultOgImage && (
+			<>
+				<meta property="og:image:width" content="1280" />
+				<meta property="og:image:height" content="720" />
+			</>
+		)}
 
 		<!-- Twitter Card -->
 		<meta name="twitter:card" content="summary_large_image" />
 		<meta name="twitter:title" content={title} />
 		<meta name="twitter:description" content={description} />
 		<meta name="twitter:image" content={ogImageUrl} />
+		<meta name="twitter:image:alt" content={`${site.name} — Portfolio`} />
 
 		<script type="application/ld+json" set:html={JSON.stringify(personJsonLd)} />
+		<script type="application/ld+json" set:html={JSON.stringify(websiteJsonLd)} />
 		<ClientRouter />
 	</head>
 	<body>
@@ -180,6 +211,7 @@ const personJsonLd = {
 			</main>
 
 			<footer class="site-footer">
+				<SocialBanner />
 				<div class="footer-inner font-mono">
 					<span class="footer-pill">Based in Dhaka (UTC+6) · 4–5 hrs overlap with US East &amp; EU CET</span>
 					<span class="footer-sep" aria-hidden="true">·</span>

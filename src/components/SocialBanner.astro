@@ -1,0 +1,184 @@
+---
+import { site } from '../data/site';
+import { onlineProfiles } from '../data/aboutData';
+
+const portfolioUrl = (Astro.site?.toString() || 'https://marceldavidbaroi.pages.dev').replace(/\/$/, '');
+
+const profileLinks = [
+	{
+		label: 'LinkedIn',
+		href: site.linkedin,
+		external: true,
+		kind: 'linkedin',
+	},
+	{
+		label: 'GitHub',
+		href: site.github,
+		external: true,
+		kind: 'github',
+	},
+	...onlineProfiles
+		.filter((p) => ['leetcode', 'medium', 'credly'].includes(p.platformId))
+		.map((p) => ({
+			label: p.platform,
+			href: p.url,
+			external: true,
+			kind: p.platformId,
+		})),
+	{
+		label: 'Email',
+		href: `mailto:${site.email}`,
+		external: false,
+		kind: 'email',
+	},
+];
+---
+
+<section class="social-banner" aria-label="Social profiles and portfolio link">
+	<div class="social-banner-inner">
+		<div class="social-banner-meta">
+			<span class="social-banner-kicker font-mono">CONNECT &amp; SHARE</span>
+			<span class="social-banner-url font-mono">{portfolioUrl.replace(/^https?:\/\//, '')}</span>
+		</div>
+
+		<nav class="social-banner-links" aria-label="Social links">
+			{profileLinks.map((item) => (
+				<a
+					class="social-banner-link font-mono"
+					href={item.href}
+					target={item.external ? '_blank' : undefined}
+					rel={item.external ? 'noopener noreferrer' : undefined}
+				>
+					<span>{item.label}</span>
+					{item.external && <span class="social-banner-arrow" aria-hidden="true">↗</span>}
+				</a>
+			))}
+
+			<button
+				type="button"
+				class="social-banner-link social-banner-copy font-mono"
+				id="social-banner-copy-btn"
+				data-url={portfolioUrl}
+				aria-label="Copy portfolio link"
+			>
+				<span id="social-banner-copy-label">Copy Link</span>
+			</button>
+		</nav>
+	</div>
+</section>
+
+<script>
+	function initSocialBannerCopy() {
+		const btn = document.getElementById('social-banner-copy-btn');
+		const label = document.getElementById('social-banner-copy-label');
+		if (!btn || !label || btn.dataset.bound === 'true') return;
+
+		btn.dataset.bound = 'true';
+		const targetUrl = btn.dataset.url || window.location.origin;
+
+		btn.addEventListener('click', async () => {
+			try {
+				await navigator.clipboard.writeText(targetUrl);
+				label.textContent = 'Copied!';
+				btn.classList.add('is-copied');
+				setTimeout(() => {
+					label.textContent = 'Copy Link';
+					btn.classList.remove('is-copied');
+				}, 1800);
+			} catch {
+				// Clipboard unavailable
+			}
+		});
+	}
+
+	initSocialBannerCopy();
+	document.addEventListener('astro:page-load', initSocialBannerCopy);
+</script>
+
+<style>
+	.social-banner {
+		width: 100%;
+		max-width: 1140px;
+		margin: 0 auto 1rem;
+		padding: 0.75rem 1rem;
+		border: 1px solid var(--card-border);
+		border-radius: var(--radius-md, 10px);
+		background: var(--bg-subtle, rgba(128, 128, 128, 0.04));
+	}
+
+	.social-banner-inner {
+		display: flex;
+		flex-wrap: wrap;
+		align-items: center;
+		justify-content: space-between;
+		gap: 0.75rem 1.25rem;
+	}
+
+	.social-banner-meta {
+		display: flex;
+		align-items: center;
+		gap: 0.65rem;
+		flex-wrap: wrap;
+	}
+
+	.social-banner-kicker {
+		font-size: 0.72rem;
+		font-weight: 700;
+		letter-spacing: 0.08em;
+		color: var(--accent);
+	}
+
+	.social-banner-url {
+		font-size: 0.75rem;
+		color: var(--text-muted);
+	}
+
+	.social-banner-links {
+		display: flex;
+		flex-wrap: wrap;
+		align-items: center;
+		gap: 0.45rem;
+	}
+
+	.social-banner-link {
+		display: inline-flex;
+		align-items: center;
+		gap: 0.3rem;
+		padding: 0.35rem 0.65rem;
+		border-radius: var(--radius-sm, 6px);
+		border: 1px solid var(--card-border);
+		background: var(--card-bg);
+		color: var(--text-main);
+		font-size: 0.76rem;
+		font-weight: 500;
+		text-decoration: none;
+		cursor: pointer;
+		transition:
+			border-color var(--dur-fast, 150ms) ease,
+			color var(--dur-fast, 150ms) ease,
+			transform var(--dur-fast, 150ms) ease;
+	}
+
+	.social-banner-link:hover {
+		border-color: var(--accent);
+		color: var(--accent);
+		transform: translateY(-1px);
+	}
+
+	.social-banner-arrow {
+		font-size: 0.72rem;
+		opacity: 0.7;
+	}
+
+	.social-banner-copy.is-copied {
+		border-color: var(--accent);
+		color: var(--accent);
+	}
+
+	@media (max-width: 640px) {
+		.social-banner-inner {
+			flex-direction: column;
+			align-items: flex-start;
+		}
+	}
+</style>

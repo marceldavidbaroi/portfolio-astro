@@ -571,6 +571,8 @@
 .site-footer {
 	width: 100%;
 	display: flex;
+	flex-direction: column;
+	align-items: center;
 	justify-content: center;
 	padding: 1.25rem 1.5rem 2rem;
 	border-top: 1px solid var(--card-border);
