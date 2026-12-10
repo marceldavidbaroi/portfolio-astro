@@ -493,6 +493,46 @@ const hasSkills = data.skillsByCategory && Object.keys(data.skillsByCategory).le
 		margin: 0 0 1rem;
 	}
 
+	.exp-prose table {
+		display: block;
+		width: 100%;
+		overflow-x: auto;
+		-webkit-overflow-scrolling: touch;
+		border-collapse: collapse;
+		margin: 1rem 0 1.5rem;
+		font-size: 0.875rem;
+		line-height: 1.5;
+		border: 1px solid rgba(95, 80, 56, 0.16);
+		background: var(--card-bg, #f4f0e7);
+	}
+
+	.exp-prose th,
+	.exp-prose td {
+		padding: 0.65rem 0.85rem;
+		text-align: left;
+		vertical-align: top;
+		border-bottom: 1px solid rgba(95, 80, 56, 0.12);
+	}
+
+	.exp-prose th {
+		font-family: var(--font-mono, monospace);
+		font-size: 0.72rem;
+		font-weight: 700;
+		letter-spacing: 0.06em;
+		text-transform: uppercase;
+		color: var(--accent);
+		background: rgba(95, 80, 56, 0.06);
+		white-space: nowrap;
+	}
+
+	.exp-prose tbody tr:last-child td {
+		border-bottom: none;
+	}
+
+	.exp-prose tbody tr:hover {
+		background: rgba(95, 80, 56, 0.03);
+	}
+
 	/* Sidebar Column */
 	.exp-sidebar-col {
 		display: flex;

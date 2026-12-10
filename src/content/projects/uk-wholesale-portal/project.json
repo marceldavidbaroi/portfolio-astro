@@ -1,0 +1,95 @@
+{
+  "id": "15",
+  "title": "UK Wholesale Catalog & Quote Portal",
+  "subtitle": "Market-scoped B2B wholesale catalog, costing calculator, and 5-stage negotiation portal that preceded TradeFlow BD.",
+  "description": "Built and operated a live UK wholesale portal across 177 commits (Feb–Sep 2026), delivering vendor-aliased catalogs, landed-cost quoting, 5-stage negotiation, and shipment-group allocation that shaped TradeFlow BD.",
+  "chip": "B2B Wholesale · V1 Predecessor",
+  "order": 7,
+  "featured": false,
+  "role": "Product Owner & Full-Stack Engineer",
+  "timeline": "Feb 2026 — Sep 2026",
+  "lastUpdated": "2026-12-10",
+  "status": "Completed",
+  "classification": "🔒 Proprietary Enterprise IP",
+  "platformType": "desktop",
+  "ownership": "owned",
+  "contribution": {
+    "mode": "owner",
+    "startedFrom": "scratch",
+    "myShare": "lead",
+    "label": "Product Owner & Full-Stack Engineer",
+    "headline": "Designed and built the full-stack wholesale catalog, landed-cost calculator, 5-stage negotiation workflow, and early shipment-allocation portal across 177 commits before re-architecting the platform into TradeFlow BD.",
+    "scope": [
+      "Feb 2026 (Catalog & Order MVP): Built the Python spreadsheet-to-JSON pipeline (image extraction, VAT/unit cleanup, taxonomy export) and React storefront with checkout-time SKU validation",
+      "Mar 2026 (Vendor Scoping & 5-Stage Negotiation): Added membership-first market access, public vendor aliases, per-vendor price visibility gating, product weights master, costing files, admin offer calculator, and final-offer counter review",
+      "Apr–Sep 2026 (Operations & Stabilization): Shipped shipment-group planning, receiving quantity tracking (received, damaged, missing), Excel/invoice previews, NDJSON backup tooling, and 13 PostgreSQL parity schemas"
+    ]
+  },
+  "myImpact": [
+    {
+      "label": "Domain Blueprint for V2",
+      "value": "5-Stage Quote Loop",
+      "detail": "Validated the submitted → priced → under review → finalized → ordered negotiation workflow and landed-cost calculator later carried directly into TradeFlow BD's wholesale module.",
+      "attribution": "personal"
+    },
+    {
+      "label": "Zero Catalog Read Costs",
+      "value": "Manifest-Cached Feeds",
+      "detail": "Served multi-megabyte supplier catalogs via 1 KB manifest checks and browser-persisted static JSON instead of database collection scans, keeping NoSQL quota usage minimal.",
+      "attribution": "personal"
+    },
+    {
+      "label": "Vendor Privacy & Gating",
+      "value": "Public Alias + Price Mask",
+      "detail": "Separated internal supplier IDs from customer-facing slugs/labels and decoupled cart access from GBP price visibility per member-vendor pair.",
+      "attribution": "personal"
+    },
+    {
+      "label": "SQL Migration Readiness",
+      "value": "13 PostgreSQL Parity Schemas",
+      "detail": "Maintained relational parity schemas for weights, orders, shipments, open demand, and accounting alongside live NoSQL operations to de-risk the move to PostgreSQL.",
+      "attribution": "personal"
+    }
+  ],
+  "product": {
+    "summary": "A B2B wholesale portal built for UK import and wholesale operations—allowing approved buyers to browse vendor-scoped catalogs under public aliases, build quote carts even when unit prices are hidden, negotiate landed BDT offers through a structured five-stage loop, and allocate confirmed orders into inbound shipments.",
+    "tagline": "The live V1 wholesale catalog, costing, and negotiation portal whose operational lessons shaped TradeFlow BD."
+  },
+  "stack": [
+    "React 19",
+    "Vite 7",
+    "Tailwind CSS",
+    "Radix UI",
+    "TanStack Query",
+    "Firebase",
+    "Cloud Firestore",
+    "Cloud Functions v2",
+    "Python"
+  ],
+  "techStack": {
+    "frontend": [
+      "React 19",
+      "React Router 7",
+      "Vite 7",
+      "Tailwind CSS 3",
+      "Radix UI",
+      "TanStack Query 5",
+      "ExcelJS"
+    ],
+    "backend": [
+      "Firebase Cloud Functions v2 (TypeScript)",
+      "Python Catalog & Taxonomy Pipeline (BeautifulSoup, openpyxl, Pillow, Google Drive API)"
+    ],
+    "database": [
+      "Cloud Firestore",
+      "PostgreSQL Parity Schemas (13 SQL migrations)"
+    ],
+    "devops": [
+      "Firebase Hosting",
+      "Maintenance-Mode Deploy & NDJSON Backup Scripts"
+    ],
+    "mobile_hardware": []
+  },
+  "links": {},
+  "images": []
+}

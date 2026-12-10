@@ -54,6 +54,8 @@ export interface StudentOutcomeItem {
 	institution: string;
 	level: string;
 	outcome: string;
+	timeline?: string;
+	remarks?: string;
 	progression?: string;
 }
 
@@ -754,26 +756,60 @@ export const teachingPillars: TeachingPillarItem[] = [
 
 export const studentOutcomes: StudentOutcomeItem[] = [
 	{
-		institution: 'Ideal School and College',
-		level: 'SSC (Science)',
+		institution: "Mirpur Girls' Ideal Laboratory Institute",
+		level: 'SSC 2020 & 2022 · Science',
+		outcome: 'GPA 5.00 (2×)',
+		timeline: '2020 – Sep 2022',
+		remarks: 'Pre-SSC sprint (2020) & full-time mentorship (2022); progressed to Holy Cross College'
+	},
+	{
+		institution: "Mirpur Girls' Ideal College",
+		level: 'HSC 2022 · Science',
 		outcome: 'GPA 5.00',
-		progression: 'Admitted to Holy Cross College (Science)'
+		timeline: 'Late 2020 – Nov 2022',
+		remarks: 'Full-time 1st–2nd Year mentorship through board exam'
 	},
 	{
-		institution: 'Ideal School and College',
-		level: 'HSC (Science)',
-		outcome: 'GPA 5.00'
+		institution: 'Holy Cross College',
+		level: 'HSC 2024 · Science',
+		outcome: 'GPA 5.00',
+		timeline: 'Feb – May 2023',
+		remarks: 'Guided college admission & early HSC preparation'
 	},
 	{
-		institution: 'Kalma Wazali School',
-		level: 'Class 10 / SSC (2 Students)',
-		outcome: 'GPA 5.00'
+		institution: 'Kalma Waz Ali Model School',
+		level: 'SSC 2025 · Science (2 Students)',
+		outcome: '2× A+',
+		timeline: 'Early 2024 – Apr 2025',
+		remarks: 'Paired Class 10 to SSC mentorship through board exam'
 	},
 	{
-		institution: 'Government Science College',
-		level: 'HSC → University Admission',
-		outcome: 'B.Sc. in CSE',
-		progression: 'Admitted to Notre Dame University Bangladesh (NDUB)'
+		institution: 'Dhaka Adventist Pre-Seminary & School (DAPS)',
+		level: 'SSC 2023 · Commerce (5 Students)',
+		outcome: '1× A+, 4× A (Math)',
+		timeline: 'Late 2021 – Apr 2023',
+		remarks: '1.5-year Mathematics batch (in-person & online)'
+	},
+	{
+		institution: 'Banophool Adibashi Greenheart College',
+		level: 'SSC 2024 · Science (2 Students)',
+		outcome: '2× A',
+		timeline: 'Aug 2022 – Feb 2024',
+		remarks: 'Paired 1.5-year Science mentorship through board exam'
+	},
+	{
+		institution: 'Tejgaon College',
+		level: 'HSC 2022 · Science',
+		outcome: 'GPA 4.00 / 5.00',
+		timeline: 'Mid/Late 2020 – Nov 2022',
+		remarks: 'First long-term student; mentored across 1st–2nd Year'
+	},
+	{
+		institution: 'Kalma Waz Ali, Sharoj Int. & English Medium',
+		level: 'SSC 2025–2027 & HSC ICT',
+		outcome: 'Ongoing / Proxy',
+		timeline: '2024 – Apr 2026',
+		remarks: '6-student Math batch (SSC 2026), Class 9 (SSC 2027), English Medium SSC proxy & HSC ICT'
 	}
 ];
 
@@ -785,10 +821,10 @@ export const compactPursuits: CompactPursuitItem[] = [
 		desc: '3 years of classical Tabla training (2015–2017). Practicing classical Indian rhythm cycles (Taal), mathematical subdivisions, and tempo cadence cultivated deep focus and systematic discipline.'
 	},
 	{
-		title: 'Academic STEM Mentorship & Tutoring',
+		title: 'Academic STEM & Math Mentorship',
 		iconType: 'pen',
-		tag: '2020 — 2025 Q1 • 24 STUDENTS',
-		desc: '5 years of specialized academic mentorship for SSC and HSC candidates from premier institutions across Dhaka. Tutored ~24 talented students in higher mathematics and physics, guiding them to peak GPA-5.00 board exam distinctions.'
+		tag: '2020 — 2026 • 24+ STUDENTS',
+		desc: '6+ years of one-on-one, paired, and batch mentorship across Dhaka for SSC and HSC students (Bangla & English Medium) in Mathematics, Higher Math, Physics, and ICT—guiding candidates to GPA 5.00, A+, and A board exam results.'
 	},
 	{
 		title: 'Drawing & Fine Arts (Competition Winner)',

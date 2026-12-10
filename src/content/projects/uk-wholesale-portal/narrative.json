@@ -1,0 +1,42 @@
+{
+  "problem": {
+    "statement": "Wholesale buyers needed a reliable way to browse frequently updated UK supplier catalogs, submit bulk quote requests without exposing supplier identities or sensitive pricing to every account, and negotiate landed prices before confirming shipments.",
+    "evidence": "internal-use",
+    "whoHurts": [
+      "Wholesale buyers submitting bulk requests from static spreadsheets without live SKU validation or order status visibility",
+      "Pricing admins manually calculating landed BDT offers from GBP supplier prices, product weights, cargo rates, and target margins",
+      "Operations staff reconciling which negotiated order items were actually allocated, received, damaged, or missing across inbound shipments"
+    ]
+  },
+  "keyDecisions": [
+    {
+      "challenge": "Serving thousands of supplier SKUs with embedded images and taxonomy without burning NoSQL document read quotas on every page load.",
+      "decision": "Built a Python ingestion pipeline that pulls supplier spreadsheets from Google Drive, cleans VAT text and unit volumes, and outputs static catalog JSON paired with a tiny version manifest cached in browser storage, re-validating cart items against the latest feed only at checkout.",
+      "outcome": "Eliminated catalog browsing read costs while automatically flagging and excluding discontinued SKUs during order submission."
+    },
+    {
+      "challenge": "Hiding internal supplier identities and sensitive GBP prices from restricted buyers while still letting them submit quote carts.",
+      "decision": "Implemented membership-first market access with public vendor slugs/labels and per-vendor price visibility flags enforced across product cards, carts, side-carts, and server-side security rules.",
+      "outcome": "Enabled controlled B2B onboarding where restricted accounts can build and submit quote requests without seeing internal vendor IDs or masked GBP prices."
+    },
+    {
+      "challenge": "Replacing ad-hoc spreadsheet back-and-forth with auditable landed-cost quoting and counter-offers.",
+      "decision": "Built a five-stage negotiation state machine (submitted → priced → under review → finalized → ordered) backed by a market-scoped weights master, standalone costing files, an admin offer calculator, and a final-offer review screen that highlights counter-offers below the offered price.",
+      "outcome": "Standardized quote turnaround and locked immutable pricing snapshots on confirmed order items."
+    },
+    {
+      "challenge": "Handling multi-step negotiation, shipment-group allocation, and accounting on a document database.",
+      "decision": "Kept immutable order and shipment IDs, separated transactional collections from rebuildable projections, and authored 13 PostgreSQL parity schemas alongside the live Firestore app.",
+      "outcome": "Exposed the exact concurrency and relational limits of a client-heavy NoSQL stack—directly informing the move to PostgreSQL row-level security and server RPCs in TradeFlow BD."
+    }
+  ],
+  "securityReliability": [
+    "Firebase Cloud Functions v2 synchronize user roles, active status, and permissions into Authentication custom claims on profile updates.",
+    "Firestore security rules enforce token-email ownership on carts/orders, market membership checks, and vendor-scoped query filtering.",
+    "Maintenance-mode deployment scripts and NDJSON export/restore utilities support safe releases and disaster recovery.",
+    "Current limitations: zero automated test files in the web workspace, several oversized page/service modules from rapid iteration, and legacy shipment screens still present alongside newer workflows."
+  ],
+  "futureRoadmap": [
+    "Completed its role as the live V1 commercial and negotiation portal; core wholesale, costing, and shipment workflows were re-architected into TradeFlow BD on PostgreSQL."
+  ]
+}

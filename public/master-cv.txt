@@ -112,33 +112,51 @@ Employed at BrandWala, a small import-export trading business, managing day-to-d
 
 ----------------------------------------------------------------------------
 
-Private STEM & Academic Tutor · Independent Academic Mentorship (2020 — Q1 2025)
+Private STEM & Academic Tutor · Independent Academic Mentorship (2020 — 2026)
 Dhaka, Bangladesh · Independent Practice · https://github.com/marceldavidbaroi
 
-Summary: Conducted specialized academic mentoring in Higher Mathematics, Physics, and ICT for SSC and HSC candidates from top-tier schools and colleges across Dhaka, tutoring ~24 talented students to outstanding board exam results.
-Executive Impact: Mentored ~24 talented secondary and higher secondary candidates through structured syllabus roadmaps, conceptual problem-solving drills, and performance diagnostics [X], achieving a 100% board examination pass rate with top GPA-5.00 distinctions [Y] across SSC and HSC cohorts from prestigious Dhaka institutions [Z].
-Key Metrics: Students Mentored: 24 Talented Students | Board Exam Success: Top GPA-5.00 | Mentorship Span: 5 Years (2020–2025) | Core Focus: STEM & Mathematics
+Summary: Conducted specialized academic mentoring in Mathematics, Higher Mathematics, Physics, and ICT for 24+ SSC and HSC students across Dhaka institutions (Bangla & English Medium; Science, Commerce, and Arts/Humanities).
+Executive Impact: Mentored 24+ documented secondary and higher secondary students (plus additional unlisted students) through structured syllabus roadmaps, conceptual problem-solving drills, and exam preparation [X], guiding multiple candidates to GPA 5.00 and A+ board distinctions [Y] across 2020–2026 SSC and HSC cohorts from Dhaka institutions [Z].
+Key Metrics: Students Mentored: 24+ Documented | Board Results: GPA 5.00 / A+ / A | Mentorship Span: 2020 — 2026 | Core Focus: Math, Physics & ICT
 Highlights:
-  - Delivered rigorous one-on-one and small-batch academic mentorship for SSC and HSC candidates from Dhaka's most reputed schools and colleges (including Notre Dame College cohorts)
-  - Specialized in Higher Mathematics, Physics, and ICT, demystifying abstract mathematical logic, calculus, mechanics, and algorithm fundamentals through intuitive conceptual frameworks
-  - Guided 24 talented students through high-pressure national board examination preparation, with students earning top GPA-5.00 grades and gaining admission to premier engineering faculties
-  - Cultivated structured pedagogy, analytical diagnostic routines, and clear communication techniques that directly inform technical engineering leadership and system design communication
+  - Delivered one-on-one, paired, and small-batch (up to 6 students) mentorship for SSC and HSC candidates (Bangla & English Medium) across Science, Commerce, and Arts/Humanities tracks
+  - Guided students from Dhaka schools and colleges—including Mirpur Girls' Ideal, Holy Cross College, Tejgaon College, DAPS, Banophool Adibashi Greenheart College, and Kalma Waz Ali Model School—to GPA 5.00, A+, and A board outcomes
+  - Taught Mathematics, Higher Mathematics, Physics, and ICT, adapting instruction across long-term 1.5–2 year tracks, 6-month Class 10 batches, pre-exam sprints, and English Medium SSC proxy teaching
+  - Cultivated structured pedagogy, diagnostic pacing, and clear technical explanation that directly inform engineering mentorship and system design communication
 Responsibilities:
   - Design customized curriculum pacing and analytical problem sets for SSC and HSC candidates
-  - Conduct deep-dive conceptual lectures and weekly diagnostic mock examinations
-  - Provide individualized academic feedback, exam strategy coaching, and university admission guidance
-  - Track long-term student performance metrics and maintain transparent communication with guardians
-Stack: Higher Mathematics, Physics, Calculus & Algebra, ICT / Programming, Pedagogical Mentorship
-Skills Used: languages: Mathematical Logic, Formal Proofs, Bengali, English | frameworks: Diagnostic Assessment, Curriculum Design | practices: Concept-First Teaching, Analytical Problem Solving, Student Mentorship, Performance Tracking
+  - Conduct deep-dive conceptual sessions, batch drills, and pre-exam revision sprints
+  - Provide individualized academic feedback, board exam strategy coaching, and college admission preparation
+  - Track long-term student progress across 1–2 year cohorts and coordinate with guardians
+Stack: Mathematics & Higher Math, Physics, ICT, English Medium SSC, Pedagogical Mentorship
+Skills Used: languages: Mathematical Logic, Formal Proofs, Bengali, English | frameworks: Diagnostic Assessment, Curriculum Design | practices: Concept-First Teaching, Analytical Problem Solving, Batch & 1:1 Mentorship, Performance Tracking
 Narrative:
 ## Role Overview & Academic Mentorship
 
-Between 2020 and early 2025 (Q1), provided dedicated academic tutoring and STEM mentorship for SSC and HSC students from reputed schools and colleges throughout Dhaka. Mentored approximately 24 talented students in Higher Mathematics, Physics, and ICT, guiding them to top academic distinctions and national board examination success.
+Between 2020 and 2026, provided dedicated one-on-one, paired, and small-batch academic tutoring across Dhaka for SSC and HSC students (Bangla & English Medium). Alongside the 24 documented students below, additional short-term and unlisted students were mentored across this period.
+
+## Mentorship & Cohort Log
+
+| Institution | Timeline | Batch | Result | Remarks |
+| :--- | :--- | :--- | :--- | :--- |
+| Mirpur Girls' Ideal Laboratory Institute | Jan – Feb 2020 (Pre-SSC) | SSC 2020 · Science | GPA 5.00 | Pre-exam preparation through February 2020 board exam |
+| Tejgaon College | Mid/Late 2020 – Nov 2022 (~2 yrs) | HSC 2022 · Science | GPA 4.00 / 5.00 | First long-term student; mentored across 1st–2nd Year |
+| Mirpur Girls' Ideal College | Late 2020 – Nov 2022 (~2 yrs) | HSC 2022 · Science | GPA 5.00 | Full-time 1st–2nd Year mentorship through Nov 2022 board exam |
+| Mirpur Girls' Ideal Laboratory Institute | Late 2020 / Early 2021 – Sep 2022 (~1.5–2 yrs) | SSC 2022 · Science | GPA 5.00 | Full-time mentorship to GPA 5.00 through Sep 2022 board exam |
+| Dhaka Adventist Pre-Seminary & School (DAPS) | Late 2021 – Apr 2023 (1.5 yrs) | SSC 2023 · Commerce (5 students) | 1× A+, 4× A (Math) | 1.5-year Mathematics batch (in-person & online) through SSC 2023 |
+| Undisclosed Institution | ~Late 2022 – Early 2023 (6 mos) | ~SSC 2023 / 2024 · Science | — | Short pre-exam preparation sprint |
+| Holy Cross College | Feb – May 2023 (4 mos) | HSC 2024 · Science | GPA 5.00 | Guided Holy Cross admission & early HSC prep; concluded due to schedule conflict |
+| Banophool Adibashi Greenheart College | Aug 2022 – Feb 2024 (1.5 yrs) | SSC 2024 · Science (2 students) | 2× A | Paired 1.5-year mentorship through SSC 2024 board exam |
+| Kalma Waz Ali Model School | Early 2024 – Apr 2025 (~1 yr) | SSC 2025 · Science (2 students) | 2× A+ | Paired Class 10 to SSC mentorship through Apr 2025 board exam |
+| Undisclosed Institution | Mid-2024 – Jun 2025 (1 yr) | HSC 2025 · Arts (Humanities) | — | 1-year ICT mentorship through HSC 2025 |
+| English Medium (School unnamed) | ~Late 2024 – Early 2025 (4 mos) | SSC · Science (~2024–2025) | — | Proxy teacher for 4 months |
+| Kalma Waz Ali Model School | Mid/Late 2025 – Apr 2026 (6 mos) | SSC 2026 · Arts & Commerce (6 students) | — | Class 10 Mathematics batch (6 months) through SSC 2026 |
+| Sharoj International School and College | 2025 (Class 9) | SSC 2027 | — | Class 9 foundation mentorship |
 
 ----------------------------------------------------------------------------
 
 ============================================================================
-PROJECTS & CASE STUDIES (16 TOTAL)
+PROJECTS & CASE STUDIES (17 TOTAL)
 ============================================================================
 
 [01] TradeFlow BD · Enterprise ERP & SaaS · 2025 — Present · Active Production · Updated 2026-12-08
@@ -347,7 +365,31 @@ Tech Stack: Vue 3, Quasar 2, Pinia, Capacitor
 
 ----------------------------------------------------------------------------
 
-[08] PennyPerfect Mobile (Flutter) · Mobile Accounting App · Jan 2026 — Mar 2026 · Completed · Updated 2026-12-10
+[08] UK Wholesale Catalog & Quote Portal · B2B Wholesale · V1 Predecessor · Feb 2026 — Sep 2026 · Completed · Updated 2026-12-10
+Role: Product Owner & Full-Stack Engineer
+Subtitle: Market-scoped B2B wholesale catalog, costing calculator, and 5-stage negotiation portal that preceded TradeFlow BD.
+Overview: Built and operated a live UK wholesale portal across 177 commits (Feb–Sep 2026), delivering vendor-aliased catalogs, landed-cost quoting, 5-stage negotiation, and shipment-group allocation that shaped TradeFlow BD.
+Contribution: Product Owner & Full-Stack Engineer | owner | scratch | lead
+  Designed and built the full-stack wholesale catalog, landed-cost calculator, 5-stage negotiation workflow, and early shipment-allocation portal across 177 commits before re-architecting the platform into TradeFlow BD.
+  - Scope: Feb 2026 (Catalog & Order MVP): Built the Python spreadsheet-to-JSON pipeline (image extraction, VAT/unit cleanup, taxonomy export) and React storefront with checkout-time SKU validation
+  - Scope: Mar 2026 (Vendor Scoping & 5-Stage Negotiation): Added membership-first market access, public vendor aliases, per-vendor price visibility gating, product weights master, costing files, admin offer calculator, and final-offer counter review
+  - Scope: Apr–Sep 2026 (Operations & Stabilization): Shipped shipment-group planning, receiving quantity tracking (received, damaged, missing), Excel/invoice previews, NDJSON backup tooling, and 13 PostgreSQL parity schemas
+Problem: Wholesale buyers needed a reliable way to browse frequently updated UK supplier catalogs, submit bulk quote requests without exposing supplier identities or sensitive pricing to every account, and negotiate landed prices before confirming shipments.
+Impact:
+  - Domain Blueprint for V2: 5-Stage Quote Loop — Validated the submitted → priced → under review → finalized → ordered negotiation workflow and landed-cost calculator later carried directly into TradeFlow BD's wholesale module.
+  - Zero Catalog Read Costs: Manifest-Cached Feeds — Served multi-megabyte supplier catalogs via 1 KB manifest checks and browser-persisted static JSON instead of database collection scans, keeping NoSQL quota usage minimal.
+  - Vendor Privacy & Gating: Public Alias + Price Mask — Separated internal supplier IDs from customer-facing slugs/labels and decoupled cart access from GBP price visibility per member-vendor pair.
+  - SQL Migration Readiness: 13 PostgreSQL Parity Schemas — Maintained relational parity schemas for weights, orders, shipments, open demand, and accounting alongside live NoSQL operations to de-risk the move to PostgreSQL.
+Key Technical Decisions:
+  - Built a Python ingestion pipeline that pulls supplier spreadsheets from Google Drive, cleans VAT text and unit volumes, and outputs static catalog JSON paired with a tiny version manifest cached in browser storage, re-validating cart items against the latest feed only at checkout.
+  - Implemented membership-first market access with public vendor slugs/labels and per-vendor price visibility flags enforced across product cards, carts, side-carts, and server-side security rules.
+  - Built a five-stage negotiation state machine (submitted → priced → under review → finalized → ordered) backed by a market-scoped weights master, standalone costing files, an admin offer calculator, and a final-offer review screen that highlights counter-offers below the offered price.
+  - Kept immutable order and shipment IDs, separated transactional collections from rebuildable projections, and authored 13 PostgreSQL parity schemas alongside the live Firestore app.
+Tech Stack: React 19, Vite 7, Tailwind CSS, Radix UI, TanStack Query, Firebase, Cloud Firestore, Cloud Functions v2, Python
+
+----------------------------------------------------------------------------
+
+[09] PennyPerfect Mobile (Flutter) · Mobile Accounting App · Jan 2026 — Mar 2026 · Completed · Updated 2026-12-10
 Role: Lead Mobile Engineer · Proficient Information Systems
 Subtitle: Cross-platform Flutter accounting client for multi-tenant transactions, financial statements, tax codes, branch settings, and PDF voucher reporting.
 Overview: Built the complete PennyPerfect accounting domain in Flutter across 27 of 29 repository commits on an existing starter template, delivering multi-tenant ledger tracking, financial statements, tax configuration, and printable PDF reports.
@@ -371,7 +413,7 @@ Tech Stack: Flutter, Dart, GetX, REST API, PDF Generation
 
 ----------------------------------------------------------------------------
 
-[09] Warehouse & Order Inventory Suite · Inventory & POS App · Mar 2026 — May 2026 · Completed · Updated 2026-12-10
+[10] Warehouse & Order Inventory Suite · Inventory & POS App · Mar 2026 — May 2026 · Completed · Updated 2026-12-10
 Role: Lead Frontend Engineer · Proficient Information Systems
 Subtitle: Cross-platform web and Android inventory, order, BIN, and BLE thermal-receipt invoicing suite.
 Overview: Architected and led frontend and Android delivery for an ecommerce warehouse and POS suite across 67 of 142 commits, unifying catalog, BIN stock, orders, returns, and Bluetooth thermal receipt printing.
@@ -399,7 +441,7 @@ Tech Stack: Vue 3, Quasar 2, TypeScript, Pinia, Capacitor
 
 ----------------------------------------------------------------------------
 
-[10] MindVault · Full-Stack Finance App · Oct 2025 — Dec 2025 · Completed · Updated 2026-12-08
+[11] MindVault · Full-Stack Finance App · Oct 2025 — Dec 2025 · Completed · Updated 2026-12-08
 Role: Creator & Sole Engineer
 Subtitle: Multi-user personal finance ledger and analytics workspace built with Next.js 15, NestJS 11, TypeORM, and PostgreSQL.
 Overview: Built a full-stack multi-user personal finance platform as measured by 89 REST endpoints, 24 PostgreSQL entities, and 32 Next.js App Router pages across 135 solo commits, using NestJS, TypeORM, arbitrary-precision decimal arithmetic, and Zustand.
@@ -426,7 +468,7 @@ Links: github: https://github.com/marceldavidbaroi/MindVault_Frontend · docs: h
 
 ----------------------------------------------------------------------------
 
-[11] DIU Campus & Windmill OpenGL Scenes · Academic Lab · Computer Graphics · 2023 · B.Sc. CSE · Completed · Updated 2026-12-10
+[12] DIU Campus & Windmill OpenGL Scenes · Academic Lab · Computer Graphics · 2023 · B.Sc. CSE · Completed · Updated 2026-12-10
 Role: Undergraduate Student & Sole Author
 Subtitle: Hand-plotted 2D computer graphics scenes depicting Daffodil International University's Knowledge Tower and a dynamic windmill landscape in raw C++ and OpenGL.
 Overview: Modeled Daffodil International University's Knowledge Tower and an animated windmill landscape across 1,646 lines of hand-plotted C++/OpenGL for CSE422 Computer Graphics Lab (A+), manually calculating every vertex, curve, and day/night cycle without engines, video tutorials, or AI codegen.
@@ -449,7 +491,7 @@ Links: github: https://github.com/marceldavidbaroi/OpenGL_Projects
 
 ----------------------------------------------------------------------------
 
-[12] Legacy Supercards · Legacy SaaS Platform · Jan 29, 2025 — Jun 9, 2026 · Completed · Updated 2026-12-10
+[13] Legacy Supercards · Legacy SaaS Platform · Jan 29, 2025 — Jun 9, 2026 · Completed · Updated 2026-12-10
 Role: Software Engineer · Proficient Information Systems
 Subtitle: Multi-tenant Quasar/Vue SaaS platform spanning microfinance lending, double-entry accounting, documentation, and workspace tools.
 Overview: Delivered 1,053 commits across 20 of 41 modules (Jan 29, 2025 — Jun 9, 2026) in Proficient Information Systems' Quasar/Vue SaaS platform, leading the 20-route Loan microfinance suite and PennyPerfect accounting while modernizing Quiz, DocStash, Bounty, and the workspace shell.
@@ -483,7 +525,7 @@ Tech Stack: Vue 3, Quasar 2, Pinia, Vue Router, Capacitor 7, Electron 34, ApexCh
 
 ----------------------------------------------------------------------------
 
-[13] UniFlow · Early Prototype · Class Management · Mar 2025 — Jun 2025 · Archived · Updated 2026-12-10
+[14] UniFlow · Early Prototype · Class Management · Mar 2025 — Jun 2025 · Archived · Updated 2026-12-10
 Role: Creator & Sole Engineer
 Subtitle: Real-time university class, study group, session, and assignment platform built on Quasar, Vue 3, Pinia, and Cloud Firestore.
 Overview: Built a role-based university collaboration platform across 181 solo commits (Mar–Jun 2025) supporting students, teachers, and admins across 8 core workflows using Quasar, Vue 3, Pinia, and Cloud Firestore.
@@ -505,7 +547,7 @@ Tech Stack: Quasar 2, Vue 3, Pinia, Firebase, Cloud Firestore, ApexCharts, Chart
 
 ----------------------------------------------------------------------------
 
-[14] WildPlan · Early Prototype · Trip Planner · Jun 2025 — Aug 2025 · Archived · Updated 2026-12-10
+[15] WildPlan · Early Prototype · Trip Planner · Jun 2025 — Aug 2025 · Archived · Updated 2026-12-10
 Role: Creator & Sole Engineer
 Subtitle: Early full-stack collaborative camping & trip planner built with Quasar, Vue 3, Firebase, Leaflet, and an experimental FastAPI + Ollama backend.
 Overview: Built a collaborative outdoor trip planner across 83 solo commits (Jun–Aug 2025) from Release 1.0.0 to an experimental local-LLM backend, using Quasar, Vue 3, Firebase, Leaflet, FastAPI, and PostgreSQL.
@@ -527,7 +569,7 @@ Tech Stack: Quasar 2, Vue 3, TypeScript, Pinia, Firebase, Leaflet, FastAPI, Post
 
 ----------------------------------------------------------------------------
 
-[15] WanderLast · Learning Project · MVC Web App · Oct 2024 · Archived · Updated 2026-12-10
+[16] WanderLast · Learning Project · MVC Web App · Oct 2024 · Archived · Updated 2026-12-10
 Role: Learner & Sole Developer
 Subtitle: Server-rendered Airbnb-style property listing and review application built with Node.js, Express, MongoDB, EJS, Passport.js, and Cloudinary.
 Overview: Built a full-stack MVC property listing and review app in October 2024 as part of the Apna College web development curriculum, featuring Passport.js session auth, Joi validation, and Cloudinary image uploads.
@@ -550,7 +592,7 @@ Links: github: https://github.com/marceldavidbaroi/WanderLast
 
 ----------------------------------------------------------------------------
 
-[16] FilmFolio · Learning Project · React SPA · Apr 2024 · Archived · Updated 2026-12-10
+[17] FilmFolio · Learning Project · React SPA · Apr 2024 · Archived · Updated 2026-12-10
 Role: Learner & Sole Developer
 Subtitle: Responsive TMDB movie discovery and detail web app built with React, React Router, Tailwind CSS, and Flowbite.
 Overview: Built a responsive TMDB movie discovery SPA across 7 solo commits (Apr 16–20, 2024) as an early React learning project, integrating live TMDB v3 feeds, URL-query search, and persisted dark mode.
