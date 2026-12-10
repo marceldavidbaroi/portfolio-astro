@@ -1,12 +1,15 @@
 ---
-import { site } from "../../data/site";
+import { resumes, site } from "../../data/site";
 import { onlineProfiles } from "../../data/aboutData";
+import ResumeDropdown from "../ResumeDropdown.astro";
 
 interface Props {
 	mode?: "developer" | "educator" | "researcher" | "stories";
 }
 
 const { mode = "developer" } = Astro.props;
+
+const activeResume = mode === "stories" ? null : resumes[mode];
 
 const codingProfiles = onlineProfiles.filter((p) =>
 	["leetcode", "hackerrank", "google-cloud", "credly"].includes(p.platformId),
@@ -37,32 +40,36 @@ const codingProfiles = onlineProfiles.filter((p) =>
 			<span>Email me</span>
 		</a>
 
-		<a
-			class="btn-ghost quick-action-btn"
-			href={site.resumePdf}
-			target="_blank"
-			rel="noopener noreferrer"
-		>
-			<svg
-				class="quick-action-icon"
-				viewBox="0 0 24 24"
-				width="16"
-				height="16"
-				fill="none"
-				stroke="currentColor"
-				stroke-width="2"
-				stroke-linecap="round"
-				stroke-linejoin="round"
-				aria-hidden="true"
+		{activeResume ? (
+			<a
+				class="btn-ghost quick-action-btn"
+				href={activeResume.pdf}
+				target="_blank"
+				rel="noopener noreferrer"
 			>
-				<path d="M14.5 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7.5L14.5 2z"></path>
-				<polyline points="14 2 14 8 20 8"></polyline>
-				<line x1="16" y1="13" x2="8" y2="13"></line>
-				<line x1="16" y1="17" x2="8" y2="17"></line>
-				<line x1="10" y1="9" x2="8" y2="9"></line>
-			</svg>
-			<span>Resume</span>
-		</a>
+				<svg
+					class="quick-action-icon"
+					viewBox="0 0 24 24"
+					width="16"
+					height="16"
+					fill="none"
+					stroke="currentColor"
+					stroke-width="2"
+					stroke-linecap="round"
+					stroke-linejoin="round"
+					aria-hidden="true"
+				>
+					<path d="M14.5 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7.5L14.5 2z"></path>
+					<polyline points="14 2 14 8 20 8"></polyline>
+					<line x1="16" y1="13" x2="8" y2="13"></line>
+					<line x1="16" y1="17" x2="8" y2="17"></line>
+					<line x1="10" y1="9" x2="8" y2="9"></line>
+				</svg>
+				<span>{activeResume.shortLabel}</span>
+			</a>
+		) : (
+			<ResumeDropdown label="Resumes" align="center" />
+		)}
 
 		<a
 			class="quick-action-link"

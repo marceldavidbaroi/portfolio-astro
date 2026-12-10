@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>Marcel David Baroi — Academic &amp; Research CV</title>
+  <link rel="stylesheet" href="./resume-base.css" />
+</head>
+<body>
+  <header>
+    <h1>Marcel David Baroi</h1>
+    <p class="role">Computer Science Researcher &amp; Full Stack Engineer · Deep Learning, Computer Vision &amp; Data-Intensive Systems</p>
+    <p class="where">Dhaka, Bangladesh (UTC+6) · Open to Graduate Research (M.Sc./Ph.D.), AI/ML &amp; R&amp;D Roles</p>
+    <p class="contacts">
+      <a href="tel:+8801795774216">+880 1795-774216</a>
+      <span class="sep">·</span>
+      <a href="mailto:marceldavidbaroi@gmail.com">marceldavidbaroi@gmail.com</a>
+      <span class="sep">·</span>
+      <a href="https://marceldavidbaroi.pages.dev/?mode=researcher">marceldavidbaroi.pages.dev/?mode=researcher</a>
+      <span class="sep">·</span>
+      <a href="https://github.com/marceldavidbaroi">GitHub</a>
+      <span class="sep">·</span>
+      <a href="https://www.linkedin.com/in/marcel-david-baroi/">LinkedIn</a>
+    </p>
+  </header>
+
+  <h2>Research Interests</h2>
+  <p class="summary-text">Computer Vision &amp; Low-Resource Optical Character Recognition (OCR) for Indic/Bangla scripts, compute-efficient Convolutional Neural Networks (CNNs), empirical ML benchmarking under constrained hardware, and applied data-intensive software systems.</p>
+
+  <h2>Education</h2>
+  <div class="edu-row">
+    <p class="job-top">
+      <span class="job-title">B.Sc. in Computer Science &amp; Engineering</span>
+      <span class="job-dates">2020 – 2024</span>
+    </p>
+    <p class="edu-school"><strong>Daffodil International University (DIU)</strong> · Dhaka, Bangladesh · <strong>CGPA: 3.91 / 4.00</strong> (142 Credits, 70 Courses, UGC Uniform Grading System)</p>
+    <ul>
+      <li><strong>Undergraduate Thesis (Sole Author):</strong> <em>CNN-Based Bangla Handwritten Character Recognition: Exploring Ekush Dataset for Performance Enhancement</em> (Project #26095).</li>
+      <li><strong>Relevant Core Coursework:</strong> Artificial Intelligence (<code>CSE315</code>), Data Mining &amp; Machine Learning (<code>CSE321</code>), Statistics &amp; Probability (<code>STA221</code>), Calculus, Complex Variables &amp; Linear Algebra (<code>MAT121</code>), Data Structures (<code>CSE134</code>), Algorithms (<code>CSE214</code>), Discrete Mathematics, Operating Systems, Database Management Systems.</li>
+    </ul>
+  </div>
+  <div class="edu-row">
+    <p class="job-top">
+      <span class="job-title">Higher Secondary Certificate (HSC), Science</span>
+      <span class="job-dates">2017 – 2019</span>
+    </p>
+    <p class="edu-school">Notre Dame College, Dhaka · GPA: 4.67 / 5.00 · Notre Dame Math Club (NDMC)</p>
+  </div>
+
+  <h2>Thesis &amp; Research Experience</h2>
+  <div class="job">
+    <p class="job-top">
+      <span class="job-title">Sole Researcher — Bangla Handwritten Character Recognition (Ekush Benchmark)</span>
+      <span class="job-dates">2023 – 2024</span>
+    </p>
+    <p class="job-sub">
+      Department of Computer Science &amp; Engineering, Daffodil International University ·
+      <a href="https://marceldavidbaroi.pages.dev/documents/bangla-ocr-thesis-26095.pdf">Thesis PDF</a> ·
+      <a href="https://internship.daffodilvarsity.edu.bd/?app=home&amp;cmd=reportsViewPDFskin&amp;project_number=26095">DIU Official Repository (#26095)</a>
+    </p>
+
+    <div class="metric-strip">
+      <div class="metric-box">
+        <div class="metric-val">97.93%</div>
+        <div class="metric-lbl">Vowel Accuracy (DenseNet, F1 0.98)</div>
+      </div>
+      <div class="metric-box">
+        <div class="metric-val">95.99%</div>
+        <div class="metric-lbl">Consonant Accuracy (DenseNet, F1 0.96)</div>
+      </div>
+      <div class="metric-box">
+        <div class="metric-val">80,000</div>
+        <div class="metric-lbl">Curated Images (50 Classes)</div>
+      </div>
+      <div class="metric-box">
+        <div class="metric-val">16 Models</div>
+        <div class="metric-lbl">CNNs vs Classical ML Baselines</div>
+      </div>
+    </div>
+
+    <ul>
+      <li><strong>Problem Formulation:</strong> Addressed high intra-class stroke variance, cursive ligatures, and horizontal Matra connections across 50 isolated Bangla character classes (11 vowels, 39 consonants) on a curated 80,000-image subset of the Ekush dataset (50k train / 30k test).</li>
+      <li><strong>Empirical Multi-Model Evaluation:</strong> Designed a standardized preprocessing and benchmarking pipeline (grayscale normalization, 28×28 &amp; 32×32 resizing, stratified splits) comparing 3 deep CNN architectures (<strong>DenseNet</strong>, Custom 2-Layer CNN, LeNet-5) against 13 classical ML classifiers (Linear/RBF SVM, Extra Trees, Random Forest, Bagging, KNN, CART, Logistic Regression, SGD, Nearest Centroid, Naive Bayes).</li>
+      <li><strong>Compute-Constrained Convergence:</strong> Achieved <strong>97.93%</strong> vowel accuracy (Macro F1: 0.98) and <strong>95.99%</strong> consonant accuracy (Macro F1: 0.96) with DenseNet trained for only 5 epochs (Adam, CrossEntropyLoss), outperforming Custom 2-Layer CNN (92.96% / 87.72%), LeNet-5 (91.63% / 85.35%), and all classical baselines under modest hardware constraints.</li>
+    </ul>
+  </div>
+
+  <h2>Applied Engineering &amp; Systems Experience</h2>
+  <div class="job">
+    <p class="job-top">
+      <span class="job-title">Software Engineer (Full Stack) — Proficient Information Systems</span>
+      <span class="job-dates">Nov 2024 – Present</span>
+    </p>
+    <p class="job-sub">Dhaka, Bangladesh · Production SaaS, Multi-Database Architectures &amp; Modular Package Tooling</p>
+    <ul>
+      <li><strong>Sole Engineer, Service Desk Platform:</strong> Architected a dual-database (MongoDB + MySQL) support system with automated IMAP email threading, runtime error/API telemetry capture, and an embeddable Vue 3/Quasar widget deployed across company client applications.</li>
+      <li><strong>Modular Package Infrastructure:</strong> Co-designed private SemVer npm packaging (Vite library mode) across a 40+ engineer organization, increasing cross-project code reusability by +60%.</li>
+    </ul>
+  </div>
+
+  <div class="job">
+    <p class="job-top">
+      <span class="job-title">Independent Systems Engineer — TradeFlow BD ERP &amp; Mobile Vision</span>
+      <span class="job-dates">2025 – Present</span>
+    </p>
+    <p class="job-sub">PostgreSQL / Supabase · TypeScript · Capacitor / Google ML Kit · Flutter</p>
+    <ul>
+      <li><strong>Transactional &amp; Security Invariants:</strong> Built a multi-tenant production ERP (6,000+ SKUs) enforcing 100% PostgreSQL Row-Level Security (RLS), atomic PL/pgSQL RPCs with row-level locks (<code>SELECT FOR UPDATE</code>), and a double-entry accounting/landed-cost engine.</li>
+      <li><strong>Applied Mobile Vision:</strong> Shipped a Capacitor Android warehouse auditing app using Google ML Kit continuous barcode scanning synced atomically to PostgreSQL, plus an offline-first Flutter/SQLite canteen POS system.</li>
+    </ul>
+  </div>
+
+  <h2>Teaching &amp; Academic Mentorship</h2>
+  <div class="job">
+    <p class="job-top">
+      <span class="job-title">Private STEM &amp; Academic Tutor (Independent Practice)</span>
+      <span class="job-dates">Jan 2020 – Apr 2026</span>
+    </p>
+    <p class="job-sub">Dhaka, Bangladesh · Higher Mathematics, Physics &amp; ICT · 24+ Documented SSC/HSC Students</p>
+    <ul>
+      <li>Mentored 24+ secondary and higher secondary students (Bangla &amp; English Medium) in Mathematics, Higher Mathematics, Physics, and ICT through 1-on-1 and small-batch instruction, guiding multiple candidates to GPA 5.00 and A+ board distinctions.</li>
+    </ul>
+  </div>
+
+  <h2>Technical &amp; Research Skills</h2>
+  <div class="skills">
+    <div class="skill-row"><span class="k">ML &amp; Data Science</span><span class="v">Python, PyTorch / CNNs (DenseNet, LeNet-5), scikit-learn (SVM, Ensembles, KNN), Image Preprocessing, Macro F1 / Confusion Matrix Benchmarking, Google ML Kit</span></div>
+    <div class="skill-row"><span class="k">Languages</span><span class="v">Python, TypeScript, JavaScript, SQL (PostgreSQL / PL/pgSQL / MySQL), PHP, Dart</span></div>
+    <div class="skill-row"><span class="k">Systems &amp; Web</span><span class="v">PostgreSQL (RLS, Atomic RPCs), MongoDB, Vue 3, Next.js, NestJS, Laravel, Flutter, Docker, Linux, Git / CI/CD</span></div>
+    <div class="skill-row"><span class="k">Certifications</span><span class="v">HackerRank Verified: Python, JavaScript, React, SQL</span></div>
+  </div>
+</body>
+</html>

@@ -22,4 +22,5 @@ before finishing your task so `public/master-cv.txt` stays in sync with the port
 
 ## Notes
 - Do **not** edit `public/master-cv.txt` manually — it will be overwritten by `scripts/export-master-cv.mjs`.
-- Keep `public/resume.txt` and `public/resume.pdf` as the curated 1-page resume.
+- Career-specific curated PDFs and ATS plain-text CVs live in `public/resumes/{developer,educator,researcher}.{pdf,txt}` (with `public/resume.pdf` and `public/resume.txt` maintained as aliases of the `developer` track).
+- Whenever you update any template in `scripts/resumes/`, run `pnpm build:resumes` to regenerate all 3 PDFs, ATS text files, and `/resume.{pdf,txt}` aliases.

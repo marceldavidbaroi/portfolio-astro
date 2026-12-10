@@ -1,0 +1,103 @@
+MARCEL DAVID BAROI
+
+Computer Science Researcher & Full Stack Engineer · Deep Learning, Computer Vision & Data-Intensive Systems
+
+Dhaka, Bangladesh (UTC+6) · Open to Graduate Research (M.Sc./Ph.D.), AI/ML & R&D Roles
+
++880 1795-774216
+·
+marceldavidbaroi@gmail.com
+·
+marceldavidbaroi.pages.dev/?mode=researcher
+·
+GitHub
+·
+LinkedIn
+
+========================================================================
+RESEARCH INTERESTS
+========================================================================
+
+Computer Vision & Low-Resource Optical Character Recognition (OCR) for Indic/Bangla scripts, compute-efficient Convolutional Neural Networks (CNNs), empirical ML benchmarking under constrained hardware, and applied data-intensive software systems.
+
+========================================================================
+EDUCATION
+========================================================================
+
+B.Sc. in Computer Science & Engineering · 2020 – 2024
+
+Daffodil International University (DIU) · Dhaka, Bangladesh · CGPA: 3.91 / 4.00 (142 Credits, 70 Courses, UGC Uniform Grading System)
+
+- Undergraduate Thesis (Sole Author): CNN-Based Bangla Handwritten Character Recognition: Exploring Ekush Dataset for Performance Enhancement (Project #26095).
+
+- Relevant Core Coursework: Artificial Intelligence (CSE315), Data Mining & Machine Learning (CSE321), Statistics & Probability (STA221), Calculus, Complex Variables & Linear Algebra (MAT121), Data Structures (CSE134), Algorithms (CSE214), Discrete Mathematics, Operating Systems, Database Management Systems.
+
+Higher Secondary Certificate (HSC), Science · 2017 – 2019
+
+Notre Dame College, Dhaka · GPA: 4.67 / 5.00 · Notre Dame Math Club (NDMC)
+
+========================================================================
+THESIS & RESEARCH EXPERIENCE
+========================================================================
+
+Sole Researcher — Bangla Handwritten Character Recognition (Ekush Benchmark) · 2023 – 2024
+
+Department of Computer Science & Engineering, Daffodil International University ·
+Thesis PDF ·
+DIU Official Repository (#26095)
+
+- 97.93%: Vowel Accuracy (DenseNet, F1 0.98)
+
+- 95.99%: Consonant Accuracy (DenseNet, F1 0.96)
+
+- 80,000: Curated Images (50 Classes)
+
+- 16 Models: CNNs vs Classical ML Baselines
+
+- Problem Formulation: Addressed high intra-class stroke variance, cursive ligatures, and horizontal Matra connections across 50 isolated Bangla character classes (11 vowels, 39 consonants) on a curated 80,000-image subset of the Ekush dataset (50k train / 30k test).
+
+- Empirical Multi-Model Evaluation: Designed a standardized preprocessing and benchmarking pipeline (grayscale normalization, 28×28 & 32×32 resizing, stratified splits) comparing 3 deep CNN architectures (DenseNet, Custom 2-Layer CNN, LeNet-5) against 13 classical ML classifiers (Linear/RBF SVM, Extra Trees, Random Forest, Bagging, KNN, CART, Logistic Regression, SGD, Nearest Centroid, Naive Bayes).
+
+- Compute-Constrained Convergence: Achieved 97.93% vowel accuracy (Macro F1: 0.98) and 95.99% consonant accuracy (Macro F1: 0.96) with DenseNet trained for only 5 epochs (Adam, CrossEntropyLoss), outperforming Custom 2-Layer CNN (92.96% / 87.72%), LeNet-5 (91.63% / 85.35%), and all classical baselines under modest hardware constraints.
+
+========================================================================
+APPLIED ENGINEERING & SYSTEMS EXPERIENCE
+========================================================================
+
+Software Engineer (Full Stack) — Proficient Information Systems · Nov 2024 – Present
+
+Dhaka, Bangladesh · Production SaaS, Multi-Database Architectures & Modular Package Tooling
+
+- Sole Engineer, Service Desk Platform: Architected a dual-database (MongoDB + MySQL) support system with automated IMAP email threading, runtime error/API telemetry capture, and an embeddable Vue 3/Quasar widget deployed across company client applications.
+
+- Modular Package Infrastructure: Co-designed private SemVer npm packaging (Vite library mode) across a 40+ engineer organization, increasing cross-project code reusability by +60%.
+
+Independent Systems Engineer — TradeFlow BD ERP & Mobile Vision · 2025 – Present
+
+PostgreSQL / Supabase · TypeScript · Capacitor / Google ML Kit · Flutter
+
+- Transactional & Security Invariants: Built a multi-tenant production ERP (6,000+ SKUs) enforcing 100% PostgreSQL Row-Level Security (RLS), atomic PL/pgSQL RPCs with row-level locks (SELECT FOR UPDATE), and a double-entry accounting/landed-cost engine.
+
+- Applied Mobile Vision: Shipped a Capacitor Android warehouse auditing app using Google ML Kit continuous barcode scanning synced atomically to PostgreSQL, plus an offline-first Flutter/SQLite canteen POS system.
+
+========================================================================
+TEACHING & ACADEMIC MENTORSHIP
+========================================================================
+
+Private STEM & Academic Tutor (Independent Practice) · Jan 2020 – Apr 2026
+
+Dhaka, Bangladesh · Higher Mathematics, Physics & ICT · 24+ Documented SSC/HSC Students
+
+- Mentored 24+ secondary and higher secondary students (Bangla & English Medium) in Mathematics, Higher Mathematics, Physics, and ICT through 1-on-1 and small-batch instruction, guiding multiple candidates to GPA 5.00 and A+ board distinctions.
+
+========================================================================
+TECHNICAL & RESEARCH SKILLS
+========================================================================
+
+ML & Data Science: Python, PyTorch / CNNs (DenseNet, LeNet-5), scikit-learn (SVM, Ensembles, KNN), Image Preprocessing, Macro F1 / Confusion Matrix Benchmarking, Google ML Kit
+
+Languages: Python, TypeScript, JavaScript, SQL (PostgreSQL / PL/pgSQL / MySQL), PHP, Dart
+
+Systems & Web: PostgreSQL (RLS, Atomic RPCs), MongoDB, Vue 3, Next.js, NestJS, Laravel, Flutter, Docker, Linux, Git / CI/CD
+
+Certifications: HackerRank Verified: Python, JavaScript, React, SQL

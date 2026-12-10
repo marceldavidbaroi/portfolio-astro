@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>Marcel David Baroi — Developer Resume</title>
+  <link rel="stylesheet" href="./resume-base.css" />
+</head>
+<body>
+  <header>
+    <h1>Marcel David Baroi</h1>
+    <p class="role">Full Stack Engineer · TypeScript / Vue 3 / NestJS · PHP / Laravel · PostgreSQL / Supabase</p>
+    <p class="where">Dhaka, Bangladesh (UTC+6) · Remote preferred · Open to on-site/hybrid in Dhaka</p>
+    <p class="contacts">
+      <a href="tel:+8801795774216">+880 1795-774216</a>
+      <span class="sep">·</span>
+      <a href="mailto:marceldavidbaroi@gmail.com">marceldavidbaroi@gmail.com</a>
+      <span class="sep">·</span>
+      <a href="https://marceldavidbaroi.pages.dev">marceldavidbaroi.pages.dev</a>
+      <span class="sep">·</span>
+      <a href="https://www.linkedin.com/in/marcel-david-baroi/">LinkedIn</a>
+      <span class="sep">·</span>
+      <a href="https://github.com/marceldavidbaroi">GitHub</a>
+    </p>
+  </header>
+
+  <h2>Summary</h2>
+  <p class="summary-text">Product-minded full stack engineer with 2+ years of professional experience and a 3.91/4.00 B.Sc. in Computer Science &amp; Engineering, with a track record of independently architecting and shipping complex, data-intensive business applications. Fluent in TypeScript (Vue 3, Quasar, NestJS, Next.js) and PHP (Laravel/MVC) with strong relational and document database fundamentals (PostgreSQL, Row-Level Security, atomic PL/pgSQL RPCs, MySQL, MongoDB). Engineered and maintain a multi-tenant wholesale ERP in daily production (6,000+ SKUs), a company-wide Service Desk platform embedded across client apps, and modular private npm package infrastructure.</p>
+  <ul class="summary-highlights">
+    <li><strong>Engineered</strong> TradeFlow BD, a multi-tenant wholesale ERP in daily production (6,000+ SKUs); client roughly doubled order volume after adoption.</li>
+    <li><strong>Sole maintainer</strong> of Proficient's Service Desk platform (Vue 3/Quasar, Laravel, MongoDB, MySQL), embedded as the standard support plugin across company client apps.</li>
+    <li><strong>Boosted cross-project code reusability by +60%</strong> by co-building private SemVer npm packaging infrastructure (Vite library mode) and replacing paper warehouse audits with a barcode-scanning Capacitor Android app.</li>
+  </ul>
+
+  <h2>Experience</h2>
+  <div class="job">
+    <p class="job-top">
+      <span class="job-title">Software Engineer (Full Stack)</span>
+      <span class="job-dates">Nov 2024 – Present</span>
+    </p>
+    <p class="job-sub">
+      Proficient Information Systems · Dhaka, Bangladesh · Full-time (Hybrid)<br/>
+      <em>Product engineering team of 40+ developers and 10+ staff delivering multi-tenant SaaS and enterprise client software. Progressed from Vue 3/Quasar frontend engineering into full-stack PHP/Laravel, PostgreSQL/Supabase, and modular package infrastructure.</em>
+    </p>
+    <ul>
+      <li><strong>Service Desk (Support Platform) — Sole Engineer:</strong> Designed and shipped the company's support platform (Vue 3/Quasar, Laravel, MongoDB, MySQL) — standalone web portal plus an embeddable package now the standard support plugin across all company client applications.</li>
+      <li><strong>Unified Intake &amp; Deduplication:</strong> Consolidated three support channels into one inbox — in-app Vue widget, automated IMAP email sync (subject and sender threading), and public web forms hardened with double opt-in, rate limiting (Laravel: 3/min, 100/hr), and reCAPTCHA.</li>
+      <li><strong>Automated Issue Context:</strong> Client widget captures current route state, recent API calls, and client-side runtime errors on ticket submit; server-side sanitization strips sensitive payloads before persistence, making tickets immediately reproducible.</li>
+      <li><strong>Enterprise Modular Packaging (+60% Reusability):</strong> Co-built the company-wide private npm packaging workflow (Vite library mode, SemVer over private Git registries) for auth, ticketing, and shared UI packages to cut setup time on new client apps.</li>
+      <li><strong>SuperCards Modular SaaS:</strong> Contributed across the 180-package multi-tenant SaaS suite (Tasks &amp; Cards, Profile Settings, shared components) within a 10+ engineer team, refactoring core modules for cross-project reuse.</li>
+      <li><strong>Mobile Delivery &amp; Industry Representation:</strong> Built the Flutter frontend for a microfinance loan-officer app and a Quasar/Capacitor Android loan-collection app; represented the company at the <strong>25th Textech Bangladesh International Expo 2026</strong> delivering live ERP demonstrations.</li>
+    </ul>
+  </div>
+
+  <div class="job">
+    <p class="job-top">
+      <span class="job-title">Independent Software Developer — Proprietary Client Solutions</span>
+      <span class="job-dates">2025 – Present</span>
+    </p>
+    <p class="job-sub">
+      <em>Part-time independent engineering alongside full-time role · Dhaka, Bangladesh</em><br/>
+      Architected and maintain two proprietary production systems: <strong>TradeFlow BD</strong> (multi-tenant wholesale ERP) and <strong>Smart Hisab</strong> (offline-first mobile canteen POS &amp; billing app).
+    </p>
+    <ul>
+      <li><strong>TradeFlow BD — Business Impact &amp; Scale:</strong> Replaced Excel-based order-taking, billing, and inventory tracking for an import-distribution business (3 tenants, 6,000+ live SKUs, 20+ wholesale and 60+ dropship monthly orders); client roughly doubled order volume after adoption.</li>
+      <li><strong>Strict Multi-Tenant Isolation (100% RLS):</strong> Enforced tenant boundaries in PostgreSQL using Row-Level Security policies and PL/pgSQL security functions keyed to <code>auth.uid()</code> and membership checks for defense-in-depth beyond application filtering.</li>
+      <li><strong>Inventory &amp; Financial Integrity:</strong> Prevented overselling across B2B storefront, dropship, and wholesale channels via atomic Supabase RPCs, row-level locks (<code>SELECT FOR UPDATE</code>), and Available-To-Promise (ATP) logic. Built a double-entry billing/cashbook ledger and landed-cost engine allocating FX rates, freight, and customs duties by weight.</li>
+      <li><strong>Warehouse Mobile App:</strong> Replaced paper warehouse audits with a Capacitor Android app using continuous barcode scanning (Google ML Kit) synced to PostgreSQL via atomic RPCs.</li>
+      <li><strong>Smart Hisab (Canteen POS — Flutter &amp; Supabase):</strong> Engineered an offline-first mobile POS and institutional meal ERP with local SQLite sync queues, shift cashbook vaults, and Bluetooth thermal receipt printing.</li>
+      <li><strong>Performance, Observability &amp; CI/CD:</strong> Implemented route-level code splitting, Pinia + TanStack Query caching, cursor pagination, GitHub Actions CI, Vercel/Cloudflare Pages auto-deploy, and Sentry alerting.</li>
+    </ul>
+  </div>
+
+  <h2>Selected Engineering Projects</h2>
+  <div class="job">
+    <p class="job-top">
+      <span class="job-title">MindVault · Double-Entry Finance API &amp; Web Client</span>
+      <span class="job-dates">2025</span>
+    </p>
+    <p class="job-sub">NestJS · TypeORM · PostgreSQL · Next.js 15 · TypeScript · Tailwind CSS</p>
+    <ul>
+      <li>Architected a double-entry ledger REST API with a decimal-precise immutable transaction engine, per-account RBAC, and automated Jest integration tests, paired with a Next.js 15 cash-flow and net-worth dashboard.</li>
+    </ul>
+  </div>
+
+  <h2>Technical Skills</h2>
+  <div class="skills">
+    <div class="skill-row"><span class="k">Frontend</span><span class="v">Vue 3, Quasar Framework, TypeScript, JavaScript (ES6+), Pinia, TanStack Query, Next.js, React, Tailwind CSS, HTML5/CSS3</span></div>
+    <div class="skill-row"><span class="k">Mobile</span><span class="v">Flutter / Dart (offline-first SQLite), Capacitor, Android builds, Google ML Kit</span></div>
+    <div class="skill-row"><span class="k">Backend &amp; APIs</span><span class="v">TypeScript, Node.js, NestJS, PHP, Laravel, Spring Boot (microservices), REST API design</span></div>
+    <div class="skill-row"><span class="k">Databases</span><span class="v">PostgreSQL / Supabase (schema design, RLS, PL/pgSQL RPCs), MySQL, MongoDB, TypeORM</span></div>
+    <div class="skill-row"><span class="k">Testing &amp; CI/CD</span><span class="v">Vitest, PHPUnit / Laravel tests, Jest / integration tests, GitHub Actions, Vercel, Cloudflare Pages, Sentry</span></div>
+    <div class="skill-row"><span class="k">Tooling &amp; Infra</span><span class="v">Git, Docker / Docker Compose, Vite (library mode), pnpm / private npm registries, SemVer packages, Linux</span></div>
+  </div>
+
+  <h2>Education</h2>
+  <div class="edu-row">
+    <p class="job-top">
+      <span class="job-title">B.Sc. in Computer Science &amp; Engineering</span>
+      <span class="job-dates">2020 – 2024</span>
+    </p>
+    <p class="edu-school">Daffodil International University · CGPA: 3.91 / 4.00 (142 credits) · HackerRank Verified: Python, JavaScript, React, SQL</p>
+  </div>
+  <div class="edu-row">
+    <p class="job-top">
+      <span class="job-title">Higher Secondary Certificate (HSC), Science</span>
+      <span class="job-dates">2017 – 2019</span>
+    </p>
+    <p class="edu-school">Notre Dame College, Dhaka · GPA: 4.67 / 5.00</p>
+  </div>
+</body>
+</html>

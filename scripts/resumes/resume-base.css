@@ -1,0 +1,277 @@
+@page {
+  size: A4;
+  margin: 12mm 14mm;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html,
+body {
+  background: #fff;
+}
+
+body {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  font-size: 9.2pt;
+  line-height: 1.42;
+  color: #1a1a1a;
+  -webkit-font-smoothing: antialiased;
+}
+
+header {
+  margin-bottom: 10px;
+  padding-bottom: 8px;
+  border-bottom: 1.5px solid #222;
+}
+
+h1 {
+  font-family: Georgia, Palatino, "Palatino Linotype", "Times New Roman", serif;
+  font-size: 21pt;
+  font-weight: 700;
+  letter-spacing: -0.015em;
+  line-height: 1.1;
+  color: #111;
+  margin-bottom: 3px;
+}
+
+.role {
+  font-size: 9.8pt;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+  color: #2b2b2b;
+  margin: 2px 0 5px;
+}
+
+.where {
+  font-size: 8.8pt;
+  color: #444;
+  margin-bottom: 3px;
+}
+
+.contacts {
+  font-size: 8.8pt;
+  color: #333;
+}
+
+.contacts a {
+  color: #111;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.sep {
+  color: #888;
+  padding: 0 0.35em;
+  font-weight: 400;
+}
+
+h2 {
+  font-size: 9.4pt;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: #111;
+  border-bottom: 1px solid #222;
+  margin: 11px 0 6px;
+  padding-bottom: 2px;
+  page-break-after: avoid;
+  break-after: avoid;
+}
+
+p {
+  margin: 0 0 4px;
+}
+
+.summary-text {
+  font-size: 9.2pt;
+  line-height: 1.44;
+  color: #222;
+  margin-bottom: 5px;
+}
+
+.summary-highlights {
+  margin: 4px 0 8px 1.2rem;
+  list-style-type: square;
+}
+
+.summary-highlights li {
+  font-size: 9pt;
+  line-height: 1.4;
+  margin-bottom: 3px;
+}
+
+.job {
+  margin-bottom: 10px;
+}
+
+.job-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 10px;
+  margin-bottom: 2px;
+  page-break-after: avoid;
+  break-after: avoid;
+}
+
+.job-title {
+  font-weight: 700;
+  font-size: 9.8pt;
+  color: #111;
+}
+
+.job-dates {
+  white-space: nowrap;
+  font-size: 8.8pt;
+  font-weight: 600;
+  color: #333;
+}
+
+.job-sub {
+  font-size: 8.8pt;
+  color: #444;
+  line-height: 1.38;
+  margin: 1px 0 5px;
+  page-break-after: avoid;
+  break-after: avoid;
+}
+
+.job-sub em {
+  font-style: italic;
+}
+
+.job-sub a {
+  color: #111;
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+
+ul {
+  margin: 3px 0 0 1.2rem;
+}
+
+li {
+  margin: 0 0 3.5px;
+  font-size: 9pt;
+  line-height: 1.4;
+  color: #222;
+  page-break-inside: avoid;
+  break-inside: avoid;
+}
+
+li strong {
+  color: #111;
+  font-weight: 600;
+}
+
+li code {
+  font-family: ui-monospace, SFMono-Regular, Consolas, "Liberation Mono", Menlo, monospace;
+  font-size: 8.5pt;
+  background: #f3f3f3;
+  padding: 0 2px;
+  border-radius: 2px;
+}
+
+.skills {
+  padding: 2px 0;
+}
+
+.skill-row {
+  display: flex;
+  gap: 10px;
+  font-size: 9pt;
+  line-height: 1.42;
+  margin: 0 0 4px;
+  page-break-inside: avoid;
+  break-inside: avoid;
+}
+
+.skill-row .k {
+  flex: 0 0 9.5rem;
+  font-weight: 700;
+  color: #111;
+}
+
+.skill-row .v {
+  flex: 1;
+  color: #2a2a2a;
+}
+
+.edu-row {
+  margin-bottom: 6px;
+  page-break-inside: avoid;
+  break-inside: avoid;
+}
+
+.edu-school {
+  font-size: 8.8pt;
+  color: #333;
+  margin-top: 2px;
+}
+
+.metric-strip {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 8px;
+  margin: 6px 0 9px;
+  page-break-inside: avoid;
+  break-inside: avoid;
+}
+
+.metric-box {
+  border: 1px solid #d4d4d4;
+  border-radius: 3px;
+  padding: 5px 7px;
+  background: #fafafa;
+}
+
+.metric-val {
+  font-size: 10.5pt;
+  font-weight: 700;
+  color: #111;
+  line-height: 1.2;
+}
+
+.metric-lbl {
+  font-size: 7.8pt;
+  color: #444;
+  margin-top: 1px;
+  line-height: 1.25;
+}
+
+.compact-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 5px 0 8px;
+  font-size: 8.4pt;
+  line-height: 1.35;
+}
+
+.compact-table th {
+  text-align: left;
+  font-weight: 700;
+  color: #111;
+  border-bottom: 1px solid #222;
+  padding: 3px 6px 3px 0;
+}
+
+.compact-table td {
+  border-bottom: 1px solid #e2e2e2;
+  padding: 3.5px 6px 3.5px 0;
+  color: #222;
+  vertical-align: top;
+}
+
+.compact-table tr {
+  page-break-inside: avoid;
+  break-inside: avoid;
+}
+
+.compact-table td strong {
+  color: #111;
+  font-weight: 600;
+}

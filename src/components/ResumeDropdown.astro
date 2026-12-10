@@ -1,0 +1,226 @@
+---
+import { resumeList, site } from '../data/site';
+
+interface Props {
+	label?: string;
+	align?: 'left' | 'center';
+	className?: string;
+}
+
+const { label = 'Resumes', align = 'left', className = '' } = Astro.props;
+---
+
+<details class:list={['resume-dropdown', `align-${align}`, className]} data-resume-dropdown>
+	<summary class="btn-ghost resume-dropdown-trigger font-mono">
+		<svg
+			class="resume-dropdown-icon"
+			viewBox="0 0 24 24"
+			width="16"
+			height="16"
+			fill="none"
+			stroke="currentColor"
+			stroke-width="2"
+			stroke-linecap="round"
+			stroke-linejoin="round"
+			aria-hidden="true"
+		>
+			<path d="M14.5 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7.5L14.5 2z"></path>
+			<polyline points="14 2 14 8 20 8"></polyline>
+			<line x1="16" y1="13" x2="8" y2="13"></line>
+			<line x1="16" y1="17" x2="8" y2="17"></line>
+			<line x1="10" y1="9" x2="8" y2="9"></line>
+		</svg>
+		<span>{label}</span>
+		<svg
+			class="resume-dropdown-caret"
+			viewBox="0 0 24 24"
+			width="13"
+			height="13"
+			fill="none"
+			stroke="currentColor"
+			stroke-width="2.2"
+			stroke-linecap="round"
+			stroke-linejoin="round"
+			aria-hidden="true"
+		>
+			<polyline points="6 9 12 15 18 9"></polyline>
+		</svg>
+	</summary>
+
+	<div class="resume-dropdown-menu" role="menu" aria-label="Choose a career resume">
+		{resumeList.map((item) => (
+			<a
+				class="resume-dropdown-item"
+				href={item.pdf}
+				target="_blank"
+				rel="noopener noreferrer"
+				role="menuitem"
+			>
+				<span class="resume-dropdown-item-top">
+					<span class="resume-dropdown-item-title">{item.label}</span>
+					<span class="resume-dropdown-badge font-mono">PDF ↗</span>
+				</span>
+				<span class="resume-dropdown-item-sub">{item.subtitle}</span>
+			</a>
+		))}
+		<div class="resume-dropdown-divider" aria-hidden="true"></div>
+		<a
+			class="resume-dropdown-item resume-dropdown-item--master"
+			href={site.masterCvTxt}
+			target="_blank"
+			rel="noopener noreferrer"
+			role="menuitem"
+		>
+			<span class="resume-dropdown-item-top">
+				<span class="resume-dropdown-item-title">Master CV (All Tracks)</span>
+				<span class="resume-dropdown-badge font-mono">TXT ↗</span>
+			</span>
+			<span class="resume-dropdown-item-sub">Complete auto-synced summary across all roles</span>
+		</a>
+	</div>
+</details>
+
+<script>
+	function initResumeDropdowns() {
+		if ((window as unknown as { __resumeDropdownsBound?: boolean }).__resumeDropdownsBound) return;
+		(window as unknown as { __resumeDropdownsBound?: boolean }).__resumeDropdownsBound = true;
+
+		document.addEventListener('click', (e) => {
+			const target = e.target as Node | null;
+			document.querySelectorAll<HTMLDetailsElement>('[data-resume-dropdown][open]').forEach((el) => {
+				if (target && !el.contains(target)) {
+					el.open = false;
+				}
+			});
+		});
+
+		document.addEventListener('keydown', (e) => {
+			if (e.key !== 'Escape') return;
+			document.querySelectorAll<HTMLDetailsElement>('[data-resume-dropdown][open]').forEach((el) => {
+				el.open = false;
+			});
+		});
+	}
+
+	initResumeDropdowns();
+	document.addEventListener('astro:after-swap', initResumeDropdowns);
+</script>
+
+<style>
+	.resume-dropdown {
+		position: relative;
+		display: inline-block;
+	}
+
+	.resume-dropdown-trigger {
+		list-style: none;
+		display: inline-flex;
+		align-items: center;
+		justify-content: center;
+		gap: 0.45rem;
+		cursor: pointer;
+		user-select: none;
+		line-height: 1;
+	}
+
+	.resume-dropdown-trigger::-webkit-details-marker {
+		display: none;
+	}
+
+	.resume-dropdown-icon,
+	.resume-dropdown-caret {
+		flex-shrink: 0;
+		transition: transform var(--dur-fast, 160ms) ease;
+	}
+
+	.resume-dropdown[open] .resume-dropdown-caret {
+		transform: rotate(180deg);
+	}
+
+	.resume-dropdown-menu {
+		position: absolute;
+		top: calc(100% + 0.5rem);
+		left: 0;
+		z-index: 60;
+		min-width: 19rem;
+		padding: 0.4rem;
+		border-radius: var(--radius-md, 10px);
+		border: 1px solid var(--card-border);
+		background: var(--bg-color, #fff);
+		box-shadow: 0 12px 32px rgba(0, 0, 0, 0.14);
+		display: flex;
+		flex-direction: column;
+		gap: 0.2rem;
+	}
+
+	.resume-dropdown.align-center .resume-dropdown-menu {
+		left: 50%;
+		transform: translateX(-50%);
+	}
+
+	.resume-dropdown-item {
+		display: flex;
+		flex-direction: column;
+		gap: 0.18rem;
+		padding: 0.55rem 0.65rem;
+		border-radius: var(--radius-sm, 6px);
+		text-decoration: none;
+		color: var(--text-main);
+		transition:
+			background-color var(--dur-fast, 160ms) ease,
+			color var(--dur-fast, 160ms) ease;
+	}
+
+	.resume-dropdown-item:hover,
+	.resume-dropdown-item:focus-visible {
+		background: var(--card-bg);
+		outline: none;
+	}
+
+	.resume-dropdown-item-top {
+		display: flex;
+		align-items: center;
+		justify-content: space-between;
+		gap: 0.75rem;
+	}
+
+	.resume-dropdown-item-title {
+		font-family: var(--font-sans, system-ui, sans-serif);
+		font-size: 0.86rem;
+		font-weight: 600;
+		color: var(--text-main);
+	}
+
+	.resume-dropdown-item:hover .resume-dropdown-item-title {
+		color: var(--accent);
+	}
+
+	.resume-dropdown-badge {
+		font-size: 0.68rem;
+		letter-spacing: 0.04em;
+		color: var(--text-muted);
+		padding: 0.12rem 0.35rem;
+		border: 1px solid var(--card-border);
+		border-radius: 4px;
+		white-space: nowrap;
+	}
+
+	.resume-dropdown-item-sub {
+		font-family: var(--font-sans, system-ui, sans-serif);
+		font-size: 0.74rem;
+		line-height: 1.35;
+		color: var(--text-muted);
+	}
+
+	.resume-dropdown-divider {
+		height: 1px;
+		margin: 0.2rem 0.35rem;
+		background: var(--card-border);
+	}
+
+	@media (max-width: 540px) {
+		.resume-dropdown-menu {
+			min-width: min(19rem, calc(100vw - 2rem));
+		}
+	}
+</style>

@@ -1,5 +1,5 @@
 ---
-import { site } from '../data/site';
+import { resumes, site } from '../data/site';
 
 const commands = [
 	{ id: 'home', label: 'Home', keywords: 'home index', href: '/', type: 'nav', meta: 'Page' },
@@ -11,8 +11,10 @@ const commands = [
 	{ id: 'credentials', label: 'Credentials', keywords: 'credentials certifications certs', href: '/credentials', type: 'nav', meta: 'Page' },
 	{ id: 'philosophy', label: 'Engineering Philosophy', keywords: 'philosophy architecture principles', href: '/philosophy', type: 'nav', meta: 'Page' },
 	{ id: 'gallery', label: 'Albums & Stories', keywords: 'gallery albums stories photos memoirs photography', href: '/gallery', type: 'nav', meta: 'Page' },
-	{ id: 'resume', label: 'Download Resume (PDF)', keywords: 'resume cv pdf download', href: site.resumePdf, type: 'action', meta: 'File', external: true },
-	{ id: 'resume-txt', label: 'ATS Text CV', keywords: 'ats resume text plain cv', href: site.resumeTxt, type: 'action', meta: 'File', external: true },
+	{ id: 'resume-dev', label: 'Developer Resume (PDF)', keywords: 'resume cv pdf download developer software engineer fullstack', href: resumes.developer.pdf, type: 'action', meta: 'PDF', external: true },
+	{ id: 'resume-edu', label: 'Educator CV (PDF)', keywords: 'resume cv pdf download educator teacher tutor stem math physics ict', href: resumes.educator.pdf, type: 'action', meta: 'PDF', external: true },
+	{ id: 'resume-res', label: 'Research CV (PDF)', keywords: 'resume cv pdf download researcher academic thesis ml ai deep learning', href: resumes.researcher.pdf, type: 'action', meta: 'PDF', external: true },
+	{ id: 'master-cv', label: 'Master CV (Full Text)', keywords: 'master ats resume text plain cv full summary', href: site.masterCvTxt, type: 'action', meta: 'TXT', external: true },
 	{ id: 'email', label: 'Copy Email', keywords: 'email copy contact mail', href: '#copy-email', type: 'copy-email', meta: 'Copy' },
 	{ id: 'linkedin', label: 'LinkedIn', keywords: 'linkedin social', href: site.linkedin, type: 'action', meta: 'Link', external: true },
 	{ id: 'github', label: 'GitHub', keywords: 'github code repos', href: site.github, type: 'action', meta: 'Link', external: true },

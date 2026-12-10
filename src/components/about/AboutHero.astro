@@ -1,6 +1,7 @@
 ---
 import { site } from '../../data/site';
 import type { MetricItem } from '../../data/aboutData';
+import ResumeDropdown from '../ResumeDropdown.astro';
 
 interface Props {
 	metrics: MetricItem[];
@@ -38,7 +39,7 @@ const bioParagraphs = [
 	<p class="about-hero-proof-line">{proofLine}</p>
 	<div class="hero-actions">
 		<a class="btn-solid font-mono" href={`mailto:${site.email}`}>Email me</a>
-		<a class="btn-ghost font-mono" href={site.resumePdf} target="_blank" rel="noopener noreferrer">Resume</a>
+		<ResumeDropdown label="Resumes" align="left" />
 		<a class="text-link font-mono" href={site.linkedin} target="_blank" rel="noopener noreferrer">LinkedIn</a>
 		<a class="text-link font-mono" href={site.github} target="_blank" rel="noopener noreferrer">GitHub</a>
 	</div>
