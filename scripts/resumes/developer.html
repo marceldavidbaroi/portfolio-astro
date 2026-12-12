@@ -51,26 +51,32 @@
     </ul>
   </div>
 
+  <h2>Selected Engineering Projects</h2>
   <div class="job">
     <p class="job-top">
-      <span class="job-title">Independent Software Developer — Proprietary Client Solutions</span>
+      <span class="job-title">TradeFlow BD · Multi-Tenant Wholesale &amp; Import ERP (Active Production)</span>
       <span class="job-dates">2025 – Present</span>
     </p>
-    <p class="job-sub">
-      <em>Part-time independent engineering alongside full-time role · Dhaka, Bangladesh</em><br/>
-      Architected and maintain two proprietary production systems: <strong>TradeFlow BD</strong> (multi-tenant wholesale ERP) and <strong>Smart Hisab</strong> (offline-first mobile canteen POS &amp; billing app).
-    </p>
+    <p class="job-sub">Vue 3 · Quasar · TypeScript · Supabase · PostgreSQL (RLS &amp; PL/pgSQL) · Capacitor Android · Cloudflare Pages</p>
     <ul>
-      <li><strong>TradeFlow BD — Business Impact &amp; Scale:</strong> Replaced Excel-based order-taking, billing, and inventory tracking for an import-distribution business (3 tenants, 6,000+ live SKUs, 20+ wholesale and 60+ dropship monthly orders); client roughly doubled order volume after adoption.</li>
+      <li><strong>Business Impact &amp; Scale:</strong> Proposed and architected a production ERP replacing Excel-based costing, billing, and inventory tracking for an import-distribution operation (3 tenants, 6,000+ live SKUs, 20+ wholesale and 60+ dropship monthly orders); client roughly doubled order volume after adoption.</li>
       <li><strong>Strict Multi-Tenant Isolation (100% RLS):</strong> Enforced tenant boundaries in PostgreSQL using Row-Level Security policies and PL/pgSQL security functions keyed to <code>auth.uid()</code> and membership checks for defense-in-depth beyond application filtering.</li>
       <li><strong>Inventory &amp; Financial Integrity:</strong> Prevented overselling across B2B storefront, dropship, and wholesale channels via atomic Supabase RPCs, row-level locks (<code>SELECT FOR UPDATE</code>), and Available-To-Promise (ATP) logic. Built a double-entry billing/cashbook ledger and landed-cost engine allocating FX rates, freight, and customs duties by weight.</li>
-      <li><strong>Warehouse Mobile App:</strong> Replaced paper warehouse audits with a Capacitor Android app using continuous barcode scanning (Google ML Kit) synced to PostgreSQL via atomic RPCs.</li>
-      <li><strong>Smart Hisab (Canteen POS — Flutter &amp; Supabase):</strong> Engineered an offline-first mobile POS and institutional meal ERP with local SQLite sync queues, shift cashbook vaults, and Bluetooth thermal receipt printing.</li>
-      <li><strong>Performance, Observability &amp; CI/CD:</strong> Implemented route-level code splitting, Pinia + TanStack Query caching, cursor pagination, GitHub Actions CI, Vercel/Cloudflare Pages auto-deploy, and Sentry alerting.</li>
+      <li><strong>Warehouse Mobile App &amp; Ops:</strong> Replaced paper warehouse audits with a Capacitor Android app using continuous barcode scanning (Google ML Kit) synced to PostgreSQL via atomic RPCs; implemented route-level code splitting, Pinia + TanStack Query caching, GitHub Actions CI, and Sentry alerting.</li>
     </ul>
   </div>
 
-  <h2>Selected Engineering Projects</h2>
+  <div class="job">
+    <p class="job-top">
+      <span class="job-title">Smart Hisab · Offline-First Mobile Canteen POS &amp; Meal ERP</span>
+      <span class="job-dates">2025 – Present</span>
+    </p>
+    <p class="job-sub">Flutter · Dart · SQLite · Supabase · PostgreSQL · Bluetooth Thermal Printing</p>
+    <ul>
+      <li>Engineered an offline-first mobile POS and institutional meal ERP with local SQLite sync queues, shift cashbook vaults, and Bluetooth thermal receipt printing for reliable operation under intermittent connectivity.</li>
+    </ul>
+  </div>
+
   <div class="job">
     <p class="job-top">
       <span class="job-title">MindVault · Double-Entry Finance API &amp; Web Client</span>

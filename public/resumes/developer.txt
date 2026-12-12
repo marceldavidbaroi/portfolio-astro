@@ -48,27 +48,27 @@ Product engineering team of 40+ developers and 10+ staff delivering multi-tenant
 
 - Mobile Delivery & Industry Representation: Built the Flutter frontend for a microfinance loan-officer app and a Quasar/Capacitor Android loan-collection app; represented the company at the 25th Textech Bangladesh International Expo 2026 delivering live ERP demonstrations.
 
-Independent Software Developer — Proprietary Client Solutions · 2025 – Present
+========================================================================
+SELECTED ENGINEERING PROJECTS
+========================================================================
 
-Part-time independent engineering alongside full-time role · Dhaka, Bangladesh
+TradeFlow BD · Multi-Tenant Wholesale & Import ERP (Active Production) · 2025 – Present
 
-Architected and maintain two proprietary production systems: TradeFlow BD (multi-tenant wholesale ERP) and Smart Hisab (offline-first mobile canteen POS & billing app).
+Vue 3 · Quasar · TypeScript · Supabase · PostgreSQL (RLS & PL/pgSQL) · Capacitor Android · Cloudflare Pages
 
-- TradeFlow BD — Business Impact & Scale: Replaced Excel-based order-taking, billing, and inventory tracking for an import-distribution business (3 tenants, 6,000+ live SKUs, 20+ wholesale and 60+ dropship monthly orders); client roughly doubled order volume after adoption.
+- Business Impact & Scale: Proposed and architected a production ERP replacing Excel-based costing, billing, and inventory tracking for an import-distribution operation (3 tenants, 6,000+ live SKUs, 20+ wholesale and 60+ dropship monthly orders); client roughly doubled order volume after adoption.
 
 - Strict Multi-Tenant Isolation (100% RLS): Enforced tenant boundaries in PostgreSQL using Row-Level Security policies and PL/pgSQL security functions keyed to auth.uid() and membership checks for defense-in-depth beyond application filtering.
 
 - Inventory & Financial Integrity: Prevented overselling across B2B storefront, dropship, and wholesale channels via atomic Supabase RPCs, row-level locks (SELECT FOR UPDATE), and Available-To-Promise (ATP) logic. Built a double-entry billing/cashbook ledger and landed-cost engine allocating FX rates, freight, and customs duties by weight.
 
-- Warehouse Mobile App: Replaced paper warehouse audits with a Capacitor Android app using continuous barcode scanning (Google ML Kit) synced to PostgreSQL via atomic RPCs.
+- Warehouse Mobile App & Ops: Replaced paper warehouse audits with a Capacitor Android app using continuous barcode scanning (Google ML Kit) synced to PostgreSQL via atomic RPCs; implemented route-level code splitting, Pinia + TanStack Query caching, GitHub Actions CI, and Sentry alerting.
 
-- Smart Hisab (Canteen POS — Flutter & Supabase): Engineered an offline-first mobile POS and institutional meal ERP with local SQLite sync queues, shift cashbook vaults, and Bluetooth thermal receipt printing.
+Smart Hisab · Offline-First Mobile Canteen POS & Meal ERP · 2025 – Present
 
-- Performance, Observability & CI/CD: Implemented route-level code splitting, Pinia + TanStack Query caching, cursor pagination, GitHub Actions CI, Vercel/Cloudflare Pages auto-deploy, and Sentry alerting.
+Flutter · Dart · SQLite · Supabase · PostgreSQL · Bluetooth Thermal Printing
 
-========================================================================
-SELECTED ENGINEERING PROJECTS
-========================================================================
+- Engineered an offline-first mobile POS and institutional meal ERP with local SQLite sync queues, shift cashbook vaults, and Bluetooth thermal receipt printing for reliable operation under intermittent connectivity.
 
 MindVault · Double-Entry Finance API & Web Client · 2025
 

@@ -35,7 +35,6 @@ Key Metrics: Engineering Trajectory: Frontend → Full-Stack | Code Reusability:
 Highlights:
   - Progressed from foundational frontend Vue 3 / Quasar UI engineering into full-stack delivery integrating PHP (Laravel/MVC), PostgreSQL, and Supabase RLS backends
   - Architected and delivered the Enterprise Modular Packaging Infrastructure with Quasar and Vite library mode, creating autonomous SemVer npm packages served over private Git registries to increase code reusability by 60%
-  - Engineered core modules for the TradeflowBD Multi-Tenant ERP, including landed costing calculation engines, double-entry ledgers, and virtual inventory allocation
   - Built customer support and triage workflows for the Customer Support System (Service Desk) combining Quasar frontend interfaces with a dual-database engine (MongoDB + MySQL) and automated IMAP email ticketing
   - Collaborated closely with CEO Reza Khan and senior engineering mentors across sprint deliveries, architecture whiteboard sessions, and hybrid work sprints
   - Successfully completed an intensive company engineering hackathon followed by a celebratory team outing at Mawa in April 2025
@@ -55,60 +54,10 @@ Joining Proficient Information Systems in November 2024 in a hybrid capacity, I 
 
 ### Key Milestones & Contributions
 
-1. Enterprise Frontend to Full-Stack Migration: Engineered mission-critical workflows across TradeflowBD ERP and Customer Service Desk, transitioning from pure UI development into backend API design, asynchronous queue management, and automated IMAP email ingestion.
+1. Enterprise Frontend to Full-Stack Migration: Engineered mission-critical workflows across Supercards Modular SaaS and Enterprise Service Desk, transitioning from pure UI development into backend API design, asynchronous queue management, and automated IMAP email ingestion.
 2. Modular Packaging System: Built and standardized the Enterprise Modular Packaging Infrastructure, decoupling UI components into standalone, reusable npm packages with Vite library builds and SemVer automation.
 3. Team Hackathon Victory & Celebrations: Collaborated with peers through high-intensity hackathon cycles, celebrating the delivery milestone with our team outing at Mawa in April 2025.
 4. 25th Textech International Expo 2026: Represented the company alongside CEO Reza Khan, demonstrating ERP capabilities live to garment industry leaders during a 4-day international expo.
-
-----------------------------------------------------------------------------
-
-Software Developer (Proprietary Solutions) · Software Services & Client Solutions (Q3 2025 — Present)
-Dhaka, Bangladesh · Independent Contractor · https://github.com/marceldavidbaroi
-
-Summary: Designing and developing proprietary software solutions — engineering the TradeflowBD wholesale ERP (my own software tailored to automate commercial trade workflows) and Smart Hisab (my own mobile Canteen POS & billing app in Flutter and Supabase for a separate client).
-Executive Impact: Architected and developing proprietary full-stack and mobile software solutions [X], engineering the TradeflowBD wholesale ERP to replace manual spreadsheets and developing an offline-first Flutter/Supabase canteen POS [Y] to eliminate operational latency and automate ledger reconciliation [Z].
-Key Metrics: Wholesale ERP: Own Software | Canteen Client App: Own Software | Data Isolation: 100% RLS | Client Solutions: 2 Systems
-Highlights:
-  - Independently designing and building a multi-tenant wholesale ERP platform (TradeflowBD) as my own software to automate inventory, landed costing, and invoicing for wholesale clients
-  - Independently building Smart Hisab, an offline-first mobile Canteen POS and institutional meal ERP app in Flutter and Supabase as my own software for a separate client
-  - Architected double-entry PostgreSQL ledgers, shift cashbook vaults, and atomic RPC transaction functions with 100% Row-Level Security
-  - Engineered responsive, high-density web interfaces and offline-first mobile workflows using Vue 3, Quasar Framework, and Flutter
-  - Leveraging firsthand operational domain insights in trade accounting to engineer practical, reliable software products
-Responsibilities:
-  - Architect, develop, and maintain proprietary ERP software solutions using Vue 3, Quasar, and Supabase
-  - Build offline-first cross-platform mobile applications in Flutter with local SQLite queues and Bluetooth thermal printing
-  - Design atomic PostgreSQL database schemas, Row-Level Security policies, and RPC transaction functions
-  - Deliver custom software solutions directly to commercial clients with end-to-end support
-Stack: Vue 3, Quasar, Flutter, Dart, Supabase (RLS), PostgreSQL, TypeScript
-Skills Used: languages: TypeScript, JavaScript, Dart, SQL, Python | frameworks: Vue.js (v3), Quasar Framework, Flutter, Pinia | cloudInfra: Supabase (PostgreSQL, Realtime, RLS), Docker, Git, Cloudflare Pages | practices: Proprietary Software Engineering, Offline-First Mobile Architecture, Double-Entry Accounting, Row-Level Security (RLS)
-Narrative:
-## Role Overview & Software Products
-
-Developing proprietary software products and custom client solutions. Engineering the TradeflowBD wholesale ERP (my own software developed to modernize and automate wholesale commerce workflows) and developing Smart Hisab (my own mobile Canteen POS & billing app in Flutter and Supabase for a separate client).
-
-----------------------------------------------------------------------------
-
-Data Analyst · BrandWala (Import-Export Trading) (2025 — Present)
-Dhaka, Bangladesh · Part-time / Separate Entity · https://github.com/marceldavidbaroi
-
-Summary: Employed at a small import-export trading business managing daily operational data, product file records, and accounts calculations using Excel — calculating international procurement landed costs, shipping duties, and item-level margins.
-Executive Impact: Managed business data, inventory records, and financial calculations using Excel for a small import-export trading company [X], eliminating pricing discrepancies and streamlining supplier reconciliation [Y] by designing landed-cost calculation templates and daily margin models [Z].
-Key Metrics: Data & Accounts: Excel Ledgers | Procurement Costing: Landed Margins | Reconciliation Variance: 0.0% | Focus Area: Import-Export
-Highlights:
-  - Employed to manage operational file records, commercial data, and accounts calculations with Excel for a small import-export trading company
-  - Calculated international procurement landed costs, freight charges, customs fees, and product margins in Excel spreadsheets
-  - Reconciled daily supplier invoices, customer payment files, and warehouse stock records
-  - Gained firsthand operational domain insights in commercial trade logistics and accounting that directly inform real-world software design
-Responsibilities:
-  - Manage day-to-day data entry, file organization, and financial calculations using Excel
-  - Calculate procurement landed costs, import expenses, and margin schedules
-  - Reconcile daily invoices, customer payments, and warehouse inventory sheets
-Stack: Excel (Data & Accounts), Spreadsheet Modeling, Landed Costing, Bookkeeping & Invoicing
-Skills Used: languages: Excel Spreadsheets, Mathematical Calculations | frameworks: Costing Templates, Inventory Sheets | practices: Data Management, Landed Cost Apportionment, Supplier Reconciliation, Commercial Bookkeeping
-Narrative:
-## Role Overview & Commercial Operations
-
-Employed at BrandWala, a small import-export trading business, managing day-to-day data, file records, and accounts calculations using Excel. Handled international landed-cost calculations, supplier reconciliation, and warehouse stock tracking, gaining the practical trade domain experience that grounds my software architectures.
 
 ----------------------------------------------------------------------------
 

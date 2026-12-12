@@ -8,7 +8,7 @@
   "featured": true,
   "role": "Product Owner & Lead Architect",
   "timeline": "2025 — Present",
-  "lastUpdated": "2026-12-08",
+  "lastUpdated": "2026-12-12",
   "status": "Active Production",
   "classification": "🔒 Proprietary Enterprise IP",
   "platformType": "desktop",
@@ -53,7 +53,7 @@
     }
   ],
   "product": {
-    "summary": "TradeFlow BD is one company system with several ways to sell and one set of books. A parent trading company turns on only the modules each brand or desk needs—such as wholesale, dropship, pre-order costing, inbound container shipments, K-beauty, Thrift, or proxy purchasing—while core money, warehouse stock, landed cost, and access rules stay aligned underneath.",
+    "summary": "Born out of automating manual Excel landed-costing and accounting workflows for an import-export trading operation—proposed and independently architected into a multi-tenant production ERP. TradeFlow BD is one company system with several ways to sell and one set of books: a parent trading company turns on only the modules each brand or desk needs—such as wholesale, dropship, pre-order costing, inbound container shipments, K-beauty, Thrift, or proxy purchasing—while core money, warehouse stock, landed cost, and access rules stay aligned underneath.",
     "tagline": "One company, several ways to sell, one set of books.",
     "problem": "Import and wholesale groups often run wholesale desks, dropship resellers, pre-orders, and sister brands on disconnected tools—causing courier cash-on-delivery (COD) to be misbooked as sales, shared stock to oversell across channels, and landed container costs to drift after settlement.",
     "valueProposition": {

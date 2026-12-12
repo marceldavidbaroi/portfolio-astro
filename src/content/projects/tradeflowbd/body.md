@@ -1,6 +1,6 @@
 ## System Architecture & Domain Scope
 
-TradeFlow BD is designed around a simple rule: **one company, several ways to sell, one set of books**. Instead of building separate apps for wholesale, dropshipping, pre-orders, and sister brands, a parent company enables only the modules each brand or desk needs while every workflow writes into four shared core kernels:
+Initiated after identifying manual bottlenecks in Excel landed-costing, inventory, and accounting workflows for an import-export trading operation, TradeFlow BD was proposed and independently architected into a full multi-tenant production ERP. It is designed around a simple rule: **one company, several ways to sell, one set of books**. Instead of building separate apps for wholesale, dropshipping, pre-orders, and sister brands, a parent company enables only the modules each brand or desk needs while every workflow writes into four shared core kernels:
 
 - **Access Kernel:** Manages parent/child tenant hierarchies, module activation, permission grants, and five scoped login surfaces (`platform`, `app`, `shop`, `investor`, and `proxy`).
 - **Warehouse Kernel:** Maintains parent stock lots, bin movements, and a single available-to-promise (ATP) pool shared across walk-in wholesale, stock-backed shops, and dropship resellers.

@@ -17,7 +17,7 @@
       "Incoming UK parcels are synced from purchase-batch tracking numbers and move from pending to received once good-condition quantities are recorded.",
       "Only good-condition received quantities increment a batch's UK good-received count for downstream BD shipment allocation.",
       "Complaints classify discrepancies as missing, damaged, wrong_item, parcel_lost, or store_cancelled_post_checkout and track return-to-store parcels.",
-      "Operators resolve complaints as replaced, refunded, or written_off and assign liability (store, uk_supplier, or brandwala), driving Store AP adjustments or vendor credit notes."
+      "Operators resolve complaints as replaced, refunded, or written_off and assign liability (store, uk_supplier, or parent_company), driving Store AP adjustments or vendor credit notes."
     ]
   },
   "product": {

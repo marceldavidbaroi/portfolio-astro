@@ -48,7 +48,7 @@ const allExperience = (await getCollection("experience"))
 	}));
 
 const devExperience = allExperience.filter((e) =>
-	["01-proficient", "02-engineering-labs"].includes(e.slug),
+	e.slug === "01-proficient",
 );
 const teachingExperience = allExperience.filter(
 	(e) => e.slug === "04-private-tutoring",

@@ -31,7 +31,6 @@ metrics:
 highlights:
   - "Progressed from foundational frontend Vue 3 / Quasar UI engineering into full-stack delivery integrating PHP (Laravel/MVC), PostgreSQL, and Supabase RLS backends"
   - "Architected and delivered the Enterprise Modular Packaging Infrastructure with Quasar and Vite library mode, creating autonomous SemVer npm packages served over private Git registries to increase code reusability by 60%"
-  - "Engineered core modules for the TradeflowBD Multi-Tenant ERP, including landed costing calculation engines, double-entry ledgers, and virtual inventory allocation"
   - "Built customer support and triage workflows for the Customer Support System (Service Desk) combining Quasar frontend interfaces with a dual-database engine (MongoDB + MySQL) and automated IMAP email ticketing"
   - "Collaborated closely with CEO Reza Khan and senior engineering mentors across sprint deliveries, architecture whiteboard sessions, and hybrid work sprints"
   - "Successfully completed an intensive company engineering hackathon followed by a celebratory team outing at Mawa in April 2025"
@@ -102,7 +101,7 @@ Joining **Proficient Information Systems** in November 2024 in a hybrid capacity
 
 ### Key Milestones & Contributions
 
-1. **Enterprise Frontend to Full-Stack Migration**: Engineered mission-critical workflows across [TradeflowBD ERP](/work/01-tradeflowbd) and [Customer Service Desk](/work/02-service-desk), transitioning from pure UI development into backend API design, asynchronous queue management, and automated IMAP email ingestion.
+1. **Enterprise Frontend to Full-Stack Migration**: Engineered mission-critical workflows across [Supercards Modular SaaS](/work/supercards) and [Enterprise Service Desk](/work/supercards-service-desk), transitioning from pure UI development into backend API design, asynchronous queue management, and automated IMAP email ingestion.
 2. **Modular Packaging System**: Built and standardized the [Enterprise Modular Packaging Infrastructure](/work/05-modular-packaging), decoupling UI components into standalone, reusable npm packages with Vite library builds and SemVer automation.
 3. **Team Hackathon Victory & Celebrations**: Collaborated with peers through high-intensity hackathon cycles, celebrating the delivery milestone with our team outing at Mawa in April 2025.
 4. **25th Textech International Expo 2026**: Represented the company alongside CEO Reza Khan, demonstrating ERP capabilities live to garment industry leaders during a 4-day international expo.
