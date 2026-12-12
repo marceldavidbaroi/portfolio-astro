@@ -72,11 +72,15 @@ Dhaka, Bangladesh · Production SaaS, Multi-Database Architectures & Modular Pac
 
 - Modular Package Infrastructure: Co-designed private SemVer npm packaging (Vite library mode) across a 40+ engineer organization, increasing cross-project code reusability by +60%.
 
-Independent Systems Engineer — TradeFlow BD ERP & Mobile Vision · 2025 – Present
+========================================================================
+SELECTED PRODUCTION SYSTEMS
+========================================================================
+
+TradeFlow BD · Multi-Tenant ERP & Mobile Vision (Active Production) · 2025 – Present
 
 PostgreSQL / Supabase · TypeScript · Capacitor / Google ML Kit · Flutter
 
-- Transactional & Security Invariants: Built a multi-tenant production ERP (6,000+ SKUs) enforcing 100% PostgreSQL Row-Level Security (RLS), atomic PL/pgSQL RPCs with row-level locks (SELECT FOR UPDATE), and a double-entry accounting/landed-cost engine.
+- Transactional & Security Invariants: Architected a multi-tenant production ERP (6,000+ SKUs) enforcing 100% PostgreSQL Row-Level Security (RLS), atomic PL/pgSQL RPCs with row-level locks (SELECT FOR UPDATE), and a double-entry accounting/landed-cost engine.
 
 - Applied Mobile Vision: Shipped a Capacitor Android warehouse auditing app using Google ML Kit continuous barcode scanning synced atomically to PostgreSQL, plus an offline-first Flutter/SQLite canteen POS system.
 

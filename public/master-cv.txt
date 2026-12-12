@@ -108,7 +108,7 @@ Between 2020 and 2026, provided dedicated one-on-one, paired, and small-batch ac
 PROJECTS & CASE STUDIES (17 TOTAL)
 ============================================================================
 
-[01] TradeFlow BD · Enterprise ERP & SaaS · 2025 — Present · Active Production · Updated 2026-12-08
+[01] TradeFlow BD · Enterprise ERP & SaaS · 2025 — Present · Active Production · Updated 2026-12-12
 Role: Product Owner & Lead Architect
 Subtitle: Multi-tenant wholesale, import, and multi-channel commerce ERP built on four shared kernels and scoped login surfaces.
 Overview: Architected a multi-tenant enterprise ERP enabling wholesale, dropship, pre-order, and specialized retail verticals to share one set of books and zero-oversell inventory across 11 domain modules and 5 scoped login surfaces, backed by 527 SQL migrations and database-enforced tenant isolation.
